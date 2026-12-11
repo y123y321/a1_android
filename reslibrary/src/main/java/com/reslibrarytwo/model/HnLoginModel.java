@@ -35,6 +35,12 @@ public class HnLoginModel extends BaseResponseModel {
     }
 
     public static class DBean {
+        private String key_id;
+
+        public String getKey_id() {
+            return key_id;
+        }
+
 
 
         /**

@@ -10,7 +10,6 @@ import com.hn.library.config.HnConstants;
 import com.hn.library.okgocallback.HnHashMap;
 import com.hn.library.config.NetConstant;
 import com.hn.library.okgocallback.JsonCallback;
-import com.hn.library.utils.AESCBCUtil;
 import com.hn.library.utils.checkEmulator.HnEmulatorCheckUtil;
 import com.hn.library.utils.HnPrefUtils;
 import com.hn.library.utils.HnUtils;
@@ -457,7 +456,7 @@ public class HnLoginBiz {
     public void loginResetPwd(String account, String password, String code) {
         HnHashMap param = new HnHashMap();
         param.put("phone", account);
-        param.put("password", AESCBCUtil.encryptPwd(password));
+        param.put("password", password);
         param.put("code", code);
         param.put("more_account", "Y");
 
@@ -470,7 +469,7 @@ public class HnLoginBiz {
     public void loginByAccountNew(String account, String password) {
         HnHashMap param = new HnHashMap();
         param.put("phone", account);
-        param.put("password", AESCBCUtil.encryptPwd(password));
+        param.put("password", password);
         param.put("more_account", "Y");
 
         sendLoginRequest(param, NetConstant.setHttpUrl(HnUrl.ACCOUNT_LOGIN_NEW), dBean -> {
@@ -553,7 +552,7 @@ public class HnLoginBiz {
             param.put("fast_login_token", token);
         }
         param.put("account", account);
-        param.put("password", AESCBCUtil.encryptPwd(password));
+        param.put("password", password);
 
         if (HnAppConfigUtil.getmOpenInstallBean() != null && !TextUtils.isEmpty(HnAppConfigUtil.getmOpenInstallBean().getInvite_code())) {
             param.put("invite_code", HnAppConfigUtil.getmOpenInstallBean().getInvite_code());

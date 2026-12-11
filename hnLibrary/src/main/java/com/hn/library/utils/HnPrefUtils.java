@@ -73,11 +73,12 @@ public class HnPrefUtils {
 
 
     @SuppressLint("CommitPrefEdits")
-    public static void setString( String id,String sign,String token) {
+    public static void setUserSession(String id, String sign, String token, String keyId) {
         SharedPreferences.Editor edit = sp.edit();
         edit.putString(NetConstant.User.UID, id);
         edit.putString(NetConstant.User.TOKEN, token);
         edit.putString(NetConstant.User.USER_IMSIG, sign);
+        edit.putString(NetConstant.User.KEY_ID, keyId);
         edit.commit();
     }
 }

@@ -8,7 +8,6 @@ import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
 import com.hn.library.okgocallback.HnHashMap;
 import com.hn.library.okgocallback.JsonCallback;
-import com.hn.library.utils.AESCBCUtil;
 import com.hn.library.utils.HnLogUtils;
 import com.lzy.okgo.OkGo;
 import com.reslibrarytwo.model.BaseResponseModel;
@@ -179,7 +178,7 @@ public class HnUserBiz {
      */
     public void setPassword(String password,String code) {
         OkGo.<BaseResponseModel>post(NetConstant.setHttpUrl(HnUrl.ACCOUNT_SETTING_PASSWORD))
-                .params("new_password",AESCBCUtil.encryptPwd(password))
+                .params("new_password",password)
                 .params("code",code)
                 .execute(new JsonCallback<BaseResponseModel>() {
                     @Override
@@ -204,8 +203,8 @@ public class HnUserBiz {
      */
     public void updatePassword(String old_pwd,String new_pwd){
         OkGo.<BaseResponseModel>post(NetConstant.setHttpUrl(HnUrl.ACCOUNT_SETTING_PASSWORD))
-                .params("old_password", AESCBCUtil.encryptPwd(old_pwd))
-                .params("new_password",AESCBCUtil.encryptPwd(new_pwd))
+                .params("old_password", old_pwd)
+                .params("new_password",new_pwd)
                 .execute(new JsonCallback<BaseResponseModel>() {
                     @Override
                     public void onRequestSuccess(BaseResponseModel model, String response) {
@@ -229,7 +228,7 @@ public class HnUserBiz {
     public void resetPassword(String code,String new_pwd){
         OkGo.<BaseResponseModel>post(NetConstant.setHttpUrl(HnUrl.ACCOUNT_SETTING_PASSWORD))
                 .params("code",code)
-                .params("new_password",AESCBCUtil.encryptPwd(new_pwd))
+                .params("new_password",new_pwd)
                 .execute(new JsonCallback<BaseResponseModel>() {
                     @Override
                     public void onRequestSuccess(BaseResponseModel model, String response) {

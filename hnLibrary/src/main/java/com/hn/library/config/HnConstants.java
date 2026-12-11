@@ -33,7 +33,7 @@ public class HnConstants {
      */
     public static void clearCacheData() {
         Hawk.delete(NetConstant.User.USER_INFO);
-        HnPrefUtils.setString("","","");
+        HnPrefUtils.setUserSession("", "", "", "");
         HnPrefUtils.setLong(HnConstants.Setting.ADOLESCENT_MODEL_NOTOPEN, 0);
     }
 
@@ -65,7 +65,16 @@ public class HnConstants {
 
         HnLoginModel.DBean.TimBean tim = model.getD().getTim();
         String sign = tim == null ? "" : tim.getSign();
-        HnPrefUtils.setString(model.getD().getUser_id(), sign, model.getD().getAccess_token());
+        String keyId = model.getD().getKey_id();
+        boolean sameUser = model.getD().getUser_id().equals(HnPrefUtils.getString(NetConstant.User.UID, ""));
+        if (keyId == null && sameUser) {
+            keyId = HnPrefUtils.getString(NetConstant.User.KEY_ID, "");
+        }
+        String token = model.getD().getAccess_token();
+        if (token == null && sameUser) {
+            token = HnPrefUtils.getString(NetConstant.User.TOKEN, "");
+        }
+        HnPrefUtils.setUserSession(model.getD().getUser_id(), sign, token, keyId);
         Hawk.put(NetConstant.User.USER_INFO,model);
     }
 

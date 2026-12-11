@@ -310,6 +310,8 @@ public class NetConstant {
      * 存储用户信息
      */
     public static class User {
+        public static final String KEY_ID = "a1api_key_id";
+
         public final static String UID = "UID";// 用户uid
         public final static String USER_INFO = "USER_INFO";// 用户信息
         public final static String TOKEN = "TOKEN";// 用户token

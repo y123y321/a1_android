@@ -31,7 +31,6 @@ import com.reslibrarytwo.event.EventBusBean;
 import com.hn.library.config.HnConstants;
 import com.hn.library.config.NetConstant;
 import com.reslibrarytwo.model.BaseResponseModel;
-import com.hn.library.utils.EncryptUtils;
 import com.hn.library.utils.HnPrefUtils;
 import com.hn.library.utils.HnServiceErrorUtil;
 import com.lzy.okgo.callback.AbsCallback;
@@ -82,20 +81,7 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
     @Override
     public void onStart(Request<T, ? extends Request> request) {
         super.onStart(request);
-        // 主要用于在所有请求之前添加公共的请求头或请求参数
-        // 例如登录授权的 token
-        // 使用的设备信息
-        // 可以随意添加,也可以什么都不传
-        // 还可以在这里对所有的参数进行加密，均在这里实现
-
-        long time = (System.currentTimeMillis() / 1000);
         request
-//                .headers("Authorization", HnPrefUtils.getString(NetConstant.User.TOKEN, ""))
-//                .headers("Accept-Encoding", "identity")
-//                .headers("Connection","keep-alive")
-                .params("access_token", HnPrefUtils.getString(NetConstant.User.TOKEN, ""))
-                .params("sign", EncryptUtils.md5Encryp(HnPrefUtils.getString(NetConstant.User.TOKEN, "") + "_" + time + "_" + NetConstant.MD5_KEY))
-                .params("timestamp", time)
                 .params("public_imei", HnBaseApplication.getDeviceId())
                 .params("public_app_os", "Android")
                 .params("public_app_flg", HnBaseApplication.APP_NAME)

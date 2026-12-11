@@ -20,8 +20,6 @@ import com.lzy.okgo.cache.CacheEntity;
 import com.lzy.okgo.cache.CacheMode;
 import com.lzy.okgo.cookie.CookieJarImpl;
 import com.lzy.okgo.cookie.store.SPCookieStore;
-import com.lzy.okgo.https.HttpsUtils;
-import com.lzy.okgo.interceptor.HttpLoggingInterceptor;
 import com.lzy.okserver.OkDownload;
 //import com.tencent.msdk.dns.DnsConfig;
 //import com.tencent.msdk.dns.MSDKDnsResolver;
@@ -33,9 +31,10 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
-import java.util.logging.Level;
 
 import okhttp3.Dns;
+import com.hn.library.network.a1.A1ApiInterceptor;
+
 import okhttp3.OkHttpClient;
 
 
@@ -51,7 +50,7 @@ import okhttp3.OkHttpClient;
 public class HnBaseApplication extends MultiDexApplication {
 
     private static Context mContext;
-    public static final String APP_NAME = "wanyouchat";
+    public static final String APP_NAME = BuildConfig.A1_APP_FLAG;
     public static final String APP_CNANNEL = "BPOURMINE";
 
     public static long APP_VERSION_CODE = 185;
@@ -93,13 +92,8 @@ public class HnBaseApplication extends MultiDexApplication {
 //        MSDKDnsResolver.getInstance().init(this, dnsConfigBuilder);
 
         OkHttpClient.Builder builder = new OkHttpClient.Builder();
-        //log相关
-        if (BuildConfig.DEBUG) {
-            HttpLoggingInterceptor loggingInterceptor = new HttpLoggingInterceptor("AppLog");
-            loggingInterceptor.setPrintLevel(HttpLoggingInterceptor.Level.BODY);        //log打印级别，决定了log显示的详细程度
-            loggingInterceptor.setColorLevel(Level.INFO);                               //log颜色级别，决定了log在控制台显示的颜色
-            builder.addInterceptor(loggingInterceptor);                                 //添加OkGo默认debug日志
-        }
+        builder.addInterceptor(new A1ApiInterceptor(this));
+        builder.addNetworkInterceptor(A1ApiInterceptor::guardResponse);
 //        builder.dns(new Dns() {
 //            @Override
 //            public List<InetAddress> lookup(String hostname) {
@@ -132,8 +126,6 @@ public class HnBaseApplication extends MultiDexApplication {
 //        builder.retryOnConnectionFailure(true);
         //自动管理cookie（或者叫session的保持），以下几种任选其一就行
         builder.cookieJar(new CookieJarImpl(new SPCookieStore(this)));            //使用sp保持cookie，如果cookie不过期，则一直有效
-        HttpsUtils.SSLParams sslParams1 = HttpsUtils.getSslSocketFactory();
-        builder.sslSocketFactory(sslParams1.sSLSocketFactory, sslParams1.trustManager);
 //        if(NetConstant.SERVER_IS_TEST) {
 //            builder.proxy(Proxy.NO_PROXY);//不适用任何代理
 //        }

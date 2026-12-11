@@ -10,6 +10,7 @@ android {
         versionCode config.versionCode
         versionName config.versionName
         multiDexEnabled true
+        buildConfigField 'String', 'A1_APP_FLAG', '"cat"'
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
         //Arouter 路由框架配置，用于在module之内、或不同module之间进行跳转
@@ -39,6 +40,11 @@ android {
                 throw new GradleException('a1ApiOrigin must be an HTTP(S) origin without a path')
             }
             buildConfigField 'String', 'A1_API_ORIGIN', groovy.json.JsonOutput.toJson(apiOrigin)
+            def appFlag = providers.gradleProperty('a1AppFlag').orElse('cat').get()
+            if (!(appFlag ==~ /[A-Za-z0-9._-]+/)) {
+                throw new GradleException('a1AppFlag must be a single application identifier')
+            }
+            buildConfigField 'String', 'A1_APP_FLAG', groovy.json.JsonOutput.toJson(appFlag)
             resValue "string", "file_authorities", config.applicationId + ".fileprovider"
             resValue "string", "app_name", config.appName
         }

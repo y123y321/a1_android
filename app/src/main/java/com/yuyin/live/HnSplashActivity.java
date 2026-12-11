@@ -483,9 +483,9 @@ public class HnSplashActivity extends AppCompatActivity {
 
     private void getUserMessage(boolean isNewUser) {
         if (isFinishing()) return;
-        String token = HnPrefUtils.getString(NetConstant.User.TOKEN, "");
+        String keyId = HnPrefUtils.getString(NetConstant.User.KEY_ID, "");
         String uid = HnPrefUtils.getString(NetConstant.User.UID, "");
-        if (!TextUtils.isEmpty(token) && !TextUtils.isEmpty(uid)) {
+        if (!TextUtils.isEmpty(keyId) && !TextUtils.isEmpty(uid)) {
             HnUserControl.getInstance().getProfile(new HnUserControl.OnUserInfoListener() {
                 @Override
                 public void onSuccess(String uid, HnLoginModel model, String response) {
