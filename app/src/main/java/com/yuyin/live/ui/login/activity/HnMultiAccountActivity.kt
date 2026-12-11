@@ -10,7 +10,6 @@ import com.hn.library.base.BaseActivity
 import com.hn.library.base.BaseRequestStateListener
 import com.hn.library.config.HnConstants
 import com.hn.library.config.NetConstant
-import com.hn.library.control.HnAppConfigUtil
 import com.hn.library.control.HnUserControl
 import com.hn.library.dialog.CommDialog
 import com.hn.library.dialog.CommDialog.OneSelDialog
@@ -24,7 +23,6 @@ import com.yuyin.live.ui.account.adapter.HnMultiAccountAdapter
 import com.yuyin.live.biz.HnLoginBiz
 import com.hn.library.ext.*
 import com.hn.library.utils.HnServiceErrorUtil
-import com.yuyin.live.ui.web.HnWebActivity
 import com.yuyin.live.ui.web.HnWebServiceActivity
 
 /**
@@ -174,15 +172,10 @@ class HnMultiAccountActivity : BaseActivity(), BaseRequestStateListener {
     override fun requestFail(type: String?, code: Int, msg: String?) {
         takeIf { isFinishing }?.run { return@requestFail }
         done()
-        if (HnServiceErrorUtil.USER_FORBID == code) {
+        if (HnServiceErrorUtil.USER_FORBID == code && HnWebServiceActivity.hasSupportSession()) {
             CommDialog.newInstance(this).setClickTwoListener(object : CommDialog.TwoSelDialog {
                 override fun leftClick() {
-                    HnWebServiceActivity.luncher(
-                        this@HnMultiAccountActivity,
-                        "在线客服",
-                        HnAppConfigUtil.getCustomerServiceUrl(),
-                        HnWebActivity.Help
-                    )
+                    HnWebServiceActivity.openSupport(this@HnMultiAccountActivity, "在线客服")
                 }
 
                 override fun rightClick() {}

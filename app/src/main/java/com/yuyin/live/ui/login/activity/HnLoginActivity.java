@@ -552,13 +552,12 @@ public class HnLoginActivity extends BaseActivity implements BaseRequestStateLis
                 mEtPhone.setEnabled(true);
             }
         }
-        if (HnServiceErrorUtil.USER_FORBID == code) {
+        if (HnServiceErrorUtil.USER_FORBID == code && HnWebServiceActivity.hasSupportSession()) {
 
             CommDialog.newInstance(this).setClickListen(new CommDialog.TwoSelDialog() {
                 @Override
                 public void leftClick() {
-                    HnWebServiceActivity.luncher(HnLoginActivity.this, "在线客服", HnAppConfigUtil.getCustomerServiceUrl(), HnWebActivity.Help);
-
+                    HnWebServiceActivity.openSupport(HnLoginActivity.this, "在线客服");
                 }
 
                 @Override

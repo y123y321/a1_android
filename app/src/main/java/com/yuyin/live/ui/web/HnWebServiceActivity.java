@@ -83,7 +83,6 @@ import pl.droidsonroids.gif.GifImageView;
 @Route(path = "/main/HnWebServiceActivity", group = "app")
 public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayout.OnReloadListener {
 
-    public static final String Help = "help";
     private static final String SUPPORT = "a1_support";
     public static final String Banner = "carousel";
     public static final String Activity = "activity";
@@ -225,7 +224,7 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
             setColorStatue(R.color.white, true);
         }
 
-        if (Help.equals(mType) || SUPPORT.equals(mType)) {
+        if (SUPPORT.equals(mType)) {
             mTvSubtitle.setText(R.string.feedback);
             mTvSubtitle.setVisibility(View.VISIBLE);
             mTvSubtitle.setCompoundDrawablesWithIntrinsicBounds(0, 0, 0, 0);
