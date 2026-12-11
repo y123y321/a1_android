@@ -21,7 +21,7 @@
 
 | 环境 | 结果 |
 | --- | --- |
-| 构建 | JDK 17、Gradle 7.5、AGP 7.4.2，`:app:assembleBPOUR001Debug` 与 `:app:assembleBPOUR001Release` 均通过。用 `aapt dump badging` 确认两个 APK 的应用显示名均为「应用」。构建运行参数移除了旧的 `MaxPermSize` 并保留 ButterKnife 所需的 `jdk.compiler` exports。 |
+| 构建 | JDK 17、Gradle 7.5、AGP 7.4.2，使用仓库默认的 JVM 参数构建 `:app:assembleBPOUR001Debug` 与 `:app:assembleBPOUR001Release` 均通过。用 `aapt dump badging` 确认两个 APK 的应用显示名均为「应用」。 |
 | Android 13 模拟器 | Debug APK 在隔离 HTTPS 上完成取钥、挑战、固定验证码登录和密码登录。主界面的账号资料和普通红包列表使用签名请求，均返回 HTTP 200 和 `application/jose`。 |
 | 登录与会话 | 隔离 HTTPS 验证游客注册、设备证明、切换账号、会话轮换、改密和退出。TaiyiForge 覆盖短信注册、登录、绑定和换绑的服务端流程。扫描 Android 源码已无本机号码一键登录和第三方登录 API 调用，已登录手机号绑定入口仍可独立使用。 |
 | JWE | 使用 Android Java 加密类验证取钥、加密挑战、拒绝重复报文和拒绝不匹配的响应接收方。Android 界面实测包含加密的登录和带会话签名的业务请求。 |
