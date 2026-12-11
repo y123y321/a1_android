@@ -23,6 +23,7 @@ import com.google.gson.Gson;
 import com.hn.library.HnBaseApplication;
 import com.hn.library.base.BaseParseModel;
 import com.hn.library.control.HnAppConfigUtil;
+import com.hn.library.network.a1.A1ApiInterceptor;
 import com.hn.library.utils.HnToastUtils;
 import com.hn.library.utils.HnUiUtils;
 import com.hn.library.utils.HnUtils;
@@ -34,10 +35,15 @@ import com.reslibrarytwo.model.BaseResponseModel;
 import com.hn.library.utils.HnPrefUtils;
 import com.hn.library.utils.HnServiceErrorUtil;
 import com.lzy.okgo.callback.AbsCallback;
+import com.lzy.okgo.request.PostRequest;
 import com.lzy.okgo.request.base.Request;
 
 import org.greenrobot.eventbus.EventBus;
+import org.json.JSONArray;
 import org.json.JSONObject;
+
+import java.util.List;
+import java.util.Map;
 
 import java.io.IOException;
 import java.lang.reflect.ParameterizedType;
@@ -45,6 +51,7 @@ import java.lang.reflect.Type;
 import java.net.HttpURLConnection;
 import java.net.URL;
 
+import okhttp3.HttpUrl;
 import okhttp3.Response;
 
 import static com.hn.library.utils.HnUtils.checkConnectionOk;
@@ -98,6 +105,28 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
             request.params("public_app_channel", HnUiUtils.getAppMetaData());
         }
         request.params("public_oaid", HnPrefUtils.getString(HnConstants.Setting.OAID, ""));
+        HttpUrl url = HttpUrl.parse(request.getUrl());
+        if (request instanceof PostRequest && url != null && A1ApiInterceptor.isAppPost(url)
+                && request.getParams().fileParamsMap.isEmpty()) {
+            // OkGo wraps the actual RequestBody in its upload progress body.
+            // Preserve the original form values before handing the JSON bytes to OkHttp.
+            JSONObject fields = new JSONObject();
+            for (Map.Entry<String, List<String>> field : request.getParams().urlParamsMap.entrySet()) {
+                List<String> values = field.getValue();
+                if (values.isEmpty()) continue;
+                try {
+                    String name = field.getKey();
+                    if (name.endsWith("[]")) {
+                        fields.put(name.substring(0, name.length() - 2), new JSONArray(values));
+                    } else {
+                        fields.put(name, values.get(values.size() - 1));
+                    }
+                } catch (org.json.JSONException e) {
+                    throw new IllegalArgumentException("Invalid a1api parameter name", e);
+                }
+            }
+            ((PostRequest<?>) request).upJson(fields);
+        }
     }
 
     /**
@@ -167,12 +196,19 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
     }
 
 
+    private boolean isCurrentSession(com.lzy.okgo.model.Response<T> response) {
+        Response raw = response.getRawResponse();
+        if (raw == null) return false;
+        String signedKey = raw.request().header("X-Key-Id");
+        return signedKey != null && signedKey.equals(HnPrefUtils.getString(NetConstant.User.KEY_ID, ""));
+    }
+
     @Override
     public void onSuccess(com.lzy.okgo.model.Response<T> response) {
         if (response.code() == 200) {
             if (response.body() instanceof BaseResponseModel) {
                 BaseResponseModel model = (BaseResponseModel) response.body();
-                if (HnServiceErrorUtil.isAccessTokenInvalid(model.getC())) {
+                if (HnServiceErrorUtil.isAccessTokenInvalid(model.getC()) && isCurrentSession(response)) {
                     EventBus.getDefault().post(new EventBusBean(0, HnConstants.EventBus.LoginFailure, model.getM()));
                 }
                 if (HnServiceErrorUtil.USER_NOT_IN_THIS_ROOM == model.getC()) {

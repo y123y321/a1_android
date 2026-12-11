@@ -2,10 +2,8 @@ package com.yuyin.live;
 
 import android.annotation.SuppressLint;
 import android.content.Intent;
-import android.content.res.AssetManager;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
-import android.os.AsyncTask;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.CountDownTimer;
@@ -44,7 +42,6 @@ import com.hn.library.utils.HnUtils;
 import com.hn.library.view.image.HnImageView;
 //import com.kiwi.sdk.Kiwi;
 import com.kiwi.sdk.Kiwi;
-import com.luck.picture.lib.utils.BitmapUtils;
 import com.lzy.okgo.OkGo;
 import com.orhanobut.hawk.Hawk;
 import com.pili.pldroid.player.AVOptions;
@@ -65,21 +62,13 @@ import com.yuyin.live.ui.login.activity.HnFirstEditMessageActivity;
 import com.yuyin.live.ui.login.activity.HnLoginActivity;
 import com.yuyin.live.ui.login.dialog.HnPrivateRuleDialog;
 import com.yuyin.live.ui.login.dialog.HnWarmPromptDialog;
-import com.yuyin.live.utils.CommonUtil;
 import com.yuyin.live.utils.VivoNotifyUtils;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.io.BufferedReader;
-import java.io.ByteArrayOutputStream;
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.net.HttpURLConnection;
-import java.net.URL;
 import java.text.SimpleDateFormat;
-import java.util.Base64;
 import java.util.Date;
 import java.util.Locale;
 import java.util.TimeZone;
@@ -110,7 +99,6 @@ public class HnSplashActivity extends AppCompatActivity {
 
     private HnAdvertisingModel.DBean mAdBean;
     private Disposable initKiwi;
-    private FetchTimestampTask fetchTimestampTask;
 
     //    private com.dun.clinkapi.Api api = null;//定义 api对象
     @Override
@@ -132,14 +120,6 @@ public class HnSplashActivity extends AppCompatActivity {
         //获取唤醒参数
         initPalyer();
 
-//        if (fetchTimestampTask != null && fetchTimestampTask.getStatus() == AsyncTask.Status.RUNNING) {
-//            fetchTimestampTask.cancel(true);
-//        }
-//        fetchTimestampTask = new FetchTimestampTask();
-//        fetchTimestampTask.execute();
-
-//        CommonUtil.toGetImageInfo(imageToBase64());
-//        initImpl();
         if (NetConstant.isKiwiEnable()) {
             initKiwi = Observable.just(NetConstant.KIWI_APPKEY)
                     .subscribeOn(Schedulers.io())
@@ -160,124 +140,6 @@ public class HnSplashActivity extends AppCompatActivity {
         }
     }
 
-
-
-        private class FetchTimestampTask extends AsyncTask<Void, Void, String> {
-
-            @Override
-            protected String doInBackground(Void... voids) {
-                try {
-                    URL url = new URL("https://www.baidu.com");
-                    HttpURLConnection connection = (HttpURLConnection) url.openConnection();
-                    connection.setRequestMethod("HEAD");
-                    connection.connect();
-
-                    long timestamp = connection.getDate();
-                    if (timestamp != -1) {
-                        return String.valueOf(timestamp / 1000); // 转换为10位时间戳
-                    } else {
-                        return String.valueOf((System.currentTimeMillis() / 1000));
-                    }
-                } catch (IOException e) {
-                    e.printStackTrace();
-                    return String.valueOf((System.currentTimeMillis() / 1000));
-                }
-            }
-
-            @Override
-            protected void onPostExecute(String result) {
-                int offset = Integer.valueOf(result) - (int) (System.currentTimeMillis() / 1000);
-                if(-10<offset&&offset<10){
-                    offset=0;
-                }
-                HnPrefUtils.setLong(NetConstant.TIMEOFFSET,offset);
-
-                new DownloadImageTask().execute(NetConstant.essKey);
-            }
-        }
-
-
-    private class DownloadImageTask extends AsyncTask<String, Void, String> {
-        @Override
-        protected String doInBackground(String... urls) {
-            try {
-                URL url = new URL(urls[0]);
-                InputStream inputStream = url.openStream();
-                ByteArrayOutputStream outputStream = new ByteArrayOutputStream();
-                byte[] buffer = new byte[1024];
-                int bytesRead;
-                while ((bytesRead = inputStream.read(buffer)) != -1) {
-                    outputStream.write(buffer, 0, bytesRead);
-                }
-                inputStream.close();
-                outputStream.close();
-                byte[] imageBytes = outputStream.toByteArray();
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                    return Base64.getEncoder().encodeToString(imageBytes);
-                }
-            } catch (IOException e) {
-                e.printStackTrace();
-                toGetImageInfo(imageToBase64());
-            }
-            return null;
-        }
-
-        @Override
-        protected void onPostExecute(String result) {
-            if (result != null) {
-                toGetImageInfo(result);
-            } else {
-                toGetImageInfo(imageToBase64());
-            }
-        }
-    }
-
-    public String imageToBase64() {
-        try {
-            AssetManager assetManager = getAssets();
-            InputStream inputStream = assetManager.open("ess.png");
-            ByteArrayOutputStream outputStream = new ByteArrayOutputStream();
-            byte[] buffer = new byte[1024];
-            int bytesRead;
-            while ((bytesRead = inputStream.read(buffer)) != -1) {
-                outputStream.write(buffer, 0, bytesRead);
-            }
-            inputStream.close();
-            outputStream.close();
-            byte[] imageBytes = outputStream.toByteArray();
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                return Base64.getEncoder().encodeToString(imageBytes);
-            }
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-        return null;
-    }
-
-
-    public  void toGetImageInfo(String resourcet) {
-        try {
-            String base64 = resourcet.replace("+", "").replace("/", "").replace("=", "");
-            String name = BitmapUtils.getFirst16Chars(base64);
-            int key1 = Integer.parseInt(name.substring(0, 2));
-            int key2 = Integer.parseInt(name.substring(2, 4));
-            int key3 = Integer.parseInt(name.substring(4, 7));
-            int key4 = Integer.parseInt(name.substring(7, 10));
-            int key5 = Integer.parseInt(name.substring(10, 13));
-            int key6 = Integer.parseInt(name.substring(13, 16));
-            String key = base64.substring(key1, key1 + 2)
-                    + base64.substring(key2, key2 + 2)
-                    + base64.substring(key3, key3 + 3)
-                    + base64.substring(key4, key4 + 3)
-                    + base64.substring(key5, key5 + 3)
-                    + base64.substring(key6, key6 + 3);
-            HnPrefUtils.setString(NetConstant.AES_KEY_API, key);
-            initImpl();
-        } catch (Exception e) {
-            e.printStackTrace();
-            initImpl();
-        }
-    }
 
 
     private void initImpl() {
@@ -613,9 +475,6 @@ public class HnSplashActivity extends AppCompatActivity {
         super.onDestroy();
         if (initKiwi != null) {
             initKiwi.dispose();
-        }
-        if (fetchTimestampTask != null && fetchTimestampTask.getStatus() == AsyncTask.Status.RUNNING) {
-            fetchTimestampTask.cancel(true);
         }
         stopPlay();
         if (mVideoView != null) {
