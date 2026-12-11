@@ -2,6 +2,10 @@ apply plugin: 'com.android.library'
 apply plugin: 'kotlin-android'
 apply plugin: 'kotlin-android-extensions'
 def config = rootProject.ext
+def apiOrigin = providers.gradleProperty('a1ApiOrigin').orElse('').get()
+if (apiOrigin && !(apiOrigin ==~ /https:\/\/[A-Za-z0-9.-]+(:[0-9]+)?/)) {
+    throw new GradleException('a1ApiOrigin must be an HTTP(S) origin without a path')
+}
 android {
     compileSdkVersion config.compileSdkVersion
     defaultConfig {
@@ -11,6 +15,7 @@ android {
         versionName config.versionName
         multiDexEnabled true
         buildConfigField 'String', 'A1_APP_FLAG', '"cat"'
+        buildConfigField 'String', 'A1_API_ORIGIN', groovy.json.JsonOutput.toJson(apiOrigin)
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
         //Arouter 路由框架配置，用于在module之内、或不同module之间进行跳转
@@ -28,18 +33,17 @@ android {
 
     buildTypes {
         release {
-            buildConfigField 'String', 'A1_API_ORIGIN', '""'
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
             resValue "string", "file_authorities", config.applicationId + ".fileprovider"
             resValue "string", "app_name", config.appName
         }
         debug {
-            def apiOrigin = providers.gradleProperty('a1ApiOrigin').orElse('').get()
-            if (apiOrigin && !(apiOrigin ==~ /https?:\/\/[A-Za-z0-9.-]+(:[0-9]+)?/)) {
-                throw new GradleException('a1ApiOrigin must be an HTTP(S) origin without a path')
+            def debugApiOrigin = providers.gradleProperty('a1DebugApiOrigin').orElse(apiOrigin).get()
+            if (debugApiOrigin && !(debugApiOrigin ==~ /https?:\/\/[A-Za-z0-9.-]+(:[0-9]+)?/)) {
+                throw new GradleException('a1DebugApiOrigin must be an HTTP(S) origin without a path')
             }
-            buildConfigField 'String', 'A1_API_ORIGIN', groovy.json.JsonOutput.toJson(apiOrigin)
+            buildConfigField 'String', 'A1_API_ORIGIN', groovy.json.JsonOutput.toJson(debugApiOrigin)
             def appFlag = providers.gradleProperty('a1AppFlag').orElse('cat').get()
             if (!(appFlag ==~ /[A-Za-z0-9._-]+/)) {
                 throw new GradleException('a1AppFlag must be a single application identifier')

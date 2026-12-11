@@ -1,4 +1,40 @@
-# 接口加解密协议说明
+# Android 与 a1api 对接
+
+当前应用标识为 `cat`。OkGo 的业务 POST 使用无版本前缀的 API 路径。客户端从 `POST /app/basic/config` 获取短期 JWE 请求密钥，通过 `POST /account/login/challenge` 获取一次性登录挑战。登录、注册和切换账号携带 Android Keystore 的 P-256 设备证明。登录成功后用返回的 `key_id` 及同一设备密钥签名已登录请求。
+
+发送前先生成 JWE Compact，根据实际发送的字节进行会话签名。临时响应公钥随请求发送，客户端解密后再交给 OkGo 回调。请求密钥按 `expires_at` 更新。服务端明确返回请求密钥失效时，客户端换钥并重新生成报文。
+
+登录后的客服从 `POST /support/entry` 获取短时一次性票据。WebView 打开同源 HTTPS 地址，客服页面负责兑换票据。现有协议页使用 API 域名下的 `/agreement/cat/<agreement_flg>.html`。
+
+正式环境使用 HTTPS。构建可通过 `-Pa1ApiOrigin=https://<目标域名>` 指定目标环境。调试包可通过 `-Pa1DebugApiOrigin=http://a1api.localhost` 指定本机开发 API，设备须能访问该地址。协议和客服 WebView 使用 HTTPS 联调。
+
+源码入口
+
+- `hnLibrary/src/main/java/com/hn/library/network/a1/A1ApiInterceptor.java`
+- `hnLibrary/src/main/java/com/hn/library/network/a1/DeviceSigningKey.java`
+- `hnLibrary/src/main/java/com/hn/library/network/a1/ApiJwe.java`
+- `hnLibrary/src/main/java/com/hn/library/okgocallback/JsonCallback.java`
+
+服务端协议见工作区《客户端请求与响应加密》的 a1api 部分。以下旧文档供对照旧安装包。
+
+## 验收记录
+
+| 环境 | 结果 |
+| --- | --- |
+| 构建 | JDK 17、Gradle 7.5、AGP 7.4.2，`:app:assembleBPOUR001Debug` 与 `:app:assembleBPOUR001Release` 均通过。构建运行参数移除了旧的 `MaxPermSize` 并保留 ButterKnife 所需的 `jdk.compiler` exports。 |
+| Android 13 模拟器 | Debug APK 通过临时代理连接 `http://a1api.localhost`，实际 App 完成配置取钥、启动广告、登录挑战及密码登录请求。使用测试号码验证了失败路径，4 个请求均收到 JWE 响应。 |
+| Java 与本地 a1api | 使用 Android Java 加密类验证 JWE 取钥、加密挑战、拒绝重复报文和拒绝不匹配的响应接收方。 |
+| 隔离 HTTPS | 游客注册、账号登录、设备证明、切换账号、会话轮换、改密和退出通过。验证了登录后的客服票据、Secure／HttpOnly Cookie 及票据重放拒绝。 |
+| 保留业务接口 | 隔离测试通过资料和社交、房间和麦位、消息、余额和背包送礼、充值套餐可见性、提现试算及申请。测试使用合成数据及服务替身。 |
+| 协议 | 本机 HTTP 验证了 `cat` 的 13 个协议 URI，以及应用目录和全部 13 个详情 HTML。 |
+| TaiyiForge | `taiyi verify php85-phalcon524` 通过。 |
+
+本机开发域名没有 443 监听。目标 HTTPS 域名和证书、客服与协议 WebView、真机 Android Keystore、短信和换机验证、实际 TIM 与音视频链路仍需设备联调。发布构建请传入已部署 a1api 的目标域名。真实支付下单、上游查单和实名认证沙箱按验收约定忽略。本地服务端支付回调隔离回归记录了两处失败，分别是入账失败后的回滚恢复，以及并发重试中一条回调返回 `FAILED`。Android 代码无法修复这两处服务端行为。
+
+静态盘点发现，部分旧调用在当前服务端源码里缺少等价实现。除迁移清单已排除的功能，还有爱榜分级分页 `/live/rank/loveRankingList2`、同公会推荐房间 `/user/Organization/userRoomList`、`/user/profile/accredits` 等。保留现有页面和业务口径需要服务端提供等价接口，或明确确认调整后的功能口径。
+
+# 历史接口协议
+
 
 本文档根据当前 Android 源码整理，供其他 App 复现接口请求、签名、密码加密和响应解密流程使用。
 

@@ -24,6 +24,7 @@ public class HnUrl extends NetConstant {
     }
 
     public static boolean isAgreementPage(String address) {
+        if (address == null) return false;
         HttpUrl url = HttpUrl.parse(address);
         HttpUrl api = HttpUrl.parse(NetConstant.getBaseHttpUrl());
         if (url == null || api == null || !url.host().equals(api.host()) || url.port() != api.port()) {
