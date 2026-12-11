@@ -219,8 +219,8 @@ public class NetConstant {
         }
         long time = (System.currentTimeMillis() / 1000)+HnPrefUtils.getLong(NetConstant.TIMEOFFSET,0);
         String radomString = EncryptUtils.getRadomString().toLowerCase();
-        String defenseSign = time+"-"+radomString+"-"+ EncryptUtils.getDefenseHash("/v2"+url,String.valueOf(time),radomString, HnPrefUtils.getString(AES_KEY_API,""));
-        return config.getApiUrl() + "/v2" + url+"?defenseSign="+defenseSign;
+        String defenseSign = time+"-"+radomString+"-"+ EncryptUtils.getDefenseHash(url,String.valueOf(time),radomString, HnPrefUtils.getString(AES_KEY_API,""));
+        return config.getApiUrl() + url+"?defenseSign="+defenseSign;
     }
 
     /**
