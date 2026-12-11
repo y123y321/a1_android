@@ -30,6 +30,8 @@ App 内应用名称使用 `POST /app/basic/config` 的 `data.app_name`，随启�
 | 客服 | 模拟器从「我的 → 专属客服」打开 WebView。签名的 `POST /support/entry`、H5 页面、票据兑换、发消息和消息列表均返回 HTTP 200。测试消息已写入独立库，重新打开客服后在 WebView 中可见。隔离接口回归覆盖 Secure／HttpOnly Cookie 和一次性票据。登录失败弹窗仅在已有签名会话时提供新客服入口，无会话时正常显示登录失败原因。 |
 | 协议 | 模拟器从登录页打开 `cat` 用户协议与隐私政策，两个 HTTPS 页面均渲染正文。另通过本地 HTTP 核对了 13 个协议 URI、应用目录和 13 个详情页。 |
 | App 内名称 | 本机 `cat` 配置返回「猫儿」。Android 13 模拟器在隔离 HTTPS 读取服务端返回的「回归应用」并显示在「关于我们」，启动配置追踪号 `737749c0bfeee0befcde802c6720e090`。清空应用数据后，首次隐私提示显示「应用」。 |
+| 房间活动横幅 | 普通房和直播房继续使用 `POST /user/activity/list`，参数 `show_turntable=N`。Android 13 模拟器进入普通房后渲染横幅，图片和点击打开的 HTTPS WebView 页面均返回 200。横幅请求追踪号 `8678def5672a78960315f14e89f1d112`。 |
+| 房间成员列表 | 普通房和直播房继续通过 `POST /live/room/roomUserList` 和 `POST /live/room/roomVipUserList` 读取普通成员和贵宾席。隔离签名 JWE 复验 `room_id=201,page=1,pagesize=20`，HTTP 和业务码均为 200。Android 13 模拟器在普通房切换两个标签并显示对应成员，追踪号分别为 `b32c938eb7b8dd3f46018a48f42fea17`、`39609f964951d9c455b375b198cb8c64`。 |
 | 保留业务 | 隔离测试通过资料和社交、房间和麦位、消息、送礼、充值套餐可见性、提现试算及申请。主界面已移除已下线的随机奖励、召回奖励和音乐游戏启动请求。模拟器使用合成白名单公会的会长账号开启、撤销成员发红包权限，两次签名请求均成功。成员徽标即时更新，重新打开成员页仍反映保存状态，隔离库最终值为 0。 |
 | 每日推荐进房 | 修复后重建隔离 HTTPS。按 `cat` Android 3.1.1 的原签名 JWE 请求复验，无业务参数，HTTP 与业务码均为 200，`data.list` 返回 `room_id=0`，追踪号 `938531dda9481fc26e78c8d22ed25b5c`。Android 13 模拟器主界面自动调用成功，空候选时未弹推荐页，追踪号 `9e682766334f6d103f0b5ece581d4c9a`。另在隔离库设置合成候选房 203，模拟器显示推荐卡并成功进房，推荐请求追踪号 `d017eb1207a3568b1404aa9d917a8bc0`，进房请求追踪号 `85d2912a3806917fb390d8aa087bf871`。 |
 | TaiyiForge | `taiyi verify php85-phalcon524` 已通过。2026-12-11 重跑 `python3 .taiyi/php/core-business.py` 退出码为 0。PAY-01 入账失败回滚并重试恢复，PAY-02 并发回调仅入账一次，均通过。测试使用合成数据及服务替身。 |
@@ -38,6 +40,7 @@ App 内应用名称使用 `POST /app/basic/config` 的 `data.app_name`，随启�
 
 - 目标 HTTPS 域名和证书。本机 `a1api.localhost` 无 443 监听，模拟器联调使用临时证书和独立 MySQL、Redis。发布构建须传入已部署 a1api 的目标域名，并复验客服和协议 WebView。
 - 实体 Android Keystore、换机、短信渠道实发、实际 TIM 投递与双端音视频。隔离 APK 暂停了 TIM 客户端服务，避免测试凭据触发重新登录。
+- 原生首充活动。Android 进房调用 `POST /payment/recharge/firstRechargeActivity`，无业务参数，当前隔离 HTTPS 返回 404。原界面需服务端按旧契约返回活动有效状态、倒计时、未达档位与奖励、可用支付方式。待原规则落实后再复验首充弹窗和入口。
 - 协议正文由运营在目标环境维护。目标库以发布包实际连接的 `a1api` 部署为准，按 `app_list.app_flg=cat` 定位 `agreement` 记录。本地开发库有 10 份正文包含「YA星球」，上一轮在隔离库使用临时文案验证了页面随正文更新。旧后台「操作 → 协议管理」的编辑入口为 `operation/agreement/edit`，模型使用 `voice_api` 连接。新 Laravel/Vue 后台暂未找到协议编辑入口，运营需在实际发布流程中确认写入目标库的编辑入口，再通过目标 HTTPS 的协议目录和正文核对。目标域名和生产正文待运营验收。
 - 保留业务接口。下表前三条路径在新隔离 HTTPS 实例按客户端参数重跑签名 JWE POST，均收到 HTTP 404，响应为 HTML，未返回业务码和追踪头。工作区的旧 `api` 和当前 `a1api` 都缺少等价入口，这三条待服务端按原业务契约交付后复验。每日推荐进房已通过隔离复验。
 
