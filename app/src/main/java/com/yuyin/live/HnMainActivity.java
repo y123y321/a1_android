@@ -2243,7 +2243,7 @@ public class HnMainActivity extends BaseActivity implements BaseRequestStateList
     //获取未分配的红包列表
     private void getRedEnvelopeList() {
         OkGo.getInstance().cancelTag(RedEnvelopeFloatingView.class.getSimpleName());
-        OkGo.<HnRedEnvelopeListModel>get(NetConstant.setHttpUrl(HnUrl.LIVE_RED_ENVELOPE_DELIVERY))
+        OkGo.<HnRedEnvelopeListModel>post(NetConstant.setHttpUrl(HnUrl.LIVE_RED_ENVELOPE_DELIVERY))
                 .tag(RedEnvelopeFloatingView.class.getSimpleName())
                 .execute(new JsonCallback<HnRedEnvelopeListModel>() {
                     @Override

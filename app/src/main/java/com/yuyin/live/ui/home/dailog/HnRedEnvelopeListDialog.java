@@ -209,7 +209,7 @@ public class HnRedEnvelopeListDialog extends DialogFragment implements View.OnCl
     private void getRedEnvelopeList() {
         mloadingView.setVisibility(View.VISIBLE);
         OkGo.getInstance().cancelTag(RedEnvelopeFloatingView.class.getSimpleName());
-        OkGo.<HnRedEnvelopeListModel>get(NetConstant.setHttpUrl(HnUrl.LIVE_RED_ENVELOPE_DELIVERY))
+        OkGo.<HnRedEnvelopeListModel>post(NetConstant.setHttpUrl(HnUrl.LIVE_RED_ENVELOPE_DELIVERY))
                 .tag(RedEnvelopeFloatingView.class.getSimpleName())
                 .execute(new JsonCallback<HnRedEnvelopeListModel>() {
                     @Override

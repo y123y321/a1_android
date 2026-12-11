@@ -360,7 +360,7 @@ public class HnGuildBiz {
      */
     public void setGuildMemberRedRights(String organization_id,String user_id, String red_envelope_flag,int pos) throws JSONException {
         if (listener != null) listener.requesting();
-        OkGo.<BaseResponseModel>get(NetConstant.setHttpUrl(HnUrl.SET_RED_ENVELOPE))
+        OkGo.<BaseResponseModel>post(NetConstant.setHttpUrl(HnUrl.SET_RED_ENVELOPE))
                 .params("organization_id", organization_id)
                 .params("organization_user_id", user_id)
                 .params("red_envelope_flag", red_envelope_flag)
@@ -368,7 +368,7 @@ public class HnGuildBiz {
                     @Override
                     public void onRequestSuccess(BaseResponseModel model, String response) {
                         if (listener != null) {
-                            listener.requestSuccess(GuildRedEnvelope, String.valueOf(pos), red_envelope_flag == "1"?"Y":"N");
+                            listener.requestSuccess(GuildRedEnvelope, String.valueOf(pos), "1".equals(red_envelope_flag) ? "Y" : "N");
                         }
                     }
 
