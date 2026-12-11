@@ -19,7 +19,7 @@ def androidxVersion="1.3.0"//1.3.0
 def appId = "com.wanyou.chat.app"
 
 ext {
-    appName = "玩柚"
+    appName = "应用"
     compileSdkVersion = 31
     buildToolsVersion = "30.0.3"
     applicationId = appId
