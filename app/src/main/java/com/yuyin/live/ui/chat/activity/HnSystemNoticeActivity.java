@@ -15,6 +15,7 @@ import android.view.ViewGroup;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemChildClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.HnBaseApplication;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
@@ -155,7 +156,7 @@ public class HnSystemNoticeActivity extends BaseActivity implements BaseRequestS
                 switch (mData.get(position).getType()) {
                     case "general":
                         if (!TextUtils.isEmpty(mData.get(position).getTarget_url())) {
-                            HnWebActivity.luncher(HnSystemNoticeActivity.this, HnUiUtils.getString(R.string.app_name),
+                            HnWebActivity.luncher(HnSystemNoticeActivity.this, HnAppConfigUtil.getAppName(),
                                     mData.get(position).getTarget_url(), HnWebActivity.Other);
                         }
                         break;

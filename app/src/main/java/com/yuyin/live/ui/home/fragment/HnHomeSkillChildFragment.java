@@ -17,6 +17,7 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.banner.convenientbanner.ConvenientBanner;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.loadstate.HnLoadingLayout;
@@ -152,6 +153,7 @@ public class HnHomeSkillChildFragment extends BaseScollFragment implements BaseR
         rlHostitle = headerView.findViewById(R.id.rlHostitle);
         tvHost = headerView.findViewById(R.id.tvHost);
         tvPartyTitle = headerView.findViewById(R.id.tvPartyTitle);
+        tvPartyTitle.setText(getString(R.string.hot_party, HnAppConfigUtil.getAppName()));
         tvMoreSkill = headerView.findViewById(R.id.tvMoreSkill);
         tvMorelIVe = headerView.findViewById(R.id.tvMorelIVe);
         tvMorelIVe.setOnClickListener(new View.OnClickListener() {
@@ -261,7 +263,7 @@ public class HnHomeSkillChildFragment extends BaseScollFragment implements BaseR
                             && !TextUtils.isEmpty(banner.getCarousel_href())) {
                         HnUserHomeActivity.luncher(mActivity, banner.getCarousel_href());
                     } else if (!TextUtils.isEmpty(banner.getCarousel_href())) {
-                        HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), banner.getCarousel_href(),
+                        HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), banner.getCarousel_href(),
                                 HnWebActivity.Banner, banner.getCarousel_id(), banner.getShare_flg());
                     }
                 }

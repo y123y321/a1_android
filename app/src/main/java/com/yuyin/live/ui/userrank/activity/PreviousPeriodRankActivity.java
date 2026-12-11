@@ -17,6 +17,7 @@ import android.widget.TextView;
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemChildClickListener;
 import com.chad.library.adapter.base.listener.OnLoadMoreListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.fresco.FrescoConfig;
@@ -82,6 +83,7 @@ public class PreviousPeriodRankActivity extends BaseActivity implements BaseRequ
 
     @Override
     public void onCreateNew(Bundle savedInstanceState) {
+        ((TextView) findViewById(R.id.tvPreviousRankTitle)).setText(getString(R.string.party_previous_hourly_rank, HnAppConfigUtil.getAppName()));
         setShowTitleBar(false);
         setSwipeBackEnable(true);
         setImmersionStatue();

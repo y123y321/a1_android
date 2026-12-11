@@ -38,6 +38,7 @@ public class HnConfigModel extends BaseResponseModel {
          * charm_level_config : [{"level":"1","color_r":115,"color_g":174,"color_b":252},{"level":"60","color_r":20,"color_g":31,"color_b":255}]
          */
 
+        private String app_name;
         private String coin_name;
         private String dot_name;
         private String customer_service_url;
@@ -65,6 +66,10 @@ public class HnConfigModel extends BaseResponseModel {
         private String mall_treasure_open;
         private String can_show_public_super  ;
 
+
+        public String getApp_name() {
+            return app_name;
+        }
 
         public String getShow_live_stream() {
             return show_live_stream;

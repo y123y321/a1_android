@@ -9,9 +9,9 @@ import android.view.View;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.manager.HnAppManager;
 import com.hn.library.statusbar.StatusBarCompat;
-import com.hn.library.utils.HnUiUtils;
 import com.yuyin.live.R;
 
 
@@ -60,7 +60,7 @@ public class HnTeenagersDialogActivity extends AppCompatActivity implements View
         }
         if (mNeedClose) {
             boolean isTimeLimit = getIntent().getBooleanExtra("isTimeLimit", false);
-            mTvDes.setText(HnUiUtils.getString(isTimeLimit ? R.string.teenagers_minute_limit_tips : R.string.teenagers_time_limit_tips));
+            mTvDes.setText(getString(isTimeLimit ? R.string.teenagers_minute_limit_tips : R.string.teenagers_time_limit_tips, HnAppConfigUtil.getAppName()));
             mRlNeedClose.setVisibility(View.VISIBLE);
             mRlNeedRelieve.setVisibility(View.GONE);
         } else {

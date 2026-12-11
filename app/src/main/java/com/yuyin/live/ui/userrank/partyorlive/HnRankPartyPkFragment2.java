@@ -16,6 +16,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemClickListener;
 import com.chad.library.adapter.base.listener.OnLoadMoreListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.base.HnViewPagerBaseFragment;
 import com.hn.library.fresco.FrescoExtKt;
@@ -134,7 +135,7 @@ public class HnRankPartyPkFragment2 extends HnViewPagerBaseFragment implements B
         mRankBiz = new HnRankBiz(mActivity);
         mRankBiz.setListener(this);
         mLoadingLayout.setStatus(HnLoadingLayout.Loading);
-        mLoadingLayout.setEmptyText("数据统计中~\n赶紧给喜欢的玩柚送礼助TA上榜吧");
+        mLoadingLayout.setEmptyText(getString(R.string.party_rank_empty, HnAppConfigUtil.getAppName()));
         mLoadingLayout.setEmptyImage(R.drawable.icon_def_empty);
         LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) mLoadingLayout.getLayoutParams();
         lp.topMargin = HnUtils.dip2px(mActivity,16.0f);

@@ -12,6 +12,7 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.adapter.BaseViewHolder;
 import com.hn.library.base.adapter.CommRecyclerAdapter;
@@ -205,7 +206,7 @@ public class HnLiveRoomShareAndOtherDialog extends AppCompatDialogFragment {
     private void share() {
         if (mShareBean == null || TextUtils.isEmpty(mShareBean.getUrl())) return;
         UMWeb web = new UMWeb(mShareBean.getUrl());
-        web.setTitle(TextUtils.isEmpty(mShareBean.getTitle()) ? HnUiUtils.getString(R.string.app_name) : mShareBean.getTitle());
+        web.setTitle(TextUtils.isEmpty(mShareBean.getTitle()) ? HnAppConfigUtil.getAppName() : mShareBean.getTitle());
         web.setDescription(mShareBean.getContent());
         if (TextUtils.isEmpty(mShareBean.getImage())) {
             web.setThumb(new UMImage(mActivity, R.drawable.logo));

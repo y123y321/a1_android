@@ -164,6 +164,7 @@ public class HnMallPartyRoomFragment extends HnViewPagerBaseFragment implements 
         mLoadLayout.setStatus(HnLoadingLayout.Empty);
 
         View footerView = LayoutInflater.from(mActivity).inflate(R.layout.footer_mall_party_room, null);
+        ((TextView) footerView).setText(getString(R.string.party_room_license_notice, HnAppConfigUtil.getAppName()));
         mAdapter.addFooterView(footerView);
 
         mAdapter.getLoadMoreModule().setLoadMoreView(new CustomLoadMoreView());

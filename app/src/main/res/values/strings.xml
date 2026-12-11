@@ -298,7 +298,7 @@
     <string name="refill_on_cancel">支付已取消!</string>
     <string name="my_invite">我的邀请</string>
     <string name="participation_way">参与方式</string>
-    <string name="power_of_interpretation_in_service_hand">*活动最终解释权归玩柚官方所有</string>
+    <string name="power_of_interpretation_in_service_hand">*活动最终解释权归%1$s官方所有</string>
     <string name="now_share">立即分享</string>
     <string name="invite_user">已邀请人数</string>
     <string name="valid_people_num">有效人数</string>
@@ -470,7 +470,7 @@
     <string name="teenagers_model_have_open">青少年模式已开启</string>
     <string name="close_teenagers_model">关闭青少年模式</string>
     <string name="ta_in_room">Ta正在房间互动</string>
-    <string name="many_people_party">玩柚</string>
+    <string name="many_people_party">房间</string>
     <string name="doughnut">甜甜圈</string>
     <string name="confession_wall">表白墙</string>
     <string name="now_in_type_room">正在%1$s房</string>
@@ -574,7 +574,7 @@
 
     <string name="order_down_detail_hint">服务完成后记得及时确认哦~</string>
     <string name="look_all">查看全部</string>
-    <string name="hot_party">玩柚</string>
+    <string name="hot_party">热门%1$s</string>
     <string name="home_skill_tab">开黑</string>
     <string name="now_no_paidan_room">暂无派单大厅</string>
     <string name="xml_recharge_rule">《充值服务协议》</string>
@@ -619,19 +619,19 @@
     <string name="room_sitedown">坐下并准备</string>
     <string name="room_exit">退出</string>
 
-    <string name="private_rule_hint">欢迎您使用玩柚APP，玩柚非常重视保护用户（以下简称“您”）的个人信息和隐私，我们我们根据监管要求更新了《用户协议》和《隐私政策》，希望通过以下（摘要）帮助您直观、简洁地了解我们在必要范围内收集和使用您的个人信息类型和业务场景，以及我们处理您个人信息的基本规则。
+    <string name="private_rule_hint">欢迎您使用%1$sAPP，%1$s非常重视保护用户（以下简称“您”）的个人信息和隐私，我们我们根据监管要求更新了《用户协议》和《隐私政策》，希望通过以下（摘要）帮助您直观、简洁地了解我们在必要范围内收集和使用您的个人信息类型和业务场景，以及我们处理您个人信息的基本规则。
 为保障您正常使用我们的服务，维护平台基础功能的正常运行，优化产品性能，提升您的产品体验并保障您的账号安全，我们会收集您的设备ID、设备名称、设备类型和版本、系统版本、IP地址、设备识别符（IMSI/MEID/MAC地址)应用ID、网络类型、剪切板(或称剪贴板、粘贴板等)、SIM卡、软件列表信息等信息。
 \n隐私政策（摘要）
 \n一、我们如何收集和使用个人信息
 \n1．帮助您完成注册、登录及认证
-\n注册帐号时，您需要提供手机号码、验证码匹配结果、昵称、头像、生日，如果您使用第三方帐号进行登录，需要您提供第三方帐号的昵称、头像、性别。在注册、登录或后续的使用过程中，您也可以向我们补充额外信息（如您的性别、星座、所在地、职业、学历、身高、体重、年收入、交友宣言、兴趣爱好、您本人的真实头像），有助于我们提供更好的服务，同时增进您与其他用户之间的互动、了解。如果您不提供这些信息，并不会影响您使用玩柚的基本功能。
-依据相关法律法规的规定，或为了满足实名认证的需要，保障用户帐号安全，在您使用玩柚实名认证、身份认证、兑换收益功能时，我们需要对您进行身份验证，并收集您的以下身份认证信息：姓名、身份证号码、电话号码、面部特征值（静态或动态）、与实名认证一致的收款帐号以及兑换收益记录信息。如果您拒绝向我们提供上述信息，我们将无法向您提供相关的功能及服务。
+\n注册帐号时，您需要提供手机号码、验证码匹配结果、昵称、头像、生日，如果您使用第三方帐号进行登录，需要您提供第三方帐号的昵称、头像、性别。在注册、登录或后续的使用过程中，您也可以向我们补充额外信息（如您的性别、星座、所在地、职业、学历、身高、体重、年收入、交友宣言、兴趣爱好、您本人的真实头像），有助于我们提供更好的服务，同时增进您与其他用户之间的互动、了解。如果您不提供这些信息，并不会影响您使用%1$s的基本功能。
+依据相关法律法规的规定，或为了满足实名认证的需要，保障用户帐号安全，在您使用%1$s实名认证、身份认证、兑换收益功能时，我们需要对您进行身份验证，并收集您的以下身份认证信息：姓名、身份证号码、电话号码、面部特征值（静态或动态）、与实名认证一致的收款帐号以及兑换收益记录信息。如果您拒绝向我们提供上述信息，我们将无法向您提供相关的功能及服务。
 \n2．为您提供信息发布与互动服务
-\n在您进行上传/发布信息以及进行相关行为（即上传发布音视频、图文内容、点赞、评论、关注、收藏、送礼时）时，我们将收集您上传、发布及形成的信息并有权展示您的昵称、头像和发布内容。当您使用玩柚向其他用户打赏、送礼时，我们将收集您的头像、昵称及送礼数据，并向其他用户进行展示。当您使用上传头像、发布语音个性签名、发布动态（包括图文与视频内容）时，我们还会根据您所发布的内容请求您授权相机、照片、麦克风以及存储权限；请你知悉，权限的开启或授权是您使用上述功能的前提，如您关闭或拒绝授权将无法使用上述功能，但不会影响您使用其他功能与服务。
+\n在您进行上传/发布信息以及进行相关行为（即上传发布音视频、图文内容、点赞、评论、关注、收藏、送礼时）时，我们将收集您上传、发布及形成的信息并有权展示您的昵称、头像和发布内容。当您使用%1$s向其他用户打赏、送礼时，我们将收集您的头像、昵称及送礼数据，并向其他用户进行展示。当您使用上传头像、发布语音个性签名、发布动态（包括图文与视频内容）时，我们还会根据您所发布的内容请求您授权相机、照片、麦克风以及存储权限；请你知悉，权限的开启或授权是您使用上述功能的前提，如您关闭或拒绝授权将无法使用上述功能，但不会影响您使用其他功能与服务。
 \n  请您注意，您在使用我们提供的服务时所提供的所有个人信息，除非您删除或通过系统设置拒绝我们收集，否则将在您使用我们的服务期间持续授权我们使用。在您注销帐号时，我们将停止使用并删除您的个人信息，或采取匿名化处理，使其不再与您关联到一起。
-\n我们会委托第三方服务提供商处理我们收集的您的个人信息，以便其为我们提供基础设施技术、数据分析、广告投放、营销决策等产品或技术支持，上述委托处理行为受《玩柚隐私政策》中所声明目的约束，并且我们会以合同方式对上述的第三方进行监督，以确保您的个人信息安全。
+\n我们会委托第三方服务提供商处理我们收集的您的个人信息，以便其为我们提供基础设施技术、数据分析、广告投放、营销决策等产品或技术支持，上述委托处理行为受《%1$s隐私政策》中所声明目的约束，并且我们会以合同方式对上述的第三方进行监督，以确保您的个人信息安全。
 \n三、您的权利
-\n在您使用玩柚期间，您可以通过相应页面提示或《玩柚隐私政策》载明的方式联系我们，以访问、更正、删除您的个人信息，以及行使改变授权同意的范围与注销帐号的权利，我们将及时响应您的请求。如果您需要您的个人信息副本，您可以通过我们提供的方式联系我们，在核实您的身份后，我们将向您提供您在我们服务中的个人信息副本（包括基本资料、身份信息），但法律法规另有规定的或《玩柚隐私政策》另有约定的除外。</string>
+\n在您使用%1$s期间，您可以通过相应页面提示或《%1$s隐私政策》载明的方式联系我们，以访问、更正、删除您的个人信息，以及行使改变授权同意的范围与注销帐号的权利，我们将及时响应您的请求。如果您需要您的个人信息副本，您可以通过我们提供的方式联系我们，在核实您的身份后，我们将向您提供您在我们服务中的个人信息副本（包括基本资料、身份信息），但法律法规另有规定的或《%1$s隐私政策》另有约定的除外。</string>
 
     <string name="private_rule_not_agree">
         仅会将您的信息用于提供服务和改善体验，我们将全力保障你的信息安全，请同意后使用。
@@ -659,7 +659,7 @@
     <string name="answer">接听</string>
     <string name="you_have_refuse_call_voice">您已拒绝语音通话</string>
     <string name="have_connection_success">已接通</string>
-    <string name="realname_remark">认证说明: \n1、账号通过实名认证后不可修改； \n2、不匹配的认证信息将导致实名认证被驳回； \n3、您的认证信息会在玩柚享有最高优先级的隐私保护，请放心认证。</string>
+    <string name="realname_remark">认证说明: \n1、账号通过实名认证后不可修改； \n2、不匹配的认证信息将导致实名认证被驳回； \n3、您的认证信息会在%1$s享有最高优先级的隐私保护，请放心认证。</string>
     <string name="now_no_party_or_live_rank">数据统计中~\n赶紧给喜欢的直播间送礼助TA上榜吧</string>
     <string name="go_to_room">进房</string>
     <string name="living_in_room">直播中</string>
@@ -720,15 +720,15 @@
 
     <string name="system_notice_permission_set">消息推送开关</string>
     <string name="teenagers_get_code">获取验证码</string>
-    <string name="teenagers_guide_tips">为呵护未成年人健康，玩柚特别推出青少年模式。该模式下部分功能无法正常使用。请监护人主动选择，并设置密码。</string>
-    <string name="teenagers_time_limit_tips">为呵护未成年人健康，您在每日晚22时至次日早6时期间无法使用玩柚APP，或由监护人输入监护密码后继续使用，请合理安排使用时间。</string>
-    <string name="teenagers_minute_limit_tips">今日您已累计使用玩柚APP40分钟。根据青少年模式规则，今日无法使用，或由监护人输入监护密码后继续使用。请合理安排使用时间。</string>
+    <string name="teenagers_guide_tips">为呵护未成年人健康，%1$s特别推出青少年模式。该模式下部分功能无法正常使用。请监护人主动选择，并设置密码。</string>
+    <string name="teenagers_time_limit_tips">为呵护未成年人健康，您在每日晚22时至次日早6时期间无法使用%1$sAPP，或由监护人输入监护密码后继续使用，请合理安排使用时间。</string>
+    <string name="teenagers_minute_limit_tips">今日您已累计使用%1$sAPP40分钟。根据青少年模式规则，今日无法使用，或由监护人输入监护密码后继续使用。请合理安排使用时间。</string>
     <string name="teenagers_rule_1">•在青少年模式中，部分功能将被限制使用，请监护人主动开启，设置密码。</string>
     <string name="teenagers_rule_2">•每天使用时间为40分钟，单日使用超过40分钟，需要输入密码才能使用。</string>
-    <string name="teenagers_rule_3">•每日晚22时至次日早6时期间无法使用玩柚APP。</string>
+    <string name="teenagers_rule_3">•每日晚22时至次日早6时期间无法使用%1$sAPP。</string>
     <string name="teenagers_rule_4">•无法进行充值/提现/送礼/下单等行为的操作，达人，点单厅等相关功能也无法使用。</string>
     <string name="teenagers_rule_5">•青少年模式是本产品为促进青少年健康成长做出的一次尝试，我们将会针对核心使用场景优化，也将继续致力于优化更多场景。</string>
-    <string name="teenagers_rule_6">•在青少年模式中，每日晚上22时至次日早上6时期间无法使用玩柚APP，需要输入密码才能继续使用。</string>
+    <string name="teenagers_rule_6">•在青少年模式中，每日晚上22时至次日早上6时期间无法使用%1$sAPP，需要输入密码才能继续使用。</string>
     <string name="server_customer">官方客服</string>
     <string name="now_no_server_customer">暂无客服消息</string>
     <string name="need_real_name_hint">为了保证您的资金安全，需进行人脸认证，请确保是您本人操作</string>
@@ -743,7 +743,7 @@
     <string name="first_recharge">首充</string>
     <string name="first_recharge_activity_subtitle">首充%1$s元即可获得以下大礼包～</string>
     <string name="first_recharge_activity_coin_hint">600+88</string>
-    <string name="first_recharge_activity_unlock_hint">同时解锁价值68元玩柚新贵大礼包</string>
+    <string name="first_recharge_activity_unlock_hint">同时解锁价值68元%1$s新贵大礼包</string>
     <string name="first_recharge_activity_default_subtitle">完成首充即可获得以下大礼包～</string>
     <string name="first_recharge_activity_action">立即充值</string>
     <string name="first_recharge_activity_close">关闭</string>
@@ -786,4 +786,22 @@
     <string name="tip_num_content">%1s人看过.%2s条内容</string>
     <string name="tip_num_content_only">%1s条内容</string>
     <string name="apply_join_org">申请签约</string>
+    <string name="login_user_agreement_name">《%1$s用户协议》</string>
+    <string name="login_confirm_agreements">登录需同意%1$s和%2$s</string>
+    <string name="app_running_in_background">%1$s正在后台运行~</string>
+    <string name="tourist_enter_app">进入%1$s</string>
+    <string name="party_room_type">%1$s房间</string>
+    <string name="party_room_status">正在%1$s房</string>
+    <string name="party_online_status">%1$s中</string>
+    <string name="app_user_number">%1$s号</string>
+    <string name="teenagers_protection_plan">%1$s未成年人保护计划</string>
+    <string name="teenagers_protection_plan_link">了解《%1$s未成年人保护计划》</string>
+    <string name="party_hourly_rank">%1$s小时榜</string>
+    <string name="party_popularity_rank">%1$s热度榜</string>
+    <string name="party_previous_hourly_rank">%1$s小时榜（往期）</string>
+    <string name="party_rank_empty">数据统计中~\n赶紧给喜欢的%1$s送礼助TA上榜吧</string>
+    <string name="app_download_qr_caption">扫码下载%1$sAPP</string>
+    <string name="cancel_account_success_thanks">感谢您对%1$s的支持！如需再次使用%1$s</string>
+    <string name="party_room_license_notice">%1$s厅牌照获取请认准官方渠道，\n通过第三方渠道获取%1$s厅牌照造成的损失自行承担</string>
+    <string name="room_mic_coin_conversion">1.开启甜心值后开始累计在麦位礼物收益（1%1$s=1甜心值）</string>
 </resources>

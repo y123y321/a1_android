@@ -15,6 +15,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.HnBaseApplication;
 
 import com.hn.library.base.BaseRequestStateListener;
@@ -34,7 +35,6 @@ import com.hn.library.refresh.PtrFrameLayout;
 import com.hn.library.utils.HnNotificationUtil;
 import com.hn.library.utils.HnNotifyUtil;
 import com.hn.library.utils.HnToastUtils;
-import com.hn.library.utils.HnUiUtils;
 import com.rance.chatui.enity.MessageInfo;
 import com.rance.chatui.enity.MessageNumModel;
 import com.rance.chatui.enity.MessageType;
@@ -863,7 +863,7 @@ public class HnMessageFragment extends HnViewPagerBaseFragment implements BaseRe
         PendingIntent pIntent = PendingIntent.getBroadcast(mActivity, (int) SystemClock.uptimeMillis(), intent, PendingIntent.FLAG_UPDATE_CURRENT);
         int smallIcon = R.drawable.logo;
         String ticker = "您有一条新的派单消息";
-        String title = HnUiUtils.getString(R.string.app_name);
+        String title = HnAppConfigUtil.getAppName();
         HnNotifyUtil notify = new HnNotifyUtil(mActivity, HnConstants.Setting.ORDER_NOTIFY_ID);
         notify.notify_normail_moreline(pIntent, smallIcon, ticker, title, content, true, true, false);
     }

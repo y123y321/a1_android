@@ -22,13 +22,13 @@ import com.facebook.imagepipeline.common.ResizeOptions;
 import com.facebook.imagepipeline.request.ImageRequestBuilder;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.HnBaseApplication;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.config.NetConstant;
 import com.hn.library.recycler.HnLinearLayoutManager;
 import com.hn.library.utils.HnDateUtils;
 import com.hn.library.utils.HnDimenUtil;
-import com.hn.library.utils.HnUiUtils;
 import com.hn.library.fresco.FrescoImageView;
 import com.hn.library.recycler.HnMeaRecyclerView;
 import com.hn.library.view.spantext.QMUISpanTouchFixTextView;
@@ -225,7 +225,7 @@ public class HnSystemMessageAdapter extends BaseMultiItemQuickAdapter<HnSystemMe
                 && !TextUtils.isEmpty(info)) {
             HnUserHomeActivity.luncher(getContext(), info);
         } else if (!TextUtils.isEmpty(info)) {
-            HnWebActivity.luncher(getContext(), HnUiUtils.getString(R.string.app_name), info,
+            HnWebActivity.luncher(getContext(), HnAppConfigUtil.getAppName(), info,
                     HnWebActivity.Banner);
         }
     }

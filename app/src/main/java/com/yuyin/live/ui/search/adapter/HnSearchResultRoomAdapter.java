@@ -16,6 +16,7 @@ import androidx.core.content.ContextCompat;
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.module.LoadMoreModule;
 import com.chad.library.adapter.base.viewholder.BaseViewHolder;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
 import com.hn.library.control.HnUserControl;
@@ -113,7 +114,7 @@ public class HnSearchResultRoomAdapter extends BaseQuickAdapter<HnSearchResultRo
             llItemType.setVisibility(View.VISIBLE);
             llItemType.setBackground(ContextCompat.getDrawable(getContext(), R.drawable.shape_gradient_normal_room_tab));
             FrescoExtKt.setControllerDefRes(helper.getView(R.id.mIvGIF), R.drawable.gif_icon_room_cate, FrescoExtKt.Width_Size_Min);
-            helper.setText(R.id.tvRoomTypeName, "玩柚房间");
+            helper.setText(R.id.tvRoomTypeName, helper.itemView.getContext().getString(R.string.party_room_type, HnAppConfigUtil.getAppName()));
         }
 
         helper.getView(R.id.mRlClick).setOnClickListener(new View.OnClickListener() {

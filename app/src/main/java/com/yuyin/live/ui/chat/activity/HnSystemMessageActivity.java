@@ -17,6 +17,7 @@ import android.view.ViewParent;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemChildClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.HnBaseApplication;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
@@ -170,7 +171,7 @@ public class HnSystemMessageActivity extends BaseActivity implements BaseRequest
                         break;
                     case "general":
                         if (!TextUtils.isEmpty(mData.get(position).getTarget_url())) {
-                            HnWebActivity.luncher(HnSystemMessageActivity.this, HnUiUtils.getString(R.string.app_name),
+                            HnWebActivity.luncher(HnSystemMessageActivity.this, HnAppConfigUtil.getAppName(),
                                     mData.get(position).getTarget_url(), HnWebActivity.Other);
                         }
                         break;

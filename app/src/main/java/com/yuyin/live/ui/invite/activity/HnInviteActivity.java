@@ -8,6 +8,7 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.TextView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.base.adapter.BaseViewHolder;
@@ -69,6 +70,7 @@ public class HnInviteActivity extends BaseActivity implements BaseRequestStateLi
 
     @Override
     public void onCreateNew(Bundle savedInstanceState) {
+        ((TextView) findViewById(R.id.mTvHint)).setText(getString(R.string.power_of_interpretation_in_service_hand, HnAppConfigUtil.getAppName()));
         setShowBack(true);
         setTitle(R.string.mine_invite_friend);
         mInviteBiz = new HnInviteBiz(this);

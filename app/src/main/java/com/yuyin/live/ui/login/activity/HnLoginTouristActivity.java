@@ -66,6 +66,7 @@ public class HnLoginTouristActivity extends BaseActivity implements BaseRequestS
         mHnLoginBiz.setLoginListener(this);
         HnConstants.clearCacheData();
         mTvLogin.setSelected(false);
+        mTvLogin.setText(getString(R.string.tourist_enter_app, HnAppConfigUtil.getAppName()));
 
         FrescoExtKt.setControllerDefRes(ivGirl,R.drawable.icon_default_header_girl_uncheck);
         FrescoExtKt.setControllerDefRes(ivBoy,R.drawable.icon_default_header_boy_uncheck);

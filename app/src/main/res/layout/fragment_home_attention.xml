@@ -79,7 +79,6 @@
                     android:layout_marginStart="16dp"
                     android:id="@+id/tvPartying"
                     style="@style/comm_text"
-                    android:text="玩柚中 "
                     android:textSize="@dimen/comm_text_size_h"
                     android:textStyle="bold"
                     android:textColor="@color/comm_text_color_black_s"

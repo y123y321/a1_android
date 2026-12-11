@@ -10,6 +10,7 @@ import android.widget.TextView;
 import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.banner.convenientbanner.ConvenientBanner;
 import com.hn.library.banner.mzbanner.MZBannerView;
 import com.hn.library.base.BaseActivity;
@@ -27,7 +28,6 @@ import com.hn.library.recycler.HnMeaRecyclerView;
 import com.hn.library.recycler.HnLinearLayoutManager;
 import com.hn.library.utils.HnLevelUtil;
 import com.hn.library.utils.HnToastUtils;
-import com.hn.library.utils.HnUiUtils;
 import com.lzy.okgo.OkGo;
 import com.reslibrarytwo.model.BaseResponseModel;
 import com.reslibrarytwo.model.HnBannerModel;
@@ -293,7 +293,7 @@ public class HnSkillManitoExclusiveMyActivity extends BaseActivity implements Ba
                         && !TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
                     HnRoomEnterActivity.luncher(HnSkillManitoExclusiveMyActivity.this, mBannerData.get(position).getCarousel_href(), false, "0", null);
                 } else if (!TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
-                    HnWebActivity.luncher(HnSkillManitoExclusiveMyActivity.this, HnUiUtils.getString(R.string.app_name), mBannerData.get(position).getCarousel_href(),
+                    HnWebActivity.luncher(HnSkillManitoExclusiveMyActivity.this, HnAppConfigUtil.getAppName(), mBannerData.get(position).getCarousel_href(),
                             HnWebActivity.Banner, mBannerData.get(position).getCarousel_id(), mBannerData.get(position).getShare_flg());
                 } else if (HnBannerModel.UserProfile.equals(mBannerData.get(position).getCarousel_target_type())
                         && !TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {

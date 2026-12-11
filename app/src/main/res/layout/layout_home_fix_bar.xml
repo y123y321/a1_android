@@ -27,8 +27,7 @@
             android:layout_height="match_parent"
             android:textStyle="bold"
             android:textColor="@drawable/select_black_blacks_color"
-            android:layout_toEndOf="@+id/mTvAccompanyProject"
-            android:text="@string/accompany_receiver" />
+            android:layout_toEndOf="@+id/mTvAccompanyProject" />
 
         <ImageView
             android:layout_width="wrap_content"

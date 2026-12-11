@@ -17,6 +17,7 @@ import android.view.WindowManager;
 import android.widget.ImageView;
 import android.widget.TextView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.permission.HnCheckPermissionUtil;
 import com.hn.library.permission.InstallRationale;
 import com.hn.library.utils.HnDimenUtil;
@@ -226,7 +227,7 @@ public class HnUploadAppDialog extends DialogFragment implements DialogInterface
     private void installNormal(String path) {
         try {
             if (getActivity() == null || TextUtils.isEmpty(path)) {
-                HnToastUtils.showToastShort(HnUiUtils.getString(R.string.upload_fail_to_weixin_upload));
+                HnToastUtils.showToastShort(getString(R.string.upload_fail_to_weixin_upload, HnAppConfigUtil.getAppName()));
                 return;
             }
             AndPermission.with(getActivity())
@@ -249,7 +250,7 @@ public class HnUploadAppDialog extends DialogFragment implements DialogInterface
                     .start();
         } catch (Exception e) {
             mIsForce = "N";
-            HnToastUtils.showToastShort(HnUiUtils.getString(R.string.upload_fail_to_weixin_upload));
+            HnToastUtils.showToastShort(getString(R.string.upload_fail_to_weixin_upload, HnAppConfigUtil.getAppName()));
         }
 
     }

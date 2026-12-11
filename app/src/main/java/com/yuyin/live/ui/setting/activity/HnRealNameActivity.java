@@ -24,6 +24,7 @@ import com.aliyun.aliyunface.api.ZIMFacade;
 import com.aliyun.aliyunface.api.ZIMFacadeBuilder;
 import com.aliyun.aliyunface.api.ZIMResponse;
 import com.control.TxPictureSelectControl;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
@@ -141,6 +142,7 @@ public class HnRealNameActivity extends BaseActivity {
 
     @Override
     public void onCreateNew(Bundle savedInstanceState) {
+        ((TextView) findViewById(R.id.tvRealNameRemark)).setText(getString(R.string.realname_remark, HnAppConfigUtil.getAppName()));
         setColorStatue(R.color.main_color, true);
         setToolbarColor(R.color.main_color);
         setContentLayoutColor(R.color.main_color);

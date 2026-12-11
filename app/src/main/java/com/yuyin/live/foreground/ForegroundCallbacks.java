@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.text.TextUtils;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.manager.HnAppManager;
 import com.hn.library.utils.HnLogUtils;
 import com.hn.library.utils.HnPrefUtils;
@@ -17,6 +18,7 @@ import com.orhanobut.hawk.Hawk;
 import com.reslibrarytwo.event.EventBusBean;
 import com.hn.library.config.HnConstants;
 import com.yuyin.live.HnMainActivity;
+import com.yuyin.live.R;
 import com.yuyin.live.floatingview.RedEnvelopeFloatingView;
 import com.yuyin.live.ui.web.HnWebActivity;
 import com.yuyin.live.ui.login.activity.HnGuideActivity;
@@ -235,13 +237,13 @@ public class ForegroundCallbacks implements Application.ActivityLifecycleCallbac
                 HnLogUtils.e("onActivityStopped", "packageName：" + packageName + "，currentClassName：" + currentClassName + "，currentPackageName：" + currentPackageName);
                 if (!TextUtils.isEmpty(packageName)) {
                     if (!packageName.equals(currentPackageName)) {
-                        HnToastUtils.showBottomToast("玩柚正在后台运行~");
+                        HnToastUtils.showBottomToast(HnUiUtils.getResources().getString(R.string.app_running_in_background, HnAppConfigUtil.getAppName()));
                     }
                 }
             } else {
                 if (counts <= 0 && !(activity instanceof HnWebActivity)
                         && !HnPrefUtils.getBoolean(HnConstants.Setting.Web_Activity_Show, false)) {
-                    HnToastUtils.showBottomToast("玩柚正在后台运行~");
+                    HnToastUtils.showBottomToast(HnUiUtils.getResources().getString(R.string.app_running_in_background, HnAppConfigUtil.getAppName()));
                 }
             }
         } catch (Exception e) {

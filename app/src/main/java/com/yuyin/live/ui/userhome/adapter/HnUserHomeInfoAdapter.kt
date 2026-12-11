@@ -3,6 +3,7 @@ package com.yuyin.live.ui.userhome.adapter
 import android.widget.TextView
 import com.chad.library.adapter.base.BaseQuickAdapter
 import com.chad.library.adapter.base.viewholder.BaseViewHolder
+import com.hn.library.control.HnAppConfigUtil
 import com.yuyin.live.R
 
 /**
@@ -16,7 +17,7 @@ class HnUserHomeInfoAdapter
         holder.apply {
             item.let {
                 when (adapterPosition){
-                    0 -> { setText(R.id.tvTagName,"玩柚号") }
+                    0 -> { setText(R.id.tvTagName,context.getString(R.string.app_user_number, HnAppConfigUtil.getAppName())) }
                     1 -> { setText(R.id.tvTagName,"") }
                     2 -> { setText(R.id.tvTagName,"年龄") }
                     3 -> { setText(R.id.tvTagName,"职业") }

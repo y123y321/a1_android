@@ -136,6 +136,15 @@ public class HnAppConfigUtil {
         }
         return "";
     }
+
+    public static String getAppName() {
+        String appName = getAppConfig().getApp_name();
+        if (appName == null || appName.trim().isEmpty()) {
+            return HnUiUtils.getString(R.string.app_name);
+        }
+        return appName.trim();
+    }
+
     /**
      * 金币名称
      *

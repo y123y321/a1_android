@@ -12,6 +12,7 @@ import android.view.View;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.config.HnUrl;
 import com.hn.library.utils.HnDimenUtil;
 import com.hn.library.utils.HnSystemUtils;
@@ -91,7 +92,7 @@ public class QuickLoginUiConfig {
                 .setProtocolLink(HnUrl.REGISTER_AGREEMENT)
                 .setProtocol2Text(HnUiUtils.getString(R.string.private_rule))
                 .setProtocol2Link(HnUrl.PRIVACY_AGREEMENT)
-                .setPrivacyTextEnd("且授权玩柚使用本机号码登录及绑定")
+                .setPrivacyTextEnd("且授权" + HnAppConfigUtil.getAppName() + "使用本机号码登录及绑定")
                 .setPrivacyTextColor(ContextCompat.getColor(context, R.color.comm_text_color_black_hs))
                 .setPrivacyProtocolColor(ContextCompat.getColor(context, R.color.main_color_theme))
                 .setHidePrivacyCheckBox(true)

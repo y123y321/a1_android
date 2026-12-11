@@ -15,11 +15,11 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
 import com.hn.library.okgocallback.HnHashMap;
 import com.hn.library.okgocallback.JsonCallback;
-import com.hn.library.utils.HnUiUtils;
 import com.lzy.okgo.OkGo;
 import com.reslibrarytwo.model.BaseResponseModel;
 import com.umeng.socialize.ShareAction;
@@ -169,7 +169,7 @@ public class HnShareDialog extends AppCompatDialogFragment implements View.OnCli
 
     private void shareThird() {
         UMWeb web = new UMWeb(mShareUrl);
-        web.setTitle(TextUtils.isEmpty(mTitle) ? HnUiUtils.getString(R.string.app_name) : mTitle);
+        web.setTitle(TextUtils.isEmpty(mTitle) ? HnAppConfigUtil.getAppName() : mTitle);
         web.setDescription(mContent);
         if (TextUtils.isEmpty(mImagUrl) || !mImagUrl.startsWith("http")) {
             web.setThumb(new UMImage(mActivity, R.drawable.logo));

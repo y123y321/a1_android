@@ -255,7 +255,6 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="扫码下载玩柚APP"
         android:textColor="@color/main_color_theme"
         android:textSize="10sp"
         android:layout_marginTop="@dimen/dp_10"

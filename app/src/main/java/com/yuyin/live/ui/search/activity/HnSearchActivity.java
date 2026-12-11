@@ -10,6 +10,7 @@ import android.view.inputmethod.EditorInfo;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.adapter.BaseViewHolder;
 import com.hn.library.base.adapter.CommRecyclerAdapter;
@@ -194,7 +195,7 @@ public class HnSearchActivity extends BaseActivity {
                             break;
                         case "h5":
                             HnWebActivity.luncher(HnSearchActivity.this,
-                                    HnUiUtils.getString(R.string.app_name), mHotData.get(position).getHot_recommend_info(), HnWebActivity.Other);
+                                    HnAppConfigUtil.getAppName(), mHotData.get(position).getHot_recommend_info(), HnWebActivity.Other);
                             break;
                         default:
                             toSearch(mHotData.get(position).getHot_recommend_content());

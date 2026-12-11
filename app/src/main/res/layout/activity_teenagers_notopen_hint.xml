@@ -62,7 +62,7 @@
             android:layout_marginTop="15dp"
             android:lineSpacingExtra="4dp"
             android:singleLine="false"
-            android:text="@string/teenagers_rule_3"
+            android:id="@+id/tvTeenagersRuleThree"
             android:textColor="@color/comm_text_color_black"
             android:textSize="@dimen/comm_text_size" />
 
@@ -106,7 +106,7 @@
             android:layout_height="wrap_content"
             android:lineSpacingExtra="4dp"
             android:singleLine="false"
-            android:text="@string/teenagers_rule_6"
+            android:id="@+id/tvTeenagersRuleSix"
             android:textColor="@color/comm_text_color_black"
             android:textSize="@dimen/comm_text_size" />
 
@@ -133,7 +133,6 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:padding="@dimen/design_margin_h"
-        android:text="了解《玩柚未成年人保护计划》"
         android:textColor="@color/main_color_gradient_theme"
         android:textSize="@dimen/comm_text_size_s" />
 

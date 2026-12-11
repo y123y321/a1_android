@@ -9,8 +9,8 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
-import com.hn.library.utils.HnUiUtils;
 import com.yuyin.live.R;
 import com.yuyin.live.ui.web.HnWebActivity;
 
@@ -106,7 +106,7 @@ public class HnRoomFirstRechargeDialog extends AppCompatDialogFragment {
             case R.id.mTvCancel:
                 break;
             case R.id.mTvGo:
-                HnWebActivity.luncher(getActivity(), HnUiUtils.getString(R.string.app_name), mUrl, HnWebActivity.Activity);
+                HnWebActivity.luncher(getActivity(), HnAppConfigUtil.getAppName(), mUrl, HnWebActivity.Activity);
                 break;
         }
         dialogDismiss();

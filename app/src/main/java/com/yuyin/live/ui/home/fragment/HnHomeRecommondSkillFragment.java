@@ -19,6 +19,7 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseParseModel;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.config.HnConstants;
@@ -244,6 +245,7 @@ public class HnHomeRecommondSkillFragment extends BaseScollFragment implements B
         llRecommendHead = view.findViewById(R.id.llRecommendHead);
         mTvAccompanyProject = view.findViewById(R.id.mTvAccompanyProject);
         mTvAccompanyReceiver = view.findViewById(R.id.mTvAccompanyReceiver);
+        mTvAccompanyReceiver.setText(getString(R.string.accompany_receiver, HnAppConfigUtil.getAppName()));
         mTvAccompanyRecommend = view.findViewById(R.id.mTvAccompanyRecommend);
         mTvAccompanyLv = view.findViewById(R.id.mTvAccompanyLv);
         mTvAccompanySex = view.findViewById(R.id.mTvAccompanySex);
@@ -415,7 +417,7 @@ public class HnHomeRecommondSkillFragment extends BaseScollFragment implements B
 
                     case HnBannerModel.Externally:
                         if (!TextUtils.isEmpty(bean.getTarget_id())) {
-                            HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), bean.getTarget_id(), HnWebActivity.Banner);
+                            HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), bean.getTarget_id(), HnWebActivity.Banner);
                         }
                         break;
                     case HnBannerModel.InviteFriend:
@@ -530,7 +532,7 @@ public class HnHomeRecommondSkillFragment extends BaseScollFragment implements B
 
             case HnBannerModel.Externally:
                 if (!TextUtils.isEmpty(bean.getTarget_id())) {
-                    HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), bean.getTarget_id(), HnWebActivity.Banner);
+                    HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), bean.getTarget_id(), HnWebActivity.Banner);
                 }
                 break;
             case HnBannerModel.InviteFriend:

@@ -20,6 +20,7 @@ import androidx.viewpager.widget.ViewPager;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.banner.convenientbanner.ConvenientBanner;
 import com.hn.library.banner.mzbanner.MZBannerView;
 import com.hn.library.base.BaseParseModel;
@@ -244,6 +245,7 @@ public class HnHomeRecommondSkillNewFragment extends BaseScollFragment implement
         llRecommendHead = view.findViewById(R.id.llRecommendHead);
         mTvAccompanyReceiver = view.findViewById(R.id.mTvAccompanyReceiver);
         mTvAccompanyProject = view.findViewById(R.id.mTvAccompanyProject);
+        mTvAccompanyProject.setText(getString(R.string.hot_party, HnAppConfigUtil.getAppName()));
 
         tvMoreSkill = view.findViewById(R.id.tvMoreSkill);
         title = view.findViewById(R.id.title);
@@ -400,7 +402,7 @@ public class HnHomeRecommondSkillNewFragment extends BaseScollFragment implement
 
                         case HnBannerModel.Externally:
                             if (!TextUtils.isEmpty(bean.getTarget_id())) {
-                                HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), bean.getTarget_id(), HnWebActivity.Banner);
+                                HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), bean.getTarget_id(), HnWebActivity.Banner);
                             }
                             break;
                         case HnBannerModel.InviteFriend:
@@ -518,7 +520,7 @@ public class HnHomeRecommondSkillNewFragment extends BaseScollFragment implement
 
             case HnBannerModel.Externally:
                 if (!TextUtils.isEmpty(bean.getTarget_id())) {
-                    HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), bean.getTarget_id(), HnWebActivity.Banner);
+                    HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), bean.getTarget_id(), HnWebActivity.Banner);
                 }
                 break;
             case HnBannerModel.InviteFriend:
@@ -1062,7 +1064,7 @@ public class HnHomeRecommondSkillNewFragment extends BaseScollFragment implement
                         && !TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
                     HnUserHomeActivity.luncher(mActivity, mBannerData.get(position).getCarousel_href());
                 } else if (!TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
-                    HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), mBannerData.get(position).getCarousel_href(),
+                    HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), mBannerData.get(position).getCarousel_href(),
                             HnWebActivity.Banner, mBannerData.get(position).getCarousel_id(), mBannerData.get(position).getShare_flg());
                 }
             }

@@ -23,6 +23,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import com.bumptech.glide.Glide;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.adapter.BaseViewHolder;
 import com.hn.library.base.adapter.CommRecyclerAdapter;
@@ -134,6 +135,7 @@ public class LiveRoomEndLiveDialog extends AppCompatDialogFragment{
         tvHostName = view.findViewById(R.id.tvHostName);
         llQrCode = view.findViewById(R.id.llQrCode);
         tvShareTo = view.findViewById(R.id.tvShareTo);
+        tvShareTo.setText(getString(R.string.app_download_qr_caption, HnAppConfigUtil.getAppName()));
         mIvQRCode = view.findViewById(R.id.mIvQRCode);
         llRoot = view.findViewById(R.id.llRoot);
         llShareText = view.findViewById(R.id.llShareText);

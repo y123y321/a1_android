@@ -12,6 +12,7 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.ImageView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.HnViewPagerBaseFragment;
 import com.hn.library.tab.SlidingTabLayout;
@@ -75,8 +76,8 @@ public class HnRankLiveActivity extends BaseActivity {
 
         mIsParty = getIntent().getBooleanExtra("isParty", true);
 
-        mTitles.add(new HnTabCateBean(HnLiveRankBiz.THIS_WEEK, mIsParty ? "玩柚小时榜" : "直播间周榜"));
-        mTitles.add(new HnTabCateBean(HnLiveRankBiz.THIS_MONTH, mIsParty ? "玩柚热度榜" : "直播间月榜"));
+        mTitles.add(new HnTabCateBean(HnLiveRankBiz.THIS_WEEK, mIsParty ? getString(R.string.party_hourly_rank, HnAppConfigUtil.getAppName()) : "直播间周榜"));
+        mTitles.add(new HnTabCateBean(HnLiveRankBiz.THIS_MONTH, mIsParty ? getString(R.string.party_popularity_rank, HnAppConfigUtil.getAppName()) : "直播间月榜"));
 
         mFragments.add(HnRankLiveFragment.newInstance());
         mFragments.add(HnRankLiveFragment.newInstance());

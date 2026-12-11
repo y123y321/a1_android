@@ -86,7 +86,6 @@
         android:layout_below="@id/llMsg"
         android:layout_marginTop="@dimen/dp_54"
         android:gravity="center"
-        android:text="进入玩柚"
         android:textColor="@color/comm_text_color_white"
         android:background="@drawable/select_main_radius_27"/>
     <TextView

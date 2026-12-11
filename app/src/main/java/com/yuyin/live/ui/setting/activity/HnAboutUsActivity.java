@@ -138,6 +138,7 @@ public class HnAboutUsActivity extends BaseActivity implements BaseRequestStateL
         setTitle(R.string.about_us);
         setShowBack(true);
         setMainColorTitleBar();
+        ((TextView) findViewById(R.id.mTvAppName)).setText(HnAppConfigUtil.getAppName());
         mTvVersions.setText(HnUtils.getVersionName(this));
         FrescoExtKt.setControllerDefRes(mIvLogo,R.drawable.logo);
 

@@ -11,9 +11,11 @@ import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemChildClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.control.HnUserControl;
@@ -110,6 +112,8 @@ public class HnRoomMicCoinActivity extends BaseActivity implements BaseRequestSt
 
 
         View mFooterView = LayoutInflater.from(this).inflate(R.layout.footer_room_mic_coin, null);
+        ((TextView) mFooterView.findViewById(R.id.tvRoomMicCoinConversion)).setText(
+                getString(R.string.room_mic_coin_conversion, HnAppConfigUtil.getCoinName()));
         mAdapter.addFooterView(mFooterView);
         mAdapter.setOnItemChildClickListener(new OnItemChildClickListener() {
             @Override

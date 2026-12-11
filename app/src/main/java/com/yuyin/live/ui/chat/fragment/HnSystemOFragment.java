@@ -14,6 +14,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemChildClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.RoutePath;
 import com.hn.library.Router;
 import com.hn.library.base.BaseRequestStateListener;
@@ -155,7 +156,7 @@ public class HnSystemOFragment extends BaseScollFragment implements BaseRequestS
                 switch (mData.get(position).getType()) {
                     case "general":
                         if (!TextUtils.isEmpty(mData.get(position).getTarget_url())) {
-                            HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name),
+                            HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(),
                                     mData.get(position).getTarget_url(), HnWebActivity.Other);
                         }
                         break;

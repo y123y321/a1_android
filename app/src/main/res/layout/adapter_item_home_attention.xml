@@ -25,7 +25,6 @@
     <TextView
         style="@style/comm_text"
         android:layout_width="match_parent"
-        android:text="玩柚中"
         android:textColor="@color/comm_text_color_black_s"
         android:textSize="10sp"
         android:id="@+id/tvStatus"

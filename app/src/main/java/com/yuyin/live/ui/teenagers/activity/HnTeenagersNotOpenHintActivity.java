@@ -9,6 +9,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import com.coorchice.library.SuperTextView;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.config.HnUrl;
 import com.yuyin.live.R;
@@ -48,6 +49,10 @@ public class HnTeenagersNotOpenHintActivity extends BaseActivity {
 
     @Override
     public void onCreateNew(Bundle savedInstanceState) {
+        String appName = HnAppConfigUtil.getAppName();
+        ((TextView) findViewById(R.id.tvTeenagersRuleThree)).setText(getString(R.string.teenagers_rule_3, appName));
+        ((TextView) findViewById(R.id.tvTeenagersRuleSix)).setText(getString(R.string.teenagers_rule_6, appName));
+        ((TextView) findViewById(R.id.mTvTeenagersRule)).setText(getString(R.string.teenagers_protection_plan_link, appName));
         setTitle(R.string.teenager_model);
         setShowBack(true);
         mOpen = getIntent().getBooleanExtra("open", true);
@@ -75,7 +80,7 @@ public class HnTeenagersNotOpenHintActivity extends BaseActivity {
     public void onViewClicked(View view) {
         switch (view.getId()) {
             case R.id.mTvTeenagersRule:
-                HnWebActivity.luncher(this, "玩柚未成年人保护计划", HnUrl.TEENAGERS_RULE, "regist");
+                HnWebActivity.luncher(this, getString(R.string.teenagers_protection_plan, HnAppConfigUtil.getAppName()), HnUrl.TEENAGERS_RULE, "regist");
                 break;
             case R.id.mTvOpen:
                 HnTeenagersPwdActivity.luncher(this, mOpen);

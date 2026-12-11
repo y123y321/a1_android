@@ -9,7 +9,9 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
+import android.widget.TextView;
 
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.yuyin.live.R;
 import com.yuyin.live.ui.teenagers.activity.HnTeenagersNotOpenHintActivity;
@@ -61,6 +63,7 @@ public class HnTeenagersNotOpenDialog extends DialogFragment implements View.OnC
     }
 
     private void initView(View view) {
+        ((TextView) view.findViewById(R.id.tvTeenagersGuide)).setText(getString(R.string.teenagers_guide_tips, HnAppConfigUtil.getAppName()));
 
         view.findViewById(R.id.mTvKnow).setOnClickListener(this);
         view.findViewById(R.id.mTvGoto).setOnClickListener(this);

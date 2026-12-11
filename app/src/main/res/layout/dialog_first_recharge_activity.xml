@@ -37,7 +37,6 @@
         android:gravity="center"
         android:letterSpacing="0"
         android:maxLines="1"
-        android:text="@string/first_recharge_activity_unlock_hint"
         android:textColor="#3D045E"
         android:textSize="11sp" />
 

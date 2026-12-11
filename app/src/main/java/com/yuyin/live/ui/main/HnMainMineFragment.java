@@ -813,7 +813,7 @@ public class HnMainMineFragment extends HnViewPagerBaseFragment implements BaseR
                         && !TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
                     HnUserHomeActivity.luncher(mActivity, mBannerData.get(position).getCarousel_href());
                 } else if (!TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
-                    HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), mBannerData.get(position).getCarousel_href(),
+                    HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), mBannerData.get(position).getCarousel_href(),
                             HnWebActivity.Banner, mBannerData.get(position).getCarousel_id(), mBannerData.get(position).getShare_flg());
                 }
             }

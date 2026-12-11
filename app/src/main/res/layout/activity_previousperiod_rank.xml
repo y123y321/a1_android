@@ -33,7 +33,7 @@
             android:textColor="@color/comm_text_color_white"
             android:textSize="16sp"
             android:layout_centerInParent="true"
-            android:text="玩柚小时榜（往期）"
+            android:id="@+id/tvPreviousRankTitle"
             />
 
     </RelativeLayout>

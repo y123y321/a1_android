@@ -1,5 +1,6 @@
 package com.yuyin.live.ui.home.adapter
 
+import com.hn.library.control.HnAppConfigUtil
 import com.hn.library.utils.HnColorfulNicknameUtil
 
 import com.chad.library.adapter.base.BaseQuickAdapter
@@ -25,7 +26,7 @@ class HnHomeAttentionAdapter (mList : ArrayList<HnHomeFollowOnlineModel.DBean.Li
                 setText(R.id.tvStatus,when(user_category){
                     "user" -> "在线"
                     "live" -> "直播中"
-                    "party" -> "玩柚中"
+                    "party" -> context.getString(R.string.party_online_status, HnAppConfigUtil.getAppName())
                     else -> ""
                 })
             }

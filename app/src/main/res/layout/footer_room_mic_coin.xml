@@ -20,7 +20,7 @@
         android:layout_marginTop="@dimen/design_margin_top"
         android:lineSpacingExtra="4dp"
         android:singleLine="false"
-        android:text="1.开启甜心值后开始累计在麦位礼物收益（1玩柚=1甜心值）"
+        android:id="@+id/tvRoomMicCoinConversion"
         android:textColor="@color/comm_text_color_black_s"
         android:textSize="@dimen/comm_text_size_s" />
 

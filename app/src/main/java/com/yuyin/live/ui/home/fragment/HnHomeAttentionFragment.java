@@ -16,6 +16,7 @@ import android.widget.TextView;
 
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.base.HnViewPagerBaseFragment;
 import com.hn.library.loadstate.HnLoadingLayout;
@@ -104,6 +105,7 @@ public class HnHomeAttentionFragment extends HnViewPagerBaseFragment implements 
 
     @Override
     public void initView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+        tvPartying.setText(getString(R.string.party_online_status, HnAppConfigUtil.getAppName()));
         mLoadingLayout.setLoadViewState(HnLoadingLayout.Loading, mLoadingLayout);
         mCommunityBiz = new HnCommunityBiz(mActivity);
         mCommunityBiz.setBaseRequestStateListener(this);

@@ -18,6 +18,7 @@ import android.view.Window;
 import android.view.WindowManager;
 
 import com.hn.library.config.HnUrl;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.utils.HnUiUtils;
 import com.hn.library.view.spantext.QMUISpanTouchFixTextView;
 import com.hn.library.view.spantext.QMUITouchableSpan;
@@ -66,7 +67,7 @@ public class HnPrivateRuleDialog extends AppCompatDialogFragment implements View
 
         mTvContent.setMovementMethodDefault();
         mTvContent.setNeedForceEventToParent(false);
-        mTvContent.setText(generateSp(HnUiUtils.getString(R.string.private_rule_hint)));
+        mTvContent.setText(generateSp(getString(R.string.private_rule_hint, HnAppConfigUtil.getAppName())));
 
 
         Dialog dialog = new Dialog(mActivity, R.style.PXBottomDialog);

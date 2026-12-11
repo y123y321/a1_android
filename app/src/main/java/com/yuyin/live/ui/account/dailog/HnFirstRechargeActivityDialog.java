@@ -25,6 +25,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.alipay.sdk.app.PayTask;
 import com.google.gson.Gson;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.control.HnUserControl;
@@ -103,6 +104,7 @@ public class HnFirstRechargeActivityDialog extends AppCompatDialogFragment
 
         TextView subtitle = view.findViewById(R.id.tvFirstRechargeSubtitle);
         subtitle.setText(buildSixYuanSubtitle());
+        ((TextView) view.findViewById(R.id.tvFirstRechargeUnlockHint)).setText(activity.getString(R.string.first_recharge_activity_unlock_hint, HnAppConfigUtil.getAppName()));
 
         RecyclerView rewardList = view.findViewById(R.id.rvFirstRechargeRewards);
         rewardList.setLayoutManager(new GridLayoutManager(activity, 3));

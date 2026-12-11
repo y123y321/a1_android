@@ -116,8 +116,7 @@
                     style="@style/comm_text"
                     android:layout_height="match_parent"
                     android:textStyle="bold"
-                    android:textColor="@drawable/select_black_blacks_color"
-                    android:text="@string/accompany_receiver" />
+                    android:textColor="@drawable/select_black_blacks_color" />
             </LinearLayout>
 
             <LinearLayout

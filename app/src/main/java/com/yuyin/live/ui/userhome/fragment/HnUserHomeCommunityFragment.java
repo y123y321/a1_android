@@ -19,6 +19,7 @@ import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemChildClickListener;
 
 import com.chad.library.adapter.base.listener.OnItemClickListener;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.base.adapter.BaseViewHolder;
 import com.hn.library.base.adapter.CommRecyclerAdapter;
 import com.hn.library.config.HnConstants;
@@ -512,7 +513,7 @@ public class HnUserHomeCommunityFragment extends BaseScollFragment implements Ba
                     }
                 } else {
                     FrescoExtKt.setControllerDefStatic(mIvRoomImg, mUserBean.getUser_enter_room().getRoom_cover());
-                    mTvRoomName.setText("正在玩柚房");
+                    mTvRoomName.setText(getString(R.string.party_room_status, HnAppConfigUtil.getAppName()));
                     mTvRoomNameHint.setText(mUserBean.getUser_enter_room().getRoom_name());
                 }
             }

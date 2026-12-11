@@ -27,6 +27,7 @@ import com.aliyun.aliyunface.utils.StringUtil;
 import com.chad.library.adapter.base.BaseQuickAdapter;
 import com.chad.library.adapter.base.listener.OnItemClickListener;
 import com.google.gson.Gson;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.banner.convenientbanner.ConvenientBanner;
 import com.hn.library.banner.mzbanner.MZBannerView;
 import com.hn.library.base.BaseRequestStateListener;
@@ -465,7 +466,7 @@ public class HnHomePartyFragment extends BaseScollFragment implements BaseReques
                         && !TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
                     HnUserHomeActivity.luncher(mActivity, mBannerData.get(position).getCarousel_href());
                 } else if (!TextUtils.isEmpty(mBannerData.get(position).getCarousel_href())) {
-                    HnWebActivity.luncher(mActivity, HnUiUtils.getString(R.string.app_name), mBannerData.get(position).getCarousel_href(),
+                    HnWebActivity.luncher(mActivity, HnAppConfigUtil.getAppName(), mBannerData.get(position).getCarousel_href(),
                             HnWebActivity.Banner, mBannerData.get(position).getCarousel_id(), mBannerData.get(position).getShare_flg());
                 }
             }

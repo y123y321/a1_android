@@ -68,7 +68,7 @@ public class HnTeenagersPwdActivity extends BaseActivity {
             mTvHintTitle.setText("输入密码");
             mTvHint.setText("输入密码正确后，将关闭青少年模式");
             mTvWeixin.setVisibility(View.VISIBLE);
-            mTvWeixin.setText("忘记密码？联系玩柚小秘书 (微信号 " + HnAppConfigUtil.getmConfihBean().getService_wechat()+")");
+            mTvWeixin.setText("忘记密码？联系" + HnAppConfigUtil.getAppName() + "小秘书 (微信号 " + HnAppConfigUtil.getmConfihBean().getService_wechat()+")");
         }
 
         mPwdEt.setOnTextChangeListener(new PwdEditText.OnTextChangeListener() {

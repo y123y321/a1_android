@@ -16,6 +16,7 @@ import androidx.fragment.app.FragmentManager;
 
 import com.hn.library.base.BaseActivity;
 import com.hn.library.config.HnUrl;
+import com.hn.library.control.HnAppConfigUtil;
 import com.hn.library.utils.HnUiUtils;
 import com.hn.library.utils.HnUtils;
 import com.hn.library.view.spantext.QMUISpanTouchFixTextView;
@@ -79,10 +80,10 @@ public class HnLoginConfirmDialog extends AppCompatDialogFragment  {
     }
 
     private SpannableString generateSp() {
-        String text = "登录需同意《玩柚用户协议》和《隐私政策》";
+        String text1 = getString(R.string.login_user_agreement_name, HnAppConfigUtil.getAppName());
+        String text2 = "《隐私政策》";
+        String text = getString(R.string.login_confirm_agreements, text1, text2);
         SpannableString sp = new SpannableString(text);
-        String text1="《玩柚用户协议》";
-        String text2="《隐私政策》";
         try {
             sp.setSpan(new QMUITouchableSpan(ContextCompat.getColor(mActivity, R.color.comm_text_color_main),
                     ContextCompat.getColor(mActivity, R.color.comm_text_color_main),
@@ -102,7 +103,7 @@ public class HnLoginConfirmDialog extends AppCompatDialogFragment  {
                     HnWebActivity.luncher(getActivity(), HnUiUtils.getString(R.string.private_rule_title), HnUrl.PRIVACY_AGREEMENT, HnWebActivity.Rule);
 
                 }
-            }, text.indexOf(text2), text.indexOf(text2) + text2.length(), Spanned.SPAN_INCLUSIVE_EXCLUSIVE);
+            }, text.lastIndexOf(text2), text.lastIndexOf(text2) + text2.length(), Spanned.SPAN_INCLUSIVE_EXCLUSIVE);
         } catch (Exception e) {
         }
         return sp;
