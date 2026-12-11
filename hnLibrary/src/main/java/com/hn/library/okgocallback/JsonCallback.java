@@ -30,6 +30,7 @@ import com.hn.library.utils.HnUtils;
 import com.hn.library.writelog.HnWriteLogSDCard;
 import com.reslibrarytwo.event.EventBusBean;
 import com.hn.library.config.HnConstants;
+import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
 import com.reslibrarytwo.model.BaseResponseModel;
 import com.hn.library.utils.HnPrefUtils;
@@ -230,6 +231,13 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
 
                 if (model.getC() == 0) {
                     onRequestSuccess(response.body(), "");
+                    Response raw = response.getRawResponse();
+                    if (isCurrentSession(response) && raw != null
+                            && HnUrl.ACCOUNT_SETTING_PASSWORD.equals(raw.request().url().encodedPath())) {
+                        HnConstants.clearCacheData();
+                        EventBus.getDefault().post(new EventBusBean(0, HnConstants.EventBus.LoginFailure,
+                                "密码已修改，请重新登录"));
+                    }
                 } else if (HnServiceErrorUtil.CHECK_TIME == model.getC()) {
                     HnToastUtils.showBottomToast(model.getM());
                 } else if (model.getC() == HnServiceErrorUtil.NEED_REAL_NAME) {

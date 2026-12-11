@@ -7,6 +7,7 @@ import androidx.core.util.Consumer;
 import com.hn.library.base.BaseActivity;
 import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.config.HnConstants;
+import com.hn.library.config.CachedAccount;
 import com.hn.library.okgocallback.HnHashMap;
 import com.hn.library.config.NetConstant;
 import com.hn.library.okgocallback.JsonCallback;
@@ -24,6 +25,9 @@ import com.hn.library.utils.HnUiUtils;
 import com.hn.library.control.HnUserControl;
 import com.hn.library.control.HnAppConfigUtil;
 import com.lzy.okgo.OkGo;
+import com.orhanobut.hawk.Hawk;
+
+import java.util.List;
 import com.umeng.analytics.MobclickAgent;
 import com.yuyin.live.track.HnTracking;
 import com.yuyin.live.track.HnTrackingConstant;
@@ -463,7 +467,7 @@ public class HnLoginBiz {
         sendLoginRequest(param, NetConstant.setHttpUrl(HnUrl.LOGIN_RESET_PWD), dBean -> {
             dBean.setUser_account(account);
             dBean.setUser_pwd(password);
-        });
+        }, null);
     }
 
     public void loginByAccountNew(String account, String password) {
@@ -475,10 +479,29 @@ public class HnLoginBiz {
         sendLoginRequest(param, NetConstant.setHttpUrl(HnUrl.ACCOUNT_LOGIN_NEW), dBean -> {
             dBean.setUser_account(account);
             dBean.setUser_pwd(password);
-        });
+        }, null);
     }
 
-    private void sendLoginRequest(HnHashMap param, String url, Consumer<HnLoginModel.DBean> onMultiAccount) {
+    public void selectPasswordAccount(HnLoginModel.DBean.AccountListBean target, String account, String password) {
+        Runnable fastLogin = () -> loginByAccount(account, password, target.getToken());
+        List<CachedAccount> accounts = Hawk.get(NetConstant.User.CACHED_ACCOUNT_LIST);
+        if (accounts != null) {
+            for (CachedAccount cached : accounts) {
+                String keyId = cached.getToken();
+                if (cached.getId().equals(target.getUser_id()) && keyId != null
+                        && keyId.matches("[a-f0-9]{32}")) {
+                    HnHashMap parameters = new HnHashMap();
+                    parameters.put("key_id", keyId);
+                    sendLoginRequest(parameters, NetConstant.setHttpUrl(HnUrl.ACCOUNT_SWITCH), null, fastLogin);
+                    return;
+                }
+            }
+        }
+        fastLogin.run();
+    }
+
+    private void sendLoginRequest(HnHashMap param, String url, Consumer<HnLoginModel.DBean> onMultiAccount,
+                                  Runnable onSwitchExpired) {
         if (listener != null) {
             listener.requesting();
         }
@@ -517,7 +540,7 @@ public class HnLoginBiz {
                                 HnConstants.setUserData(model);
                                 MobclickAgent.onProfileSignIn(model.getD().getUser_id());
                             } else {
-                                onMultiAccount.accept(model.getD());
+                                if (onMultiAccount != null) onMultiAccount.accept(model.getD());
                             }
                             if (listener != null) {
                                 listener.requestSuccess(LoginByAccount, "", model);
@@ -531,7 +554,9 @@ public class HnLoginBiz {
 
                     @Override
                     public void onRequestFailure(int code, String msg) {
-                        if (listener != null) {
+                        if (code == 10104 && onSwitchExpired != null) {
+                            onSwitchExpired.run();
+                        } else if (listener != null) {
                             listener.requestFail(LoginByAccount, code, msg);
                         }
                     }

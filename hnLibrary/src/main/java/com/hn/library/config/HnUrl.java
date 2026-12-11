@@ -2010,6 +2010,7 @@ public class HnUrl extends NetConstant {
      * 账号密码登录
      */
     public static final String ACCOUNT_LOGIN = "/account/login/accountLogin";
+    public static final String ACCOUNT_SWITCH = "/account/login/switchAccount";
     /**
      * 修改密码并登录，不存在则自动注册
      */

@@ -105,24 +105,23 @@ public class HnUserControl {
             isGetDeviceId = true;
             map.put(HnConstants.KEY_DEVICE_ID, HnUserControl.getInstance().getSmAntiFraudDeviceId());
         }
+        String keyId = HnPrefUtils.getString(NetConstant.User.KEY_ID, "");
         OkGo.<HnLoginModel>post(NetConstant.setHttpUrl(HnUrl.PROFILE))
                 .params(map)
                 .execute(new JsonCallback<HnLoginModel>() {
                     @Override
                     public void onRequestSuccess(HnLoginModel model, String response) {
-                        if (mUserBean != null) {
-                            model.getD().setRegister_flg(mUserBean.getRegister_flg());
+                        HnLoginModel.DBean user = model.getD();
+                        if (mUserBean != null && user != null) {
+                            user.setRegister_flg(mUserBean.getRegister_flg());
                         }
-                        setUserInfo(model.getD());
-                        if (model.getD() != null && !TextUtils.isEmpty(model.getD().getUser_id())) {
+                        if (HnConstants.refreshUserData(model, keyId)) {
+                            setUserInfo(user);
                             if (loginListener != null) {
-                                loginListener.onSuccess(model.getD().getUser_id(), model, null);
+                                loginListener.onSuccess(user.getUser_id(), model, null);
                             }
-                            HnConstants.setUserData(model);
-                        } else {
-                            if (loginListener != null) {
-                                loginListener.onError(model.getC(), "账号信息不存在");
-                            }
+                        } else if (loginListener != null) {
+                            loginListener.onError(model.getC(), "账号信息不存在");
                         }
                     }
 

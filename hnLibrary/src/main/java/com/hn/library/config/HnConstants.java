@@ -1,6 +1,5 @@
 package com.hn.library.config;
 
-import com.google.gson.Gson;
 import com.hn.library.utils.HnPrefUtils;
 import com.orhanobut.hawk.Hawk;
 import com.reslibrarytwo.model.HnLoginModel;
@@ -22,7 +21,6 @@ public class HnConstants {
 
 
 
-    private static Gson mGson;
     /**
      * 正在聊天的用户id
      */
@@ -31,18 +29,24 @@ public class HnConstants {
     /**
      * 清理缓存
      */
-    public static void clearCacheData() {
+    public static synchronized void clearCacheData() {
         Hawk.delete(NetConstant.User.USER_INFO);
         HnPrefUtils.setUserSession("", "", "", "");
         HnPrefUtils.setLong(HnConstants.Setting.ADOLESCENT_MODEL_NOTOPEN, 0);
     }
 
-    public static void setUserData(HnLoginModel model) {
-        CrashReport.setUserId(model.getD().getUser_id());
-        if (mGson == null) mGson = new Gson();
-        //每次登录新账号都会调用这里
+    public static synchronized void setUserData(HnLoginModel model) {
+        HnLoginModel.DBean user = model.getD();
+        String id = user.getUser_id();
+        String keyId = user.getKey_id();
+        String token = user.getAccess_token();
+        if (token == null) token = "";
+        if (keyId == null || !keyId.matches("[a-f0-9]{32}")) return;
+
+        CrashReport.setUserId(id);
         List<CachedAccount> list = Hawk.get(NetConstant.User.CACHED_ACCOUNT_LIST);
-        CachedAccount account = new CachedAccount(model.getD().getUser_id(), model.getD().getAccess_token(), model.getD().getUser_nickname(), model.getD().getUser_phone(), model.getD().getUser_avatar());
+        CachedAccount account = new CachedAccount(id, keyId, user.getUser_nickname(),
+                user.getUser_phone(), user.getUser_avatar());
         if (list == null) {
             list = new ArrayList<>();
             list.add(account);
@@ -63,19 +67,24 @@ public class HnConstants {
         }
         Hawk.put(NetConstant.User.CACHED_ACCOUNT_LIST, list);
 
-        HnLoginModel.DBean.TimBean tim = model.getD().getTim();
+        HnLoginModel.DBean.TimBean tim = user.getTim();
         String sign = tim == null ? "" : tim.getSign();
-        String keyId = model.getD().getKey_id();
-        boolean sameUser = model.getD().getUser_id().equals(HnPrefUtils.getString(NetConstant.User.UID, ""));
-        if (keyId == null && sameUser) {
-            keyId = HnPrefUtils.getString(NetConstant.User.KEY_ID, "");
+        HnPrefUtils.setUserSession(id, sign, token, keyId);
+        Hawk.put(NetConstant.User.USER_INFO, model);
+    }
+
+    public static synchronized boolean refreshUserData(HnLoginModel model, String expectedSession) {
+        HnLoginModel.DBean user = model.getD();
+        if (user == null || expectedSession.isEmpty()
+                || !expectedSession.equals(HnPrefUtils.getString(NetConstant.User.KEY_ID, ""))
+                || !HnPrefUtils.getString(NetConstant.User.UID, "").equals(user.getUser_id())) {
+            return false;
         }
-        String token = model.getD().getAccess_token();
-        if (token == null && sameUser) {
-            token = HnPrefUtils.getString(NetConstant.User.TOKEN, "");
-        }
-        HnPrefUtils.setUserSession(model.getD().getUser_id(), sign, token, keyId);
-        Hawk.put(NetConstant.User.USER_INFO,model);
+        CrashReport.setUserId(user.getUser_id());
+        HnLoginModel.DBean.TimBean tim = user.getTim();
+        if (tim != null) HnPrefUtils.setString(NetConstant.User.USER_IMSIG, tim.getSign());
+        Hawk.put(NetConstant.User.USER_INFO, model);
+        return true;
     }
 
     //    'male(男)', 'female(女)', 'unset(未设置)'

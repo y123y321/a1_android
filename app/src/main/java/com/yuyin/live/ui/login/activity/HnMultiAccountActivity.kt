@@ -74,10 +74,10 @@ class HnMultiAccountActivity : BaseActivity(), BaseRequestStateListener {
                 if (selectPos >= 0 && selectPos < data.size) {
                     showDoing("", null)
                     when (mLoginType) {
-                        "by_pwd" -> mBiz.loginByAccount(
+                        "by_pwd" -> mBiz.selectPasswordAccount(
+                            data[selectPos],
                             mUserAccount,
-                            mUserPwd,
-                            data[selectPos].token
+                            mUserPwd
                         )
                         else -> mBiz.executeLogin(
                             mUserAccount,
