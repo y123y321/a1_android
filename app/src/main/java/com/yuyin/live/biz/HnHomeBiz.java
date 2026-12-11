@@ -34,7 +34,6 @@ import com.reslibrarytwo.model.HnStringModel;
 import com.yuyin.live.model.HnMyActivityCenterModel;
 import com.yuyin.live.ui.chat.model.HnPublicChatHistoryModel;
 import com.reslibrarytwo.model.HnPublicChatTopModel;
-import com.yuyin.live.model.HnUserRegressionRewardsModel;
 import com.yuyin.live.room.TtRoomConstans;
 import com.yuyin.live.ui.chat.model.HnQuickRoomModel;
 
@@ -51,7 +50,6 @@ public class HnHomeBiz {
     public final String HomeLive = "HomeLive";
     public final String HomeParty = "HomeParty";
     public final String HomeSkill = "HomeSkill";
-    public final String Home_UserRegressionRewards= "Home_UserRegressionRewards";
     public final String HomeRoomTop = "HomeRoomTop";
     public final String HomeRoomCate = "HomeRoomCate";
     public final String HomeManitoList = "HomeManitoList";
@@ -967,25 +965,6 @@ public class HnHomeBiz {
                     public void onRequestFailure(int errCode, String msg) {
                         if (listener != null) {
                             listener.requestFail(HomeSkill, errCode, "");
-                        }
-                    }
-                });
-    }
-    public void getUserRegressionRewards() {
-        OkGo.<HnUserRegressionRewardsModel>post(NetConstant.setHttpUrl(HnUrl.RECALL_REWARD))
-                .isMultipart(true)
-                .execute(new JsonCallback<HnUserRegressionRewardsModel>() {
-                    @Override
-                    public void onRequestSuccess(HnUserRegressionRewardsModel model, String response) {
-                        if (listener != null) {
-                            listener.requestSuccess(Home_UserRegressionRewards, "", model);
-                        }
-                    }
-
-                    @Override
-                    public void onRequestFailure(int errCode, String msg) {
-                        if (listener != null) {
-                            listener.requestFail(Home_UserRegressionRewards, errCode, "");
                         }
                     }
                 });

@@ -24,7 +24,6 @@ import com.reslibrarytwo.model.HnMusicGameFinishModel;
 import com.reslibrarytwo.model.HnMusicInviteUserListModel;
 import com.reslibrarytwo.model.HnMusicListUserModel;
 import com.reslibrarytwo.model.HnMusicMd5CheckModel;
-import com.reslibrarytwo.model.HnMusicStringModel;
 import com.reslibrarytwo.model.HnMusicListModel;
 import com.reslibrarytwo.model.HnMusicRankModel;
 import com.reslibrarytwo.model.HnMusicRoomListBean;
@@ -89,7 +88,6 @@ public class HnMusicBiz {
     public final String MusicAICheck = "MusicAICheck";
     public final String MusicHeartBeat = "MusicHeartBeat";
 
-    public final String MusicCheckInRoom= "MusicCheckInRoom";
     public final String MusicRoomSetSeatHaveVoice= "MusicRoomSetSeatHaveVoice";
     public final String MusicFastMatchTeamRoom = "MusicFastMatchTeamRoom";
 
@@ -696,27 +694,6 @@ public class HnMusicBiz {
                 });
 
     }
-    public void checkInMusicRoom() {
-        OkGo.<HnMusicStringModel>post(NetConstant.setHttpUrl(HnUrl.USER_MUSICGAME_USERMUSICROOMINFO))//
-                .execute(new JsonCallback<HnMusicStringModel>() {
-
-                    @Override
-                    public void onRequestSuccess(HnMusicStringModel model, String response) {
-                        if (listener != null) {
-                            listener.requestSuccess(MusicCheckInRoom, "", model);
-                        }
-                    }
-                    @Override
-                    public void onRequestFailure(int code, String msg) {
-                        if (listener != null) {
-                            listener.requestFail(MusicCheckInRoom, code, msg);
-                        }
-                    }
-                });
-
-    }
-
-
     /**
      * 设置麦序声音
      *

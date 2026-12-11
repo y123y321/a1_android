@@ -1075,10 +1075,6 @@ public class HnUrl extends NetConstant {
     public static final String USER_PROFILE_WEITTENOFF = "/user/profile/writtenOff";
     //################################################################     红包    ###################################
     /**
-     * 当前是否有红包雨
-     */
-    public static final String ROOM_RANDREWARD_INDEX = "/room/randreward/index";
-    /**
      * 领取随机奖励红包
      */
     public static final String ROOM_RANDREWARD_GETREWARD = "/room/randreward/getReward";
@@ -1494,10 +1490,6 @@ public class HnUrl extends NetConstant {
      * 游戏房心跳
      */
     public static final String USER_MUSICGAME_GAME_HEARTBEAT = "/user/profile/pageHeartBeat";
-    /**
-     * 获取用户音乐房间信息
-     */
-    public static final String USER_MUSICGAME_USERMUSICROOMINFO = "/user/Musicgame/userMusicRoomInfo";
     /**
      * 房间用户资料卡
      */
@@ -2421,10 +2413,6 @@ public class HnUrl extends NetConstant {
      * 个人信息收集清单
      */
     public static final String COLLECT_INFO_LISTING = "/app/basic/collectInfoListing";
-    /**
-     * 大R召回奖励接口（新增的）：
-     */
-    public static final String RECALL_REWARD = "/index/recallReward";
     /**
      * 运营警告通知
      */

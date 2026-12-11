@@ -86,10 +86,8 @@ import com.reslibrarytwo.model.HnAppNotificationModel;
 import com.reslibrarytwo.model.HnAppNotificationReadModel;
 import com.reslibrarytwo.model.HnConfigModel;
 import com.reslibrarytwo.model.HnFullNotifyModel;
-import com.reslibrarytwo.model.HnHomeHaveRedpacketModel;
 import com.reslibrarytwo.model.HnLoginModel;
 import com.reslibrarytwo.model.HnLoginTargetModel;
-import com.reslibrarytwo.model.HnMusicStringModel;
 import com.reslibrarytwo.model.HnRoomExitModel;
 import com.reslibrarytwo.model.HnRoomHeartBeatModel;
 import com.reslibrarytwo.model.HnSkillOrderCenterModel;
@@ -122,19 +120,15 @@ import com.yuyin.live.ui.skill.activity.HnOrderMessageNewActivity;
 import com.yuyin.live.ui.skill.activity.HnSkillHintActivity;
 import com.yuyin.live.ui.skill.activity.HnSkillHintEarCallActivity;
 import com.yuyin.live.ui.teenagers.activity.HnTeenagersDialogActivity;
-import com.yuyin.live.biz.HnHomeBiz;
-import com.yuyin.live.biz.HnMusicBiz;
 import com.yuyin.live.biz.HnRoomBiz;
 import com.yuyin.live.ui.home.dailog.HnUploadAppDialog;
 import com.yuyin.live.ui.user.dialog.HnSignDialog;
 import com.yuyin.live.ui.teenagers.dialog.HnTeenagersNotOpenDialog;
-import com.yuyin.live.ui.user.dialog.HnUserRegressionRewardsDialog;
 import com.yuyin.live.floatingview.FloatingView;
 import com.yuyin.live.floatingview.MagnetViewListener;
 import com.yuyin.live.live.LiveRoomActivity;
 import com.yuyin.live.live.biz.HnLiveBiz;
 import com.yuyin.live.model.HnLiveRoomNotifyUserModel;
-import com.yuyin.live.model.HnUserRegressionRewardsModel;
 import com.yuyin.live.receiver.NotificationMessageClickReceiver;
 import com.yuyin.live.room.utils.HnRoomPublicChatUtils;
 import com.yuyin.live.room.TtRoomConstans;
@@ -234,9 +228,7 @@ public class HnMainActivity extends BaseActivity implements BaseRequestStateList
     private Random mRandom;
     private String mRedPacketId = "-1";
     private boolean mShowGuideDialog = false;
-    private HnMusicBiz mMusicBiz;
     private HnLiveBiz mLiveBiz;
-    private HnHomeBiz mHomeBiz;
 
     private Disposable mChatObservable;//全局心跳
 
@@ -283,10 +275,6 @@ public class HnMainActivity extends BaseActivity implements BaseRequestStateList
         HnStatusBarCompat.changeToLightStatusBar(this);
         setShowTitleBar(false);
         setSwipeBackEnable(false);
-        mMusicBiz = new HnMusicBiz(this);
-        mMusicBiz.setListener(this);
-        mHomeBiz = new HnHomeBiz(this);
-        mHomeBiz.setListener(this);
         //启动服务  进行im链接
         HnImListenerService.startService(this);
         mFragments.clear();
@@ -494,12 +482,9 @@ public class HnMainActivity extends BaseActivity implements BaseRequestStateList
 
         firstLoginGuideAndSign();
 
-        getHaveRedPacket();
         initReceiver();
 
         startHeartBeat();
-        mMusicBiz.checkInMusicRoom();
-        mHomeBiz.getUserRegressionRewards();
 
 //        HnLocationBiz.getInsrance().startLocation(this);
     }
@@ -1983,36 +1968,6 @@ public class HnMainActivity extends BaseActivity implements BaseRequestStateList
         }
     }
 
-    private void getHaveRedPacket() {
-        OkGo.<HnHomeHaveRedpacketModel>post(NetConstant.setHttpUrl(HnUrl.ROOM_RANDREWARD_INDEX))
-                .execute(new JsonCallback<HnHomeHaveRedpacketModel>() {
-                    @Override
-                    public void onRequestSuccess(HnHomeHaveRedpacketModel model, String response) {
-                        if (isFinishing()) return;
-                        if (!TextUtils.isEmpty(model.getD().getRand_reward_id())
-                                && !"0".equals(model.getD().getRand_reward_id())) {
-                            mRedPacketId = model.getD().getRand_reward_id();
-                            setRedpacketMessage(model.getD().getRand_reward_cover(),
-                                    model.getD().getRand_reward_name(),
-                                    model.getD().getRand_reward_title(),
-                                    model.getD().getRoom_ids());
-                        } else {
-                            mRedPacketId = "-1";
-                            if (mRlRedPacketHint != null) mRlRedPacketHint.setVisibility(View.GONE);
-                        }
-                    }
-
-                    @Override
-                    public void onRequestFailure(int errCode, String msg) {
-                        if (isFinishing()) return;
-                        mRedPacketId = "-1";
-                        if (mRlRedPacketHint != null) mRlRedPacketHint.setVisibility(View.GONE);
-
-                    }
-                });
-    }
-
-
     @Override
     public void requesting() {
 
@@ -2021,72 +1976,11 @@ public class HnMainActivity extends BaseActivity implements BaseRequestStateList
     @Override
     public void requestSuccess(String type, String response, Object obj) {
         if (isFinishing() || mRoomBiz == null) return;
-        if (mHomeBiz.Home_UserRegressionRewards.equals(type)) {
-            HnUserRegressionRewardsModel model = (HnUserRegressionRewardsModel) obj;
-            if (model.getD() != null && !TextUtils.isEmpty(model.getD().getCategory())) {
-                HnUserRegressionRewardsDialog.newInstance(model.getD().getName(), model.getD().getIcon(), model.getD().getNumber()).show(getSupportFragmentManager());
-            }
-
-        } else if (mRoomBiz.RoomLeaveRoom.equals(type)) {
+        if (mRoomBiz.RoomLeaveRoom.equals(type)) {
             HnRoomExitModel model = (HnRoomExitModel) obj;
             if (model.getD() == null || TextUtils.isEmpty(model.getD().getRoom_id()) || !"Y".equals(model.getD().getIs_notify()))
                 return;
             HnRoomExitCollectActivity.luncher(this, model.getD().getRoom_id(), model.getD().getRoom_name(), model.getD().getRoom_cover());
-        } else if (mMusicBiz.MusicCheckInRoom.equals(type)) {
-            HnMusicStringModel model = (HnMusicStringModel) obj;
-            if (model.getD() == null || TextUtils.isEmpty(model.getD().getRoom_id()) || "0".equals(model.getD().getRoom_id()))
-                return;
-            if (HnMusicStringModel.TYPE_Music_Game.equals(model.getD().getRoom_type())) {
-                CommDialog.newInstance(this).setClickListen(new CommDialog.TwoSelDialog() {
-                    @Override
-                    public void leftClick() {
-                        mMusicBiz.exitMusicGameRoom(model.getD().getRoom_id());
-                    }
-
-                    @Override
-                    public void rightClick() {
-//                        HnGameEnterActivity.luncher(HnMainActivity.this, model.getD().getRoom_id(), null, true);
-                    }
-                }).setCanceledOnOutside(false).setContent("对局未结束，是否尝试重新进入").showDialog();
-            } else if (HnMusicStringModel.TYPE_Live_Room.equals(model.getD().getRoom_type())) {
-                //重新进入直播间
-                CommDialog.newInstance(this)
-                        .setClickListen(new CommDialog.TwoSelDialog() {
-                            @Override
-                            public void leftClick() {
-                                if (mLiveBiz == null) {
-                                    mLiveBiz = new HnLiveBiz(HnMainActivity.this);
-                                }
-                                mLiveBiz.endLive(new BaseRequestStateListener() {
-                                    @Override
-                                    public void requesting() {
-                                    }
-
-                                    @Override
-                                    public void requestSuccess(String type, String response, Object obj) {
-                                        HnToastUtils.showCenterToast("成功结束直播");
-                                    }
-
-                                    @Override
-                                    public void requestFail(String type, int code, String msg) {
-                                        HnToastUtils.showCenterToast(msg);
-                                    }
-                                });
-                            }
-
-                            @Override
-                            public void rightClick() {
-                                HnRoomEnterActivity.luncher(HnMainActivity.this, model.getD().getRoom_id(), false, "", HnUserControl.getInstance().getUserId());
-                            }
-                        })
-                        .setCanceledOnOutside(false)
-                        .setContent("未结束直播，是否重新进入")
-                        .setRightText("继续直播")
-                        .setLeftText("结束直播")
-                        .showDialog();
-            } else {
-                mMusicBiz.exitTeamRoom();
-            }
         } else if (mRoomBiz.RoomRecommendDaily.equals(type)) {
             HnRoomRecommendDailyBean bean = (HnRoomRecommendDailyBean) obj;
             if (bean == null || bean.getD() == null || bean.getD().getList() == null || bean.getD().getList().isEmpty()) {
