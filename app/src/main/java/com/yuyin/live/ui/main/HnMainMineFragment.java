@@ -366,7 +366,7 @@ public class HnMainMineFragment extends HnViewPagerBaseFragment implements BaseR
                     case "activity_center"://在线客服
                         if (mActivity == null) return;
 //                        openActivity(HnFeedbackActivity.class);
-                        HnWebServiceActivity.luncher(mActivity, "常见问题", HnUserControl.getInstance().getCustomerServiceUrl(), HnWebActivity.Help);
+                        HnWebServiceActivity.openSupport(mActivity, "常见问题");
                         break;
                     case "invite":
                         HnInviteActivity.actionStart(mActivity);
@@ -393,7 +393,7 @@ public class HnMainMineFragment extends HnViewPagerBaseFragment implements BaseR
                         if (HnUserControl.getInstance().getUserInfo() == null) {
                             return;
                         }
-                        HnWebServiceActivity.luncher(mActivity, "常见问题", HnUserControl.getInstance().getCustomerServiceUrl(), HnWebActivity.Help);
+                        HnWebServiceActivity.openSupport(mActivity, "常见问题");
                         break;
                     case "setting":
                         mActivity.openActivity(HnSettingActivity.class);
@@ -475,7 +475,7 @@ public class HnMainMineFragment extends HnViewPagerBaseFragment implements BaseR
         if(HnUserControl.getInstance().haveFeedBackUrl()){
             mData.add("feedback");//反馈有礼
         }
-        if (HnUserControl.getInstance().haveCustomerServiceUrl()) {
+        if (HnWebServiceActivity.hasSupportSession()) {
             mData.add("help");//设置
         }
 //        mData.add("user_protocol");// 用户协议

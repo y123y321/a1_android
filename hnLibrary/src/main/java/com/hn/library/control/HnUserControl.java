@@ -291,12 +291,6 @@ public class HnUserControl {
         return ("S".equals(role));
     }
 
-    public boolean haveCustomerServiceUrl() {
-        return (mUserBean != null && !TextUtils.isEmpty(mUserBean.getCustomer_service_url())
-                && mUserBean.getCustomer_service_url().startsWith("http"));
-
-    }
-
     public boolean haveRecruitmentUrl() {
         return (mUserBean != null && !TextUtils.isEmpty(mUserBean.getActivity_invites_open_url())
                 && mUserBean.getActivity_invites_open_url().startsWith("http"));
@@ -306,14 +300,6 @@ public class HnUserControl {
         return (mUserBean != null && !TextUtils.isEmpty(mUserBean.getFeedback())
                 && mUserBean.getFeedback().startsWith("http"));
 
-    }
-
-    public String getCustomerServiceUrl() {
-        if (mUserBean != null && !TextUtils.isEmpty(mUserBean.getCustomer_service_url())
-                && mUserBean.getCustomer_service_url().startsWith("http")) {
-            return mUserBean.getCustomer_service_url();
-        }
-        return "";
     }
 
     /**

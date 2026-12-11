@@ -19,7 +19,6 @@ import com.hn.library.base.adapter.CommRecyclerAdapter;
 import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
 import com.hn.library.control.HnUpLoadPhotoControl;
-import com.hn.library.control.HnUserControl;
 import com.hn.library.fresco.FrescoExtKt;
 import com.hn.library.okgocallback.HnHashMap;
 import com.hn.library.okgocallback.JsonCallback;
@@ -34,7 +33,6 @@ import com.reslibrarytwo.bean.HnLocalImageModel;
 import com.reslibrarytwo.model.BaseResponseModel;
 import com.yanzhenjie.permission.runtime.Permission;
 import com.yuyin.live.R;
-import com.yuyin.live.ui.web.HnWebActivity;
 
 import com.yuyin.live.ui.web.HnWebServiceActivity;
 import com.yuyin.live.room.dialog.HnRoomReportSuccessDialog;
@@ -100,12 +98,7 @@ public class HnFeedbackActivity extends BaseActivity {
         mSubtitle.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                try {
-                    if (HnUserControl.getInstance().haveCustomerServiceUrl()) {
-                        HnWebServiceActivity.luncher(HnFeedbackActivity.this, "", HnUserControl.getInstance().getCustomerServiceUrl(), HnWebActivity.Help);
-                    }
-                } catch (Exception e) {
-                }
+                HnWebServiceActivity.openSupport(HnFeedbackActivity.this, "");
 
 //                if (!TextUtils.isEmpty(HnWriteLogSDCard.nowUsedFile)) {
 //                    showDoing("", null);

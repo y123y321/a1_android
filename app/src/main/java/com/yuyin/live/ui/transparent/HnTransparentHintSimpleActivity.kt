@@ -13,7 +13,6 @@ import com.hn.library.ext.viewId
 import com.hn.library.ext.visible
 import com.yuyin.live.R
 import com.hn.library.ext.*
-import com.yuyin.live.ui.web.HnWebActivity
 import com.yuyin.live.ui.web.HnWebServiceActivity
 
 fun startTransparentSimpleActivity(activity: BaseActivity,
@@ -55,7 +54,7 @@ class HnTransparentHintSimpleActivity : AppCompatActivity() {
                     101 -> { //跳转客服地址
                         try {
 
-                            HnWebServiceActivity.luncher(this, "常见问题", HnUserControl.getInstance().customerServiceUrl, HnWebActivity.Help)
+                            HnWebServiceActivity.openSupport(this, "常见问题")
                         } catch (e: Exception) {
                         } finally {
                             killMySelf()

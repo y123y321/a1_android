@@ -1,5 +1,6 @@
 package com.yuyin.live.ui.web;
 
+import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -22,6 +23,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
+import androidx.annotation.Keep;
 import androidx.appcompat.widget.AppCompatImageButton;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.appcompat.widget.Toolbar;
@@ -34,10 +36,14 @@ import com.hn.library.config.HnConstants;
 import com.hn.library.config.NetConstant;
 import com.hn.library.control.HnUserControl;
 import com.hn.library.loadstate.HnLoadingLayout;
+import com.hn.library.okgocallback.JsonCallback;
 import com.hn.library.manager.HnAppManager;
 import com.hn.library.permission.HnCheckPermissionUtil;
 import com.hn.library.utils.HnLogUtils;
 import com.hn.library.utils.HnPrefUtils;
+import com.hn.library.utils.HnToastUtils;
+import com.lzy.okgo.OkGo;
+import com.reslibrarytwo.model.BaseResponseModel;
 import com.reslibrarytwo.model.HnBannerModel;
 import com.yanzhenjie.permission.runtime.Permission;
 import com.yuyin.live.R;
@@ -48,6 +54,8 @@ import com.yuyin.live.track.HnTrackingConstant;
 
 import java.util.HashMap;
 import java.util.Map;
+
+import okhttp3.HttpUrl;
 
 import butterknife.BindView;
 import io.reactivex.Observable;
@@ -76,6 +84,7 @@ import pl.droidsonroids.gif.GifImageView;
 public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayout.OnReloadListener {
 
     public static final String Help = "help";
+    private static final String SUPPORT = "a1_support";
     public static final String Banner = "carousel";
     public static final String Activity = "activity";
     public static final String Other = "Other";
@@ -108,6 +117,60 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
 
     private ValueCallback<Uri[]> mValueCallback;
     private String title;
+
+    public static boolean hasSupportSession() {
+        return !TextUtils.isEmpty(HnPrefUtils.getString(NetConstant.User.KEY_ID, ""));
+    }
+
+    public static void openSupport(Activity activity, String title) {
+        String session = HnPrefUtils.getString(NetConstant.User.KEY_ID, "");
+        if (session.isEmpty()) {
+            HnToastUtils.showBottomToast("请先登录 App");
+            return;
+        }
+        OkGo.<SupportEntry>post(NetConstant.setHttpUrl("/support/entry"))
+                .execute(new JsonCallback<SupportEntry>() {
+                    @Override
+                    public void onRequestSuccess(SupportEntry entry, String response) {
+                        if (activity.isFinishing() || activity.isDestroyed()
+                                || !session.equals(HnPrefUtils.getString(NetConstant.User.KEY_ID, ""))) return;
+                        String address = entry.d == null ? null : entry.d.customer_service_url;
+                        HttpUrl url = address == null ? null : HttpUrl.parse(address);
+                        if (url == null || !isSupportOrigin(url)
+                                || !"/support-ui/index.html".equals(url.encodedPath())
+                                || url.query() != null || url.fragment() == null
+                                || !url.fragment().matches("[a-f0-9]{64}")) {
+                            HnToastUtils.showBottomToast("客服页面地址无效");
+                            return;
+                        }
+                        luncher(activity, title, url.toString(), SUPPORT);
+                    }
+
+                    @Override
+                    public void onRequestFailure(int code, String message) {
+                        if (!activity.isFinishing() && !activity.isDestroyed()) {
+                            HnToastUtils.showBottomToast(message);
+                        }
+                    }
+                });
+    }
+
+    private static boolean isSupportOrigin(HttpUrl url) {
+        HttpUrl api = HttpUrl.parse(NetConstant.getBaseHttpUrl());
+        return api != null && url.isHttps() && api.scheme().equals(url.scheme())
+                && api.host().equals(url.host()) && api.port() == url.port()
+                && url.username().isEmpty() && url.password().isEmpty();
+    }
+
+    @Keep
+    private static final class SupportEntry extends BaseResponseModel {
+        private Data d;
+
+        @Keep
+        private static final class Data {
+            private String customer_service_url;
+        }
+    }
 
     public static void luncher(Context activity, String title, String url, String type) {
         luncher(activity, title, url, type, "0", "N");
@@ -162,7 +225,7 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
             setColorStatue(R.color.white, true);
         }
 
-        if (Help.equals(mType)) {
+        if (Help.equals(mType) || SUPPORT.equals(mType)) {
             mTvSubtitle.setText(R.string.feedback);
             mTvSubtitle.setVisibility(View.VISIBLE);
             mTvSubtitle.setCompoundDrawablesWithIntrinsicBounds(0, 0, 0, 0);
@@ -242,11 +305,16 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);// 打开本地缓存提供JS调用,至关重要
         settings.setAppCacheMaxSize(1024 * 1024 * 8);// 实现8倍缓存
-        settings.setAllowFileAccess(true);
+        settings.setAllowFileAccess(!SUPPORT.equals(mType));
         settings.setAppCacheEnabled(true);
         String appCachePath = getApplication().getCacheDir().getAbsolutePath();
         settings.setAppCachePath(appCachePath);
-        webView.addJavascriptInterface(new JsInteration(), "android");
+        if (SUPPORT.equals(mType)) {
+            settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+            settings.setAllowContentAccess(false);
+        } else {
+            webView.addJavascriptInterface(new JsInteration(), "android");
+        }
         webView.setWebChromeClient(new WebChromeClient() {
 
             @Override
@@ -285,6 +353,10 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                if (SUPPORT.equals(mType)) {
+                    HttpUrl target = HttpUrl.parse(url);
+                    return target == null || !isSupportOrigin(target);
+                }
                 if (mTitleBar != null) {
                     if (!TextUtils.isEmpty(url) && url.contains("haveTitle=noTitle")) {
                         mTitleBar.setVisibility(View.GONE);
@@ -320,6 +392,10 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
+                if (SUPPORT.equals(mType)) {
+                    handler.cancel();
+                    return;
+                }
                 if (handler != null) {
                     handler.proceed();
                 }
@@ -334,7 +410,7 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
         });
         webView.setDownloadListener((url, userAgent, contentDisposition, mimeType, contentLength) -> {
             // H5中包含下载链接的话让外部浏览器去处理
-            if (isFinishing()) return;
+            if (isFinishing() || SUPPORT.equals(mType)) return;
             Intent intent = new Intent(Intent.ACTION_VIEW);
             intent.addCategory(Intent.CATEGORY_BROWSABLE);
             intent.setData(Uri.parse(url));
@@ -403,7 +479,11 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
 
     @Override
     public void onReload(View v) {
-        loadWebUrl();
+        if (SUPPORT.equals(mType)) {
+            openSupport(this, title);
+        } else {
+            loadWebUrl();
+        }
     }
 
 
@@ -449,6 +529,11 @@ public class HnWebServiceActivity extends BaseActivity implements HnLoadingLayou
 
     private void loadWebUrl() {
         if (TextUtils.isEmpty(mUrl) || webView == null) return;
+        if (SUPPORT.equals(mType)) {
+            HttpUrl target = HttpUrl.parse(mUrl);
+            if (target != null && isSupportOrigin(target)) webView.loadUrl(mUrl);
+            return;
+        }
         Map<String, String> headers = new HashMap<>();
         headers.put("access-token", HnPrefUtils.getString(NetConstant.User.TOKEN, ""));
         headers.put("Authorization", HnPrefUtils.getString(NetConstant.User.TOKEN, ""));

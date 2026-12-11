@@ -17,7 +17,7 @@ import com.reslibrarytwo.model.HnHeartbeatAgainOrderModel;
 import com.yuyin.live.R;
 import com.yuyin.live.ui.account.dailog.HnRechargeHearBeatDialog;
 import com.yuyin.live.ui.heartbeat.activity.HnHeartbeatCallVoiceActivity;
-import com.yuyin.live.ui.web.HnWebActivity;
+import com.yuyin.live.ui.web.HnWebServiceActivity;
 import com.yuyin.live.ui.heartbeat.dialog.HnHeartbeatAlertDialog;
 import com.yuyin.live.ui.heartbeat.dialog.HnHeartbeatRenewalDialog;
 
@@ -290,7 +290,7 @@ public class HnCallVoiceBossFragment extends HnCallVoiceFragment {
         mTvRightButton.setText("投诉");
         RxView.clicks(mTvRightButton)
                 .subscribe((v) -> {
-                    HnWebActivity.luncher(mActivity, "常见问题", HnUserControl.getInstance().getUserInfo().getCustomer_service_url(), HnWebActivity.Help);
+                    HnWebServiceActivity.openSupport(mActivity, "常见问题");
                 });
     }
 

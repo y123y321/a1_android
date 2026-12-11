@@ -401,7 +401,7 @@ public class HnRechargeCoinActivity extends BaseActivity implements BaseRequestS
 //                    startActivity(intent);
 //                } catch (Exception e) {
 //                }
-                HnWebServiceActivity.luncher(this, "常见问题", HnUserControl.getInstance().getCustomerServiceUrl(), HnWebActivity.Help);
+                HnWebServiceActivity.openSupport(this, "常见问题");
 
                 break;
 
