@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_height="wrap_content">
+
+        <com.hn.library.tab.CommonTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_36"
+            android:layout_marginLeft="@dimen/design_margin_top"
+            fresco:tl_indicator_color="@color/comm_text_color_white"
+            android:layout_marginTop="@dimen/design_margin_s"
+            fresco:tl_indicator_corner_radius="2dp"
+            fresco:tl_indicator_height="0dp"
+            fresco:tl_indicator_width="0dp"
+            fresco:tl_tab_padding="@dimen/dp_12"
+            fresco:tl_tab_space_equal="false"
+            fresco:tl_textSelectColor="@color/comm_text_color_black"
+            fresco:tl_textUnselectColor="@color/comm_text_color_black_s"
+            fresco:tl_textsize="@dimen/comm_text_size"
+            fresco:tl_underline_color="@color/transparent"
+            fresco:tl_underline_height="0dp" />
+
+
+
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_below="@id/mSlidTab"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/design_margin"
+                android:orientation="vertical">
+
+
+                <include
+                    layout="@layout/header_real_name_process" />
+
+
+                    <com.hn.library.view.edit.HnEditText
+                        android:id="@+id/mEtName"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_48"
+                        android:paddingLeft="@dimen/dp_10"
+                        android:paddingRight="@dimen/dp_10"
+                        android:background="@drawable/shape_line_bg_6"
+                        android:gravity="center_vertical"
+                        android:hint="@string/please_input_your_real_name"
+                        android:imeOptions="actionNext"
+                        android:inputType="text"
+                        style="@style/comm_text"
+                        android:textColorHint="@color/comm_text_color_black_s" />
+
+                    <com.hn.library.view.edit.HnEditText
+                        android:id="@+id/mEtCard"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="@dimen/dp_24"
+                        android:layout_height="@dimen/dp_48"
+                        android:background="@drawable/shape_line_bg_6"
+                        android:paddingLeft="@dimen/dp_10"
+                        android:paddingRight="@dimen/dp_10"
+                        android:digits="0123456789Xx"
+                        android:gravity="center_vertical"
+                        android:hint="@string/please_input_your_card_id"
+                        android:imeOptions="actionNone"
+                        android:textColorHint="@color/comm_text_color_black_s"
+                        style="@style/comm_text"
+                        />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:id="@+id/mLlImage"
+                    android:visibility="gone"
+                    android:layout_marginTop="@dimen/dp_32"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/upload_card_image"
+                        android:textColor="@color/comm_text_color_black_s"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_10"
+                        android:orientation="horizontal">
+
+                        <com.hn.library.view.group.HnRelativeLayout
+                            android:id="@+id/mRlFront"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="@dimen/design_margin"
+                            android:layout_weight="1"
+                            android:background="@drawable/shape_eee_dash_4"
+                            fresco:layoutheight="0.606">
+
+
+                            <TextView
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:drawablePadding="@dimen/design_margin_s"
+                                android:drawableTop="@drawable/icon_realname_camer"
+                                android:text="@string/card_front_image"
+                                android:textColor="@color/comm_text_color_black_s"
+                                android:textSize="@dimen/comm_text_size_s"
+                                android:textStyle="bold" />
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:id="@+id/mIvFront"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:visibility="gone"
+                                fresco:actualImageScaleType="centerCrop"
+                                fresco:failureImage="@drawable/icon_def_place_one"
+                                fresco:failureImageScaleType="centerCrop"
+                                fresco:placeholderImageScaleType="centerCrop"
+                                fresco:placeholderImage="@drawable/icon_def_place_one"
+                                fresco:roundAsCircle="false"
+                                fresco:roundedCornerRadius="4dp" />
+                        </com.hn.library.view.group.HnRelativeLayout>
+
+                        <com.hn.library.view.group.HnRelativeLayout
+                            android:id="@+id/mRlReverse"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@drawable/shape_eee_dash_4"
+                            fresco:layoutheight="0.606">
+
+                            <TextView
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:drawablePadding="@dimen/design_margin_s"
+                                android:drawableTop="@drawable/icon_realname_camer"
+                                android:text="@string/card_reverse_image"
+                                android:textColor="@color/comm_text_color_black_s"
+                                android:textSize="@dimen/comm_text_size_s"
+                                android:textStyle="bold" />
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:id="@+id/mIvReverse"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:visibility="gone"
+                                fresco:actualImageScaleType="centerCrop"
+                                fresco:failureImage="@drawable/icon_def_place_one"
+                                fresco:failureImageScaleType="centerCrop"
+                                fresco:placeholderImageScaleType="centerCrop"
+                                fresco:placeholderImage="@drawable/icon_def_place_one"
+                                fresco:roundAsCircle="false"
+                                fresco:roundedCornerRadius="4dp" />
+                        </com.hn.library.view.group.HnRelativeLayout>
+
+
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_24"
+                        android:text="@string/upload_hand_card_image"
+                        android:textColor="@color/comm_text_color_black_s" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_10"
+                        android:orientation="horizontal">
+
+                        <com.hn.library.view.group.HnRelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="@dimen/design_margin"
+                            android:layout_weight="1"
+                            fresco:layoutheight="0.606">
+
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:id="@+id/mIvHandHint"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:visibility="visible"
+                                fresco:actualImageScaleType="centerCrop"
+                                fresco:failureImage="@drawable/icon_realname_type"
+                                fresco:failureImageScaleType="centerCrop"
+                                fresco:placeholderImageScaleType="centerCrop"
+                                fresco:placeholderImage="@drawable/icon_realname_type"
+                                fresco:roundAsCircle="false"
+                                fresco:roundedCornerRadius="4dp" />
+                        </com.hn.library.view.group.HnRelativeLayout>
+
+                        <com.hn.library.view.group.HnRelativeLayout
+                            android:id="@+id/mRlHand"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@drawable/shape_eee_dash_4"
+                            fresco:layoutheight="0.606">
+
+                            <TextView
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:drawablePadding="@dimen/design_margin_s"
+                                android:drawableTop="@drawable/icon_realname_camer"
+                                android:text="@string/hand_front_image"
+                                android:textColor="@color/comm_text_color_black_s"
+                                android:textSize="@dimen/comm_text_size_s"
+                                android:textStyle="bold" />
+
+                            <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+                                android:id="@+id/mIvHand"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:visibility="gone"
+                                fresco:actualImageScaleType="centerCrop"
+                                fresco:failureImage="@drawable/icon_def_place_one"
+                                fresco:failureImageScaleType="centerCrop"
+                                fresco:placeholderImageScaleType="centerCrop"
+                                fresco:placeholderImage="@drawable/icon_def_place_one"
+                                fresco:roundAsCircle="false"
+                                fresco:roundedCornerRadius="4dp" />
+                        </com.hn.library.view.group.HnRelativeLayout>
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:id="@+id/mSpaceEmpty"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/comm_text"
+                    android:singleLine="false"
+                    android:layout_marginTop="@dimen/dp_32"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:text="@string/realname_remark"/>
+
+                <TextView
+
+                    android:id="@+id/mTvCommit"
+                    android:layout_width="220dp"
+                    android:layout_height="@dimen/dp_40"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_40"
+                    android:background="@drawable/shape_main_button_bg_30"
+                    android:gravity="center"
+                    android:text="@string/commit"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="14sp" />
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/design_margin"
+                    android:layout_height="wrap_content">
+                    <CheckBox
+                        android:id="@+id/mCbAgree"
+                        style="@style/comm_text"
+                        android:checked="false"
+                        android:paddingTop="@dimen/design_margin_top"
+                        android:paddingBottom="@dimen/design_margin_top"
+                        android:button="@drawable/check_room_pwd_set_dada"
+                        android:textSize="@dimen/comm_text_size_s"
+                        android:textColor="@color/comm_text_color_black_hs"
+                        android:text="  我已阅读并同意" />
+                    <TextView
+                        style="@style/comm_text"
+                        android:id="@+id/mTvRule"
+                        android:textColor="@color/comm_text_color_main"
+                        android:textSize="@dimen/comm_text_size_s"
+                        android:paddingTop="@dimen/design_margin_top"
+                        android:paddingBottom="@dimen/design_margin_top"
+                        android:text="《实名认证协议》"/>
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/def_height" />
+            </LinearLayout>
+        </ScrollView>
+
+    </RelativeLayout>
+</LinearLayout>

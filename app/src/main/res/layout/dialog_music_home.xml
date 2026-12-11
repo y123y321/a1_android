@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="40dp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/shape_white_radius_18_top"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rlTop">
+
+            <com.hn.library.tab.SlidingTabLayout
+                android:id="@+id/mSlidTab"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="12dp"
+                tl:tl_divider_color="@color/transparent"
+                tl:tl_divider_padding="16dp"
+                tl:tl_indicator_color="@color/transparent"
+                tl:tl_indicator_corner_radius="3dp"
+                tl:tl_indicator_height="5dp"
+                tl:tl_indicator_width="@dimen/dp_10"
+                tl:tl_indicator_width_equal_title="false"
+                tl:tl_tab_padding="@dimen/dp_12"
+                tl:tl_tab_space_equal="false"
+                tl:tl_textSelectColor="@color/comm_text_color_black"
+                tl:tl_textUnselectColor="@color/comm_text_color_black_s"
+                tl:tl_textsize="@dimen/comm_text_size_sub_title"
+                tl:tl_underline_color="@color/transparent"
+                tl:tl_underline_height="5dp" />
+
+            <ImageView
+                android:id="@+id/ivAdd"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="@dimen/dp_10"
+                android:padding="@dimen/design_margin_h"
+                android:layout_marginTop="6dp"
+                android:src="@drawable/icon_music_home_add" />
+
+            <com.hn.library.view.edit.HnEditText
+                android:imeOptions="actionSearch"
+                android:id="@+id/tvSearch"
+                android:layout_width="match_parent"
+                android:layout_height="28dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="36dp"
+                android:layout_marginEnd="39dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/shape_search_bg"
+                android:drawableStart="@drawable/icon_search_tip"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:hint="输入歌名、歌手名进行搜索"
+                android:paddingBottom="6dp"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="6dp"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s"
+                android:layout_below="@+id/mSlidTab"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:id="@+id/rlBottom"
+            android:layout_alignParentBottom="true">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_list_cycle"
+                android:layout_centerVertical="true"
+                android:padding="4dp"
+                android:layout_marginStart="12dp"
+                android:id="@+id/ivMusicMode" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_music_new_play"
+                android:layout_centerInParent="true"
+                android:id="@+id/ivPlay"
+                android:layout_marginStart="36dp"
+                android:layout_marginEnd="36dp" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_music_new_last"
+                android:layout_centerVertical="true"
+                android:layout_toStartOf="@+id/ivPlay"
+                android:id="@+id/ivLast" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_music_new_next"
+                android:layout_toEndOf="@+id/ivPlay"
+                android:layout_centerVertical="true"
+                android:id="@+id/ivNext" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_music_new_voice"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:padding="4dp"
+                android:layout_marginEnd="12dp"
+                android:id="@+id/ivVoice" />
+
+            <ProgressBar
+                android:id="@+id/mMusicProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:progressDrawable="@drawable/progress_music" />
+
+        </RelativeLayout>
+
+        <com.hn.library.view.viewpager.SafeViewPager
+            android:id="@+id/mViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/rlBottom"
+            android:layout_below="@+id/rlTop" />
+
+    </RelativeLayout>
+
+</LinearLayout>

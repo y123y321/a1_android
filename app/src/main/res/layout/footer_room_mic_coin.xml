@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/design_margin"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="4dp"
+        android:singleLine="false"
+        android:text="注："
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:lineSpacingExtra="4dp"
+        android:singleLine="false"
+        android:text="1.开启甜心值后开始累计在麦位礼物收益（1玩柚=1甜心值）"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:singleLine="false"
+        android:text="2.关闭甜心值或手动清空甜心值时，对应累计收益重置为0"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+</LinearLayout>

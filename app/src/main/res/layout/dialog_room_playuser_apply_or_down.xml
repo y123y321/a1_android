@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_8_top"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="上麦点单"
+        android:id="@+id/mTvTitle"
+        android:textSize="@dimen/comm_text_size_h" />
+
+        <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/mIvImg"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            android:layout_marginTop="@dimen/dp_44"
+            android:background="@drawable/icon_room_order_paly_user"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="true"
+            fresco:roundWithOverlayColor="@color/main_item_bg"
+            android:visibility="visible"
+            fresco:roundingBorderWidth="0dp"
+            />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:text="上麦点单"
+        android:id="@+id/mTvName" />
+    <TextView
+        android:layout_width="164dp"
+        android:layout_height="@dimen/dp_34"
+        android:layout_marginTop="@dimen/dp_30"
+        android:layout_marginBottom="@dimen/design_margin"
+        style="@style/comm_text"
+        android:textSize="@dimen/comm_text_size_s"
+        android:text="申请上麦"
+        android:id="@+id/mTvApply"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_white"
+        android:background="@drawable/shape_main_max"/>
+
+</LinearLayout>

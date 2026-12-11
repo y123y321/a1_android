@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_toolbar_color"
+    tl:isFirstVisible="true">
+
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/ptr_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tl:ptr_mode="refresh">
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_marginStart="16dp"
+                    android:id="@+id/tvLiving"
+                    style="@style/comm_text"
+                    android:text="我的关注"
+                    android:textSize="@dimen/comm_text_size_h"
+                    android:textStyle="bold"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:layout_marginTop="6dp"
+                    android:visibility="gone"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_marginStart="16dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/rvLiving"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/shape_bg_msg_attention"
+                    android:paddingTop="20dp"
+                    android:paddingBottom="20dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:visibility="gone"
+                    />
+
+                <!--没有关注用户哦-->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:id="@+id/llEmptyNoFollow"
+                    android:layout_marginBottom="24dp"
+                    android:layout_marginTop="16dp"
+                    android:visibility="gone"
+                    >
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/icon_no_follow"
+                        />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:lineSpacingExtra="4dp"
+                        android:text="没有添加过关注哦~"
+                        android:textSize="@dimen/comm_text_size"
+                        android:textColor="@color/comm_text_color_black_s"
+                        />
+                </LinearLayout>
+
+
+                <TextView
+                    android:layout_marginStart="16dp"
+                    android:id="@+id/tvPartying"
+                    style="@style/comm_text"
+                    android:text="玩柚中 "
+                    android:textSize="@dimen/comm_text_size_h"
+                    android:textStyle="bold"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:layout_marginTop="@dimen/dp_24"
+                    android:visibility="gone"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_marginTop="8dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="90dp"
+                    android:id="@+id/rvPartying"
+                    android:visibility="gone"
+                    />
+
+                <TextView
+                    android:layout_marginStart="16dp"
+                    android:id="@+id/tvGuessYouLike"
+                    style="@style/comm_text"
+                    android:text="热门"
+                    android:textSize="@dimen/comm_text_size_h"
+                    android:textStyle="bold"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:layout_marginTop="@dimen/dp_24"
+                    />
+
+                <com.hn.library.recycler.HnMeaRecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/rvGuessYouLike"
+                    android:layout_marginBottom="12dp"
+                    android:layout_marginTop="8dp"
+                    />
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

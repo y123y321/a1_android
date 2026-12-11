@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="88dp"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginTop="@dimen/dp_10"
+    android:background="@drawable/shape_white_radius_8"
+
+    android:padding="@dimen/dp_20">
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="@dimen/comm_text_size_h"
+        tools:text="玩柚 - 金币" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        style="@style/comm_text"
+        android:id="@+id/mTvHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:textColor="@color/comm_text_color_black_s"
+        android:drawableLeft="@drawable/icon_coin_48"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="金币可用于陪玩下单" />
+
+    <TextView
+        android:id="@+id/mTvExchange"
+        android:layout_width="82dp"
+        android:layout_height="@dimen/dp_32"
+        android:layout_alignParentRight="true"
+        android:background="@drawable/shape_main_max"
+        android:layout_centerVertical="true"
+        android:text="@string/exchange"
+        android:textColor="@color/comm_text_color_white"
+        style="@style/comm_text"
+        android:gravity="center"/>
+</RelativeLayout>

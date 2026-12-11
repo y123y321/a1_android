@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent"
+    android:padding="@dimen/dp_10">
+
+    <!--
+     @drawable/hn_loading_dialog_bg
+     <ProgressBar
+            android:id="@+id/loadingPb"
+            style="@style/Widget.AppCompat.ProgressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/anim_loading"
+            android:indeterminateDuration="1000"
+            android:indeterminateOnly="true"
+            android:visibility="gone" />-->
+
+    <com.hn.library.view.loading.ZLoadingView
+        android:id="@+id/mZLoadingView"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center"
+        android:fitsSystemWindows="true"
+        android:indeterminate="true"
+        app:z_color="@color/main_color_theme"
+        app:z_type="DoubleCircleBuilder" />
+
+    <TextView
+        android:id="@+id/tv_load_msg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mZLoadingView"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:singleLine="true"
+        android:text="加载中..."
+        android:textColor="@color/white"
+        android:visibility="gone" />
+</RelativeLayout>

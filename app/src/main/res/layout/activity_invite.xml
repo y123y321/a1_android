@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#fae6ff"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.hn.library.view.group.HnRelativeLayout
+                android:id="@+id/mRlTop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layoutheight="0.797">
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/icon_invite_top" />
+            </com.hn.library.view.group.HnRelativeLayout>
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/mRlTop"
+                android:layout_marginTop="-86dp">
+
+
+                <com.hn.library.view.image.HnImageView
+                    android:id="@+id/image"
+                    android:layout_width="222dp"
+                    android:layout_height="@dimen/dp_32"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/icon_invite_di" />
+
+
+                <LinearLayout
+                    android:id="@+id/mLlData"
+                    android:layout_width="match_parent"
+                    android:layout_height="128dp"
+                    android:layout_below="@id/image"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="-16dp"
+                    android:background="@drawable/shape_white_radius_dialog"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/design_margin_s"
+                    android:paddingRight="@dimen/design_margin_s">
+
+                    <LinearLayout
+                        android:id="@+id/mLlEarning"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/design_margin_s"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:drawableLeft="@drawable/icon_invite_cash"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:drawableRight="@drawable/icon_invite_next"
+                            android:gravity="center"
+                            android:text="@string/seo_earning"
+                            android:textColor="@color/comm_text_color_main" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:gravity="bottom"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/mTvEarning"
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+
+                                android:gravity="center"
+                                android:text="32332"
+                                android:textColor="@color/comm_text_color_main"
+                                android:textSize="@dimen/comm_title_text_size"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="2dp"
+                                android:gravity="center"
+                                android:text="元"
+                                android:textColor="@color/comm_text_color_main"
+                                android:textSize="@dimen/comm_text_size_h" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/mLlPeople"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:drawableLeft="@drawable/icon_invite_people"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:drawableRight="@drawable/icon_invite_next"
+                            android:gravity="center"
+                            android:text="@string/invite_user"
+                            android:textColor="@color/comm_text_color_main" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:gravity="bottom"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/mTvPeople"
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+
+                                android:gravity="center"
+                                android:text="32332"
+                                android:textColor="@color/comm_text_color_main"
+                                android:textSize="@dimen/comm_title_text_size"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                style="@style/comm_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="2dp"
+
+                                android:gravity="center"
+                                android:text="人"
+                                android:textColor="@color/comm_text_color_main"
+                                android:textSize="@dimen/comm_text_size_h" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="202dp"
+                    android:layout_height="@dimen/dp_32"
+                    android:layout_below="@id/image"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="-32dp"
+                    android:background="@drawable/shape_gradient_invite_6"
+                    android:gravity="center"
+                    android:text="@string/my_invite"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:id="@+id/image2"
+                    android:layout_width="222dp"
+                    android:layout_height="@dimen/dp_32"
+                    android:layout_below="@id/mLlData"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/dp_30"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/icon_invite_di" />
+
+                <LinearLayout
+                    android:id="@+id/mLlRule"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/image2"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="-16dp"
+                    android:background="@drawable/shape_white_radius_8"
+                    android:orientation="vertical"
+                    android:paddingTop="@dimen/design_margin">
+
+
+                    <com.hn.library.recycler.HnMeaRecyclerView
+                        android:id="@+id/mRecycler"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/design_margin">
+
+                    </com.hn.library.recycler.HnMeaRecyclerView>
+                </LinearLayout>
+
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="202dp"
+                    android:layout_height="@dimen/dp_32"
+                    android:layout_below="@id/image2"
+                    android:layout_centerHorizontal="true"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="-32dp"
+                    android:background="@drawable/shape_gradient_invite_6"
+                    android:gravity="center"
+                    android:text="@string/participation_way"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <TextView
+                    android:id="@+id/mTvHint"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/mLlRule"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/design_margin"
+                    android:text="@string/power_of_interpretation_in_service_hand"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s" />
+
+                <TextView
+                    android:id="@+id/mTvShare"
+                    style="@style/comm_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_36"
+                    android:layout_below="@id/mTvHint"
+                    android:layout_marginBottom="@dimen/dp_36"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/dp_40"
+                    android:background="@drawable/shape_gradient_invite_share"
+                    android:gravity="center"
+                    android:text="@string/now_share"
+                    android:textColor="@color/comm_text_color_white" />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

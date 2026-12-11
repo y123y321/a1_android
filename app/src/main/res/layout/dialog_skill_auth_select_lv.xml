@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/design_margin">
+    <com.coorchice.library.SuperTextView
+        android:layout_width="@dimen/dp_30"
+        android:layout_height="@dimen/design_margin_top"
+        app:stv_corner="3dp"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_gravity="center_horizontal"
+        app:stv_solid="@color/comm_color_offline_bg"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:layout_marginTop="@dimen/design_margin_h">
+
+        <TextView
+            android:id="@+id/mTvCancel"
+            style="@style/comm_text"
+            android:padding="@dimen/design_margin_s"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_centerInParent="true"
+            android:text="选择段位"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_alignParentRight="true"
+            android:padding="@dimen/design_margin_s"
+            android:text="@string/sure"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="@dimen/comm_text_size_h" />
+    </RelativeLayout>
+
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        app:isFirstVisible="true">
+        <com.hn.library.picker.wheel.WheelView
+            android:id="@+id/mWheelDay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+</LinearLayout>

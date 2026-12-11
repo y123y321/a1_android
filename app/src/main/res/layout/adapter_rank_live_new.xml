@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:paddingVertical="@dimen/dp_10"
+    android:background="@color/main_item_bg"
+    android:layout_height="wrap_content"
+    >
+    <TextView
+        android:layout_width="@dimen/dp_32"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_10"
+        android:textColor="@color/comm_text_color_black"
+        android:layout_centerVertical="true"
+        android:text="10"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:id="@+id/mTvRank"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvImageCard"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_toRightOf="@id/mTvRank"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="24dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImage"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:roundAsCircle="true"
+            fresco:roundedCornerRadius="@dimen/design_margin_s" />
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        style="@style/comm_text"
+        tools:text="554464646"
+        android:textColor="@color/comm_text_color_black_hs_t50"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="24dp"
+        android:id="@+id/mTvNum"/>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/rlName"
+        android:layout_toEndOf="@id/mIvImageCard"
+        android:layout_toStartOf="@+id/mTvNum"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="8dp">
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_marginEnd="64dp"
+            android:drawablePadding="4dp"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="卡时间卡时间圾卡" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvGIF"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@+id/mTvName"
+            android:layout_marginStart="-60dp"
+            fresco:actualImageScaleType="fitCenter"
+            fresco:placeholderImageScaleType="fitCenter"
+            fresco:roundAsCircle="false" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="直播中"
+            android:textColor="#ff71b4"
+            android:textSize="10sp"
+            android:layout_toEndOf="@+id/mIvGIF"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="2dp"
+            android:id="@+id/tvLiving"
+            />
+
+    </RelativeLayout>
+
+</RelativeLayout>

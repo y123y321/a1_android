@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/design_margin_s"
+    android:paddingRight="@dimen/design_margin_s">
+
+    <!--个人信息-->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:gravity="center_vertical"
+        android:text="个人资料"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvUserAge"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:text="年龄"
+            android:textColor="#FFFF71B4"
+            android:textSize="@dimen/comm_text_size_s"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#FFFFE1EF" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvUserLove"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:maxLength="2"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:text="城市"
+            android:textColor="#FFFFAF30"
+            android:textSize="@dimen/comm_text_size_s"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#FFFFF8C9" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvUserJob"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:maxLength="5"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:text="职业"
+            android:textColor="#17BEEE"
+            android:textSize="@dimen/comm_text_size_s"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#CEF4FF" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvUserStar"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:maxLength="3"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:text="星座"
+
+
+            android:textColor="#08D5B2"
+            android:textSize="@dimen/comm_text_size_s"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#D2FFEA" />
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/mTvGift"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_28"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:gravity="center_vertical"
+        android:text="礼物墙"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size"
+        android:textStyle="bold" />
+
+
+</LinearLayout>
+

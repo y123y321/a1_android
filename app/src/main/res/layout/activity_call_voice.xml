@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false"
+        />
+    <View
+        android:id="@+id/mViewBg"
+        android:background="#FF292B31"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/llTopHe">
+        <com.coorchice.library.SuperTextView
+            style="@style/comm_text"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingRight="@dimen/design_margin"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:paddingTop="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/def_height"
+            android:layout_marginRight="@dimen/def_height"
+            android:id="@+id/mTvNoticeHint"
+            fresco:stv_solid="#19000000"
+            fresco:stv_corner="@dimen/design_margin_h"
+            android:layout_marginTop="@dimen/dp_76"
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="@string/call_voice_notice_hint"/>
+    </LinearLayout>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:id="@+id/mIvUserHead"
+        android:layout_centerHorizontal="true"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="@dimen/design_margin_s"
+        android:layout_marginTop="168dp"/>
+    <TextView
+      style="@style/comm_text"
+        android:id="@+id/mTvUserName"
+        android:layout_below="@id/mIvUserHead"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="22sp"
+        tools:text="麦兜喜欢猪"/>
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvContentAndTime"
+        android:layout_below="@id/mTvUserName"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/dp_10"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_h"
+        tools:text="邀请你进行语音通话..."/>
+
+    <FrameLayout
+        android:id="@+id/mFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+    </FrameLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_change_small"
+        android:layout_marginTop="36dp"
+        android:layout_marginStart="15dp"
+        android:padding="12dp"
+        android:id="@+id/ivBack"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/llTopHe"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical">
+
+        <com.yuyin.live.ui.gift.anim.GiftFrameLayout
+            android:id="@+id/mGiftFrame1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="invisible">
+
+        </com.yuyin.live.ui.gift.anim.GiftFrameLayout>
+
+        <com.yuyin.live.ui.gift.anim.GiftFrameLayout
+            android:id="@+id/mGiftFrame2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="invisible">
+
+        </com.yuyin.live.ui.gift.anim.GiftFrameLayout>
+
+    </LinearLayout>
+
+    <com.yuyin.live.ui.gift.biganim.BigGiftChannel
+        android:id="@+id/mBigGift"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+
+</RelativeLayout>

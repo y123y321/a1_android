@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/shape_6_yellow" android:state_selected="true" />
+    <!--默认状态-->
+    <item android:drawable="@drawable/shape_6_main_color" android:state_selected="false" />
+</selector>

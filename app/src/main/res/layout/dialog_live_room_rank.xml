@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mLlBg"
+    android:background="@drawable/dialog_live_room_rank_bg"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="贡献榜"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/sp_16"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        />
+
+    <com.hn.library.tab.SegmentTabLayout
+        android:id="@+id/mSlidTitleTab"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin_s"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_gravity="center_horizontal"
+        tl:tl_bar_color="#ffffff"
+        tl:tl_indicator_anim_enable="true"
+        tl:tl_indicator_color="@color/main_color_theme"
+        tl:tl_textSelectColor="@color/comm_text_color_white"
+        tl:tl_textUnselectColor="@color/main_color_theme"
+        tl:tl_indicator_margin_bottom="2dp"
+        tl:tl_indicator_margin_left="2dp"
+        tl:tl_indicator_margin_right="2dp"
+        tl:tl_indicator_margin_top="2dp"
+        tl:tl_textBold="SELECT"/>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </com.hn.library.view.viewpager.SafeViewPager>
+
+</LinearLayout>

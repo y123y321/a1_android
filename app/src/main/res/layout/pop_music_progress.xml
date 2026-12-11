@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="52dp"
+    android:layout_height="132dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/icon_music_bg_voice">
+
+    <com.hn.library.view.seekbar.VerticalRangeSeekBar
+        android:id="@+id/vrsb"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        app:rsb_mode="single"
+        app:rsb_orientation="left"
+        app:rsb_progress_radius="3dp"
+        app:rsb_progress_height="6dp"
+        app:rsb_progress_color="@color/main_color_theme"
+        app:rsb_progress_default_color="#EDEDED"
+        app:rsb_thumb_drawable="@drawable/thumb_activated"
+        app:rsb_thumb_inactivated_drawable="@drawable/thumb_activated"
+        app:rsb_thumb_width="12dp"
+        app:rsb_thumb_height="12dp"
+        app:rsb_thumb_scale_ratio="1.6" />
+
+</LinearLayout>

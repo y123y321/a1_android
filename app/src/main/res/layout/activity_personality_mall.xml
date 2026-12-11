@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="178dp"
+        android:background="@drawable/icon_mall_top_bg"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp">
+
+<!--        <com.hn.library.view.roundbutton.RoundButton-->
+<!--            android:layout_width="@dimen/dp_90"-->
+<!--            android:layout_height="@dimen/dp_90"-->
+<!--            android:layout_centerInParent="true"-->
+<!--            fresco:btnCornerRadius="stadium"-->
+<!--            fresco:btnSolidColor="#33ffffff" />-->
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGASpeak"
+            android:layout_width="92dp"
+            android:layout_height="92dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="32dp"
+            fresco:autoPlay="true"
+            fresco:clearsAfterStop="false"
+            fresco:loopCount="-1" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="48dp"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="true" />
+
+
+        <com.hn.library.view.HnHeadWearContainerView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="92dp"
+            android:layout_height="92dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="32dp" />
+    </RelativeLayout>
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_gravity="center_vertical"
+        fresco:tl_divider_color="@color/transparent"
+        fresco:tl_divider_padding="16dp"
+        fresco:tl_tab_padding="16dp"
+        fresco:tl_tab_space_equal="false"
+        fresco:tl_textSelectColor="@color/comm_text_color_black"
+        fresco:tl_textUnselectColor="@color/comm_text_color_black_hs"
+        fresco:tl_textsize="@dimen/comm_text_size"
+        fresco:tl_text_first_bold="true"
+        fresco:tl_textBold="SELECT"
+        fresco:tl_indicator_color="@color/main_color_theme"
+        fresco:tl_indicator_width="20dp"
+        fresco:tl_indicator_height="2dp"
+        fresco:tl_indicator_corner_radius="1dp"
+        />
+
+<!--    <com.google.android.material.tabs.TabLayout-->
+<!--        android:id="@+id/mTabLayout"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="@dimen/def_height"-->
+<!--        fresco:tabIndicatorHeight="0dp"-->
+<!--        fresco:tabMode="scrollable"-->
+<!--        fresco:tabPaddingEnd="@dimen/dp_12"-->
+<!--        fresco:tabPaddingStart="@dimen/dp_12">-->
+
+<!--    </com.google.android.material.tabs.TabLayout>-->
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</LinearLayout>

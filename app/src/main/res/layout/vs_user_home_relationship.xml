@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.banner.convenientbanner.ConvenientBanner
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cbRelationShip"
+    android:layout_width="82dp"
+    android:layout_height="114dp"
+    android:visibility="visible"
+    app:autoTurningTime="3000"
+    app:canLoop="true" />

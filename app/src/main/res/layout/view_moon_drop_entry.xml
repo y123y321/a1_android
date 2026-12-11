@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yuyin.live.room.view.MoonDropEntryView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/dp_50"
+    android:layout_height="@dimen/dp_50"
+    android:contentDescription="中秋掉落"
+    android:background="@drawable/moon_entry_bg"
+    android:visibility="visible">
+
+    
+<!--    <ImageView-->
+<!--        android:id="@+id/moon_drop_icon"-->
+<!--        android:layout_width="50dp"-->
+<!--        android:layout_height="50dp"-->
+<!--        android:layout_alignParentTop="true"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        android:contentDescription="中秋掉落活动"-->
+<!--        android:src="@drawable/moon_entry_icon" />-->
+
+    <TextView
+        android:id="@+id/moon_drop_countdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:text="01:16:19"
+        android:paddingVertical="1dp"
+        android:paddingHorizontal="5dp"
+        android:textColor="#ffffffff"
+        android:textSize="6sp"
+        />
+</com.yuyin.live.room.view.MoonDropEntryView>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_gradient_room_to_seat"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    style="@style/comm_room_public_padd">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/tvHint"
+            style="@style/comm_text"
+            android:text="小丸子喜欢麦… 进房间一分钟啦，"
+            android:drawableLeft="@drawable/icon_notice"
+            android:textColor="@color/comm_text_color_white"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:textSize="@dimen/comm_text_size_s"
+            />
+
+        <TextView
+            android:id="@+id/tvInviteHint"
+            style="@style/comm_text"
+            android:text="邀请她上麦一起玩吧～"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="1dp"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_below="@+id/tvHint"
+            />
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/mTvToSeatHint"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/design_margin"
+        android:text="立即邀请"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:background="@drawable/shape_white_max"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:textColor="#FF56BEFF"
+        android:paddingLeft="@dimen/design_margin_h"
+        android:gravity="center"
+        android:paddingRight="@dimen/design_margin_h"/>
+</LinearLayout>

@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/llRoomSetRoot">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/ivBg"
+        android:background="@drawable/icon_room_bg_nomal_1"
+        android:scaleType="fitXY"/>
+
+    <RelativeLayout
+        android:id="@+id/mLiveRoomSetToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp">
+
+        <ImageView
+            android:id="@+id/mRoomSetBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:padding="@dimen/design_margin_s"
+            android:src="@drawable/icon_white_back"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+
+            />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:text="开始直播"
+            android:layout_centerInParent="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="认证主播"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/sp_14"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:visibility="gone"
+            android:id="@+id/tvAuthHost"
+            />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/mLiveRoomSetToolbar">
+
+        <com.hn.library.loadstate.HnLoadingLayout
+            android:id="@+id/mLoading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:isFirstVisible="true">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                android:layout_marginBottom="@dimen/dp_76">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_80"
+                        android:paddingStart="16dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="90dp"
+                            android:layout_height="wrap_content"
+                            android:text="房间封面"
+                            android:drawableStart="@drawable/icon_cover_set_live_room"
+                            android:drawablePadding="@dimen/dp_4"
+                            android:textColor="@color/white" />
+
+                        <RelativeLayout
+                            android:layout_width="@dimen/dp_76"
+                            android:layout_height="@dimen/dp_76"
+                            android:layout_marginStart="16dp">
+
+                            <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+                                android:id="@+id/mIvImg"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                fresco:actualImageScaleType="centerCrop"
+                                fresco:failureImage="@drawable/icon_def_place_one"
+                                fresco:failureImageScaleType="centerCrop"
+                                fresco:placeholderImageScaleType="centerCrop"
+                                fresco:placeholderImage="@drawable/icon_def_place_one"
+                                fresco:roundAsCircle="false"
+                                fresco:roundedCornerRadius="6dp" />
+                            <com.coorchice.library.SuperTextView
+                                android:id="@+id/mImageStateBg"
+                                style="@style/comm_text"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginBottom="@dimen/dp_20"
+                                android:visibility="gone"
+                                app:stv_corner="6dp"
+                                app:stv_left_top_corner="true"
+                                app:stv_right_top_corner="true"
+                                app:stv_solid="#7f3EDEFE" />
+
+                            <com.coorchice.library.SuperTextView
+                                android:id="@+id/mTvImageState"
+                                style="@style/comm_text"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/dp_20"
+                                android:layout_alignParentBottom="true"
+                                android:gravity="center"
+                                android:text="@string/under_review"
+                                android:textColor="@color/comm_text_color_white"
+                                android:textSize="@dimen/comm_text_size_sh"
+                                android:visibility="gone"
+                                app:stv_corner="6dp"
+                                app:stv_left_bottom_corner="true"
+                                app:stv_right_bottom_corner="true"
+                                app:stv_solid="#FF3EDEFE" />
+                            <ImageView
+                                android:layout_width="16dp"
+                                android:layout_height="16dp"
+                                android:src="@drawable/icon_editor"
+                                android:layout_centerInParent="true" />
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/design_margin"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="90dp"
+                            android:layout_height="wrap_content"
+                            android:text="房间标题"
+                            android:drawableStart="@drawable/icon_title"
+                            android:drawablePadding="@dimen/dp_4"
+                            android:textColor="@color/white" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="8dp">
+
+                            <TextView
+                                android:id="@+id/mTvTip"
+                                style="@style/comm_text"
+                                android:layout_width="@dimen/dp_60"
+                                android:layout_height="22dp"
+                                android:layout_marginRight="@dimen/design_margin"
+                                android:gravity="center"
+                                android:text="标题随机"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/comm_text_size_s"
+                                android:background="@drawable/live_set_message_tab_bg"
+                                android:layout_alignParentEnd="true"
+                                android:layout_marginStart="@dimen/dp_12"
+                                />
+
+                            <EditText
+                                android:id="@+id/mEtName"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@null"
+                                android:hint="@string/live_room_set_get_title"
+                                android:imeOptions="actionNone"
+                                android:gravity="top"
+                                android:inputType="text"
+                                android:maxLength="10"
+                                android:textColor="@color/white"
+                                android:textColorHint="@color/white"
+                                android:textSize="@dimen/comm_text_size"
+                                android:maxLines="3"
+                                android:layout_alignParentStart="true"
+                                android:layout_toStartOf="@+id/mTvTip"
+
+                                />
+
+
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/design_margin_h"
+                        />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/design_margin"
+                        android:layout_marginStart="@dimen/design_margin"
+                        android:layout_marginTop="@dimen/design_margin"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="90dp"
+                            android:layout_height="wrap_content"
+                            android:text="@string/room_tip"
+                            android:drawableStart="@drawable/icon_tab"
+                            android:drawablePadding="@dimen/dp_4"
+                            android:textColor="@color/white"/>
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/mRecyclerTip"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"/>
+
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/design_margin"
+                        android:padding="16dp"
+                        android:gravity="center_vertical"
+                        android:id="@+id/rlRoomSetTopic">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="90dp"
+                            android:layout_height="wrap_content"
+                            android:text="@string/live_room_topic_title"
+                            android:drawableStart="@drawable/icon_live_bg"
+                            android:drawablePadding="@dimen/dp_4"
+                            android:textColor="@color/white"
+                            android:layout_alignParentStart="true"
+                            android:id="@+id/tv"/>
+
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:src="@drawable/icon_arrow_right"
+                            android:layout_alignParentEnd="true"
+                            android:id="@+id/tempIvArrowRight"
+                            />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=""
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12"
+                            android:layout_toStartOf="@+id/tempIvArrowRight"
+                            android:layout_marginEnd="7dp"
+                            android:ellipsize="end"
+                            android:singleLine="true"
+                            android:id="@+id/tvTopicReview"
+                            android:hint="填写话题"
+                            android:gravity="end"
+                            android:textColorHint="@color/white"
+                            android:layout_toEndOf="@+id/tv"
+                            android:layout_marginStart="20dp"
+                            />
+
+                    </RelativeLayout>
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="16dp"
+                        android:gravity="center_vertical"
+                        android:id="@+id/rlRoomSetMusic">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="90dp"
+                            android:layout_height="wrap_content"
+                            android:text="@string/live_room_music_title"
+                            android:drawableStart="@drawable/icon_live_music_set_tab"
+                            android:drawablePadding="@dimen/dp_4"
+                            android:textColor="@color/white"
+                            android:layout_alignParentStart="true"
+                            android:id="@+id/tv2222211"/>
+
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:src="@drawable/icon_arrow_right"
+                            android:layout_alignParentEnd="true"
+                            android:id="@+id/tempIvArrowRight2"
+                            />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=""
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/sp_12"
+                            android:layout_toStartOf="@+id/tempIvArrowRight2"
+                            android:layout_marginEnd="7dp"
+                            android:ellipsize="end"
+                            android:singleLine="true"
+                            android:id="@+id/tvMusic"
+                            android:hint="选择音乐"
+                            android:gravity="end"
+                            android:textColorHint="@color/white"
+                            android:layout_toEndOf="@+id/tv2222211"
+                            android:layout_marginStart="20dp"
+                            />
+
+                    </RelativeLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/design_margin"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:layout_marginTop="@dimen/design_margin"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="90dp"
+                            android:layout_height="wrap_content"
+                            android:text="@string/live_room_bg_title"
+                            android:drawableStart="@drawable/icon_live_bg"
+                            android:drawablePadding="@dimen/dp_4"
+                            android:textColor="@color/white"/>
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/mRecyclerBg"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_80"
+                            android:layout_marginTop="16dp"/>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </ScrollView>
+        </com.hn.library.loadstate.HnLoadingLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="@dimen/dp_36"
+            android:layout_alignParentBottom="true">
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="2.5"
+                android:layout_height="@dimen/dp_40"
+                android:text="预告"
+                android:background="@drawable/live_btn_yugao_bg"
+                android:gravity="center"
+                android:textColor="@color/main_color_theme"
+                android:id="@+id/tvAdvance"
+                android:visibility="gone"
+                />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:visibility="gone"/>
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="2.5"
+                android:layout_height="@dimen/dp_40"
+                android:text="开始直播"
+                android:background="@drawable/shape_gradient_main_max"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:id="@+id/tvStartLive"
+                />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

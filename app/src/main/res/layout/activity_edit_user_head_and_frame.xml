@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvState"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_32"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        android:visibility="gone" />
+
+    <RelativeLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="match_parent"
+        android:layout_height="148dp"
+        android:layout_below="@id/mTvState"
+        android:layout_margin="@dimen/design_margin"
+        android:background="@drawable/shape_f0_6_bg">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="94dp"
+            android:layout_height="94dp"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundWithOverlayColor="@color/f0f0f0"
+            fresco:roundingBorderWidth="0dp"
+            fresco:roundAsCircle="true" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="122dp"
+            android:layout_height="122dp"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/mRlHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mRlHead"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="头像装饰" />
+
+    </RelativeLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/mRlHint">
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+
+</RelativeLayout>

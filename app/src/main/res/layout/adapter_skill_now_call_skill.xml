@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.HnRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="121dp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_margin="@dimen/design_margin_h"
+    android:id="@+id/mRLClick"
+    app:layoutheight="0.5366">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:actualImageScaleType="centerCrop"
+        />
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvTitle"
+        android:textColor="@drawable/select_white_black_color_home"
+        android:textSize="11sp"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:textStyle="bold"
+        tools:text="虚拟恋人"/>
+    <TextView
+        style="@style/comm_text"
+        android:layout_below="@id/mTvTitle"
+        android:id="@+id/mTvContent"
+        android:textColor="@drawable/select_white_black_color_home"
+        android:textSize="6sp"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:singleLine="false"
+        android:layout_marginTop="3dp"
+        android:lineSpacingExtra="2dp"
+        tools:text="要不要做我女朋友~"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/shape_skill_dialog_select"
+        android:id="@+id/rlSkillSelect"
+        android:visibility="invisible">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_skill_dialog_select"
+            android:layout_alignParentEnd="true"/>
+
+    </RelativeLayout>
+
+
+</com.hn.library.view.group.HnRelativeLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="340dp"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@drawable/shape_white_radius_dialog_top">
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/icon_skill_sure_order_love" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="需要提升达人的等级"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="~"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:id="@+id/tv"
+        />
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="我知道了"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:background="@drawable/shape_main_max_radius_20"
+        android:gravity="center"
+        android:id="@+id/tvIKnow"
+        android:layout_marginTop="36dp"
+        android:layout_marginBottom="40dp"
+        />
+
+</LinearLayout>

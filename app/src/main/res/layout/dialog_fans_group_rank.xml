@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="445dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/transparent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/shape_bg_fans_group_main">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/icon_fans_group_white_back"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="粉丝排行榜"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="16sp"
+            android:layout_centerHorizontal="true"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:id="@+id/tvFansRankTitle"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="隐身"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="14sp"
+            android:drawableStart="@drawable/check_fans_group_eyes"
+            android:drawablePadding="4dp"
+            android:padding="10dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="6dp"
+            android:layout_alignParentEnd="true"
+            android:id="@+id/tvEyes"
+            />
+
+        <RelativeLayout
+            android:id="@+id/rlBottom"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_alignParentBottom="true"
+            android:visibility="visible">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/room_online_follow"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="24dp"
+                android:id="@+id/tvMyRank"
+                />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/ivHeaderCard"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="18dp"
+                android:layout_toEndOf="@+id/tvMyRank"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivHeader"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/logo"
+                    app:actualImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <RelativeLayout
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:id="@+id/rlEnd"
+                android:layout_alignParentEnd="true">
+
+                <TextView
+                    android:layout_width="87dp"
+                    android:layout_height="28dp"
+                    android:text="加入粉丝团"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="11sp"
+                    android:gravity="center"
+                    android:background="@drawable/shape_main_max_radius_14"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginEnd="16dp"
+                    android:id="@+id/tvJoinFansGroup"
+                    android:visibility="gone"
+                    />
+
+                <include
+                    layout="@layout/layout_fans_brand"
+                    android:layout_width="72dp"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:visibility="gone"
+                    />
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center_vertical"
+                android:layout_toEndOf="@+id/ivHeaderCard"
+                android:layout_toStartOf="@+id/rlEnd"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="我是子鱼"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="12sp"
+                    android:gravity="center_vertical"
+                    android:id="@+id/tvMyName"
+                    android:drawableEnd="@drawable/icon_gril_single_cummunity"
+                    android:drawablePadding="4dp"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="1,232"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp"
+                    android:drawableStart="@drawable/icon_fans_group_heart"
+                    android:drawablePadding="2dp"
+                    android:layout_marginTop="10dp"
+                    android:id="@+id/tvMyHeart"
+                    android:visibility="gone"
+                    />
+            </LinearLayout>
+
+
+
+        </RelativeLayout>
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:layout_below="@+id/tvFansRankTitle"
+            android:layout_above="@+id/rlBottom"
+            android:id="@+id/mRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh"
+            android:visibility="gone">
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/rvFansRank"
+                />
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="团长隐藏了粉丝团成员"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="16sp"
+            android:layout_below="@+id/tvFansRankTitle"
+            android:layout_above="@+id/rlBottom"
+            android:gravity="center"
+            android:visibility="gone"
+            android:id="@+id/tvHideFansGroup"
+            />
+
+    </RelativeLayout>
+
+
+</LinearLayout>

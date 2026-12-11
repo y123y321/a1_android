@@ -1,0 +1,156 @@
+apply plugin: 'AndResGuard'
+
+andResGuard {
+    use7zip = true
+    useSign = true
+    keepRoot = false
+    compressFilePattern = [
+            "*.png",
+            "*.jpg",
+    ]
+
+    whiteList = [
+            // your icon
+            "R.drawable.logo",
+            "R.drawable.shape_login_one_bg",
+            "R.drawable.shape_login_onepass",
+            "R.drawable.ic_login_one_back_black",
+            "R.color.comm_text_color_*",
+            "R.color.main_color_theme",
+            "R.string.log_pro",
+            "R.string.private_rul",
+            "R.drawable.dialog*",
+            "R.drawable.umcsdk_*",
+            "R.drawable.loading",
+            "R.string.log_pro",
+            "R.string.private_rule",
+            "R.string.umcsdk_*",
+            "R.anim.umcsdk_*",
+            "R.id.umcsdk_*",
+            "R.dimen.umcsdk_*",
+            "R.drawable.yd_*",
+            "R.layout.activity_oauth",
+            "R.layout.activity_protocol_detail",
+            "R.layout.activity_quick_login",
+            "R.layout.activity_quick_login_cm",
+            "R.layout.yd_quick_*",
+            "R.string.yd_privacy_*",
+            "R.drawable.cucc_*",
+            "R.layout.activity_cuc_web_view",
+            "R.layout.activity_oauth_ctc",
+            "R.layout.oauth_*",
+            "R.layout.oauth_loading_dialog",
+            "R.layout.activity_oauth_ctc",
+            "R.mipmap.cucc_*",
+            "R.string.cucc_*",
+            "R.color.cucc_*",
+            "R.layout.activity_oauth",
+            "R.mipmap.cucc_oauth_*",
+
+            "R.id.cuc_webview",
+            "R.id.oauth_content",
+            "R.id.navigation_bar",
+            "R.id.oauth_back",
+            "R.id.oauth_title",
+            "R.id.navigation_bar_line",
+            "R.id.oauth_logo",
+            "R.id.app_name",
+            "R.id.oauth_mobile_et",
+            "R.id.brand",
+            "R.id.oauth_login",
+            "R.id.protocol",
+            "R.id.is_agree",
+            "R.id.login_before_text",
+            "R.id.service_and_privacy",
+            "R.id.authorize_app",
+            "R.id.oauth_content_ctc",
+            "R.id.navigation_bar_ctc",
+            "R.id.oauth_back_ctc",
+            "R.id.oauth_title_ctc",
+            "R.id.navigation_bar_line_ctc",
+            "R.id.oauth_logo_ctc",
+            "R.id.app_name_ctc",
+            "R.id.brand_ctc",
+            "R.id.oauth_login_ctc",
+            "R.id.other_login_ctc",
+            "R.id.protocol_ctc",
+            "R.id.is_agree_ctc",
+            "R.id.login_before_text_ctc",
+            "R.id.service_and_privacy_ctc",
+            "R.id.authorize_app_ctc",
+            "R.id.loading_parent",
+            "R.id.oauth_loading_dialog_img",
+            "R.id.oauth_loading_dialog_txt",
+            "R.id.other_login",
+
+
+
+            // for fabric
+            "R.string.com.crashlytics.*",
+            // for umeng update
+            "R.string.tb_*",
+            "R.layout.tb_*",
+            "R.drawable.tb_*",
+            "R.drawable.u1*",
+            "R.drawable.u2*",
+            "R.color.tb_*",
+
+            // umeng share for sina
+            "R.drawable.sina*",
+            // for google-services.json
+            "R.string.google_app_id",
+            "R.string.gcm_defaultSenderId",
+            "R.string.default_web_client_id",
+            "R.string.ga_trackingId",
+            "R.string.firebase_database_url",
+            "R.string.google_api_key",
+            "R.string.google_crash_reporting_api_key",
+
+            //友盟
+            "R.anim.umeng*",
+            "R.string.umeng*",
+            "R.string.UM*",
+            "R.string.tb_*",
+            "R.layout.umeng*",
+            "R.layout.socialize_*",
+            "R.layout.*messager*",
+            "R.layout.tb_*",
+            "R.color.umeng*",
+            "R.color.tb_*",
+            "R.style.*UM*",
+            "R.style.umeng*",
+            "R.drawable.umeng*",
+            "R.drawable.tb_*",
+            "R.drawable.sina*",
+            "R.drawable.qq_*",
+            "R.drawable.tb_*",
+            "R.id.umeng*",
+            "R.id.*messager*",
+            "R.id.progress_bar_parent",
+            "R.id.socialize_*",
+            "R.id.webView",
+
+            "R.drawable.jpush_notification_icon",
+            "R.drawable.icon_login_one_other",
+            "R.drawable.icon_login_qq",
+            "R.drawable.shape_white_stork_main_max",
+            "R.drawable.shape_one_pass_login_btn",
+
+            //earchat
+            "R.drawable.iocn_login_bg_el.png",
+            "R.drawable.icon_logo_name_el.png",
+            "R.drawable.shape_login_onepass",
+
+            //zyxq
+            "R.drawable.zy_icon_button_check",
+            "R.drawable.zy_icon_button_un_check",
+            "R.drawable.zy_login_one_pass_bg",
+            "R.drawable.zy_shape_login_back"
+
+    ]
+
+    sevenzip {
+        artifact = 'com.tencent.mm:SevenZip:1.2.21'
+        //path = "/usr/local/bin/7za"
+    }
+}

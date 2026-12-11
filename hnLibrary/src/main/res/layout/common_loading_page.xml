@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.fresco.FrescoImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="190dp"
+    android:layout_height="190dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:roundAsCircle="false"
+    app:actualImageScaleType="centerCrop"
+    android:id="@+id/ivLoading" />

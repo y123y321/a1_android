@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/icon_skill_item_bg"
+            android:orientation="vertical">
+
+           <!-- <TextView
+                android:id="@+id/tvAccountPwd"
+                style="@style/comm_text"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:clickable="true"
+                android:drawableEnd="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:text="账号密码"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View style="@style/setting_line"
+                android:visibility="gone"/>-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bind_phone"
+                    android:textColor="@color/comm_text_color_black" />
+
+                <TextView
+                    android:id="@+id/mTvPhone"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:drawableRight="@drawable/icon_mine_next"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:gravity="center_vertical|right"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="@string/bind_phone" />
+            </LinearLayout>
+
+            <View style="@style/setting_line" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="账号密码"
+                    android:textColor="@color/comm_text_color_black" />
+
+                <TextView
+                    android:id="@+id/mTvPassword"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_weight="1"
+                    android:drawableRight="@drawable/icon_mine_next"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:gravity="center_vertical|right"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="0dp"
+                    android:singleLine="true"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="未设置" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/icon_skill_item_bg"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/real_name_authentication"
+                    android:textColor="@color/comm_text_color_black" />
+
+                <TextView
+                    android:id="@+id/mTvRealName"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_weight="1"
+                    android:drawableRight="@drawable/icon_mine_next"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:gravity="center_vertical|right"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="@string/uncertificated" />
+            </LinearLayout>
+
+            <View style="@style/setting_line" />
+
+            <LinearLayout
+                android:id="@+id/llSayHello"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="打招呼"
+                    android:textColor="@color/comm_text_color_black" />
+
+                <TextView
+                    android:id="@+id/mTvSayHello"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_weight="1"
+                    android:drawableRight="@drawable/icon_mine_next"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:gravity="center_vertical|right"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="0dp"
+                    android:singleLine="true"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达萨达" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/viewSayHello"
+                style="@style/setting_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:text="主动打招呼"
+                    android:textColor="@color/comm_text_color_black" />
+
+                <com.hn.library.view.SwitchButton
+                    android:id="@+id/mSbSayHello"
+                    android:layout_width="52dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    app:sb_background="#E5E5E5"
+                    app:sb_border_width="1.5dp"
+                    app:sb_checked="false"
+                    app:sb_checked_color="#0CE374"
+                    app:sb_show_indicator="false"
+                    app:sb_uncheck_color="#E5E5E5" />
+
+            </RelativeLayout>
+            <!--            <View style="@style/setting_line"/>-->
+
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="78dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <com.hn.library.view.SwitchButton
+                    android:id="@+id/mIvShowRank"
+                    android:layout_width="52dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    app:sb_background="#E5E5E5"
+                    app:sb_border_width="1.5dp"
+                    app:sb_checked="false"
+                    app:sb_checked_color="#0CE374"
+                    app:sb_show_indicator="false"
+                    app:sb_uncheck_color="#E5E5E5" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/rank_show_title" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp"
+                    android:text="@string/rank_show_content"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+
+            <View style="@style/setting_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="78dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <com.hn.library.view.SwitchButton
+                    android:id="@+id/mIvShowRoom"
+                    android:layout_width="52dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    app:sb_background="#E5E5E5"
+                    app:sb_border_width="1.5dp"
+                    app:sb_checked="false"
+                    app:sb_checked_color="#0CE374"
+                    app:sb_show_indicator="false"
+                    app:sb_uncheck_color="#E5E5E5" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/room_in_show_title" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp"
+                    android:text="@string/room_in_show_content"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp" />
+
+            </RelativeLayout>
+
+            <View style="@style/setting_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="78dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <com.hn.library.view.SwitchButton
+                    android:id="@+id/mIvInRoom"
+                    android:layout_width="52dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    app:sb_background="#E5E5E5"
+                    app:sb_border_width="1.5dp"
+                    app:sb_checked="false"
+                    app:sb_checked_color="#0CE374"
+                    app:sb_show_indicator="false"
+                    app:sb_uncheck_color="#E5E5E5" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/in_room_show" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp"
+                    android:text="@string/in_room_show_hint"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+
+            <View style="@style/setting_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="78dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <com.hn.library.view.SwitchButton
+                    android:id="@+id/mIvLookHome"
+                    android:layout_width="52dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    app:sb_background="#E5E5E5"
+                    app:sb_border_width="1.5dp"
+                    app:sb_checked="false"
+                    app:sb_checked_color="#0CE374"
+                    app:sb_show_indicator="false"
+                    app:sb_uncheck_color="#E5E5E5" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="浏览主页提醒" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp"
+                    android:text="关闭后，他人将无法知道你浏览了他的主页"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+
+            <View style="@style/setting_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="78dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <com.hn.library.view.SwitchButton
+                    android:id="@+id/mIvChat"
+                    android:layout_width="52dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    app:sb_background="#E5E5E5"
+                    app:sb_border_width="1.5dp"
+                    app:sb_checked="false"
+                    app:sb_checked_color="#0CE374"
+                    app:sb_show_indicator="false"
+                    app:sb_uncheck_color="#E5E5E5" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="是否接收陌生人消息" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp"
+                    android:text="关闭后，将无法接收陌生人私聊消息"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:background="@drawable/icon_skill_item_bg"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/mTvBlackList"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="@string/black_list"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View style="@style/setting_line" />
+
+            <TextView
+                android:id="@+id/mTvPermissionSet"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="@string/system_permission_set"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View style="@style/setting_line"/>
+            <TextView
+                android:id="@+id/mTvPermissionOpen"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="后台运行权限设置"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View style="@style/setting_line"/>
+            <TextView
+                android:id="@+id/mTvNoticePermissionSet"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="@string/system_notice_permission_set"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+            <View style="@style/setting_line"/>
+
+            <TextView
+                android:id="@+id/mTvTeenager"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/dp_10"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="@string/teenager_model"
+                android:textColor="@color/comm_text_color_black" />
+
+            <View style="@style/setting_line" />
+
+            <TextView
+                android:id="@+id/mTvClearMsg"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="@string/clear_all_msg"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View style="@style/setting_line" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clear_cache"
+                    android:textColor="@color/comm_text_color_black" />
+
+                <TextView
+                    android:id="@+id/mTvClearCache"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical|right"
+                    android:text="0M"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s" />
+            </LinearLayout>
+
+            <View style="@style/setting_line" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/def_height"
+                    android:gravity="center_vertical"
+                    android:text="@string/updata_version"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="@dimen/comm_text_size" />
+
+                <TextView
+                    android:id="@+id/mTvUpdata"
+                    style="@style/comm_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_vertical"
+                    android:drawableRight="@drawable/icon_mine_next"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:gravity="right|center_vertical"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="@string/updata_version" />
+            </LinearLayout>
+
+            <View style="@style/setting_line" />
+
+            <TextView
+                android:id="@+id/mTvAbout"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:text="@string/about_us"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View style="@style/setting_line" />
+
+            <RelativeLayout
+                android:id="@+id/mRlCancelAccount"
+                android:layout_width="match_parent"
+                android:layout_height="78dp"
+                android:foreground="?attr/selectableItemBackground"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:visibility="visible">
+
+                <com.hn.library.view.image.HnImageView
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/icon_mine_next" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/cancel_account" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp"
+                    android:text="永久注销，无法恢复，请谨慎操作"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:background="@drawable/icon_skill_item_bg">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:id="@+id/tvUserPolicy"
+                android:text="用户协议"
+                android:drawableEnd="@drawable/icon_arrow_end_gray" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_one_half"
+                android:background="@color/main_color"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:id="@+id/tvPolicy"
+                android:text="隐私政策"
+                android:drawableEnd="@drawable/icon_arrow_end_gray" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_one_half"
+                android:background="@color/main_color"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp" />
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:id="@+id/tvSDK"
+                android:text="@string/third_party_sdk_collect"
+                android:drawableEnd="@drawable/icon_arrow_end_gray" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_one_half"
+                android:background="@color/main_color"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:id="@+id/tvCollectUserInfo"
+                android:text="@string/user_info_list_collect"
+                android:drawableEnd="@drawable/icon_arrow_end_gray" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/accountList"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:background="@drawable/icon_skill_item_bg"
+            android:gravity="center"
+            android:minHeight="@dimen/dp_70"
+            android:text="切换账号"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvLogout"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="40dp"
+            android:background="@drawable/icon_skill_item_bg"
+            android:gravity="center"
+            android:minHeight="@dimen/dp_70"
+            android:text="退出登录"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

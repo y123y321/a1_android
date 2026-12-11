@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_team_close" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ivtop"
+        android:layout_marginTop="-22dp"
+        android:background="@drawable/icon_team_win_bg"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <RelativeLayout
+
+            android:id="@+id/mRlOne"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_20">
+
+
+            <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/mIvImgOne"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:layout_centerInParent="true"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="true"
+                fresco:roundWithOverlayColor="@color/main_item_bg" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_team_win_one" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/mTvNameOne"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_26"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="快乐时代科技" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_26"
+            android:layout_marginLeft="@dimen/dp_24"
+            android:layout_marginRight="@dimen/dp_24"></androidx.recyclerview.widget.RecyclerView>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/ivtop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/icon_tean_win_top_bg" />
+</RelativeLayout>

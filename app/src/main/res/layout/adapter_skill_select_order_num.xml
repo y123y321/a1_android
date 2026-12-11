@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.coorchice.library.SuperTextView
+        android:layout_width="@dimen/dp_54"
+        android:layout_height="@dimen/dp_36"
+        android:id="@+id/mTvNum"
+        android:textSize="@dimen/comm_text_size"
+        style="@style/comm_text"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:text="1"
+        android:gravity="center"
+        app:stv_corner="@dimen/dp_18"
+        app:stv_solid="@color/main_item_bg"
+        app:stv_stroke_color="@color/comm_text_color_black_ss"
+        app:stv_stroke_width="@dimen/dp_one_half"
+        android:layout_centerInParent="true" />
+</RelativeLayout>

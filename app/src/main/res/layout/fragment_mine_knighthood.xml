@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <include layout="@layout/fragment_knighthood" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="26dp"
+                android:background="@drawable/bg_knighthood_levelbg"
+                android:layout_gravity="center_horizontal">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:id="@+id/mTvPrivilegeNum"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:textColor="@color/white"
+                    android:layout_width="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:gravity="center"
+                    android:text="等级特权"
+                    android:drawablePadding="8dp"
+                    android:textSize="14sp"
+                    android:drawableLeft="@drawable/icon_knighthood_l"
+                    android:drawableRight="@drawable/icon_knighthood_r"/>
+                <com.hn.library.recycler.HnMeaRecyclerView
+                    android:id="@+id/mRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/design_margin_s"
+                    android:paddingTop="@dimen/dp_10"
+                    android:paddingBottom="@dimen/design_margin_s"
+                    android:layout_marginEnd="@dimen/design_margin_s"
+                    />
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/def_height"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

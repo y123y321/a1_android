@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:drawableTop="@drawable/icon_def_head_max"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="就是的哈几点" />
+</RelativeLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mLlBg"
+    android:background="@color/transparent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/wanfabg"
+        android:scaleType="fitXY"
+        android:layout_marginTop="12dp"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/wanfa"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/tVtitle"
+        />
+
+    <TextView
+        android:id="@+id/tvAddPlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="添加玩法"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:paddingTop="9dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="52dp"
+        android:paddingEnd="52dp"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/live_btn_start_bg"
+        android:layout_marginBottom="17dp"
+        android:layout_marginTop="16dp"
+        android:layout_alignParentBottom="true"
+        />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/loading"
+        android:layout_below="@+id/tVtitle"
+        android:layout_above="@+id/tvAddPlay"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="16dp">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rvGameList"
+            />
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+</RelativeLayout>

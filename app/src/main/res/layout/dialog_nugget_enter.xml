@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="502dp"
+    android:id="@+id/rlRootView">
+    <com.yuyin.live.widget.NoScrollViewPager
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/viewPager" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="14dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginEnd="36dp"
+        android:layout_marginBottom="16dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:gravity="center">
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:paddingStart="13dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:background="@drawable/shape_bg_white_transparent_15_border_18">
+
+            <TextView
+                android:id="@+id/tvSilverNum"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:drawableStart="@drawable/icon_nugget_luck_tool_silver"
+                android:drawablePadding="6dp"
+                android:gravity="center_vertical"
+                android:text="许愿星：0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="12sp" />
+
+            <ImageView
+                android:id="@+id/ivBuySilver"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_dream_add_silver"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="6dp"/>
+        </RelativeLayout>
+
+        <Space
+            android:layout_width="12dp"
+            android:layout_height="2dp" />
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:paddingStart="13dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:background="@drawable/shape_bg_white_transparent_15_border_18">
+
+            <TextView
+                android:id="@+id/tvGoldNum"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:drawableStart="@drawable/icon_nugget_luck_tool_gold"
+                android:drawablePadding="6dp"
+                android:gravity="center_vertical"
+                android:text="梦幻星：0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="12sp" />
+
+            <ImageView
+                android:id="@+id/ivBuyGold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_dream_add_gold"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="6dp"/>
+        </RelativeLayout>
+
+    </LinearLayout>
+</RelativeLayout>

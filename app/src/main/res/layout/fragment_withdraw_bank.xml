@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/shape_f5_10"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:text="提现账户" />
+
+        <View
+            android:layout_width="@dimen/dp_one_half"
+            android:layout_height="@dimen/dp_12"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:background="#BBBBBB" />
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/mEtZFBAccont"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="请填写本人的银行卡卡号"
+            android:imeOptions="actionNext"
+            android:inputType="number"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:background="@drawable/shape_f5_10"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:text="真实姓名" />
+
+        <View
+            android:layout_width="@dimen/dp_one_half"
+            android:layout_height="@dimen/dp_12"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:background="#BBBBBB" />
+
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/mEtZFBName"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="请填写本人的银行卡真实姓名"
+            android:imeOptions="actionNext"
+            android:inputType="text"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:background="@drawable/shape_f5_10"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:text="手 机 号" />
+
+        <View
+            android:layout_width="@dimen/dp_one_half"
+            android:layout_height="@dimen/dp_12"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:background="#BBBBBB" />
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/mEtPhone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="请填写银行卡绑定手机号码"
+            android:imeOptions="actionNext"
+            android:inputType="number"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlYzm"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:background="@drawable/shape_f5_10"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:text="手机验证" />
+
+        <View
+            android:layout_width="@dimen/dp_one_half"
+            android:layout_height="@dimen/dp_12"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:background="#BBBBBB" />
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/mEtZFBYzbm"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/please_input_yzb"
+            android:imeOptions="actionNext"
+            android:inputType="number"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size" />
+
+        <com.hn.library.view.HnSendVerifyCodeButton
+            android:id="@+id/mBtnSendCode"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/design_margin_h"
+            android:gravity="center" />
+    </LinearLayout>
+</LinearLayout>

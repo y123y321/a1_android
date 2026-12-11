@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <com.hn.library.view.group.HnLinearLayout
+        android:layout_width="match_parent"
+        app:layoutheight="0.233"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:gravity="center"
+        android:layout_height="wrap_content">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvBannerImg"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerInside"
+            app:placeholderImageScaleType="centerInside"
+            app:placeholderImage="@drawable/icon_def_place_one"
+            app:roundAsCircle="false"
+            app:roundedCornerRadius="6dp" />
+        <com.hn.library.view.group.HnRelativeHeightLayout
+            android:layout_width="wrap_content"
+            android:id="@+id/mRlRank"
+            android:background="@drawable/icon_wall_banner_rank"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:layout_height="match_parent">
+            <com.hn.library.banner.convenientbanner.ConvenientBanner
+                android:id="@+id/mBanner"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/design_margin_h"
+                android:layout_marginRight="@dimen/design_margin_h"
+                android:visibility="visible"
+                app:autoTurningTime="3000"
+                app:canLoop="true" />
+        </com.hn.library.view.group.HnRelativeHeightLayout>
+
+    </com.hn.library.view.group.HnLinearLayout>
+
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_32"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:layout_marginTop="@dimen/design_margin_s"
+        app:tl_indicator_color="@color/comm_text_color_main"
+        app:tl_indicator_corner_radius="4dp"
+        app:tl_indicator_height="4dp"
+        app:tl_indicator_width="12dp"
+        app:tl_tab_padding="@dimen/dp_12"
+        app:tl_indicator_width_equal_title="false"
+        app:tl_tab_space_equal="false"
+        app:tl_textSelectColor="@color/comm_text_color_black"
+        app:tl_textUnselectColor="@color/comm_text_color_black_s"
+        app:tl_textsize="@dimen/comm_text_size"
+        app:tl_underline_color="@color/transparent"
+        app:tl_underline_height="4dp" />
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

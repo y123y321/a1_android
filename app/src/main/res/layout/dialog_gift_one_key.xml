@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/gift_bg_color"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/mIvBack"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/design_margin_h"
+            android:padding="@dimen/design_margin"
+            android:src="@drawable/icon_white_back"/>
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_toLeftOf="@id/mTvTitle"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_gift_backpack"/>
+        <TextView
+            android:text="@string/one_key_send_backpack"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_marginLeft="4dp"
+            android:textStyle="bold"
+            android:id="@+id/mTvTitle"
+            android:layout_centerInParent="true"
+            style="@style/comm_text"/>
+    </RelativeLayout>
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/mLoadLayout"
+        app:isFirstVisible="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <LinearLayout
+                android:id="@+id/mLlUser"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_60"
+                android:layout_marginBottom="@dimen/design_margin_s"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:text="@string/send_to"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginStart="@dimen/dp_10"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvUserHead"
+                        android:layout_width="@dimen/dp_36"
+                        android:layout_height="@dimen/dp_36"
+                        android:scaleType="centerCrop"
+                        app:actualImageScaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_head_max"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <TextView
+                    android:id="@+id/mTvUserName"
+                    style="@style/comm_text"
+                    android:layout_marginStart="@dimen/design_margin_s"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size"
+                    tools:text="圣诞节has接单和" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/mTvBackpackTotalValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginEnd="@dimen/design_margin"
+                android:layout_marginBottom="@dimen/design_margin_s"
+                android:textColor="#8C59FF"
+                android:textSize="@dimen/comm_text_size_s"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="@dimen/dp_4"
+                app:bl_corners_radius="28dp"
+                app:bl_solid_color="#190F3A"
+                android:visibility="gone" />
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:id="@+id/mRecycler"
+                android:layout_weight="1" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/design_margin"
+                android:id="@+id/mLlSend"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/mTvSelectAll"
+                    android:text="@string/select_all"
+                    android:textColor="@drawable/select_white_black_s_color"
+                    android:textSize="@dimen/comm_text_size_h"
+                    android:layout_width="120dp"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:layout_height="@dimen/dp_44"
+                    android:background="@drawable/select_main_gray_bg_max" />
+                <TextView
+                    android:id="@+id/mTvSend"
+                    android:text="@string/send_gift"
+                    android:textColor="@drawable/select_white_black_s_color"
+                    android:textSize="@dimen/comm_text_size_h"
+                    android:layout_width="120dp"
+                    android:gravity="center"
+                    android:layout_marginStart="@dimen/dp_24"
+                    android:textStyle="bold"
+                    android:layout_height="@dimen/dp_44"
+                    android:background="@drawable/select_main_gray_bg_max" />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </com.hn.library.loadstate.HnLoadingLayout>
+</LinearLayout>

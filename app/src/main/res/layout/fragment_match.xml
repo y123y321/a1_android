@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+        <com.coorchice.library.SuperTextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:stv_solid="#f996ff"
+            app:stv_shaderEndColor="#cc96ff"
+            app:stv_shaderMode="topToBottom"
+            app:stv_shaderEnable="true"
+            app:stv_shaderStartColor="#f996ff"/>
+        <com.yuyin.live.widget.startAnim.HnStartAnimLayout
+            android:id="@+id/mStartAnim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        </com.yuyin.live.widget.startAnim.HnStartAnimLayout>
+
+        <View
+            android:id="@+id/mViewTop"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_24" />
+
+
+
+        <RelativeLayout
+            android:id="@+id/mRlWave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:visibility="visible">
+
+            <View
+                android:id="@+id/mViewBottom"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_30"
+                android:layout_alignParentBottom="true"
+                android:background="@color/white" />
+
+            <com.hn.library.view.HnWaveView
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_above="@id/mViewBottom"
+                app:color="#7fffffff"
+                app:fill_mode="bottom"
+                app:omega="0.5"
+                app:phi="1"
+                app:speed="-5" />
+
+            <com.hn.library.view.HnWaveView
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_above="@id/mViewBottom"
+                app:color="#ffffff"
+                app:fill_mode="bottom"
+                app:omega="0.8"
+                app:phi="100"
+                app:speed="-5" />
+        </RelativeLayout>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"></androidx.recyclerview.widget.RecyclerView>
+
+        <LinearLayout
+            android:id="@+id/mEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/mViewTop"
+            android:layout_gravity="center"
+            android:layout_marginBottom="120dp"
+            android:layout_marginLeft="@dimen/dp_26"
+            android:layout_marginRight="@dimen/dp_26"
+            android:layout_marginTop="@dimen/dp_80"
+            android:background="@drawable/icon_home_match_empty"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:shadowColor="#ff000000"
+                android:shadowDx="3"
+                android:shadowDy="3"
+                android:shadowRadius="2"
+                android:text="都没有喜欢的，去聊天室逛逛~"
+                android:textColor="@color/white"
+                android:textSize="@dimen/comm_text_size" />
+
+            <com.coorchice.library.SuperTextView
+                android:id="@+id/mTvGo"
+                android:layout_width="78dp"
+                android:layout_height="@dimen/dp_28"
+                android:layout_marginTop="@dimen/dp_10"
+                app:stv_solid="#f996ff"
+                app:stv_corner="@dimen/design_margin"
+                android:gravity="center"
+                android:text="GO"
+                android:textColor="@color/comm_text_color_white" />
+
+        </LinearLayout>
+
+
+        <RelativeLayout
+            android:id="@+id/mRlBottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:layout_marginLeft="@dimen/dp_40"
+            android:layout_marginRight="@dimen/dp_40"
+            android:orientation="horizontal">
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/mIvUnLove"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_match_unlove" />
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/mIvChatVoice"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_match_voice" />
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/mIvLove"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_match_love" />
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/mIvSelect"
+            android:layout_width="@dimen/dp_30"
+            android:layout_height="@dimen/dp_30"
+            android:layout_alignParentRight="true"
+            android:layout_below="@id/mViewTop"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:background="@drawable/shape_white_tra_left_max"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_match_select" />
+
+        <LinearLayout
+            android:id="@+id/mLlPublish"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_30"
+            android:layout_below="@id/mViewTop"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_toLeftOf="@id/mIvSelect"
+            android:background="@drawable/shape_white_tra_left_max"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_marginLeft="2dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="13dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvImg"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_place_one"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:placeholderImage="@drawable/icon_def_place_one"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_h"
+                android:layout_marginRight="@dimen/dp_10"
+                android:text="我也要发"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/mTvBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mViewTop"
+            android:drawableLeft="@drawable/ic_back_white"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_14"
+            android:text="找朋友"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_main_title"
+            android:textStyle="bold" />
+        <RelativeLayout
+            android:id="@+id/mLlSvga"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@id/mRlBottom"
+            android:layout_marginBottom="@dimen/def_height"
+            android:visibility="gone">
+
+            <com.opensource.svgaplayer.SVGAImageView
+                android:id="@+id/mSVGAImage"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_centerInParent="true"
+                app:autoPlay="true"
+                app:clearsAfterStop="true"
+                app:loopCount="1" />
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

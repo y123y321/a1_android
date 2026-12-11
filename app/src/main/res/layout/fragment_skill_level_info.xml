@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mScrollView"
+    android:scrollbars="none"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_white_radius_12"
+            android:paddingTop="38dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:id="@+id/rlLevle">
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/recyclerview"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_skill_level_arrow_left"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"
+                android:id="@+id/ivArrowLeft"
+                android:visibility="gone"/>
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_skill_level_arrow_right"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="4dp"
+                android:id="@+id/ivArrowRight"
+                android:visibility="visible"/>
+
+        </RelativeLayout>
+
+
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/icon_skill_level_title_bg"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="32dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="V5 女神"
+                android:textColor="#FFCB9B"
+                android:textSize="16sp"
+                android:layout_centerInParent="true"
+                android:id="@+id/tvSkillTitle"
+                />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="完成以下条件晋升下个等级哦~"
+            android:textColor="@color/comm_text_color_black_s"
+            android:drawableStart="@drawable/icon_skill_notify"
+            android:drawablePadding="4dp"
+            android:textSize="12sp"
+            android:layout_margin="16dp"
+            android:layout_below="@+id/rlLevle"
+            android:id="@+id/tvNotify"
+            />
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_below="@+id/tvNotify"
+            android:id="@+id/rvTaskCondition"/>
+
+    </RelativeLayout>
+
+</ScrollView>

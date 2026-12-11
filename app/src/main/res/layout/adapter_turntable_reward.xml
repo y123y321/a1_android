@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_marginBottom="10dp">
+
+    <RelativeLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:background="@drawable/icon_turntable_reward_bgg">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/fivGift"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="深海恋物语"
+        android:textColor="#82ECFF"
+        android:textSize="12sp"
+        android:layout_marginTop="6dp"
+        android:id="@+id/tvGiftName"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="深海恋物语"
+        android:textColor="#82ECFF"
+        android:textSize="10sp"
+        android:drawableStart="@drawable/icon_coin_36"
+        android:drawablePadding="@dimen/design_margin_top"
+        android:layout_marginTop="4dp"
+        android:visibility="gone"
+        android:id="@+id/tvGiftCoin"
+        />
+</LinearLayout>

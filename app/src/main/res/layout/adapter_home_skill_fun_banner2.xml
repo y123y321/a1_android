@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="110dp"
+    android:layout_height="72dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginEnd="@dimen/design_margin_h"
+    android:id="@+id/mRLClick">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:actualImageScaleType="centerCrop"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundAsCircle="false"
+        app:roundedCornerRadius="12dp" />
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvTitle"
+        android:textColor="@drawable/select_white_black_color_home"
+        android:textSize="@dimen/comm_text_size_h"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:textStyle="bold"
+        tools:text="虚拟恋人" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_below="@id/mTvTitle"
+        android:id="@+id/mTvContent"
+        android:textColor="@drawable/select_white_black_color_home"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:singleLine="false"
+        android:layout_marginTop="@dimen/dp_2"
+        android:lineSpacingExtra="2dp"
+        tools:text="要不要做我女朋友~" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvState"
+        android:layout_width="wrap_content"
+        android:visibility="gone"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:src="@drawable/icon_skill_auth_state" />
+
+    <RelativeLayout
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:id="@+id/rlBanner">
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#00ffffff"
+            android:id="@+id/svgaBorder"
+            app:autoPlay="true"
+            app:loopCount="0"
+            app:source="svga_home_head_border.svga" />
+
+        <com.hn.library.banner.convenientbanner.ConvenientBanner
+            android:id="@+id/mBanner"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:visibility="visible"
+            android:layout_centerInParent="true"
+            app:autoTurningTime="3000"
+            app:canLoop="true" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

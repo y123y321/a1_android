@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_dialog"
+    android:orientation="vertical">
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:layout_margin="@dimen/design_margin_s"
+        android:padding="@dimen/design_margin_s"
+        android:src="@drawable/icon_room_close_dialog" />
+
+    <com.hn.library.view.image.HnImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:src="@drawable/icon_notify_icon" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="@dimen/dp_24"
+        android:text="开启消息通知"
+        android:textSize="@dimen/comm_title_text_size" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:text="评论私信及时接收，精彩活动随时获取"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <TextView
+        android:id="@+id/mTvOpen"
+        style="@style/comm_text"
+        android:layout_width="148dp"
+        android:layout_height="@dimen/dp_36"
+        android:layout_gravity="center"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:background="@drawable/shape_gradient_main_max"
+        android:layout_marginTop="@dimen/dp_24"
+        android:gravity="center"
+        android:text="现在开启"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+</LinearLayout>

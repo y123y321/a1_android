@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:id="@+id/mRlBossSeat"
+    android:visibility="gone"
+    android:background="@color/transparent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+    android:id="@+id/mRlHead"
+    android:layout_width="84dp"
+    android:layout_height="84dp"
+    android:layout_centerHorizontal="true">
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGABossSpeak"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            fresco:autoPlay="true"
+            android:visibility="gone"
+            fresco:clearsAfterStop="false"
+            fresco:loopCount="1" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/mIvBossHeadCard"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerInParent="true"
+            fresco:cardBackgroundColor="@color/transparent"
+            fresco:cardCornerRadius="30dp"
+            fresco:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvBossHead"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_60"
+                android:scaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_room_mic_user_end"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/mTvBossTimeCount"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            android:layout_centerInParent="true"
+            android:background="@drawable/shape_black_t80_round"
+            android:gravity="center"
+            android:text="180s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone" />
+
+
+
+        <com.hn.library.view.HnHeadWearContainerView
+            android:id="@+id/mIvBossHeadWear"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_centerInParent="true" />
+
+
+
+        <pl.droidsonroids.gif.GifImageView
+            android:id="@+id/mIvBossMicEmoji"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_centerInParent="true"
+            android:scaleType="centerInside"
+            android:visibility="gone" />
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvBossMicMagical"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            android:visibility="gone"
+            fresco:placeholderImageScaleType="centerCrop"
+            />
+        <ImageView
+            android:id="@+id/mIvBossCloseMic"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="12dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/icon_room_close_mic"
+            android:visibility="gone" />
+        <com.coorchice.library.SuperTextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_14"
+            fresco:stv_corner="@dimen/design_margin_s"
+            android:layout_marginTop="-10dp"
+            android:text="@string/boss_seat"
+            android:id="@+id/mTvBossType"
+            android:paddingLeft="@dimen/design_margin_h"
+            android:paddingRight="@dimen/design_margin_h"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/mIvBossHeadCard"
+            style="@style/comm_text"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:gravity="center"
+            fresco:stv_solid="@color/room_boss_bg"/>
+    </RelativeLayout>
+
+
+
+
+
+    <TextView
+        android:id="@+id/mTvBossMicName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+       android:layout_below="@id/mRlHead"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-6dp"
+        android:ellipsize="end"
+        android:layout_marginLeft="4dp"
+        android:layout_marginRight="4dp"
+        android:gravity="center"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:textColorHint="@color/comm_text_color_white"
+        android:hint="等待上麦" />
+
+
+
+</RelativeLayout>

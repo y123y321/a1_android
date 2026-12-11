@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:id="@+id/mLl1"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="right"
+        android:background="@drawable/shape_room_rank_bg"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <com.yuyin.live.widget.HnPileView
+            android:layout_width="wrap_content"
+            android:id="@+id/mRecyclerRank"
+            android:minWidth="@dimen/dp_70"
+            android:layout_marginRight="-10dp"
+            android:layout_height="20dp">
+        </com.yuyin.live.widget.HnPileView>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_room_rank_go"/>
+    </LinearLayout>
+        <TextView
+            android:id="@+id/mTvFreeGiftRank"
+            android:layout_width="wrap_content"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:layout_gravity="right"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:background="@drawable/shape_room_rank_bg"
+            android:textColor="#fff"
+            android:gravity="center_vertical"
+            android:drawableLeft="@drawable/icon_room_free_gift_rank_num"
+            android:drawablePadding="3dp"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:drawableRight="@drawable/icon_room_rank_go"
+            android:text="第一名999"/>
+</FrameLayout>

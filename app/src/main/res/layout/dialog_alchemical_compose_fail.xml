@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="295dp"
+    android:layout_height="186dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/icon_alchemical_confirm_bg"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_alchemical_compose_fail_wuwuwu"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="合成礼物需消耗 点金石x1\n当前点金石不足，无法合成礼物"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_horizontal"
+            android:id="@+id/tvContent"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="合成礼物"
+        android:textColor="#ff803c1e"
+        android:textSize="14sp"
+        android:background="@drawable/icon_alchemical_confirm_header"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_alchemical_dialog_close"
+        android:layout_alignParentEnd="true"
+        android:id="@+id/ivClose"/>
+
+</RelativeLayout>

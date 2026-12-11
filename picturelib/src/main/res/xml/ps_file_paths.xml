@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <paths>
+        <external-path
+            name="camera_photos"
+            path="" />
+        <root-path
+            name="camera_photos"
+            path="" />
+
+        <cache-path
+            name="internal"
+            path="boxing" />
+        <files-path
+            name="files"
+            path="yinciyuanUpdata/" />
+        <external-path
+            name="cache"
+            path="yinciyuanUpdata/" />
+        <external-files-path
+            name="externalfiles"
+            path="yinciyuanUpdata/" />
+        <external-path
+            name="external"
+            path="DCIM/yinciyuan/image" />
+        <path>
+            <root-path name="root_path" path="."/>
+        </path>
+
+
+        <root-path
+            name="root"
+            path="" />
+        <files-path
+            name="files"
+            path="" />
+
+        <cache-path
+            name="cache"
+            path="" />
+
+        <external-path
+            name="external"
+            path="" />
+
+        <external-files-path
+            name="external_file_path"
+            path="" />
+        <external-cache-path
+            name="external_cache_path"
+            path="" />
+
+
+        <!--照片-->
+        <external-path
+            name="my_images"
+            path="Pictures"/>
+        <!--下载-->
+        <paths>
+            <external-path
+                name="download"
+                path=""/>
+        </paths>
+        <external-files-path name="imagedata" path="imageData/"/>
+        <external-files-path name="videodata" path="videoData/"/>
+        <external-files-path name="newmedia" path="newMedia/"/>
+
+    </paths>
+
+
+
+</resources>

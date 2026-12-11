@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/mLlRoomPop"
+    android:gravity="center_vertical"
+    android:layout_height="@dimen/dp_76">
+    <com.hn.library.view.image.HnImageView
+        android:layout_width="wrap_content"
+        android:id="@+id/mIvLeft"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_room_recommend_left"/>
+    <com.hn.library.banner.convenientbanner.ConvenientBanner
+        android:id="@+id/mBannerRoom"
+        android:layout_width="170dp"
+        android:layout_height="@dimen/dp_76"
+        android:visibility="visible"
+        fresco:autoTurningTime="2000"
+        fresco:canLoop="true" />
+    <com.hn.library.view.image.HnImageView
+        android:layout_width="wrap_content"
+        android:padding="@dimen/design_margin_h"
+        android:id="@+id/mIvRight"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_room_recommend_right"/>
+</LinearLayout>

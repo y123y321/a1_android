@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="@dimen/dp_12"
+    android:layout_marginBottom="@dimen/dp_12"
+    android:gravity="center_horizontal"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="wrap_content">
+<!--        <com.coorchice.library.SuperTextView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:id="@+id/mTvBg"-->
+<!--            android:layout_height="match_parent"-->
+<!--            tl:stv_corner="@dimen/dp_20"-->
+<!--            tl:stv_solid="@color/transparent"-->
+<!--            tl:stv_stroke_color="@color/knighthood_color"-->
+<!--            tl:stv_stroke_width="@dimen/dp_one_half"-->
+<!--            />-->
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_centerInParent="true"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            tl:actualImageScaleType="fitCenter"
+            tl:failureImage="@drawable/icon_def_place_one"
+            tl:failureImageScaleType="fitCenter"
+            tl:placeholderImageScaleType="fitCenter"
+            tl:placeholderImage="@drawable/icon_def_place_one"
+            tl:roundAsCircle="false"
+            />
+    </com.hn.library.view.group.HnSquareLayout>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_s"
+        tools:text="爵位勋章"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@color/comm_text_color_black_s"
+        android:id="@+id/mTvName"/>
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvSubtitle"
+        android:layout_marginTop="@dimen/dp_2"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="gone"
+        tools:text="专属头像框" />
+
+</LinearLayout>

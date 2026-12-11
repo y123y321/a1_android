@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout   android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    xmlns:tools="http://schemas.android.com/tools">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        >
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:background="@drawable/icon_def_head_max"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="true"
+            fresco:roundWithOverlayColor="@color/main_item_bg"
+            fresco:roundingBorderWidth="0dp" />
+
+        <TextView
+            android:id="@+id/mTvTime"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mTvName"
+            android:layout_toRightOf="@id/mIvHead"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/dp_2"
+            android:text="02-22 15:52"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_sh" />
+
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/mIvHead"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="开发商的接口" />
+        <TextView
+            android:id="@+id/mTvLv"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_24"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/design_margin_h"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="满意" />
+        <ImageView
+            android:layout_marginTop="@dimen/design_margin_h"
+            android:id="@+id/mIvCommentLv"
+            android:layout_width="@dimen/dp_24"
+            android:layout_marginRight="@dimen/dp_2"
+            android:layout_height="@dimen/dp_24"
+            android:layout_toLeftOf="@id/mTvLv"
+            android:src="@drawable/icon_skill_comm_discontent" />
+
+        <TextView
+            android:id="@+id/mTvContent"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mIvHead"
+            android:layout_marginTop="@dimen/dp_10"
+            android:singleLine="false"
+            />
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:id="@+id/mTipRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mTvContent"
+            android:layout_marginTop="@dimen/design_margin_top">
+
+        </com.hn.library.recycler.HnMeaRecyclerView>
+
+
+    </RelativeLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"
+        android:id="@+id/mViewLine"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin"
+        android:background="@color/main_line_bg"/>
+</LinearLayout>
+
+

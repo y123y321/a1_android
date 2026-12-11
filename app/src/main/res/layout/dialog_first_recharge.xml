@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        app:layoutheight="1">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:placeholderImage="@drawable/icon_room_first_recharge_bg"
+            android:id="@+id/ivFirstImg"
+            android:scaleType="fitCenter"
+            app:roundAsCircle="false"
+            app:actualImageScaleType="centerCrop"
+            android:layout_gravity="center_horizontal"/>
+
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvCancel"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_white"
+            android:padding="@dimen/design_margin_h"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvGo"
+            android:text="立即前往"
+            android:layout_height="@dimen/dp_30"
+            android:layout_width="104dp"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal|bottom"
+            android:background="@drawable/icon_room_first_recharge_btn"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_above="@+id/mTvCancel"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="2dp"/>
+    </com.hn.library.view.group.HnRelativeLayout>
+</RelativeLayout>

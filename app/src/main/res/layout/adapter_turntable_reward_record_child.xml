@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginTop="10dp">
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:id="@+id/fivGiftChild"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerInside"
+        app:roundAsCircle="false"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="爱情丘比特*1"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:layout_marginTop="4dp"
+        android:id="@+id/tvName"
+        />
+
+</LinearLayout>

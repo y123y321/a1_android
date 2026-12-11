@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:id="@+id/llRoot"
+    android:background="@drawable/icon_skill_item_bg">
+
+    <RelativeLayout
+        android:id="@+id/rlCover"
+        android:layout_width="@dimen/dp_60"
+        android:layout_margin="@dimen/design_margin_s"
+        android:layout_height="@dimen/dp_60"
+        android:layout_gravity="center_vertical"
+        android:layout_centerVertical="true">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundedCornerRadius="8dp"
+            />
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImageGif"
+            fresco:actualImageScaleType="centerCrop"
+            android:layout_width="match_parent"
+            android:visibility="gone"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop" />
+        <ImageView
+            android:id="@+id/mRlSuo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:background="@drawable/shape_black_t50_8"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_room_lock_white" />
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@+id/rlCover"
+        android:layout_centerVertical="true"
+        >
+
+        <ImageView
+            android:id="@+id/ivTopPartyRoom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_party_reward_1"
+            android:layout_marginEnd="8dp"
+            android:visibility="visible"/>
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:textStyle="bold"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="扩散到健康撒娇的凯撒扩散到健康撒娇的凯撒"
+            android:layout_toEndOf="@+id/ivTopPartyRoom"
+            android:layout_marginEnd="99dp"
+            />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_marginEnd="@dimen/dp_10"
+            android:orientation="horizontal"
+            android:layout_below="@+id/mTvName"
+            android:layout_marginTop="@dimen/dp_14"
+            android:gravity="top"
+            android:layout_height="wrap_content">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:layout_width="34dp"
+                android:layout_height="18dp"
+                android:id="@+id/ivTagType"
+                android:layout_centerVertical="true"
+                fresco:actualImageScaleType="fitXY"
+                fresco:roundAsCircle="false"
+                android:layout_marginEnd="8dp"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PK冠军厅"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="10sp"
+                android:id="@+id/tvPkWeekRank"
+                android:minHeight="@dimen/dp_18"
+                android:background="@drawable/shape_bg_party_pk_week_1"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:layout_marginEnd="8dp"
+                android:layout_toEndOf="@+id/ivTagType"
+                android:layout_centerVertical="true"
+                />
+
+            <com.hn.library.recycler.HnNoTouchMeaRecyclerView
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:id="@+id/rvRoomHead"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                android:layout_marginEnd="10dp"
+                android:layout_toEndOf="@+id/tvPkWeekRank"
+                android:layout_centerVertical="true"/>
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvGIF"
+                android:layout_width="20dp"
+                android:layout_height="22dp"
+                android:layout_toEndOf="@+id/rvRoomHead"
+                android:layout_marginStart="9dp"
+                fresco:actualImageScaleType="fitCenter"
+                fresco:placeholderImageScaleType="fitCenter"
+                fresco:roundAsCircle="false"
+                android:layout_centerVertical="true"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true">
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivGif"
+                    android:layout_width="@dimen/dp_12"
+                    android:layout_height="@dimen/dp_12"
+                    android:layout_marginEnd="4dp"
+                    fresco:actualImageScaleType="centerInside"
+                    />
+                <TextView
+                    android:id="@+id/mTvNum"
+                    style="@style/comm_text"
+                    android:includeFontPadding="false"
+                    android:minHeight="@dimen/dp_18"
+                    tools:text="0"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:visibility="visible"
+                    android:gravity="center"
+                    android:layout_gravity="center_vertical"
+                    />
+            </LinearLayout>
+
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_party_home_hot_1"
+        android:id="@+id/ivRankTop"
+        android:visibility="visible"
+        android:layout_alignParentEnd="true"/>
+</RelativeLayout>

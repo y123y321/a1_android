@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/llTopicCardRoot">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="41dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="5dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/ivUserHeaderCard"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_centerVertical="true"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivUserHeader"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                app:actualImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="想跟大家聊聊"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="12sp"
+            android:layout_toEndOf="@+id/ivUserHeaderCard"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="6dp"
+            android:id="@+id/tvWantChatTxt"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="#真心话大冒险"
+            android:textColor="@color/comm_text_color_black"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="4dp"
+            android:layout_toEndOf="@+id/tvWantChatTxt"
+            android:id="@+id/tvTopicCategory"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="关闭"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="12sp"
+            android:background="@drawable/bg_room_topic_card_close"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:id="@+id/tvCloseTopic"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#19000000" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_90"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0条待聊"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="9sp"
+            android:drawableTop="@drawable/icon_topic_next"
+            android:drawablePadding="3dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/tvTopicNext"
+            />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="#19000000"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:layout_toStartOf="@+id/tvTopicNext"
+            android:layout_marginEnd="26dp"
+            android:id="@+id/viewVerticalLine"
+            />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="打开打开窗户窗户”"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_centerVertical="true"
+            android:scrollbars="vertical"
+            android:id="@+id/tvTopicContent"
+            android:layout_toStartOf="@+id/viewVerticalLine"
+            android:layout_marginEnd="20dp"
+            android:gravity="center"
+            />
+        
+
+    </RelativeLayout>
+
+</LinearLayout>

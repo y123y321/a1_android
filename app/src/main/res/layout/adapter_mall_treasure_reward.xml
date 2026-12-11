@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:layout_marginVertical="@dimen/design_margin_s"
+    android:layout_marginHorizontal="@dimen/design_margin_h"
+    android:orientation="vertical"
+    tools:ignore="MissingDefaultResource">
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/fivGift"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="@dimen/dp_70"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:roundAsCircle="false" />
+
+    <TextView
+        style="@style/comm_text"
+        android:textColor="@color/comm_text_color_white"
+        android:id="@+id/tvGiftName"
+        android:layout_marginTop="6dp"
+        android:text="深海恋物语"
+        android:textStyle="bold"/>
+
+
+</LinearLayout>

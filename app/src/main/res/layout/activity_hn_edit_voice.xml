@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="314dp"
+            android:src="@drawable/icon_record_voice_bg"
+            android:scaleType="fitXY" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="24dp"
+            android:id="@+id/rlTitle">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_black_back2"
+                android:padding="6dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="10dp"
+                android:id="@+id/ivBack" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="录音"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="16sp"
+                android:layout_centerInParent="true" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="点击试听"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="14sp"
+            android:layout_centerHorizontal="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="58dp"
+            android:id="@+id/tvBtnHint" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/llBottomBtnGroup"
+            android:layout_above="@+id/tvBtnHint"
+            android:gravity="center"
+            android:layout_marginBottom="2dp">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_record_voice_recommon"
+                android:id="@+id/ivRerecord" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_record_voice_play"
+                android:id="@+id/ivPlay"
+                android:layout_marginStart="26dp"
+                android:layout_marginEnd="26dp" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_record_voice_finish"
+                android:id="@+id/ivFinish" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_record_voice_play"
+            android:id="@+id/ivRecord"
+            android:layout_above="@+id/tvBtnHint"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="2dp" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/llBottomBtnGroup"
+            android:layout_below="@+id/rlTitle">
+
+            <RelativeLayout
+                android:layout_width="190dp"
+                android:layout_height="190dp"
+                android:layout_marginTop="76dp"
+                android:layout_centerHorizontal="true"
+                android:id="@+id/rlProgres">
+
+                <com.yuyin.live.widget.voice.ProgressRecordView
+                    android:id="@+id/prv"
+                    android:layout_width="190dp"
+                    android:layout_height="190dp"
+                    android:layout_gravity="center_horizontal"
+                    app:pr_barPressColor="@color/main_color_theme"
+                    app:pr_barPressWidth="5dp"
+                    app:pr_bgColor="@color/transparent"
+                    app:pr_bgInnerColor="@color/main_color_theme"
+                    app:pr_bgInnerWidth="90dp"
+                    app:pr_bgPressColor="@color/transparent"
+                    app:pr_bgWidth="100dp" />
+
+                <com.hn.library.view.group.HnRelativeLayout
+                    android:layout_width="186dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/shape_bg_record_voice_vol"
+                    android:layout_centerInParent="true"
+                    android:id="@+id/hrlCircle">
+
+                    <ImageView
+                        android:id="@+id/ivMicPhone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/layer_record_list"
+                        android:layout_centerInParent="true" />
+
+                </com.hn.library.view.group.HnRelativeLayout>
+            </RelativeLayout>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0s"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="24sp"
+                android:layout_below="@+id/rlProgres"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="8dp"
+                android:id="@+id/tvDuration" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="录音时长不能低于5s"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:layout_below="@+id/tvDuration"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="16dp"
+                android:id="@+id/tvVoiceHint" />
+
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</merge>

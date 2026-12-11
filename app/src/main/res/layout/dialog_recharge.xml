@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="请选择支付方式"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_h" />
+
+
+    <RelativeLayout
+        android:id="@+id/mRlAli"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin">
+
+        <TextView
+            android:id="@+id/mTvAli"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:drawableLeft="@drawable/icon_recharge_ali"
+            android:drawablePadding="@dimen/design_margin"
+            android:gravity="center"
+            android:text="@string/ali_recharge"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_toRightOf="@id/mTvAli"
+            android:src="@drawable/icon_recharge_recommend" />
+
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_recharge_next" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/mRlWx"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_36"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:drawableLeft="@drawable/icon_recharge_wx"
+            android:drawablePadding="@dimen/design_margin"
+            android:gravity="center"
+            android:text="@string/wx_recharge"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_h" />
+
+
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_recharge_next" />
+    </RelativeLayout>
+
+</LinearLayout>

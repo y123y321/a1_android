@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="集市营业宣言"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="有趣的介绍更容易让老板下单哦~"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="144dp"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginTop="8dp">
+
+        <EditText
+            android:id="@+id/mEdSign"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="top"
+            android:lines="6"
+            android:padding="@dimen/design_margin"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:hint="请输入宣言内容" />
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:text="0/20"
+            android:textColor="@color/comm_text_color_black_s"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="16dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="12dp" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="语音介绍"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="(选填)"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="30dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/shape_white_radius_12">
+
+        <LinearLayout
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="116dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:id="@+id/llRecord">
+
+            <ImageView
+                android:id="@+id/ivAddVoice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_new_user_add_black"
+                android:background="@drawable/shape_main_color_max"
+                android:padding="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="录制5-30s的语音更容易接单~"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="14sp"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+
+
+        <RelativeLayout
+            android:visibility="gone"
+            android:id="@+id/rlVoice"
+            android:layout_width="121dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/shape_bg_new_user_market_voice">
+
+            <ImageView
+                android:id="@+id/ivPlay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/icon_new_user_market_voice_play" />
+
+            <com.hn.library.fresco.FrescoImageView
+                app:actualImageScaleType="centerInside"
+                android:id="@+id/mIvAnim"
+                android:layout_width="40dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="@dimen/design_margin_top"
+                android:scaleType="centerInside"
+                android:layout_centerVertical="true"
+                android:layout_toEndOf="@+id/ivPlay"
+                android:layout_marginEnd="@dimen/design_margin_h"
+                android:src="@drawable/icon_main_wave_gif_big_1" />
+
+            <TextView
+                android:id="@+id/mTvLong"
+                style="@style/comm_text"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:gravity="end"
+                android:layout_marginEnd="@dimen/design_margin_h"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="14sp"
+                tools:text="30''" />
+        </RelativeLayout>
+
+        <ImageView
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_small_close"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@+id/rlVoice"
+            android:padding="8dp"
+            android:id="@+id/ivDeleteVoice" />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="陪伴项目"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:layout_marginTop="16dp" />
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="8dp" />
+
+</LinearLayout>

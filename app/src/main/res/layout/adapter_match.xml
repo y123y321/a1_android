@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.swipecards.SwipeTouchLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_24"
+        android:layout_marginRight="@dimen/dp_24"
+        android:background="@drawable/icon_match_bg_small"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layoutheight="1.38">
+
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:id="@+id/mRlTop"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_18"
+            android:background="@drawable/icon_match_blur_bg"
+            android:orientation="vertical"
+            app:layoutheight="0.94">
+
+            <ImageView
+                android:id="@+id/mIvReport"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:layout_marginTop="@dimen/dp_10"
+                android:src="@drawable/icon_match_report" />
+
+
+            <TextView
+                android:id="@+id/mTvInRoom"
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="@dimen/dp_10"
+                android:background="@drawable/shape_gradient_match_inroom"
+                android:gravity="center"
+                android:paddingLeft="@dimen/dp_10"
+                android:paddingRight="@dimen/design_margin_h"
+                android:text="Ta正在房间互动 >"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                android:visibility="gone" />
+
+            <RelativeLayout
+                android:id="@+id/mRlHead"
+                android:layout_width="116dp"
+                android:layout_height="116dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/shape_boyblue_gradient_round">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:layout_margin="3dp"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="55dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImg"
+                        android:layout_width="110dp"
+                        android:layout_height="110dp"
+                        android:scaleType="centerCrop"
+                        app:actualImageScaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_place_one"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_place_one"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <ImageView
+                    android:id="@+id/mIvOnline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_margin="2dp"
+                    android:visibility="gone"
+                    android:src="@drawable/icon_match_online" />
+
+            </RelativeLayout>
+
+
+        </com.hn.library.view.group.HnRelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlBottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mRlTop"
+            android:layout_marginBottom="@dimen/dp_18"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:background="@drawable/shape_white_8_tra66_bottom"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/dp_10"
+
+            android:paddingLeft="@dimen/dp_20"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/dp_20">
+
+            <TextView
+                android:id="@+id/mTvName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/dp_40"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="看见谁看见爱都会看见爱上" />
+
+            <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+                android:id="@+id/mTvTitleAndTopic"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_12"
+                android:lineSpacingExtra="1dp"
+                android:singleLine="false"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size"
+                android:visibility="visible"
+                tools:text="想认识一下你#求勾搭#" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_32"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/mTvCity"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawableLeft="@drawable/icon_match_location"
+                    android:drawablePadding="@dimen/design_margin_top"
+                    android:gravity="center_vertical"
+                    android:text="广州"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_sh" />
+
+                <TextView
+                    android:id="@+id/mTvAge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:drawableLeft="@drawable/icon_match_ages"
+                    android:drawablePadding="@dimen/design_margin_top"
+                    android:text="22岁"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_sh" />
+
+                <TextView
+                    android:id="@+id/mTvStar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:drawableLeft="@drawable/icon_match_star"
+                    android:drawablePadding="@dimen/design_margin_top"
+                    android:text="魔蝎座"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size_sh" />
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGAImage"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="150dp"
+            android:layout_above="@id/mLlBottom"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/dp_28"
+            android:background="#00ffffff"
+            app:autoPlay="true"
+            app:loopCount="0" />
+
+        <RelativeLayout
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_56"
+            android:layout_above="@id/mLlBottom"
+            android:layout_alignParentRight="true"
+            android:layout_marginBottom="-28dp"
+            android:layout_marginRight="@dimen/dp_28">
+
+            <ImageView
+                android:id="@+id/mIvPlay"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/icon_match_stop" />
+
+            <com.hn.library.progressbar.progress.MagicProgressCircle
+                android:id="@+id/mProgressCircle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:mpc_default_color="#33ffffff"
+                app:mpc_end_color="@color/comm_text_color_white"
+                app:mpc_percent="0"
+                app:mpc_start_color="@color/comm_text_color_white"
+                app:mpc_stroke_width="3dp" />
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</com.hn.library.view.swipecards.SwipeTouchLayout>

@@ -1,0 +1,22 @@
+apply plugin: 'com.android.library'
+def config = rootProject.ext
+
+android {
+    compileSdkVersion config.compileSdkVersion
+    defaultConfig {
+        minSdkVersion config.minSdkVersion
+        targetSdkVersion config.targetSdkVersion
+    }
+
+    resourcePrefix 'permission'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation config.supportAppcompatV7
+    implementation config.supportRecyclerView
+    implementation config.rxJava
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/main_item_bg"
+    android:paddingTop="@dimen/dp_10"
+    android:paddingRight="@dimen/dp_10">
+
+    <com.hn.library.view.roundbutton.RoundButton
+        android:id="@+id/mTvTab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="@dimen/dp_2"
+        android:paddingTop="@dimen/dp_2"
+        android:paddingLeft="@dimen/design_margin_s"
+        android:paddingRight="@dimen/design_margin_s"
+        android:text="贴心辅助"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size_sh"
+        app:btnCornerRadius="2dp"
+        app:btnPressedRatio="0.8"
+        app:btnSolidColor="@color/main_line_bg"
+        tools:ignore="MissingConstraints">
+
+    </com.hn.library.view.roundbutton.RoundButton>
+</androidx.constraintlayout.widget.ConstraintLayout>

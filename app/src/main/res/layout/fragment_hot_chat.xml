@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    >
+
+    <FrameLayout
+        android:id="@+id/mFrame"
+        android:layout_below="@id/mRlTopUser"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </FrameLayout>
+    <RelativeLayout
+        android:id="@+id/mRlTopUser"
+        android:layout_width="match_parent"
+        android:visibility="visible"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="12dp"
+        >
+
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="当前无人上头条，赶紧来抢占～"-->
+<!--            android:textColor="#ffffffff"-->
+<!--            android:textSize="14sp"-->
+<!--            android:layout_centerInParent="true"-->
+<!--            android:id="@+id/tvTopMsgEmpty"-->
+<!--            android:visibility="visible"-->
+<!--            />-->
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/tvTopMsgEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            app:viewAspectRatio="8.6"
+            android:layout_centerVertical="true"
+            app:placeholderImage="@drawable/iv_top_msg_empty"
+            app:placeholderImageScaleType="fitCenter"/>
+        <RelativeLayout
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/llTopMsg"
+            android:background="@drawable/shap_home_hot_chat_top2"
+            android:layout_centerVertical="true">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="70dp"
+                app:viewAspectRatio="7.1"
+                app:placeholderImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_home_hot_chat_top2"/>
+            <RelativeLayout
+                android:id="@+id/mRlTopLeft"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/dp_10"
+                >
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/mIvTopUserImgContainer"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_below="@id/mTvCountDown"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="0dp"
+                    app:cardPreventCornerOverlap="false">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvTopUserImg"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        app:actualImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_place_one"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+<!--                <ImageView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:src="@drawable/icon_chat_top_header_border"-->
+<!--                    />-->
+
+                <LinearLayout
+                    android:id="@+id/llTopUserMsg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginLeft="4dp"
+                    android:layout_alignTop="@id/mIvTopUserImgContainer"
+                    android:layout_toRightOf="@id/mIvTopUserImgContainer"
+                    android:gravity="center_vertical">
+                    <TextView
+                        android:id="@+id/mTvTopUserName"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="3dp"
+                        android:maxWidth="108dp"
+                        android:ellipsize="end"
+                        android:gravity="start"
+                        android:text="阿斯兰的金卡是考虑到"
+                        android:layout_marginRight="@dimen/design_margin_s"
+                        android:textColor="#D9BEFF"
+                        android:textSize="14sp" />
+                    <include layout="@layout/layout_user_level_and_medal"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/mTvTopUserContent"
+                    android:layout_below="@id/mIvTopUserImgContainer"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="4dp"
+                    android:textColor="#D9BEFF"
+                    android:textSize="13sp"
+                    android:layout_marginEnd="40dp"
+                    android:layout_marginTop="7dp"
+                    android:scrollbars="vertical"
+                    android:singleLine="false"
+                    android:maxLines="2"
+                    tools:text="拉斯加大了说看拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见见拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见" />
+
+                <com.coorchice.library.SuperTextView
+                    android:id="@+id/mTvCountDown"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:gravity="center"
+                    android:paddingLeft="@dimen/design_margin_h"
+                    android:paddingRight="@dimen/design_margin_h"
+                    android:text="30:00"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="15sp"
+                    />
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:viewAspectRatio="9.08"
+                    app:placeholderImage="@drawable/icon_top_head_rob"
+                    app:placeholderImageScaleType="centerCrop"
+                    android:layout_below="@id/mTvTopUserContent"
+                    android:layout_marginTop="22dp"
+                    android:layout_marginEnd="6dp"
+                    android:id="@+id/ivRob"
+                    android:visibility="visible"
+                    />
+            </RelativeLayout>
+
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

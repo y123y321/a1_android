@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_10">
+
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_failed"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginBottom="8dp"
+
+        android:layout_marginTop="8dp"
+        android:src="@drawable/msg_state_fail_resend"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/mFlContent"
+        app:layout_constraintEnd_toStartOf="@+id/mFlContent" />
+
+    <ProgressBar
+        android:id="@+id/pb_sending"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/mFlContent"
+        app:layout_constraintEnd_toStartOf="@+id/mFlContent" />
+
+    <RelativeLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="@dimen/chat_head_wear_height"
+        android:layout_height="@dimen/chat_head_wear_height"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="@dimen/dp_2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date">
+
+        <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/iv_avatar"
+            android:layout_width="@dimen/chat_head_height"
+            android:layout_height="@dimen/chat_head_height"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_head_max"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:roundAsCircle="true"
+            />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            app:actualImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false" />
+
+        <ImageView
+            android:id="@+id/mIvVip"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_margin="2dp"
+            android:src="@drawable/icon_vip_select"
+            android:visibility="invisible" />
+    </RelativeLayout>
+
+
+    <TextView
+        android:id="@+id/tv_nick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:text="昵称"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@+id/mRlHead"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date" />
+
+    <FrameLayout
+        android:id="@+id/mFlContent"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toStartOf="@+id/mRlHead"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date">
+
+        <TextView
+            android:id="@+id/tv_msg_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_chat_right_bg"
+            android:gravity="center_vertical"
+            android:maxWidth="210dp"
+            android:layout_margin="@dimen/bubble_item_margin"
+            android:paddingBottom="@dimen/bubble_item_pad_top_bottom"
+            android:paddingLeft="@dimen/bubble_item_pad_left_right"
+            android:paddingRight="@dimen/bubble_item_pad_left_right"
+            android:paddingTop="@dimen/bubble_item_pad_top_bottom"
+            android:minWidth="@dimen/design_margin"
+            android:textColor="#181818"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="322222222222220000000" />
+
+        <include layout="@layout/layout_bubble_small_gif" />
+    </FrameLayout>
+
+
+    <ImageView
+        android:id="@+id/mIvSayHiTip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/design_margin_top"
+        android:src="@drawable/icon_chat_hi_type_tip_right"
+        android:visibility="visible"
+        app:layout_constraintRight_toLeftOf="@id/mRlHead"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="内容违规，发送失败"
+        android:textColor="@color/color_msg_forbidden"
+        android:textSize="12sp"
+        android:drawableStart="@drawable/icon_user_message_is_forbidden"
+        android:drawablePadding="2dp"
+        android:id="@+id/tvForbidden"
+        app:layout_constraintTop_toBottomOf="@+id/mFlContent"
+        app:layout_constraintEnd_toStartOf="@+id/mRlHead"
+        android:layout_marginEnd="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

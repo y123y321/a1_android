@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.HnRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/icon_sign_box_open_bg"
+    fresco:layoutheight="1.036">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/dp_32"
+        android:text="@string/sign_box_open_hint"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_sh" />
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/icon_sign_box_open_integral"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="1" />
+
+    <TextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mIvImg"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:textColor="@color/comm_text_color_black"
+        tools:text="【气泡】熊猫呆呆（7天）" />
+
+</com.hn.library.view.group.HnRelativeLayout>

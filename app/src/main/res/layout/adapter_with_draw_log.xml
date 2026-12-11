@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginTop="@dimen/design_margin"
+    android:background="@drawable/shape_white_6"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/dp_24"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin"
+    android:paddingTop="@dimen/dp_24">
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="提现金额"
+        android:textColor="@color/comm_text_color_black_s" />
+
+    <TextView
+        android:id="@+id/mTvMoney"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_sub_title"
+        tools:text="¥ 666.00" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_20"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="服务费用"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvService"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="提现类型"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvType"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="提现时间"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvTime"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlUpdataTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="处理时间"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvUpdataTime"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="提现账户"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvAccount"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="提现状态"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvState"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现推广收益提现推广收益提现推广收益提现推广收益提现" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlReason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_26"
+            android:text="拒绝原因"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvReason"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            tools:text="推广收益提现" />
+
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/icon_egg_bg">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="@dimen/dp_24"
+        android:layout_marginRight="@dimen/dp_24"
+        android:layout_height="wrap_content">
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGAImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            app:autoPlay="true"
+            app:clearsAfterStop="true"
+            app:loopCount="0" />
+
+        <FrameLayout
+            android:id="@+id/mFlGift"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvGift"
+                android:layout_width="@dimen/def_height"
+                android:layout_height="@dimen/def_height"
+                android:layout_gravity="center"
+                android:layout_marginBottom="58dp"
+                android:visibility="gone"
+                app:failureImage="@drawable/icon_def_place_one"
+                app:failureImageScaleType="centerInside"
+                app:roundAsCircle="false" />
+        </FrameLayout>
+    </com.hn.library.view.group.HnSquareLayout>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/viewTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:placeholderImage="@drawable/egg_top"
+        app:placeholderImageScaleType="fitCenter"
+        android:layout_toLeftOf="@id/mIvHint"
+        android:layout_toRightOf="@id/mTvHammerNum"
+        android:layout_marginTop="@dimen/dp_10"
+        app:viewAspectRatio="3.93"
+        />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:placeholderImage="@drawable/egg_bottom"
+        app:placeholderImageScaleType="centerCrop"
+        app:viewAspectRatio="1.99"
+        android:layout_alignParentBottom="true"/>
+
+    <TextView
+        android:id="@+id/mTvHammerNum"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/egg_icon_height"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:background="@drawable/shape_white_t80_max"
+        android:drawableLeft="@drawable/icon_egg_hammer"
+        android:drawableRight="@drawable/icon_egg_hammer_add"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:paddingLeft="@dimen/design_margin_s"
+        android:paddingRight="@dimen/design_margin_s"
+        android:text="0"
+        android:layout_below="@id/viewTop"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvRank"
+        android:layout_width="@dimen/egg_icon_height"
+        android:layout_height="@dimen/egg_icon_height"
+        android:layout_below="@id/mTvHammerNum"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginTop="10dp"
+        android:visibility="visible"
+        android:src="@drawable/icon_egg_rank" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvSetting"
+        android:layout_width="@dimen/egg_icon_height"
+        android:layout_height="@dimen/egg_icon_height"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_20"
+        android:visibility="gone"
+        android:src="@drawable/icon_egg_setting" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvHint"
+        android:layout_width="@dimen/egg_icon_height"
+        android:layout_height="@dimen/egg_icon_height"
+        android:layout_alignParentRight="true"
+        android:layout_below="@id/mIvSetting"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/icon_egg_hint" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvLog"
+        android:layout_width="@dimen/egg_icon_height"
+        android:layout_height="@dimen/egg_icon_height"
+        android:layout_alignParentRight="true"
+        android:layout_below="@id/mIvHint"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/icon_egg_logs" />
+
+
+
+    <TextView
+        android:id="@+id/bottomTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="8sp"
+        android:layout_marginBottom="5dp"
+        android:visibility="gone"
+        android:text="理性游戏，娱乐为主，适度消费"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="10dp"
+        android:layout_marginHorizontal="16dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHammerOne"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:placeholderImage="@drawable/icon_egg_za_1"
+            app:failureImage="@drawable/icon_egg_za_1"
+            app:placeholderImageScaleType="fitCenter"
+            app:actualImageScaleType="fitCenter"
+            app:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHammerTen"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginLeft="10dp"
+            app:placeholderImage="@drawable/icon_egg_za_10"
+            app:failureImage="@drawable/icon_egg_za_10"
+            app:placeholderImageScaleType="fitCenter"
+            app:actualImageScaleType="fitCenter"
+            app:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHammerHundred"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginLeft="10dp"
+            app:placeholderImage="@drawable/icon_egg_za_100"
+            app:failureImage="@drawable/icon_egg_za_100"
+            app:placeholderImageScaleType="fitCenter"
+            app:actualImageScaleType="fitCenter"
+            app:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvAutoHammer"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginLeft="10dp"
+            app:placeholderImage="@drawable/icon_egg_za_auto"
+            app:failureImage="@drawable/icon_egg_za_auto"
+            app:placeholderImageScaleType="fitCenter"
+            app:actualImageScaleType="fitCenter"
+            app:roundAsCircle="false" />
+    </LinearLayout>
+
+    <com.hn.library.view.loading.ZLoadingView
+        android:id="@+id/mZLoadingView"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center"
+        android:fitsSystemWindows="true"
+        android:indeterminate="true"
+        android:visibility="visible"
+        app:z_color="@color/main_color_theme"
+        app:z_type="StarBuilder" />
+
+</RelativeLayout>

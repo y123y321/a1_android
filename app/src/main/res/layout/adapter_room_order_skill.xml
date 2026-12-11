@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_marginEnd="@dimen/dp_10"
+    android:id="@+id/llRoot">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:scaleType="centerCrop"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundAsCircle="false"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="虚拟恋人"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        android:id="@+id/tvSkillName" />
+</LinearLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/rlSkillHostHeader"
+    android:layout_marginTop="8dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="老板需求"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:shadowColor="#ab5595ff"
+        android:drawableEnd="@drawable/icon_room_order_skill_edit"
+        android:drawablePadding="4dp"
+        android:id="@+id/tvBossNeed"
+        android:layout_marginStart="16dp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_room_order_skill_order_cancel"
+        android:layout_centerVertical="true"
+        android:padding="4dp"
+        android:layout_marginEnd="12dp"
+        android:layout_alignParentEnd="true"
+        android:id="@+id/ivShare" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="派单完成"
+        android:textColor="#7Fffffff"
+        android:textSize="10sp"
+        android:layout_toStartOf="@+id/ivShare"
+        android:layout_centerVertical="true"
+        android:drawableStart="@drawable/icon_room_order_skill_order_finish"
+        android:drawablePadding="3dp"
+        android:layout_marginEnd="12dp"
+        android:id="@+id/tvOrderFinish" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="取消派单"
+        android:textColor="#7Fffffff"
+        android:textSize="10sp"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@+id/tvOrderFinish"
+        android:drawableStart="@drawable/icon_room_order_skill_order_cancel"
+        android:drawablePadding="3dp"
+        android:layout_marginEnd="12dp"
+        android:id="@+id/tvOrderCancel" />
+
+</RelativeLayout>

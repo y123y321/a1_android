@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="68dp"
+
+    android:layout_marginHorizontal="@dimen/design_margin_h"
+    android:layout_marginBottom="@dimen/dp_10"
+    android:background="@drawable/shape_white_radius_6">
+
+
+    <TextView
+        android:id="@+id/mTvCoin"
+        style="@style/comm_text"
+        android:layout_marginStart="@dimen/design_margin_s"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:text="0"
+        android:textSize="18sp" />
+    <TextView
+        android:id="@+id/mTvCoinName"
+        android:layout_marginStart="@dimen/dp_2"
+        style="@style/comm_text"
+        android:layout_toEndOf="@id/mTvCoin"
+        android:textColor="@drawable/check_black_black_s"
+        android:layout_alignBaseline="@id/mTvCoin"
+        android:textSize="@dimen/comm_text_size_s"
+        android:text="钻石" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvMoney"
+        style="@style/comm_text"
+        android:drawablePadding="@dimen/dp_2"
+        android:layout_width="wrap_content"
+        android:layout_below="@id/mTvCoin"
+        android:layout_marginStart="@dimen/design_margin_s"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:gravity="center"
+        android:text="¥ 0"
+        android:textColor="@drawable/check_black_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+
+    <TextView
+        android:id="@+id/mIvFirst"
+        style="@style/comm_text"
+        android:layout_alignParentEnd="true"
+        android:background="@drawable/icon_bg_first_recharge_item"
+        android:gravity="center"
+        android:text="@string/first_recharge"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="gone" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvBg"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/icon_recharge_item_select" />
+</RelativeLayout>

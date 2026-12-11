@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="102dp"
+    android:layout_marginHorizontal="@dimen/design_margin_top"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    
+    <com.coorchice.library.SuperTextView
+        android:layout_width="match_parent"
+        android:layout_height="102dp"
+        app:stv_corner="@dimen/design_margin_h"
+        app:stv_solid="#FCEBFF"
+        android:layout_marginTop="@dimen/design_margin_top"/>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="@dimen/dp_70"
+        android:layout_centerHorizontal="true"
+        android:scaleType="centerCrop"
+
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        android:layout_below="@id/mTvName"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundAsCircle="false"
+        />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/mTvName"
+        android:layout_height="22dp"
+        android:gravity="center"
+        android:background="@drawable/icon_patted_rule_head"/>
+
+    <com.coorchice.library.SuperTextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_20"
+        android:layout_marginHorizontal="@dimen/design_margin_top"
+        app:stv_corner="@dimen/dp_10"
+
+        app:stv_solid="#64197A"
+        app:stv_stroke_color="#F95DA3"
+        app:stv_stroke_width="1dp"
+        android:gravity="center"
+        tools:text="sdsdsd"
+        android:singleLine="true"
+        android:id="@+id/mTvConetnt"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="@dimen/design_margin_top"/>
+</RelativeLayout>

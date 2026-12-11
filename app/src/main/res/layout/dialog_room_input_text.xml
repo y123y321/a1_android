@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mLlInput"
+    android:orientation="vertical">
+    <LinearLayout
+        android:id="@+id/mLlMsg"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:layout_height="0dp"
+        android:paddingTop="@dimen/dp_60"
+        android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecyclerMsg"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginRight="@dimen/dp_60"
+            >
+        </androidx.recyclerview.widget.RecyclerView>
+
+    </LinearLayout>
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_32"></androidx.recyclerview.widget.RecyclerView>
+
+    <LinearLayout
+        android:id="@+id/mLLInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/white"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1"
+            android:background="@drawable/shape_white_6"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/mEtComm"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="1"
+                android:background="@drawable/shape_white_s_max"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:hint="@string/live_input_chat_content"
+                android:imeOptions="actionSend"
+                android:paddingLeft="@dimen/dp_10"
+                android:paddingRight="@dimen/dp_10"
+                android:singleLine="true"
+                android:maxLength="100"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/iv_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/icon_emoji" />
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/mTvSend"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_30"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/select_main_gray_bg_max"
+            android:gravity="center"
+            android:text="@string/live_send"
+            android:textColor="@drawable/select_white_black_s_color"
+            android:textSize="14sp"
+            android:visibility="visible" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mllEjom"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <fragment
+            android:name="com.hn.library.emoji.HnEmojiFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal" />
+    </LinearLayout>
+
+</LinearLayout>
+

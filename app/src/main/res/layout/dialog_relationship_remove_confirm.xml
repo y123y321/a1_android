@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="295dp"
+    android:layout_height="300dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_radius_12">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_def_empty"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:id="@+id/ivHead"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="确定和小丸子喜欢…解除兄弟关系吗？解除后将保留亲密等级"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/ivHead"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:lineSpacingExtra="4dp"
+        android:gravity="center"
+        android:id="@+id/tvRemoveText"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="你们已经相伴xx天了，真的不在考虑一下吗"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@+id/tvRemoveText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:id="@+id/tvDaysHint"
+        />
+
+    <TextView
+        android:id="@+id/tvCancel"
+        android:layout_width="98dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="10dp"
+        android:gravity="center"
+        android:text="等待解除"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:background="@drawable/shape_bg_comm_dialog_cancel"
+        android:textSize="@dimen/comm_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/tvDaysHint"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="33dp"
+        />
+
+    <TextView
+        android:id="@+id/tvConfirm"
+        android:layout_width="98dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="10dp"
+        android:gravity="center"
+        android:text="钻石解除"
+        android:background="@drawable/shape_bg_comm_dialog_sure"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size"
+        app:layout_constraintTop_toBottomOf="@+id/tvDaysHint"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="33dp"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

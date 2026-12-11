@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="45dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rlRootView"
+    android:layout_marginBottom="6dp"
+    android:background="@color/black">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="33dp"
+        android:layout_height="33dp"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="20dp"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:actualImageScaleType="centerCrop"
+        app:failureImageScaleType="centerCrop"
+        app:roundAsCircle="false"
+        android:id="@+id/fivGift"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="爱情丘比特"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/fivGift"
+        android:layout_centerVertical="true"
+        android:id="@+id/tvGiftName"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="0.01%"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:id="@+id/tvRate"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="0.01%"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="20dp"
+        android:id="@+id/tvPrice"
+        android:layout_toStartOf="@+id/tvRate"
+        android:layout_toEndOf="@+id/tvGiftName"
+        android:gravity="center"
+        android:layout_marginStart="16dp" />
+
+
+</RelativeLayout>

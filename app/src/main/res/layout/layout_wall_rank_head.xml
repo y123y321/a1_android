@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/mRl1"
+        android:layout_width="200dp"
+        android:layout_height="139dp"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:background="@drawable/icon_wall_no1">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="@dimen/dp_14"
+            android:layout_marginRight="-10dp"
+            android:layout_toLeftOf="@id/iv1"
+            fresco:cardBackgroundColor="@color/transparent"
+            fresco:cardCornerRadius="24dp"
+            fresco:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvLeft1"
+                android:layout_width="@dimen/dp_48"
+                android:layout_height="@dimen/dp_48"
+                android:visibility="visible"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImageScaleType="fitXY"
+                fresco:placeholderImageScaleType="fitXY"
+                fresco:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginLeft="-10dp"
+            android:layout_marginTop="@dimen/dp_14"
+            android:layout_toRightOf="@id/iv1"
+            fresco:cardBackgroundColor="@color/transparent"
+            fresco:cardCornerRadius="24dp"
+            fresco:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvRight1"
+                android:layout_width="@dimen/dp_48"
+                android:layout_height="@dimen/dp_48"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImageScaleType="fitXY"
+                fresco:placeholderImageScaleType="fitXY"
+                fresco:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <ImageView
+            android:id="@+id/iv1"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/dp_28"
+            android:src="@drawable/icon_wall_love" />
+
+        <TextView
+            android:id="@+id/mTvLoveNum1"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/dp_12"
+            android:drawableLeft="@drawable/icon_wall_love_num"
+            android:drawablePadding="@dimen/dp_2"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/main_color_theme"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/mTvLoveNum1"
+            android:layout_marginLeft="22dp"
+            android:layout_marginRight="22dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mTvLeftName1"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="啊大大硕大的" />
+
+            <TextView
+                android:id="@+id/mTvRightName1"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="啊大大硕大的" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:id="@+id/mRl2"
+            android:layout_width="152dp"
+            android:layout_height="108dp"
+            android:background="@drawable/icon_wall_no2">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="@dimen/dp_14"
+                android:layout_marginRight="-8dp"
+                android:layout_toLeftOf="@id/iv2"
+                fresco:cardBackgroundColor="@color/transparent"
+                fresco:cardCornerRadius="24dp"
+                fresco:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvLeft2"
+                    android:layout_width="@dimen/dp_44"
+                    android:layout_height="@dimen/dp_44"
+                    android:visibility="visible"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImageScaleType="fitXY"
+                    fresco:placeholderImageScaleType="fitXY"
+                    fresco:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="-8dp"
+                android:layout_marginTop="@dimen/dp_14"
+                android:layout_toRightOf="@id/iv2"
+                fresco:cardBackgroundColor="@color/transparent"
+                fresco:cardCornerRadius="24dp"
+                fresco:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvRight2"
+                    android:layout_width="@dimen/dp_44"
+                    android:layout_height="@dimen/dp_44"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImageScaleType="fitXY"
+                    fresco:placeholderImageScaleType="fitXY"
+                    fresco:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:id="@+id/iv2"
+                android:layout_width="@dimen/dp_24"
+                android:layout_height="@dimen/dp_24"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/dp_20"
+                android:src="@drawable/icon_wall_love" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/iv2"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/design_margin_h"
+                android:src="@drawable/icon_wall_norank2" />
+
+            <TextView
+                android:id="@+id/mTvLoveNum2"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="@dimen/design_margin_h"
+                android:drawableLeft="@drawable/icon_wall_love_num"
+                android:drawablePadding="@dimen/dp_2"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="0"
+                android:textColor="@color/main_color_theme"
+                android:textSize="@dimen/comm_text_size_s" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_above="@id/mTvLoveNum2"
+                android:layout_marginLeft="22dp"
+                android:layout_marginRight="22dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/mTvLeftName2"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="啊大大硕大的" />
+
+                <TextView
+                    android:id="@+id/mTvRightName2"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="啊大大硕大的" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/mRl3"
+            android:layout_width="152dp"
+            android:layout_height="108dp"
+            android:layout_marginLeft="@dimen/dp_26"
+            android:background="@drawable/icon_wall_no3">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginTop="@dimen/dp_14"
+                android:layout_marginRight="-8dp"
+                android:layout_toLeftOf="@id/iv3"
+                fresco:cardBackgroundColor="@color/transparent"
+                fresco:cardCornerRadius="24dp"
+                fresco:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvLeft3"
+                    android:layout_width="@dimen/dp_44"
+                    android:layout_height="@dimen/dp_44"
+                    android:visibility="visible"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImageScaleType="fitXY"
+                    fresco:placeholderImageScaleType="fitXY"
+                    fresco:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="-8dp"
+                android:layout_marginTop="@dimen/dp_14"
+                android:layout_toRightOf="@id/iv3"
+                fresco:cardBackgroundColor="@color/transparent"
+                fresco:cardCornerRadius="24dp"
+                fresco:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvRight3"
+                    android:layout_width="@dimen/dp_44"
+                    android:layout_height="@dimen/dp_44"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImageScaleType="fitXY"
+                    fresco:placeholderImageScaleType="fitXY"
+                    fresco:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:id="@+id/iv3"
+                android:layout_width="@dimen/dp_24"
+                android:layout_height="@dimen/dp_24"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/dp_20"
+                android:src="@drawable/icon_wall_love" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/iv3"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/design_margin_h"
+                android:src="@drawable/icon_wall_norank3" />
+
+            <TextView
+                android:id="@+id/mTvLoveNum3"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="@dimen/design_margin_h"
+                android:drawableLeft="@drawable/icon_wall_love_num"
+                android:drawablePadding="@dimen/dp_2"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="0"
+                android:textColor="@color/main_color_theme"
+                android:textSize="@dimen/comm_text_size_s" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_above="@id/mTvLoveNum3"
+                android:layout_marginLeft="22dp"
+                android:layout_marginRight="22dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/mTvLeftName3"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="啊大大硕大的" />
+
+                <TextView
+                    android:id="@+id/mTvRightName3"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="啊大大硕大的" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mViewLine"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_26"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginRight="@dimen/design_margin_h"
+        android:background="@drawable/icon_wall_rank_line" />
+</LinearLayout>

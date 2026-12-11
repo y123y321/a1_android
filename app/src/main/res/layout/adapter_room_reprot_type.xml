@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvReportType"
+        style="@style/comm_text"
+        android:drawableLeft="@drawable/select_report"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:paddingBottom="@dimen/design_margin_h"
+        android:paddingTop="@dimen/design_margin_h"
+        android:textSize="@dimen/comm_text_size"
+        tools:text="卡收到货看上的卡上" />
+</LinearLayout>

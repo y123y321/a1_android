@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#26221F">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp">
+
+            <ImageView
+                android:id="@+id/mIvAnim"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:src="@drawable/icon_knighthood_anim"
+                android:visibility="invisible" />
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/relationLogo"
+                android:layout_width="219dp"
+                android:layout_height="219dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="15dp"
+                app:actualImageScaleType="fitCenter" />
+        </FrameLayout>
+
+        <com.yeyinglove.cheng.extra.ui.relationList.RelationItemView
+            android:id="@+id/relationInfoView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/relation_description_bg"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="36dp"
+                android:text="装饰奖励"
+                android:textColor="#F1CD94"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/rewardList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="23dp"
+                android:text="亲密关系说明"
+                android:textColor="#F1CD94"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/descTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="11dp"
+                android:lineSpacingExtra="3dp"
+                android:textColor="#8C7255"
+                android:textSize="12sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="11dp"
+                android:text="亲密值获得方式"
+                android:textColor="#F1CD94"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="11dp"
+                android:lineSpacingExtra="3dp"
+                android:textColor="#8C7255"
+                android:textSize="12sp"
+                android:text="私聊：双方发送文字、图片、视频或语音，默认每人每天首次 +50
+\n麦上陪伴：默认每分钟 +1，每天最多计算 300 分钟
+\n每天首次送礼：默认每人每天 +10
+\n赠送钻石礼物：默认每钻石 +1 （每日上限1000000）"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="11dp"
+                android:text="亲密加速"
+                android:textColor="#F1CD94"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="11dp"
+                android:lineSpacingExtra="3dp"
+                android:textColor="#8C7255"
+                android:textSize="12sp"
+                android:text="使用加速卡期间享受对应倍数加成（如2倍加速卡，每钻石+2亲密值）"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="11dp"
+                android:text="亲密关系等级"
+                android:textColor="#F1CD94"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/levelList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

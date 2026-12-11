@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/comm_text"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_24"
+    android:background="@drawable/shape_main_line_radius_12"
+    android:paddingLeft="@dimen/dp_10"
+    android:gravity="center_vertical"
+    android:paddingRight="@dimen/design_margin_s">
+
+    <TextView
+        android:id="@+id/mTvSelectTip"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@drawable/select_black_blacks_color"
+        tools:text="沙大道思考到几号口安检速度啦"
+        android:layout_marginRight="2dp"
+        android:drawableStart="@drawable/icon_cummunity_tag"
+        android:drawablePadding="4dp"
+        style="@style/comm_text" />
+    <ImageView
+        android:id="@+id/mIvSelectTipClose"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:src="@drawable/icon_community_tip_cancel"
+        android:paddingLeft="2dp"
+        android:paddingRight="2dp"
+        android:visibility="gone"
+        android:scaleType="centerInside"
+        />
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <com.hn.library.fresco.FrescoImageView
+        app:actualImageScaleType="centerCrop"
+        app:roundAsCircle="false"
+        android:layout_width="62dp"
+        android:layout_height="62dp"
+        android:id="@+id/ivIcon"
+        android:scaleType="centerInside"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:id="@+id/tv"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        tools:text="123"
+        android:layout_marginTop="4dp"
+        />
+</LinearLayout>

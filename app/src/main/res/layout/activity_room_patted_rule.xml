@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:isFirstVisible="true">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="拍拍流程"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:text="等待相识 - 温情互动 - 相守同行"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="玩法说明"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:text="1.玩法目标"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:singleLine="false"
+                android:text="在拍拍房中，与心仪的对边用户互送礼物、累积心动值，争夺房间第一名。心动值最高的组合，有机会获得主持人授予的羁绊关系。"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="2.如何产生心动连线"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:singleLine="false"
+                android:text="• 1-6 号麦位分为左右两侧，只有向对边用户送礼，才能产生心动值。\n• 赠送同侧用户的礼物不会产生心动值。\n• 每消耗 1 钻石，增加 1 点心动值。\n• 用户可与多名对边用户建立心动连线，但仅展示自己当前心动值最高的一条连线。"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="3.如何助力"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:singleLine="false"
+                android:text="• 麦上同侧用户或房间内其他用户，可通过送礼为已形成的心动组合助力。\n• 助力礼物会累计到对应组合的心动值中，帮助该组合提升排名。"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="4.心动值排名"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:singleLine="false"
+                android:text="• 系统会根据组合的心动值实时排名，并调整麦位展示。\n• 只有排名第一的组合，才有资格进入关系结算。"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="5.关系结算"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:singleLine="false"
+                android:text="• 心动表白结束后，若第一名组合的心动值达到当前关系条件，主持人可为这对用户授予羁绊关系。\n• 是否达成关系，以第一名组合的最终心动值为准。\n• 关系类型和有效期由主持人选择。\n• 未达到关系条件，或主持人不设置关系时，本局不产生羁绊关系。"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="6.关系成长"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginHorizontal="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:singleLine="false"
+                android:text="• 获得羁绊关系后，双方的心动值会持续沉淀为关系成长值。心动值越高，关系等级越高，可解锁更高级的关系展示、场景和奖励。"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+               <com.hn.library.recycler.HnMeaRecyclerView
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginHorizontal="@dimen/dp_12"
+                   android:layout_marginTop="@dimen/design_margin_s"
+                   android:id="@+id/mRecycler"/>
+        </LinearLayout>
+
+
+    </ScrollView>
+
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

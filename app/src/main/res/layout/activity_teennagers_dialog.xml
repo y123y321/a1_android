@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#7f000000">
+
+    <RelativeLayout
+        android:id="@+id/mRlNeedClose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="@dimen/def_height"
+        android:layout_marginRight="@dimen/def_height"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/shape_white_radius_10"
+            android:orientation="vertical"
+            android:paddingTop="90dp">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/teenagers_model"
+                android:textColor="@color/comm_text_color_black_333333"
+                android:textSize="@dimen/comm_title_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_des"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/dp_20"
+                android:layout_marginRight="@dimen/dp_20"
+                android:layout_marginTop="@dimen/dp_12"
+                android:lineSpacingExtra="4dp"
+                android:singleLine="false"
+                android:text="@string/teenagers_time_limit_tips"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size" />
+
+            <TextView
+                android:id="@+id/mTvPwd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/dp_20"
+                android:padding="@dimen/design_margin_h"
+                android:text="输入监护密码 >"
+                android:textColor="@color/main_color_gradient_theme" />
+
+            <TextView
+                android:id="@+id/mQuitApp"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_40"
+                android:layout_gravity="center"
+                android:layout_marginStart="@dimen/dp_20"
+                android:layout_marginTop="@dimen/dp_14"
+                android:layout_marginEnd="@dimen/dp_20"
+                android:layout_marginBottom="@dimen/dp_20"
+                android:background="@drawable/teenagers_button_bg"
+                android:gravity="center"
+                android:text="@string/quit_app"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size" />
+        </LinearLayout>
+
+
+        <ImageView
+            android:layout_width="125dp"
+            android:layout_height="125dp"
+            android:layout_centerHorizontal="true"
+            android:src="@drawable/icon_teenager_chang_small" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/mRlNeedRelieve"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="@dimen/def_height"
+        android:layout_marginRight="@dimen/def_height"
+        android:background="@drawable/shape_white_radius_dialog"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:id="@+id/mRlContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_24"
+            android:layout_marginTop="@dimen/dp_30"
+            android:layout_marginRight="@dimen/dp_24"
+            android:layout_marginBottom="@dimen/dp_24">
+
+            <TextView
+                android:id="@+id/mTvContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:lineSpacingExtra="@dimen/design_margin_top"
+                android:text="青少年模式下无法充值和送礼"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+        </RelativeLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_below="@id/mRlContent"
+            android:background="@color/main_line_h_bg" />
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_below="@+id/mRlContent"
+            android:gravity="right"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mTvLeft"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="去解除"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size" />
+
+            <View
+                android:id="@+id/mViewLine"
+                android:layout_width="@dimen/dp_one_half"
+                android:layout_height="match_parent"
+                android:background="@color/main_line_h_bg" />
+
+            <TextView
+                android:id="@+id/mTvRight"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/i_know"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size" />
+        </LinearLayout>
+
+
+    </RelativeLayout>
+</RelativeLayout>

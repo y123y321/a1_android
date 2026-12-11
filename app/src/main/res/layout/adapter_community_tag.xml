@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_24"
+    android:background="@drawable/shape_white_radius_12"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="4dp"
+        android:src="@drawable/icon_cummunity_tag" />
+
+    <TextView
+        android:id="@+id/mTvTip"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_toEndOf="@+id/mIvImg"
+        android:ellipsize="end"
+        android:paddingRight="8dp"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="11sp"
+        tools:text="撒大大" />
+
+    <!--    <TextView
+            android:id="@+id/tvCommunityNum"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/mTvTip"
+            android:layout_marginTop="4dp"
+            android:layout_toEndOf="@+id/mIvImg"
+            android:ellipsize="end"
+            android:paddingStart="8dp"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="10sp"
+            tools:text="23条动态" />-->
+</LinearLayout>

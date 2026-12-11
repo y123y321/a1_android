@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shape_white_radius_16_top">
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="上期排名"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <TextView
+        android:id="@+id/mTvRule"
+        style="@style/comm_text"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="@dimen/dp_10"
+        android:padding="@dimen/design_margin_h"
+        android:visibility="gone"
+        android:text="规则" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="实时热度排名"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="14sp"
+        android:padding="@dimen/design_margin_h"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:id="@+id/tvLastRank"
+        />
+
+    <TextView
+        android:id="@+id/mTvTime"
+        style="@style/comm_text"
+        android:layout_below="@id/mTvTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/mTvTime"
+        android:id="@+id/loading">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            />
+    </com.hn.library.loadstate.HnLoadingLayout>
+</RelativeLayout>

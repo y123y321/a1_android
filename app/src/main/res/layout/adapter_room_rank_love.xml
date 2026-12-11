@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlClick"
+    android:layout_width="match_parent"
+    android:layout_height="118dp"
+    android:layout_marginHorizontal="@dimen/design_margin"
+    android:layout_marginVertical="@dimen/dp_12"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_ranklover_item">
+
+    <RelativeLayout
+        android:id="@+id/top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp">
+        <ImageView
+            android:id="@+id/centerBg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:scaleType="fitXY"
+            android:layout_toLeftOf="@id/mIvHeadRightCard"
+            android:layout_toRightOf="@id/mIvHeadLeftCard"
+            android:src="@drawable/icon_ranklover_sendbg"/>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/mIvHeadRightCard"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginLeft="-5dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHeadRight"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:visibility="visible"
+                app:actualImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_head_max"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/mIvHeadLeftCard"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="24dp"
+            android:layout_marginRight="-5dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentLeft="true"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHeadLeft"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:visibility="visible"
+                app:actualImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_head_max"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+
+        <LinearLayout
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:background="@drawable/bg_ranklover_item_gift">
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvGift"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:visibility="visible"
+                app:actualImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_head_max"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true"
+                app:roundingBorderColor="@color/main_item_bg"
+                app:roundingBorderWidth="1dp" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/mGiftName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:singleLine="true"
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:layout_below="@+id/top"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:layout_centerHorizontal="true"
+        tools:text="打死了大家阿克苏" />
+
+    <LinearLayout
+        android:id="@+id/bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mGiftName"
+        android:gravity="center_vertical"
+        android:layout_marginHorizontal="20dp">
+
+        <LinearLayout
+            android:id="@+id/layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/mTvName"
+                style="@style/comm_text"
+                android:includeFontPadding="false"
+                android:maxWidth="100dp"
+                android:maxLength="10"
+                android:singleLine="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/sp_12"
+                android:textStyle="bold"
+                tools:text="打死了大家阿克苏"
+                />
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvAvater"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                app:placeholderImage="@drawable/icon_ranklover_boy"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/mTv"
+            style="@style/comm_text"
+            android:layout_marginLeft="8dp"
+            android:includeFontPadding="false"
+            android:text="赠送"
+            android:textColor="#EE3A9E"
+            android:visibility="visible"
+            android:textSize="@dimen/sp_14" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/mTvOtherName"
+                style="@style/comm_text"
+                android:includeFontPadding="false"
+                android:maxWidth="100dp"
+                android:layout_marginLeft="8dp"
+                android:maxLength="10"
+                android:singleLine="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/sp_12"
+                android:textStyle="bold"
+                tools:text="打死了大家阿克苏"
+                />
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvOtherAvater"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                app:placeholderImage="@drawable/icon_ranklover_boy"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/mTvHint"
+            style="@style/comm_text"
+            android:text="距前1名"
+            android:textColor="#A37DF5"
+            android:textSize="@dimen/sp_12" />
+    </LinearLayout>
+</RelativeLayout>

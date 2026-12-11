@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_12"
+        android:background="@drawable/shape_gradient_green_gift"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvAllEarningName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:text="@string/all_earning_name"
+            android:includeFontPadding="false"
+            android:textColor="@color/comm_text_color_white" />
+
+        <TextView
+            android:id="@+id/mTvEarning"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:text="0.00"
+            android:includeFontPadding="false"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="30sp"/>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_18"
+        android:layout_marginBottom="@dimen/dp_18"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/mTvSettlement"
+            style="@style/comm_text"
+            android:visibility="gone"
+            android:layout_marginEnd="@dimen/dp_26"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:text="结算中：0"/>
+        <TextView
+            android:id="@+id/mTvDot"
+            style="@style/comm_text"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:text="可用金币：0"/>
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_12"
+        android:background="@color/main_color"/>
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:background="@color/transparent"
+        tl:tl_divider_color="@color/transparent"
+        tl:tl_divider_padding="16dp"
+        tl:tl_indicator_color="@color/comm_text_color_main"
+        tl:tl_indicator_corner_radius="4dp"
+        tl:tl_indicator_height="4dp"
+        tl:tl_indicator_width="@dimen/def_height"
+        tl:tl_indicator_width_equal_title="true"
+        tl:tl_tab_space_equal="true"
+        tl:tl_textSelectColor="@color/comm_text_color_main"
+        tl:tl_textUnselectColor="@color/comm_text_color_black_hs"
+        tl:tl_textsize="@dimen/comm_text_size_h"
+        tl:tl_underline_color="@color/transparent"
+        tl:tl_underline_height="4dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_color"/>
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:id="@+id/mViewPager"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_color"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_56"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvWithdraw"
+            style="@style/comm_text"
+            android:layout_width="130dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginRight="@dimen/dp_24"
+            android:gravity="center"
+            android:text="@string/with_draw"
+            android:textColor="@color/comm_text_color_main"
+            tl:stv_stroke_width="@dimen/dp_one_half"
+            tl:stv_corner="@dimen/dp_20"
+            tl:stv_stroke_color="@color/comm_text_color_main"
+             />
+        <TextView
+            android:id="@+id/mTvExchange"
+            style="@style/comm_text"
+            android:layout_width="130dp"
+            android:layout_height="@dimen/dp_40"
+            android:background="@drawable/shape_gradient_main_max"
+            android:gravity="center"
+            android:text="@string/exchange"
+            android:textColor="@color/comm_text_color_white"
+            />
+
+
+    </LinearLayout>
+
+</LinearLayout>

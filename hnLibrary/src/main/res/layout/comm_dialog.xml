@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="280dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:background="@drawable/shape_white_radius_dialog">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="温馨提示"
+            android:textColor="#2F2F2F"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:textStyle="bold"
+            android:id="@+id/tvTitle"
+            android:layout_marginBottom="16dp"
+            />
+        <TextView
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginBottom="24dp"
+            android:id="@+id/mTvHintContent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:lineSpacingExtra="@dimen/design_margin_top"
+            tools:text="兑换1000钻石？是否确定兑换1000钻石？是否确定兑换1000钻石？是否确定兑换1000钻石？是否确定兑换1000钻石？"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_40"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp"
+            >
+
+            <TextView
+                android:id="@+id/mTvLeft"
+                android:layout_width="98dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="10dp"
+                android:gravity="center"
+                android:text="取消"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:background="@drawable/shape_bg_comm_dialog_cancel"
+                android:textSize="@dimen/comm_text_size" />
+
+            <TextView
+                android:id="@+id/mTvRight"
+                android:layout_width="98dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:text="确定"
+                android:background="@drawable/shape_main_max"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mIvCancle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_payment_cancel"
+        android:visibility="gone" />
+</LinearLayout>

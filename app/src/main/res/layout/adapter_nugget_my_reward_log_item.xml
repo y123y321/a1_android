@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="16dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:id="@+id/rlTitleBg"
+        android:background="@drawable/shape_no_transparent_white_10_radius_12_top_game_luck">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="许愿瓶-连许1次"
+            android:textColor="#fffff9f0"
+            android:textSize="14sp"
+            android:id="@+id/tvNuggetTimes"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2021-11-26 10:56"
+            android:textColor="#fff5d7af"
+            android:textSize="12sp"
+            android:layout_alignParentEnd="true"
+            android:id="@+id/tvNuggetTime"
+            />
+
+    </RelativeLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/rvRewardChild"
+        android:background="@drawable/shape_no_transparent_white_5_radius_12_bottom"/>
+
+</LinearLayout>

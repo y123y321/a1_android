@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingBottom="@dimen/dp_10"
+    android:layout_height="wrap_content">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvEmotion"
+        android:layout_width="68dp"
+        android:layout_height="68dp"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin"
+        fresco:actualImageScaleType="centerInside"
+        fresco:failureImage="@drawable/icon_def_place_three"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_three"
+        fresco:placeholderImageScaleType="centerCrop" />
+    <TextView
+        android:id="@+id/mTvEmotionName"
+        style="@style/comm_text"
+        android:maxWidth="70dp"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:textSize="@dimen/comm_text_size_s" />
+
+
+</LinearLayout>

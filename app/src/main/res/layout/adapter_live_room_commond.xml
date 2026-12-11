@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_end_live_dialog_commond_room"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/dp_10"
+    android:layout_marginEnd="@dimen/dp_12">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundBottomLeft="false"
+            fresco:roundWithOverlayColor="@color/main_color"
+            fresco:roundingBorderWidth="0dp"
+            fresco:roundBottomRight="false"
+            fresco:roundTopLeft="true"
+            fresco:roundTopRight="true"
+            fresco:roundedCornerRadius="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shape_gradient_black" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:id="@+id/mLlNum"
+            android:orientation="horizontal">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvGIF"
+                android:layout_width="@dimen/dp_10"
+                android:layout_height="@dimen/dp_10"
+                fresco:actualImageScaleType="fitCenter"
+                fresco:placeholderImageScaleType="fitCenter"
+                fresco:roundAsCircle="false" />
+
+            <TextView
+                android:id="@+id/mTvUserName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:layout_above="@id/mLlNum"
+                android:includeFontPadding="false"
+                android:singleLine="true"
+                android:layout_marginBottom="@dimen/design_margin_h"
+                android:textColor="@color/comm_text_color_white_t20"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="扩散到健康撒娇的凯撒" />
+
+        </LinearLayout>
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_margin="@dimen/design_margin_s"
+            android:includeFontPadding="false"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="电台" />
+
+    </com.hn.library.view.group.HnSquareLayout>
+
+    <TextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin_s"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:singleLine="true"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="扩散到健康撒娇的凯撒" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin_s"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_sh"
+        tools:text="扩散到健康撒娇的凯撒" />
+
+
+</LinearLayout>

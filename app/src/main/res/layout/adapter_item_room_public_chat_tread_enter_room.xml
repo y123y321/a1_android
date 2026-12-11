@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_black_t84_6"
+    android:gravity="top"
+    android:orientation="horizontal"
+
+    style="@style/comm_room_public_padd">
+
+    <ImageView
+        android:id="@+id/mIvRichLv"
+        style="@style/comm_level"
+        android:layout_marginTop="1dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/molive_icon_charm_lv_1" />
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mIvNewUser"
+        style="@style/comm_level"
+        android:scaleType="fitCenter"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:layout_marginTop="1dp"
+        android:drawableStart="@drawable/icon_new_user_type" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:ellipsize="end"
+        android:singleLine="false"
+        android:textSize="@dimen/room_public_chat_size"
+        android:textColor="@color/comm_text_color_white"
+        tools:text="djskajkdj" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:textSize="@dimen/room_public_chat_size"
+        android:singleLine="false"
+        android:text="踩着"
+        android:visibility="gone"
+        android:textColor="@color/comm_text_color_white"
+        />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvOtherName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:ellipsize="end"
+        android:singleLine="false"
+        android:visibility="gone"
+        android:textColor="@color/comm_room_text_blue"
+        tools:text="djskajkdj" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:singleLine="false"
+        android:textSize="@dimen/room_public_chat_size"
+        android:text="@string/enter_room_l"
+        android:visibility="gone"
+        android:textColor="@color/comm_text_color_white"
+      />
+</LinearLayout>

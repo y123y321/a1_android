@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin"
+        android:background="@drawable/icon_skill_apply_step_1"
+        android:visibility="gone"
+        app:layoutheight="0.271" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/mLoadingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingVertical="@dimen/design_margin_s"
+        android:paddingHorizontal="@dimen/design_margin"
+        app:isFirstVisible="true">
+
+        <FrameLayout
+            android:id="@+id/mFrame"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+    <TextView
+        android:id="@+id/mTvNext"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_48"
+        android:layout_marginHorizontal="@dimen/dp_70"
+        android:layout_marginVertical="@dimen/dp_40"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:text="已了解，继续申请"
+        android:textColor="@color/comm_text_color_white"
+        android:textStyle="bold" />
+</LinearLayout>
+

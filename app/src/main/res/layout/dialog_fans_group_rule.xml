@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mLlP"
+    android:paddingTop="@dimen/dp_10"
+    android:background="@drawable/shape_box_rule_8_top"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="粉丝团说明"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="16sp"
+            android:layout_centerInParent="true"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_white_back"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="6dp"
+            android:id="@+id/ivBack"
+            />
+
+    </RelativeLayout>
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/mLoadingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:isFirstVisible="true">
+
+        <com.hn.library.view.HnWebViewWithProgress
+            android:id="@+id/mWebPro"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+</LinearLayout>

@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlPer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#f205001A"
+    android:orientation="vertical">
+
+
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/design_margin">
+
+            <RelativeLayout
+                android:id="@+id/mRlMic"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone">
+
+                <RelativeLayout
+                    android:id="@+id/mRlMicAll"
+                    android:layout_width="46dp"
+                    android:layout_height="40dp"
+                    android:layout_centerVertical="true">
+
+                    <com.hn.library.view.image.HnImageView
+                        android:layout_width="40dp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/icon_gift_all_mic" />
+                    <View
+                        android:id="@+id/mViewSelect"
+                        android:layout_width="40dp"
+                        android:layout_height="match_parent"
+                        android:visibility="gone"
+                        android:background="@drawable/shape_main_round_center_tra" />
+                    <TextView
+                        android:id="@+id/mTvSelectAll"
+                        style="@style/comm_text"
+                        android:layout_width="@dimen/dp_26"
+                        android:layout_height="@dimen/dp_14"
+                        android:layout_alignParentRight="true"
+                        android:background="@drawable/shape_gift_mic_unselect"
+                        android:gravity="center"
+                        android:text="@string/all_mic"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size_sh" />
+                </RelativeLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecyclerMic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_toRightOf="@id/mRlMicAll">
+
+                </androidx.recyclerview.widget.RecyclerView>
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/mLlUser"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:text="@string/send_to"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/mIvUserHead"
+                    android:layout_width="@dimen/dp_36"
+                    android:layout_height="@dimen/dp_36"
+                    android:layout_marginLeft="@dimen/dp_10"
+                    android:scaleType="centerCrop"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImage="@drawable/icon_def_head_max"
+                    fresco:failureImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:placeholderImage="@drawable/icon_def_head_max"
+                    fresco:roundAsCircle="true"
+                    fresco:roundWithOverlayColor="#f205001A"
+                    fresco:roundingBorderWidth="0dp" />
+
+                <TextView
+                    android:id="@+id/mTvUserName"
+                    style="@style/comm_text"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size"
+                    tools:text="圣诞节has接单和" />
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_alignParentBottom="true"
+            android:background="@color/comm_text_color_black_hs" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin">
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:paddingTop="2dp"
+                android:paddingLeft="@dimen/design_margin_top"
+                android:paddingRight="@dimen/design_margin_top"
+                android:gravity="center_horizontal"
+                android:layout_height="wrap_content"
+                android:minWidth="86dp"
+                android:background="@drawable/icon_gift_wall_time_hint"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:id="@+id/mTvDay"
+                tools:text="@string/wall_show_day" />
+
+            <TextView
+                android:id="@+id/mTvNeedCoin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/comm_text"
+                android:layout_alignParentRight="true"
+                android:textColor="@color/comm_text_color_white"
+                android:text="需花费222钻石"/>
+        </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="106dp"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:id="@+id/mLlClick"
+            android:layout_width="86dp"
+            android:layout_height="match_parent"
+
+            android:background="@drawable/shape_gift_select_bg"
+
+            android:orientation="vertical">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvGift"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                app:failureImage="@drawable/icon_def_head_max"
+                app:failureImageScaleType="centerInside"
+                app:roundAsCircle="false" />
+
+
+
+            <TextView
+                android:id="@+id/mTvGiftName"
+                style="@style/comm_text"
+                android:layout_below="@id/mIvGift"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="4dp"
+                android:paddingLeft="@dimen/design_margin_top"
+
+                android:paddingRight="@dimen/design_margin_top"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="就是打开临时登记卡老师的讲课" />
+
+            <TextView
+                android:id="@+id/mTvGiftCoin"
+                style="@style/comm_text"
+                android:layout_below="@id/mTvGiftName"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="1dp"
+                android:paddingLeft="@dimen/design_margin_top"
+                android:paddingRight="@dimen/design_margin_top"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size_sh"
+                tools:text="就是打开临时登记卡老师的讲课" />
+
+            <com.coorchice.library.SuperTextView
+                android:id="@+id/mTvWall"
+                style="@style/comm_text"
+                android:layout_height="@dimen/dp_14"
+                android:layout_width="@dimen/dp_24"
+                app:stv_corner="@dimen/dp_2"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/design_margin_h"
+                android:layout_marginTop="@dimen/design_margin_h"
+                app:stv_solid="#FF71B4"
+                app:stv_shaderMode="leftToRight"
+                app:stv_shaderEndColor="#E571FF"
+                app:stv_shaderStartColor="#FF71B4"
+                app:stv_shaderEnable="true"
+                android:text="表白"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/dp_2"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:textColor="@color/comm_text_color_white"
+                android:visibility="visible"
+                />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:background="@drawable/shape_white_t90_6"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <EditText
+                android:id="@+id/mEtContent"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@null"
+                android:paddingBottom="@dimen/design_margin_h"
+                android:paddingRight="@dimen/dp_12"
+                android:paddingLeft="@dimen/dp_12"
+                android:paddingTop="@dimen/dp_12"
+                android:gravity="top"
+                android:hint="@string/input_wall_word"
+                android:singleLine="true"
+                android:maxLength="12"
+                android:textColor="@color/comm_text_color_white"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_gravity="right"
+                android:layout_marginRight="@dimen/dp_12"
+                android:layout_marginBottom="@dimen/design_margin_s"
+                android:text="12字内"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:textColor="@color/comm_text_color_black_s" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:layout_below="@id/mLoadingLayout"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvCoin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:drawableLeft="@drawable/icon_coin_48"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:ellipsize="end"
+                android:maxLength="16"
+                android:text="0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_h" />
+
+            <TextView
+                android:id="@+id/mTvToRecharge"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/design_margin_h"
+                android:enabled="true"
+                android:gravity="center"
+                android:paddingLeft="@dimen/design_margin_h"
+                android:paddingRight="@dimen/design_margin_h"
+                android:text="@string/gift_to_recharge"
+                android:textColor="@color/gift_dialog_yellow"
+                android:textSize="@dimen/comm_text_size"
+                android:visibility="visible" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <LinearLayout
+                android:id="@+id/mLlSendNum"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_28"
+                android:visibility="gone"
+                android:layout_marginRight="@dimen/dp_10"
+                android:background="@drawable/shape_2c2133_4"
+                android:gravity="center_vertical">
+
+                <EditText
+                    android:id="@+id/mTvSendNum"
+                    android:layout_width="0dp"
+                    android:background="@null"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:maxLength="8"
+                    android:text="1"
+                    android:inputType="number"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size" />
+
+                <View
+                    android:layout_width="@dimen/dp_one_half"
+                    android:layout_height="match_parent"
+                    android:background="#3c313d" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:id="@+id/mIvSelectNum"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:paddingLeft="@dimen/design_margin_h"
+                    android:scaleType="centerInside"
+                    android:paddingRight="@dimen/design_margin_h"
+                    android:src="@drawable/icon_gift_select_num_open" />
+            </LinearLayout>
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvCancel"
+            android:layout_width="60dp"
+            android:layout_height="@dimen/dp_30"
+            android:layout_marginRight="@dimen/dp_12"
+            android:gravity="center"
+            app:stv_solid="#19ffffff"
+            app:stv_corner="@dimen/design_margin"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            android:visibility="visible" />
+            <TextView
+                android:id="@+id/mTvSend"
+                android:layout_width="60dp"
+                android:layout_height="@dimen/dp_30"
+                android:layout_marginRight="@dimen/design_margin"
+                android:background="@drawable/shape_main_max"
+                android:gravity="center"
+                android:text="@string/gift_send"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+
+
+
+</LinearLayout>

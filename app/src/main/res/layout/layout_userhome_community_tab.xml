@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_40">
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingLeft="@dimen/dp_12"
+        android:paddingRight="@dimen/dp_12"
+        app:tl_indicator_width_equal_title="false"
+        app:tl_tab_padding="@dimen/design_margin"
+        app:tl_tab_space_equal="false"
+        app:tl_textSelectColor="@color/comm_text_color_main"
+        app:tl_textUnselectColor="@color/comm_text_color_black_hs"
+        app:tl_textsize="@dimen/comm_text_size"
+        app:tl_indicator_color="#19CC96FF"
+        app:tl_indicator_corner_radius="@dimen/dp_14"
+        app:tl_indicator_margin_right="@dimen/design_margin_top"
+        app:tl_indicator_margin_left="@dimen/design_margin_top"
+        app:tl_indicator_height="@dimen/dp_26"
+        app:tl_indicator_style="BLOCK" />
+</LinearLayout>

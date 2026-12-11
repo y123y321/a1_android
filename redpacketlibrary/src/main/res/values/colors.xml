@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="redpacket_comm_text_color">#FFDAB1</color>
+    <color name="redpacket_open_text_color">#C79F5A</color>
+    <color name="redpacket_room_no_open_bg">#FFB440</color>
+    <color name="redpacket_room_open_bg">#FFCD81</color>
+</resources>

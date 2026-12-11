@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/footerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/design_margin"
+    android:layout_marginTop="@dimen/design_margin_h"
+    android:orientation="vertical">
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mSpTvTag"
+        style="@style/comm_text"
+        android:drawableStart="@drawable/icon_hot_title"
+        android:drawablePadding="@dimen/dp_2"
+        android:paddingHorizontal="@dimen/design_margin_h"
+        android:paddingVertical="@dimen/dp_4"
+        android:textColor="@color/white"
+        android:text="元气满满的一天"
+        android:textSize="@dimen/comm_text_size_s"
+        app:stv_corner="@dimen/dp_12"
+        app:stv_solid="@color/main_color_theme_tra_80" />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:paddingVertical="@dimen/design_margin_h"
+   >
+
+        <TextView
+            android:id="@+id/mTvZanNum"
+            style="@style/comm_text"
+            android:drawablePadding="5dp"
+            android:layout_centerVertical="true"
+            android:text="0"
+            android:textColor="@color/white"
+            android:textSize="@dimen/comm_text_size"
+            app:drawableLeftCompat="@drawable/bbs_selector_community_zan_num" />
+
+        <TextView
+            android:id="@+id/mTvCommentNum"
+            style="@style/comm_text"
+            android:layout_marginStart="80dp"
+            android:drawablePadding="5dp"
+            android:text="0"
+            android:textColor="@color/white"
+            android:textSize="@dimen/comm_text_size"
+            android:layout_centerVertical="true"
+            app:drawableLeftCompat="@drawable/bbs_icon_comment_num" />
+
+        <TextView
+            android:id="@+id/mTvGiftNum"
+            style="@style/comm_text"
+            android:drawablePadding="5dp"
+            android:text="送礼"
+            android:layout_centerVertical="true"
+            android:textColor="@color/comm_color_tip"
+            android:visibility="gone"
+            app:drawableLeftCompat="@drawable/bbs_icon_gift_num" />
+
+        <ImageView
+            android:id="@+id/mTvReport"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s"
+            android:src="@drawable/bbs_icon_more_fun"
+            android:visibility="visible" />
+    </RelativeLayout>
+
+<!--    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvTime"
+        android:textColor="#B3B3B3"
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="未知" />
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_line_bg"
+        android:layout_marginTop="@dimen/design_margin"/>-->
+
+</LinearLayout>
+

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <FrameLayout
+        android:layout_width="260dp"
+        android:layout_height="180dp"
+        app:bl_corners_radius="10dp"
+        app:bl_solid_color="#513323"
+        app:bl_stroke_color="#FBD263"
+        app:bl_stroke_width="1dp"
+        tools:background="#513323">
+
+        <com.hn.library.view.loading.ZLoadingView
+            android:id="@+id/mZLoadingView"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            app:z_color="@color/main_color_theme"
+            app:z_type="DoubleCircleBuilder" />
+
+        <LinearLayout
+            android:id="@+id/contentLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="invisible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="14dp"
+                android:text="解除关系"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/descTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
+                android:layout_marginTop="13dp"
+                android:gravity="center_horizontal"
+                android:lineSpacingExtra="5dp"
+                android:textColor="#B48670"
+                android:textSize="11sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center_horizontal"
+                android:lineSpacingExtra="5dp"
+                android:text="（PS：解除关系后，会立即从双方的关系列表内移除，确定后，无法恢复）"
+                android:textColor="#7F5946"
+                android:textSize="9sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvCancel"
+                    android:layout_width="0dp"
+                    android:layout_height="35dp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="我再想想"
+                    android:textColor="@color/white"
+                    android:textSize="13sp"
+                    app:bl_corners_radius="17.5dp"
+                    app:bl_stroke_color="#FFCD9D"
+                    app:bl_stroke_width="0.5dp" />
+
+                <TextView
+                    android:id="@+id/tvSure"
+                    android:layout_width="0dp"
+                    android:layout_height="35dp"
+                    android:layout_marginLeft="7dp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="立即解除"
+                    android:textColor="@color/white"
+                    android:textSize="13sp"
+                    app:bl_corners_radius="17.5dp"
+                    app:bl_stroke_color="#FFCD9D"
+                    app:bl_stroke_width="0.5dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

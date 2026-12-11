@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="15dp"
+    android:layout_marginTop="8dp"
+    android:paddingVertical="10dp"
+    app:bl_corners_radius="8dp"
+    app:bl_solid_color="#1B1B1D">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvHeadCard"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dp_10"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="7.8dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            app:actualImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImage="@drawable/icon_def_place_one"
+            app:placeholderImageScaleType="centerCrop"
+            />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvOnline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/mIvHeadCard"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="1.5dp"
+        android:drawableLeft="@drawable/online_dot_dada"
+        android:drawablePadding="2dp"
+        android:text="在线"
+        android:textColor="#4FBD18"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/tvOffline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/mIvHeadCard"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="1.5dp"
+        android:drawableLeft="@drawable/offline_dot_dada"
+        android:drawablePadding="2dp"
+        android:text="近期在线"
+        android:textColor="#696F80"
+        android:textSize="10sp" />
+
+    <!--    <com.coorchice.library.SuperTextView
+            android:id="@+id/mSpTvOnline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginEnd="@dimen/design_margin_s"
+            android:drawableStart="@drawable/icon_skill_online"
+            android:drawablePadding="@dimen/dp_4"
+            android:gravity="center"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="@dimen/dp_2"
+            android:text="@string/online"
+            android:textColor="#EB772F"
+            android:textSize="@dimen/comm_text_size_sh"
+            app:stv_corner="@dimen/dp_10"
+            app:stv_shaderEnable="true"
+            app:stv_shaderEndColor="#FBE9D8"
+            app:stv_shaderMode="leftToRight"
+            app:stv_shaderStartColor="#FDF2D4"
+            app:stv_solid="#FDF2D4" />-->
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/tvSayHello"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_alignTop="@id/mIvHeadCard"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="24.5dp"
+        android:src="@drawable/icon_sayhello"
+        android:scaleType="centerInside"
+        />
+
+    <TextView
+        android:id="@+id/tvName"
+        style="@style/comm_text"
+        android:layout_alignTop="@+id/mIvHeadCard"
+        android:layout_toEndOf="@id/mIvHeadCard"
+        android:includeFontPadding="false"
+        android:maxWidth="200dp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        tools:text="大饼喜礼盒" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mTvSexAndAge"
+        style="@style/comm_text"
+        android:layout_height="12dp"
+        android:layout_width="12dp"
+        android:layout_alignTop="@id/tvName"
+        android:layout_alignBottom="@id/tvName"
+        android:layout_marginStart="4dp"
+        android:layout_toEndOf="@id/tvName"
+        android:src="@drawable/select_sex_skill_icon_dada"
+        />
+
+
+    <TextView
+        android:id="@+id/tvSign"
+        style="@style/comm_text"
+        android:layout_below="@+id/tvName"
+        android:layout_marginTop="3dp"
+        android:layout_toEndOf="@id/mIvHeadCard"
+        android:maxWidth="200dp"
+        android:textColor="#50FFFFFF"
+        android:textSize="11sp"
+        tools:text="这个人很懒，没有签名哦～" />
+
+
+    <TextView
+        android:id="@+id/tvPro"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:layout_below="@id/tvSign"
+        android:layout_marginTop="3dp"
+        android:layout_toEndOf="@id/mIvHeadCard"
+        android:paddingHorizontal="5dp"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:textSize="9sp"
+        app:bl_corners_radius="6dp"
+        app:bl_stroke_color="#67F2FF"
+        app:bl_stroke_width="0.5dp"
+        tools:text="巨蟹座" />
+
+    <!--    <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+
+            <TextView
+                android:id="@+id/tvTag1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_bg_gold_item_tag"
+                android:paddingStart="6dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="6dp"
+                android:paddingBottom="2dp"
+                android:text="下单5次"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/tvTag2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/shape_bg_gold_item_tag"
+                android:paddingStart="6dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="6dp"
+                android:paddingBottom="2dp"
+                android:text="下单5次"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="10sp" />
+
+        </LinearLayout>-->
+
+
+</RelativeLayout>

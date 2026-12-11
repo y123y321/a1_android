@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/icon_skill_item_bg"
+        android:layout_margin="@dimen/design_margin_s"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/dp_12"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:layout_marginRight="@dimen/dp_12" />
+
+
+            <LinearLayout
+                android:id="@+id/llEmptyView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:visibility="visible"
+                >
+                <com.hn.library.fresco.FrescoImageView
+                    app:actualImageScaleType="centerCrop"
+                    android:id="@+id/empty_img"
+                    android:layout_width="139.3dp"
+                    android:layout_height="144.6dp"
+                    android:src="@drawable/icon_def_empty"
+                    />
+
+                <TextView
+                    android:id="@+id/empty_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/empty_text_margin_top"
+                    android:gravity="center"
+                    android:lineSpacingExtra="4dp"
+                    android:textSize="@dimen/comm_text_size"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:text="暂无评价"
+                    />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:lineSpacingExtra="@dimen/design_margin_h"
+            android:singleLine="false"
+            android:text="官方提醒：\n图片涉黄将审核不通过或将被删除，严重者将冻结账号。"
+            android:textColor="@color/comm_text_color_black_s"
+            android:layout_marginBottom="24dp"
+            android:textSize="@dimen/comm_text_size_s" />
+
+    </LinearLayout>
+
+</com.hn.library.loadstate.HnLoadingLayout>

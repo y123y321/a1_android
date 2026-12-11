@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mHnLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    app:isFirstVisible="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/mRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+            <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+                android:id="@+id/scrollable_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                app:scrollable_maxScroll="-1dp">
+
+                <RelativeLayout
+                    android:id="@+id/rlScollHead"
+                    android:layout_width="match_parent"
+                    android:layout_height="142dp"
+                    android:background="@drawable/icon_game_alchemical_head_bg">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="规则"
+                        android:textColor="#ff703a23"
+                        android:textSize="12sp"
+                        android:drawableTop="@drawable/icon_game_alchemical_rule"
+                        android:drawablePadding="4dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_alignParentEnd="true"
+                        android:id="@+id/tvRule"
+                        />
+
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="-44dp"
+                    android:layout_marginStart="22dp"
+                    android:layout_marginEnd="22dp">
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/select_room_game_alchemical_tab_upgrade"
+                        android:id="@+id/ivTabUpgrade"/>
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/select_room_game_alchemical_tab_compose"
+                        android:id="@+id/ivTabCompose"/>
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/select_room_game_alchemical_tab_record"
+                        android:id="@+id/ivTabRecord"/>
+
+                </LinearLayout>
+
+                <com.hn.library.view.viewpager.SafeViewPager
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/icon_game_alchemical_bg"
+                    android:layout_marginTop="-4dp"
+                    android:paddingStart="11dp"
+                    android:paddingEnd="11dp"
+                    android:layout_marginBottom="40dp"
+                    android:id="@+id/mViewPager" />
+            </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/icon_alchemical_bottom_bg"
+            android:paddingEnd="16dp"
+            android:paddingStart="16dp"
+            android:layout_alignParentBottom="true"
+            android:id="@+id/rlBottomTool">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_alchemical_btn_upgrade_cant"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:id="@+id/ivUpgrade"
+                />
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:id="@+id/rlStone">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="2"
+                    android:textColor="@color/color_alchemical"
+                    android:textSize="13sp"
+                    android:layout_centerInParent="true"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:background="@drawable/icon_alchemical_num"
+                    android:gravity="center"
+                    android:id="@+id/tvStone"
+                    android:layout_toEndOf="@+id/ivStone"
+                    android:layout_marginStart="-20dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="8dp"
+                    />
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_alchemical_stone"
+                    android:id="@+id/ivStone"
+                    />
+
+            </RelativeLayout>
+
+
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

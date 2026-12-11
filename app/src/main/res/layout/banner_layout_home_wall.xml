@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical"
+    xmlns:tools="http://schemas.android.com/tools">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvWallUserImg"
+        android:layout_width="@dimen/dp_20"
+        android:layout_height="@dimen/dp_20"
+        app:actualImageScaleType="centerCrop"
+        android:background="@drawable/icon_def_head_max"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundWithOverlayColor="#FFF8FD"
+        app:roundingBorderWidth="0dp"
+        app:roundAsCircle="true" />
+    <TextView
+        style="@style/comm_text"
+        tools:text="表白墙"
+        android:id="@+id/mTvWallName"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:textColor="#FFB440"/>
+    <TextView
+        style="@style/comm_text"
+        tools:text="表白墙表白墙表白墙表白墙表白墙表白墙表白墙表白墙表白墙表白墙表白墙"
+        android:id="@+id/mTvWallContent"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin_s"
+        android:textColor="@color/comm_text_color_black_hs"/>
+</LinearLayout>

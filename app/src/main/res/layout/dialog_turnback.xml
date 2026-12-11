@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="274dp"
+    android:layout_height="344dp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="290dp"
+        android:background="@drawable/icon_turnback_bg"
+        android:layout_alignParentBottom="true">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="37dp"
+            android:layout_marginEnd="37dp"
+            android:layout_marginTop="44dp"
+            tools:text="你离开平台20天，终于回来啦，这是为你准备的回归礼物~"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:id="@+id/tvTurnBackHint" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="奖励已自动发放到装饰商城我的装扮中，请前往查看"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="30dp"
+            android:layout_alignParentBottom="true"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:id="@+id/tvBottom" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/tvBottom"
+            android:layout_below="@+id/tvTurnBackHint"
+            android:layout_marginStart="33dp"
+            android:layout_marginEnd="21dp"
+            android:id="@+id/rvReward" />
+
+        <include
+            layout="@layout/adapter_turnback"
+            android:layout_width="98dp"
+            android:layout_height="98dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/rlRoot" />
+
+
+    </RelativeLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_turnback_title"
+        android:layout_centerHorizontal="true" />
+
+</RelativeLayout>

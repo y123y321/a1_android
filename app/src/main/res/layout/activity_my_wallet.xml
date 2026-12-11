@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/dp_36">
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/icon_wallet_bg_coin"
+            android:paddingLeft="28dp"
+            android:paddingRight="28dp"
+            android:paddingTop="26dp"
+            app:layoutheight="0.36">
+            <TextView
+                android:id="@+id/mTvCoinName"
+                style="@style/comm_text"
+                android:text="我的钻石"
+                android:textSize="16sp"
+                android:textColor="@color/comm_text_color_white" />
+            <TextView
+                android:id="@+id/mTvCoin"
+                style="@style/comm_text"
+                android:layout_below="@id/mTvCoinName"
+                android:layout_marginTop="@dimen/dp_20"
+                android:text="0.00"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:drawableStart="@drawable/icon_coin_114"
+                android:drawablePadding="8dp"/>
+            <TextView
+                android:id="@+id/mTvRechargeCoin"
+                android:layout_width="62dp"
+                android:layout_height="@dimen/dp_36"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/shape_white_radius_24"
+                android:gravity="center"
+                android:text="@string/recharge"
+                android:textColor="#7B77FF" />
+        </com.hn.library.view.group.HnRelativeLayout>
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/mRlDiamond"
+            android:visibility="gone"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/icon_wallet_bg_heart"
+            android:paddingLeft="28dp"
+            android:paddingRight="28dp"
+            android:paddingTop="26dp"
+            app:layoutheight="0.36">
+            <TextView
+                android:id="@+id/mTvDiamondName"
+                style="@style/comm_text"
+                android:text="我的钻石"
+                android:textSize="16sp"
+                android:textColor="@color/comm_text_color_white" />
+            <TextView
+                android:id="@+id/mTvDiamond"
+                style="@style/comm_text"
+                android:layout_below="@id/mTvDiamondName"
+                android:layout_marginTop="@dimen/dp_20"
+                android:text="0.00"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:drawableStart="@drawable/icon_wallet_tt_heart"
+                android:drawablePadding="8dp" />
+            <TextView
+                android:id="@+id/mTvRechargeDiamond"
+                android:layout_width="62dp"
+                android:layout_height="@dimen/dp_36"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/shape_white_max"
+                android:gravity="center"
+                android:text="@string/recharge"
+                android:textColor="#FF71B4" />
+        </com.hn.library.view.group.HnRelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/icon_wallet_bg_dot"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:paddingBottom="12dp"
+            android:paddingTop="12dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp">
+
+            <LinearLayout
+                android:id="@+id/llDotTop"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_90"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="@dimen/dp_20"
+
+                android:layout_marginTop="6dp">
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:id="@+id/tvCanUserDot"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:drawableStart="@drawable/icon_dot_48"
+                        android:drawablePadding="4dp"
+                        android:text="可用金币"
+                        android:textColor="@color/comm_text_color_black_hs"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="00.00"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textSize="24sp"
+                        android:layout_marginTop="8dp"
+                        android:layout_below="@+id/tvCanUserDot"
+                        android:id="@+id/tvCanUseDot"
+                        />
+
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="20dp"
+                    style="@style/home_line"
+                    android:layout_gravity="center_vertical"/>
+
+                <RelativeLayout
+                    android:layout_width="0dp"
+                    android:visibility="gone"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:id="@+id/tvNotCanUseDot"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="20dp"
+                        android:text="结算中金币"
+                        android:textColor="@color/comm_text_color_black_hs"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="00.00"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textSize="24sp"
+                        android:layout_marginTop="8dp"
+                        android:layout_below="@+id/tvNotCanUseDot"
+                        android:layout_centerHorizontal="true"
+                        android:id="@+id/mTvSettlement"
+                        />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/icon_mine_next"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="18dp"
+                        android:layout_centerVertical="true"
+                        />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="提现明细"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:layout_below="@+id/llDotTop"
+                android:layout_marginTop="22dp"
+                android:layout_marginEnd="16dp"
+                android:layout_alignParentEnd="true"
+                android:drawableStart="@drawable/icon_wallet_can_get"
+                android:drawablePadding="4dp"
+                android:id="@+id/tvGetDetail"
+                android:visibility="invisible"
+                />
+
+            <TextView
+                android:id="@+id/tvCanGetDotText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/llDotTop"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                android:text="可兑换金币"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="24sp"
+                android:layout_below="@+id/tvCanGetDotText"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="20dp"
+                android:maxLines="1"
+                android:id="@+id/tvCanGetDot"
+                />
+
+            <TextView
+                android:layout_width="62dp"
+                android:layout_height="32dp"
+                android:text="兑换"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="14sp"
+                android:background="@drawable/shape_main_color_border_radius_24"
+                android:gravity="center"
+                android:layout_below="@+id/tvGetDetail"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="10dp"
+                android:id="@+id/tvChange"
+                />
+
+        </RelativeLayout>
+
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:id="@+id/mRlDot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_20"
+            android:background="@drawable/icon_my_wallet_dot_bg"
+            android:paddingLeft="@dimen/dp_18"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin"
+            android:visibility="gone"
+            app:layoutheight="0.36">
+
+            <TextView
+                android:id="@+id/mTvDotName"
+                style="@style/comm_text"
+                android:text="我的金币"
+                android:textColor="@color/comm_text_color_white" />
+
+            <TextView
+                android:id="@+id/mTvDot"
+                style="@style/comm_text"
+                android:layout_below="@id/mTvDotName"
+                android:layout_marginTop="@dimen/dp_18"
+                android:text="0.00"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="30sp" />
+
+        </com.hn.library.view.group.HnRelativeLayout>
+
+
+        <TextView
+            android:layout_width="240dp"
+            android:layout_height="@dimen/dp_40"
+            android:background="@drawable/shape_main_max"
+            style="@style/comm_text"
+            android:text="@string/i_need_change_coin"
+            android:textColor="@color/comm_text_color_white"
+            android:gravity="center"
+            android:id="@+id/mTvChange"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="40dp"
+            />
+    </LinearLayout>
+
+</ScrollView>

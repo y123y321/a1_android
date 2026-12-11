@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llSkillHintRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/mViewTop"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_24" />
+
+    <RelativeLayout
+        android:id="@+id/mLlBg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/shape_hear_beat_skill_notify_bg"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="7dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:src="@drawable/icon_hear_beat_skill_notify_logo" />
+
+        <TextView
+            android:id="@+id/tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="派单中心"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/sp_16"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvUserName"
+            style="@style/comm_text"
+            android:layout_below="@+id/tv"
+            android:layout_marginTop="@dimen/dp_10"
+            android:layout_toEndOf="@+id/ivUserHeader"
+            android:textColor="#FF5A2737"
+            android:textSize="@dimen/sp_14"
+            tools:text="小迷糊YIYA下了一单心动的信号，赶紧抢单吧～" />
+
+        <TextView
+            android:id="@+id/tvOrderAccompanyType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/mTvUserName"
+            android:layout_marginTop="3dp"
+            android:textColor="#FF5A2737"
+            android:textSize="@dimen/sp_14"
+            tools:text="（此订单为挚爱连麦）" />
+
+        <TextView
+            android:id="@+id/mTvAgree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tvOrderAccompanyType"
+            android:layout_marginHorizontal="87dp"
+            android:layout_marginTop="@dimen/dp_10"
+            android:layout_marginBottom="3dp"
+            android:background="@drawable/shape_main_max_radius_40"
+            android:gravity="center"
+            android:paddingVertical="9dp"
+            android:text="抢单10s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/sp_16" />
+
+    </RelativeLayout>
+
+
+</LinearLayout>

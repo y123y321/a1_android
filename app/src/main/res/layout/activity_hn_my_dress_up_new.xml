@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mLoadingLayout"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".ui.mall.activity.HnMyDressUpNewActivity">
+
+        <com.hn.library.tab.SlidingTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_gravity="center_vertical"
+            app:tl_divider_color="@color/transparent"
+            app:tl_divider_padding="16dp"
+            app:tl_tab_padding="8dp"
+            app:tl_tab_space_equal="false"
+            app:tl_textSelectColor="@color/comm_text_color_black"
+            app:tl_textUnselectColor="@color/comm_text_color_black_hs"
+            app:tl_textsize="@dimen/comm_text_size"
+            app:tl_text_first_bold="true"
+            app:tl_textBold="SELECT"
+            app:tl_indicator_color="@color/main_color_theme"
+            app:tl_indicator_width="20dp"
+            app:tl_indicator_height="2dp"
+            app:tl_indicator_corner_radius="1dp"
+            />
+
+        <com.hn.library.view.viewpager.SafeViewPager
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/viewPager" />
+
+    </LinearLayout>
+
+</com.hn.library.loadstate.HnLoadingLayout>
+

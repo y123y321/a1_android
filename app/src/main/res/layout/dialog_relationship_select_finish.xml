@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="430dp"
+    android:background="@drawable/shape_white_radius_12_top">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_relationship_back_black"
+            android:padding="10dp"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="6dp"
+            android:id="@+id/ivBack"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="结成关系"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="16sp"
+            android:layout_centerInParent="true"
+            />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="2dp">
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="1dp" />
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="74dp"
+            android:layout_weight="1">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerInParent="true"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/fivHeaderLeft"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_head_max"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:id="@+id/ivRelationBordeLeft"
+                android:layout_width="74dp"
+                android:layout_height="74dp"
+                android:layout_centerInParent="true" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="LV1"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="9sp"
+                android:layout_marginBottom="3dp"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+
+
+
+                android:id="@+id/tvRelationLvLeft"
+                />
+        </RelativeLayout>
+
+        <ImageView
+            android:layout_width="44dp"
+            android:layout_height="32dp"
+            android:src="@drawable/icon_relationship_heart_lovers"
+            android:id="@+id/ivHeartLeft"
+            android:scaleType="fitXY"
+            />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/fivGiftLogo"
+            android:layout_width="81dp"
+            android:layout_height="51dp"
+            android:scaleType="centerCrop"
+            android:layout_marginEnd="8dp"
+            android:layout_marginStart="8dp"
+            app:actualImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_head_max"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false"/>
+
+        <ImageView
+            android:layout_width="44dp"
+            android:layout_height="32dp"
+            android:src="@drawable/icon_relationship_heart_lovers"
+            android:id="@+id/ivHeartRight"
+            android:scaleType="fitXY"
+            />
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="74dp"
+            android:layout_weight="1">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerInParent="true"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/fivHeaderRight"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_head_max"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+            <ImageView
+                android:layout_width="74dp"
+                android:layout_height="74dp"
+                android:layout_centerInParent="true"
+                android:id="@+id/ivRelationBorderRight"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="LV1"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="9sp"
+                android:layout_marginBottom="3dp"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+                android:id="@+id/tvRelationLvRight"
+                />
+        </RelativeLayout>
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="1dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="999"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="12sp"
+        android:id="@+id/tvTtCoin"
+        android:drawableStart="@drawable/icon_coin_36"
+        android:drawablePadding="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="9dp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="送出信物结成关系，结成后对方可获得信物收益"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="84dp"
+        android:background="@drawable/shape_main_radius_6_transparent_10"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginTop="16dp">
+        <EditText
+            android:id="@+id/mEdSign"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center"
+            android:lines="6"
+            android:paddingStart="78dp"
+            android:paddingEnd="78dp"
+            android:singleLine="false"
+            android:maxLength="12"
+            android:textColor="@color/comm_text_color_main"
+            android:hint="写下你们的关系宣言，展示在关系卡片上，可随时修改～"/>
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:text="0/8"
+            android:textColor="@color/comm_text_color_black_s"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="8dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="8dp"
+            />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:paddingStart="64dp"
+        android:paddingEnd="64dp"
+        android:text="赠送信物结成关系"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:background="@drawable/shape_main_max"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:id="@+id/tvSure"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="发出申请后需要等待对方回应，如果对方拒绝后或24时对方未同意，消耗的钻石会退还到您的账户中。"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:lineSpacingExtra="4dp"
+        android:gravity="center"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="88787钻石"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="12sp"
+            android:drawableStart="@drawable/icon_coin_36"
+            android:drawablePadding="4dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16dp"
+            android:id="@+id/tvUserHaveCoin"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="充值"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="11sp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:id="@+id/tvRecharge"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/shape_main_radius_14_transparent_10"
+            />
+
+    </RelativeLayout>
+
+</LinearLayout>

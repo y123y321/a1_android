@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mRlRedPacketHint"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"
+    android:layout_marginBottom="@dimen/dp_60"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:visibility="gone">
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_70"
+        android:src="@drawable/icon_redpacket_hint_top" />
+
+
+    <RelativeLayout
+        android:id="@+id/mRlRedpacketClick"
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:layout_marginTop="@dimen/dp_54"
+        android:background="@drawable/icon_redpacket_hint_bg">
+
+        <com.coorchice.library.SuperTextView
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/dp_34"
+            app:stv_corner="@dimen/design_margin_top"
+            app:stv_solid="@color/white" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvRedPacketImg"
+            android:layout_width="@dimen/def_height"
+            android:layout_height="@dimen/def_height"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/dp_36"
+            app:actualImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:placeholderImage="@drawable/icon_def_place_one"
+            app:roundAsCircle="false"
+            app:roundWithOverlayColor="@color/main_item_bg"
+            app:roundingBorderColor="@color/white"
+            app:roundingBorderWidth="0dp" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvRedPacketRoomIn"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_56"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/design_margin"
+            android:src="@drawable/icon_redpacket_to_room" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginRight="@dimen/design_margin_top"
+            android:layout_toLeftOf="@id/mIvRedPacketRoomIn"
+            android:layout_toRightOf="@id/mIvRedPacketImg">
+
+            <TextView
+                android:id="@+id/mTvRedPacketName"
+                style="@style/comm_text"
+                android:textColor="#FFFC20"
+                android:textSize="18sp"
+                tools:text="看啦看时间到啦" />
+
+            <TextView
+                android:id="@+id/mTvRedPacketTitle"
+                style="@style/comm_text"
+                android:layout_alignParentBottom="true"
+                android:text="快来抢海量金币，绝版装饰"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/mIvRedPacketClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_gravity="bottom"
+        android:layout_marginTop="@dimen/dp_32"
+        android:padding="@dimen/design_margin_s"
+        android:src="@drawable/icon_redpacket_hint_close" />
+</RelativeLayout>

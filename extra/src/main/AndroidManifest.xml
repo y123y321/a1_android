@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <activity
+            android:name="com.yeyinglove.cheng.extra.MySceneActivity"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density|smallestScreenSize|uiMode"
+            android:screenOrientation="sensorPortrait"
+            android:theme="@style/Theme.VoiceRoom"
+            android:windowSoftInputMode="adjustNothing" />
+
+        <activity
+            android:name="com.yeyinglove.cheng.extra.TransparentSceneActivity"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density|smallestScreenSize|uiMode"
+            android:screenOrientation="sensorPortrait"
+            android:theme="@style/Theme.VoiceRoom.Transparent"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

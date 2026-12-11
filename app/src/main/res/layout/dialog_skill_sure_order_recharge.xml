@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_20_top"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_48">
+        <TextView
+            android:textStyle="bold"
+            android:textSize="@dimen/comm_text_size_h"
+            android:layout_centerInParent="true"
+            style="@style/comm_text"
+            android:text="确认支付"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/mIvClose"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:padding="@dimen/dp_10"
+            android:src="@drawable/icon_message_notify_close" />
+
+    </RelativeLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_line_bg"/>
+    <FrameLayout
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:id="@+id/mFrame"/>
+    <TextView
+        android:textSize="28sp"
+        android:id="@+id/mTvPrice"
+        style="@style/comm_text"
+        android:layout_gravity="center_horizontal"
+        android:textStyle="bold"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="￥0"/>
+    <TextView
+        android:id="@+id/mTvProportion"
+        style="@style/comm_text"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_marginTop="@dimen/design_margin"
+        android:textSize="@dimen/comm_text_size_s"
+        android:text="银石：人民币为1：1"/>
+
+    <TextView
+        android:id="@+id/mTvNeedPrice"
+        style="@style/comm_text"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:textSize="@dimen/comm_text_size_s"
+        android:text="完成本次购买 还需购买0银石"/>
+
+
+
+        <CheckBox
+            android:layout_width="match_parent"
+            style="@style/comm_text"
+            android:minHeight="54dp"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:id="@+id/mTvAli"
+            android:drawableLeft="@drawable/icon_recharge_dialog_ali"
+            android:drawablePadding="@dimen/design_margin_s"
+            android:gravity="center_vertical"
+            android:button="@null"
+            android:text="@string/ali_recharge"
+            android:drawableRight="@drawable/select_withdraw_select"
+            android:textColor="@color/comm_text_color_black"
+            />
+
+
+
+    <CheckBox
+        android:layout_width="match_parent"
+        style="@style/comm_text"
+        android:minHeight="54dp"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:id="@+id/mTvWx"
+        android:drawableLeft="@drawable/icon_recharge_dialog_weixin"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:gravity="center_vertical"
+        android:button="@null"
+        android:text="@string/wx_recharge"
+        android:drawableRight="@drawable/select_withdraw_select"
+        android:textColor="@color/comm_text_color_black"
+        />
+
+
+
+
+    <TextView
+        android:layout_width="200dp"
+        android:background="@drawable/shape_main_max"
+        android:layout_marginBottom="@dimen/dp_24"
+        style="@style/comm_text"
+        android:textColor="@color/comm_text_color_white"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_20"
+        android:id="@+id/mTvPay"
+        android:gravity="center"
+        android:text="@string/sure_pay"
+        android:layout_height="@dimen/dp_44"/>
+</LinearLayout>

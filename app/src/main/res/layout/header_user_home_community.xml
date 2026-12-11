@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="16dp" />
+
+    <LinearLayout
+        android:id="@+id/llEmptyView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/dp_72">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/empty_img"
+            android:layout_width="139.3dp"
+            android:layout_height="144.6dp"
+            android:src="@drawable/icon_def_empty"
+            app:actualImageScaleType="centerCrop"
+            />
+
+        <TextView
+            android:id="@+id/empty_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/empty_text_margin_top"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textSize="@dimen/comm_text_size"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="神秘人是不发圈的~"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:text="Ta的动态"
+        android:textStyle="bold"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_width="match_parent"
+        android:layout_marginRight="@dimen/design_margin"
+        style="@style/comm_text"
+        android:id="@+id/tvCommunityNum"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:visibility="gone"
+        android:layout_below="@+id/rvAlbum"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:paddingStart="64dp"
+        android:paddingEnd="64dp"
+        android:text="发布动态"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:drawableStart="@drawable/icon_userhome_me_release"
+        android:drawablePadding="4dp"
+        android:background="@drawable/shape_user_home_me_btn_bg"
+        android:layout_marginTop="@dimen/dp_24"
+        android:id="@+id/tvReleaseCommunity"
+        android:visibility="gone"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/tvCommunityNum"
+        />
+
+</LinearLayout>

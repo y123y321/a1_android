@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/loadingLayout"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/rlRootView">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rlTitLE">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_reward_luck_back"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="14dp"
+                android:id="@+id/ivBack"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_reward_luck_title"
+                android:layout_centerInParent="true"
+                android:id="@+id/ivTitle"
+                />
+
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/rlTitLE"
+            android:layout_marginTop="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/llRootView"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="1、道具分为许愿星和梦幻星，许愿星可在许愿瓶使用，梦幻星可在梦幻许愿瓶时使用；
+2、许愿有3个不同等级，分别为1次、10次、50次，次数越多获得大额礼物的概率越大。获得的礼物会放入礼物背包里面，可用于在聊天室打赏给用户；
+3、所有用户许愿都可累计许愿值，许愿瓶值累计满了后即可开启梦幻许愿瓶，所有用户许愿都会消耗梦幻许愿瓶的许愿值，许愿值消耗完毕后，关闭梦幻许愿瓶，开启许愿瓶；
+4、该玩法仅供娱乐，用户获得的礼物禁止反向兑换成现金或商品。禁止一切线下交易、收购等不正当行为。平台将对各类以盈利为目的的交易进行严厉打击；
+5、礼物价值越高，抽中几率越低（具体各礼物概率详见下方）；
+6、礼物列表中含有几个特殊礼物，特殊礼物可以在炼金实验室合成其他礼物；
+7、本活动仅限18岁以上用户参加；
+8、本活动与苹果公司无关。"
+                    android:textColor="#F5D7AF"
+                    android:textSize="12sp"
+                    android:id="@+id/tvContent"
+                    />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_nugget_rule_title_luck"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="24dp"
+                    android:id="@+id/ivLuckTitle"/>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/shape_no_transparent_white_5">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="礼物名称"
+                        android:textColor="#fff5d7af"
+                        android:textSize="12sp"
+                        android:layout_centerVertical="true"
+                        android:id="@+id/tvGiftName1"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="概率"
+                        android:textColor="#fff5d7af"
+                        android:textSize="12sp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:id="@+id/tvGiftRate1"
+                        />
+
+                </RelativeLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/rvLuckReward"
+                    />
+
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_nugget_rule_title_dream"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="24dp"
+                    android:id="@+id/ivDreamTitle"/>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/shape_no_transparent_white_5">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="礼物名称"
+                        android:textColor="#fff5d7af"
+                        android:textSize="12sp"
+                        android:layout_centerVertical="true"
+                        android:id="@+id/tvGiftName2"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="概率"
+                        android:textColor="#fff5d7af"
+                        android:textSize="12sp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:id="@+id/tvGiftRate2"
+                        />
+
+                </RelativeLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/rvDreamReward"
+                    />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp" />
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </RelativeLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

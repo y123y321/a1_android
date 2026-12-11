@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_16_top"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/mRlTop"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_70"
+        android:background="@drawable/icon_radio_gurad_buy_top_lv1"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="@dimen/dp_54"
+            android:layout_height="@dimen/dp_54"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:background="@drawable/shape_white_t50_round">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_centerInParent="true"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="25dp"
+                app:cardElevation="0dp">
+
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvImg"
+                    android:layout_width="@dimen/def_height"
+                    android:layout_height="@dimen/def_height"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_place_one"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:placeholderImage="@drawable/icon_def_place_one"
+                    app:roundAsCircle="true" />
+
+            </androidx.cardview.widget.CardView>
+        </RelativeLayout>
+
+        <com.hn.library.tab.CommonTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_36"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_marginBottom="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/dp_10"
+            app:tl_indicator_color="@color/comm_text_color_white"
+            app:tl_indicator_corner_radius="2dp"
+            app:tl_indicator_height="2dp"
+            app:tl_indicator_width="@dimen/design_margin"
+            app:tl_tab_width="@dimen/dp_70"
+            app:tl_textSelectColor="@color/comm_text_color_white"
+            app:tl_textUnselectColor="@color/comm_text_color_white"
+            app:tl_textsize="12sp"
+            app:tl_underline_color="@color/transparent"
+            app:tl_underline_height="2dp" />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_10">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/now_buy_radio_gurad_room_hint"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvRoomName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin_top"
+            android:singleLine="true"
+            android:text="在当前房间守护"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size_s" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/design_margin"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/mViewLineLeft"
+            android:layout_width="@dimen/dp_44"
+            android:layout_height="@dimen/dp_one_half"
+            android:background="#f8c743" />
+
+        <TextView
+            android:id="@+id/mTvGuradName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:text="青铜守护专属特权"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <View
+            android:id="@+id/mViewLineRight"
+            android:layout_width="@dimen/dp_44"
+            android:layout_height="@dimen/dp_one_half"
+            android:background="#f8c743" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginRight="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/mIv1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_radio_guard_detail_1_1" />
+
+        <ImageView
+            android:id="@+id/mIv2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_radio_guard_detail_1_2" />
+
+        <ImageView
+            android:id="@+id/mIv3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_radio_guard_detail_1_3" />
+
+
+    </LinearLayout>
+
+    <com.hn.library.view.edit.HnSkinCenterTextView
+        android:id="@+id/mTvOpen"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginLeft="@dimen/def_height"
+        android:layout_marginRight="@dimen/def_height"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:background="@drawable/shape_main_max"
+        android:drawableLeft="@drawable/icon_coin_48"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:gravity="center_vertical"
+        android:text="0（0天）立即开通"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+
+</LinearLayout>

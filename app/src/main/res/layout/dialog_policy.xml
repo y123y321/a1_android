@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlContent"
+    android:gravity="center_horizontal"
+    android:layout_width="280dp"
+    android:paddingBottom="@dimen/design_margin_s"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_dialog"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:text="充值服务协议"
+        android:layout_marginTop="@dimen/dp_12"
+        android:textStyle="bold"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/activity_hn_web_page"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:layout_margin="@dimen/dp_10"
+        app:isFirstVisible="true">
+
+        <FrameLayout
+            android:id="@+id/mFrame"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mTvAgree"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_margin="@dimen/design_margin"
+        android:background="@drawable/bg_dialog_policy_btn"
+        android:gravity="center"
+        android:text="同意"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size"
+        app:stv_corner="20dp" />
+
+    <TextView
+        android:id="@+id/mTvDisagree"
+        android:layout_width="100dp"
+        android:layout_height="22dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:gravity="center"
+        android:text="不同意"
+        android:textColor="#ff222222"
+        android:textSize="14sp"
+        android:visibility="gone" />
+</LinearLayout>
+
+
+
+

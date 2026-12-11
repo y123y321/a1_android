@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:id="@+id/rlRootClick"
+    android:orientation="vertical"
+    android:background="@color/transparent"
+    android:gravity="center"
+    tools:ignore="MissingDefaultResource">
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="256dp"
+        android:background="@drawable/icon_mall_treasure_reward_bg"
+        android:id="@+id/rvReward"
+        android:paddingHorizontal="@dimen/design_margin_h"
+        android:paddingTop="@dimen/dp_72"
+        android:paddingBottom="@dimen/design_margin"
+        />
+    <ImageView
+        android:layout_width="@dimen/dp_30"
+        android:layout_height="@dimen/dp_30"
+        android:id="@+id/mIvCancel"
+        android:layout_marginTop="@dimen/dp_10"
+        android:src="@drawable/icon_mall_treasure_reward_close"/>
+</LinearLayout>

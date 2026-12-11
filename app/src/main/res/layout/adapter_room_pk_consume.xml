@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rlPkConsumeHeader"
+    android:layout_width="26dp"
+    android:layout_height="28dp"
+    android:layout_marginEnd="4dp">
+    <ImageView
+        android:id="@+id/ivBorder"
+        android:layout_width="22dp"
+        android:layout_height="match_parent"
+        android:background="@drawable/icon_pk_consume_1"
+        android:layout_centerInParent="true"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="9dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivRedHeader"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            app:actualImageScaleType="centerCrop"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <com.coorchice.library.SuperTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textColor="#ffffffff"
+        android:textSize="7sp"
+        app:stv_corner="5dp"
+        app:stv_solid="#F3B246"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:id="@+id/tvRedNum"
+        android:singleLine="true"
+        android:ellipsize="end"
+        />
+</RelativeLayout>

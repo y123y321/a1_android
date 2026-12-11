@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="286dp"
+    android:layout_height="wrap_content"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_no_cp_dialog"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    >
+    
+
+</LinearLayout>

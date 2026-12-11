@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/loadingLayout"
+    >
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/icon_nugget_reward_bg"
+        android:id="@+id/llRootView">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rlTitle">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_reward_luck_back"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="14dp"
+                android:id="@+id/ivBack"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_reward_luck_title"
+                android:layout_centerInParent="true"
+                android:id="@+id/ivTitle"
+                />
+
+
+        </RelativeLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_nugget_my_reward_log_empty_luck"
+            android:layout_centerInParent="true"
+            android:visibility="invisible"
+            android:id="@+id/ivEmpty"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvReward"
+            android:layout_below="@+id/rlTitle"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginTop="20dp"/>
+
+
+    </RelativeLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

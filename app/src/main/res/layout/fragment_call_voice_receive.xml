@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_horizontal|bottom">
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvRefuse"
+        android:text="@string/refuse"
+        android:drawableTop="@drawable/tx_icon_call_hangup"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_h"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:drawablePadding="@dimen/dp_10"/>
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvAnswer"
+        android:text="@string/answer"
+        android:drawableTop="@drawable/tx_icon_call_voice_answer"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_h"
+        android:layout_marginLeft="@dimen/dp_80"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:drawablePadding="@dimen/dp_10"/>
+
+</LinearLayout>

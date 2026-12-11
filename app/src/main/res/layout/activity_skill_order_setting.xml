@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/main_color">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_marginTop="@dimen/dp_10"
+        android:background="@color/main_item_bg"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:text="@string/order_receiving_time" />
+
+        <TextView
+            android:id="@+id/mTvTime"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/design_margin"
+
+            android:drawablePadding="@dimen/dp_10"
+            android:drawableRight="@drawable/icon_mine_next"
+            android:gravity="center_vertical|right"
+            android:text="00:00~次日24:00"
+            android:textColor="@color/comm_text_color_black_hs" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_marginTop="@dimen/dp_1"
+        android:background="@color/main_item_bg"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:text="@string/order_receiving_week" />
+
+        <TextView
+            android:id="@+id/mTvWeek"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/design_margin"
+
+            android:drawablePadding="@dimen/dp_10"
+            android:drawableRight="@drawable/icon_mine_next"
+            android:gravity="center_vertical|right"
+            android:text="周一、周三、周五至周日"
+            android:textColor="@color/comm_text_color_black_hs" />
+
+    </RelativeLayout>
+</LinearLayout>

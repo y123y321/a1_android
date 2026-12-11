@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:isFirstVisible="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp"
+        android:background="@drawable/shape_white_radius_18_top">
+
+        <TextView
+            android:text="录制声音签名"
+            style="@style/comm_text"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="16dp"
+            android:id="@+id/tvTitle"
+            />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_dialog_close"
+            android:layout_marginTop="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="14dp"
+            android:padding="6dp"
+            android:id="@+id/ivClose"/>
+
+        <RelativeLayout
+            android:id="@+id/rlText"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:background="@drawable/shape_bg_record_sound_text"
+            android:layout_below="@+id/tvTitle"
+            android:layout_margin="16dp"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="文本示例"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="8dp"
+                />
+
+            <TextView
+                android:id="@+id/mTvHint"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="false"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginEnd="@dimen/design_margin"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="40dp"
+                android:scrollbars="none"
+                tools:text="莫文蔚的阴天，孙燕姿的雨天，周杰伦的晴天，都不如你和我聊天。莫文蔚的阴天，孙燕姿的雨天，周杰伦的晴天，都不如你和我聊天。莫文蔚的阴天，孙燕姿的雨天，周杰伦的晴天，都不如你和我聊天。" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_record_sound_change"
+                android:padding="@dimen/design_margin_s"
+                android:layout_alignParentEnd="true"
+                android:id="@+id/ivChange"
+                />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0’’"
+            android:textColor="@color/home_party_pk_week_2"
+            android:textSize="14sp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@+id/rlText"
+            android:id="@+id/mTvTimeLone"
+            android:visibility="invisible"
+            />
+
+
+        <RelativeLayout
+            android:id="@+id/rlPlayRecord"
+            android:layout_below="@+id/mTvTimeLone"
+            android:layout_centerHorizontal="true"
+            android:layout_width="@dimen/dp_80"
+            android:layout_marginTop="@dimen/dp_2"
+            android:layout_height="@dimen/dp_80">
+
+            <ImageView
+                android:id="@+id/mIvLayer2"
+                android:layout_width="66dp"
+                android:layout_height="66dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/shap_record_sound_layer2"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/mIvLayer1"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:layout_centerInParent="true"
+                android:src="@drawable/shap_record_sound_layer"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/mIvRecord"
+                style="@style/comm_text"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_60"
+                android:layout_centerInParent="true"
+                android:src="@drawable/icon_recordsound" />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="点击开始录制声音签名"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="12sp"
+            android:layout_below="@id/rlPlayRecord"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="16dp"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:id="@+id/tvRecordHint"
+            />
+
+
+        <LinearLayout
+            android:id="@+id/llRecordSuccess"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginTop="@dimen/dp_30"
+            android:layout_below="@+id/rlText"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mTvAgain"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:drawableTop="@drawable/icon_recordsound_success_again"
+                android:gravity="center"
+                android:text="重录"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size" />
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvPlay"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginLeft="@dimen/dp_44"
+                android:layout_marginRight="@dimen/dp_44"
+                android:drawablePadding="4dp"
+                android:drawableTop="@drawable/icon_recordsound_success_play"
+                android:gravity="center"
+                android:text="试听"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size" />
+
+            <TextView
+                android:id="@+id/mTvSumbit"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:drawableTop="@drawable/icon_recordsound_success_sumbit"
+                android:gravity="center"
+                android:text="提交"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size" />
+
+        </LinearLayout>
+
+
+    </RelativeLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

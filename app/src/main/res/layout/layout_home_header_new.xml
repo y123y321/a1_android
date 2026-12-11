@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:id="@+id/llRecommendHead"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:id="@+id/mRlBanner"
+        android:layout_height="wrap_content"
+        app:layoutheight="0.213"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <com.hn.library.banner.mzbanner.MZBannerView
+            android:id="@+id/mBanner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:canLoopBanner="true"
+            app:indicatorAlign="center"
+            app:middle_page_cover="false"
+            app:open_mz_mode="false" />
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <com.hn.library.recycler.HnMeaRecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="@dimen/dp_10"
+        android:id="@+id/mRecyclerFun" />
+
+    <RelativeLayout
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center_vertical"
+            android:layout_marginStart="16dp"
+            android:id="@+id/llttle">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="新人专享"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="16sp"
+                android:id="@+id/title"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/img_home_label"
+                android:layout_marginStart="4dp"
+                android:visibility="invisible"
+                android:id="@+id/tvSkillIMG" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="更多"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp"
+            android:drawableEnd="@drawable/icon_right"
+            android:layout_alignParentEnd="true"
+            android:padding="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginTop="9dp"
+            android:id="@+id/tvMoreSkill" />
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvSkillHome"
+            tools:listitem="@layout/item_skill_home"
+            android:layout_marginHorizontal="16dp"
+            android:layout_below="@id/llttle" />
+    </RelativeLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="34dp" />
+
+
+</LinearLayout>

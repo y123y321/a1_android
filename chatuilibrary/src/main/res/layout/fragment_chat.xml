@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:id="@+id/mRlContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/srl_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_chat_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <LinearLayout
+            android:id="@+id/mLlRoom"
+            android:layout_width="78dp"
+            android:layout_height="34dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/dp_100"
+            android:layout_alignParentRight="true"
+            android:background="@drawable/shape_stork_main_chat_inroom"
+            android:gravity="center_vertical"
+            android:visibility="invisible">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginLeft="3dp"
+                android:layout_marginRight="@dimen/design_margin_top"
+                fresco:cardBackgroundColor="@color/transparent"
+                fresco:cardCornerRadius="14dp"
+                fresco:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvRoomImg"
+                    android:layout_width="@dimen/dp_28"
+                    android:layout_height="@dimen/dp_28"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImage="@drawable/icon_def_place_one"
+                    fresco:failureImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:placeholderImage="@drawable/icon_def_place_one"
+                    fresco:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+            <TextView
+                style="@style/comm_text"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="@dimen/comm_text_size_s"
+                android:text="@string/to_find_ta" />
+        </LinearLayout>
+
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecyclerSayHi"
+            android:layout_width="match_parent"
+            android:layout_alignParentBottom="true"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingRight="@dimen/design_margin"
+            android:paddingTop="12dp"
+            android:visibility="gone"
+            android:paddingBottom="@dimen/dp_12"
+            android:layout_height="84dp"/>
+    </RelativeLayout>
+
+
+    <include
+        layout="@layout/include_reply_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

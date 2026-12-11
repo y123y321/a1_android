@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="148dp"
+        android:layout_margin="@dimen/design_margin"
+        android:background="@drawable/shape_f0_6_bg">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="106dp"
+            android:layout_height="28dp"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="fitCenter"
+            fresco:placeholderImageScaleType="fitCenter"
+            fresco:roundAsCircle="false" />
+
+    </RelativeLayout>
+
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:text="我的头衔" />
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+
+</LinearLayout>

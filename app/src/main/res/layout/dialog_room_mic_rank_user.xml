@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/design_margin"
+    android:paddingTop="@dimen/design_margin">
+
+    <TextView
+        android:id="@+id/mTvRankNum"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:gravity="center"
+        android:text="@string/now_room_you_mic_rank_num_colon"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size" />
+
+    <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_marginTop="@dimen/dp_10"
+        app:isFirstVisible="true">
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+            >
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+    <TextView
+        android:id="@+id/mTvQuit"
+        style="@style/comm_text"
+        android:layout_width="164dp"
+        android:layout_height="@dimen/dp_36"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:text="@string/quit_room_rank"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+</LinearLayout>

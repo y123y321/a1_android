@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <com.hn.library.fresco.FrescoImageView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="19dp"
+        android:layout_height="19dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        app:failureImageScaleType="fitXY"
+        app:placeholderImageScaleType="fitXY"
+        app:roundAsCircle="true"
+        app:roundingBorderColor="#33FFFFFF"
+        app:roundingBorderWidth="1dp"
+        app:actualImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_room_home_item_seat"
+        app:failureImage="@drawable/icon_room_home_item_seat"
+        android:id="@+id/ivHead">
+    </com.hn.library.fresco.FrescoImageView>
+

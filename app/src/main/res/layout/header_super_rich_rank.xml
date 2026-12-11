@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginTop="84dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvHeadSecond"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_head_max"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_most_rich_rank_top_2"
+                android:id="@+id/ivHeaderBg2" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="玛卡巴卡"
+                android:textColor="#e5d2c1"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_below="@+id/ivHeaderBg2"
+                android:layout_marginTop="4dp"
+                android:id="@+id/tvNameSecond" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="325352"
+                android:textColor="#f3d19a"
+                android:textSize="13sp"
+                android:layout_below="@+id/tvNameSecond"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:id="@+id/tvScoreSecond"
+                android:layout_marginTop="8dp" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="40dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvHeadFirst"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_head_max"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_most_rich_rank_top_1"
+                android:id="@+id/ivHeaderBg1" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="玛卡巴卡"
+                android:textColor="#e5d2c1"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_below="@+id/ivHeaderBg1"
+                android:layout_marginTop="4dp"
+                android:id="@+id/tvNameFirst" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="325352"
+                android:textColor="#f3d19a"
+                android:textSize="13sp"
+                android:layout_below="@+id/tvNameFirst"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:id="@+id/tvScoreFirst"
+                android:layout_marginTop="8dp" />
+
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginTop="84dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvHeadThird"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_head_max"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_most_rich_rank_top_3"
+                android:id="@+id/ivHeaderBg3" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="玛卡巴卡"
+                android:textColor="#e5d2c1"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_below="@+id/ivHeaderBg3"
+                android:layout_marginTop="4dp"
+                android:id="@+id/tvNameThird" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="325352"
+                android:textColor="#f3d19a"
+                android:textSize="13sp"
+                android:layout_below="@+id/tvNameThird"
+                android:gravity="center"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:id="@+id/tvScoreThird"
+                android:layout_marginTop="8dp" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="24dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible"
+        android:id="@+id/llEmptyRoot"
+        android:layout_marginTop="60dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/empty_img"
+            android:layout_width="139.3dp"
+            android:layout_height="144.6dp"
+            android:src="@drawable/icon_def_empty"
+            app:roundAsCircle="false"
+            app:actualImageScaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/empty_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/empty_text_margin_top"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textSize="@dimen/comm_text_size"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="虚位以待~" />
+
+
+    </LinearLayout>
+
+</LinearLayout>

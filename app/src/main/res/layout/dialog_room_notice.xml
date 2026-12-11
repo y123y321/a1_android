@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="256dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.hn.library.view.image.HnImageView
+        android:layout_width="16dp"
+        android:layout_height="8dp"
+        android:layout_marginLeft="20dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/icon_room_notify_top" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginRight="@dimen/design_margin"
+        android:background="@drawable/shape_white_radius_8"
+        android:orientation="vertical"
+        android:padding="@dimen/dp_12">
+
+
+        <TextView
+            android:id="@+id/mTvNoticeTitle"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="@string/room_tip" />
+
+        <com.hn.library.view.group.MaxHeightView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/dp_60"
+            android:layout_below="@id/mTvNoticeTitle"
+            app:mhv_HeightRatio="0.2">
+
+
+            <com.hn.library.view.group.ScrollBottomScrollView
+                android:id="@+id/mScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/design_margin_top"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <TextView
+                    android:id="@+id/mTvNoticeContent"
+                    style="@style/comm_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="4dp"
+                    android:singleLine="false"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="见识到了咔经典款来看待数据库连接拉萨简单来说卡讲道理撒娇刷卡机到拉萨讲道理撒娇多少列卡德加撒垃圾是倒计时禄口街道两三顿可见识到了咔经典款来看待数据库连接拉萨简单来说卡讲道理撒娇刷卡机到拉萨讲道理撒娇多少列卡德加撒垃圾是倒计时禄口街道两三顿可视对讲阿里斯卡迪吉安老师的骄傲了圣诞节啦电视剧视对讲阿里斯卡迪吉安老师的骄傲了圣诞节啦电视剧见识到了咔经典款来看待数据见识到了咔经典款来看待数据库连接拉萨简单来说卡讲道理撒娇刷卡机到拉萨讲道理撒娇多少列卡德加撒垃圾是倒计时禄口街道两三顿可视对讲阿里斯卡迪吉安老师的骄傲了圣诞节啦电视剧库连接拉萨简单来说卡讲道理撒娇刷卡机到拉萨讲道理撒娇多少列卡德加撒垃圾是倒计时禄口街道两三顿可视对讲阿里斯卡迪吉安老师的骄傲了圣诞节啦电视剧" />
+
+            </com.hn.library.view.group.ScrollBottomScrollView>
+            <ImageView
+                android:id="@+id/mIvAnim"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|bottom"
+                android:src="@drawable/icon_room_notice_pop_type"/>
+        </com.hn.library.view.group.MaxHeightView>
+
+
+    </RelativeLayout>
+</LinearLayout>

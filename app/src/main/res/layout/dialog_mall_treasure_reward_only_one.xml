@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="296dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rlRootView">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="256dp"
+        android:src="@drawable/icon_mall_treasure_reward_bg"
+        android:id="@+id/ivBg"
+        />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/fivGift"
+        android:layout_width="@dimen/dp_80"
+        android:layout_height="@dimen/dp_80"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/dp_100"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="false" />
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/tvGiftNameAndNum"
+        android:layout_below="@+id/fivGift"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        tools:text="深海恋物语 x1"
+        android:textColor="@color/comm_text_color_white"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:layout_width="@dimen/dp_30"
+        android:layout_height="@dimen/dp_30"
+        android:id="@+id/mIvCancel"
+        android:layout_marginTop="266dp"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/icon_mall_treasure_reward_close"/>
+</RelativeLayout>

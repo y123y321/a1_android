@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:roundWithOverlayColor="@color/main_item_bg"
+            fresco:roundingBorderWidth="0dp"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundBottomLeft="false"
+            fresco:roundBottomRight="false"
+            fresco:roundTopLeft="true"
+            fresco:roundTopRight="true"
+            fresco:roundedCornerRadius="6dp" />
+
+
+        <RelativeLayout
+            android:id="@+id/mRlSuo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <com.coorchice.library.SuperTextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                fresco:stv_corner="@dimen/design_margin_h"
+                fresco:stv_left_bottom_corner="false"
+                fresco:stv_left_top_corner="true"
+                fresco:stv_right_bottom_corner="false"
+                fresco:stv_right_top_corner="true"
+                fresco:stv_solid="#7f000000" />
+
+            <ImageView
+                android:layout_width="@dimen/design_margin"
+                android:layout_height="@dimen/design_margin"
+                android:layout_centerInParent="true"
+                android:src="@drawable/icon_home_room_suo" />
+        </RelativeLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_28"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shape_gradient_black" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/design_margin_h"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:id="@+id/mLlNum"
+            android:orientation="horizontal">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvGIF"
+                android:layout_width="@dimen/dp_10"
+                android:layout_height="@dimen/dp_10"
+                fresco:actualImageScaleType="fitCenter"
+                fresco:placeholderImageScaleType="fitCenter"
+                fresco:roundAsCircle="false" />
+
+            <TextView
+                android:id="@+id/mTvNum"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:visibility="visible" />
+        </LinearLayout>
+
+
+    </com.hn.library.view.group.HnSquareLayout>
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_36"
+            android:background="@drawable/icon_home_white_shadow"
+            android:singleLine="true"
+            android:gravity="top"
+            android:paddingTop="@dimen/design_margin_s"
+            android:paddingLeft="@dimen/design_margin_top"
+            android:paddingRight="@dimen/design_margin_top"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="扩散到健康撒娇的凯" />
+
+
+
+
+</LinearLayout>

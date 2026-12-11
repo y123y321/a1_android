@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+   >
+
+
+    <com.hn.library.view.edit.HnSkinTextView
+       style="@style/comm_text"
+        android:id="@+id/mTvRecord"
+        android:padding="@dimen/design_margin"
+        android:gravity="center"
+        android:drawablePadding="@dimen/design_margin"
+        android:textSize="@dimen/comm_text_size_s"
+        android:drawableTop="@drawable/chat_icon_record"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:text="按住说话"/>
+</LinearLayout>

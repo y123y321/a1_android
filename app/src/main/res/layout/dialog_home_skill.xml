@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_16_top"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin"
+    android:paddingTop="@dimen/design_margin">
+
+    <TextView
+        style="@style/comm_text"
+        android:text="@string/home_skill_pai_name"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <LinearLayout
+        android:id="@+id/mLlGoRoom"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@drawable/icon_home_skill_dialog_bg"
+        android:layout_height="80dp"
+        android:gravity="center_vertical">
+        <TextView
+            style="@style/comm_text"
+            android:text="快速点单"
+            android:drawablePadding="@dimen/design_margin_s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:drawableLeft="@drawable/icon_home_skill_dialog_room"/>
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/mRecyclerHead"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_home_skill_dialog_go"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/design_margin_h"/>
+    </LinearLayout>
+    <TextView
+        style="@style/comm_text"
+        android:text="技能共享"
+        android:layout_marginTop="@dimen/dp_32"
+        android:textSize="@dimen/comm_text_size_h" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="130dp"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:id="@+id/mRecyclerSkill"/>
+</LinearLayout>

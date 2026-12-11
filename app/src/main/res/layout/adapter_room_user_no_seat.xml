@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mRlClick"
+    android:layout_width="match_parent"
+    android:layout_height="82dp"
+    android:background="@color/main_item_bg">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/def_height"
+        android:layout_height="@dimen/def_height"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:scaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp"
+        fresco:roundAsCircle="true" />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_toRightOf="@id/mIvHead">
+
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvName"
+            android:drawableRight="@drawable/icon_gril_single"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="sjdhsjhdjsahdjshjsh" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvAdmin"
+            style="@style/RoundButtonLv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mTvName"
+            android:layout_marginRight="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_1"
+            android:paddingLeft="@dimen/design_margin_top"
+            android:paddingRight="@dimen/design_margin_top"
+            android:paddingTop="@dimen/dp_1"
+            android:text="管理"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            fresco:btnCornerRadius="2dp"
+            fresco:btnPressedRatio="0"
+            fresco:btnSolidColor="@color/main_color_theme" />
+
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvRichLv"
+            style="@style/comm_level"
+            android:layout_below="@id/mTvName"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_toRightOf="@id/mTvAdmin"
+            android:scaleType="fitCenter"
+            android:src="@drawable/molive_icon_charm_lv_1" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvCharmLv"
+            style="@style/comm_level"
+            android:layout_below="@id/mTvName"
+            android:layout_toRightOf="@id/mIvRichLv"
+            android:src="@drawable/molive_icon_wealth_lv_1" />
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:background="#7ff5f5f5" />
+</RelativeLayout>

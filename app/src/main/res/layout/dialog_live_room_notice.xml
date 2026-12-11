@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="256dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.hn.library.view.image.HnImageView
+        android:layout_width="16dp"
+        android:layout_height="8dp"
+        android:layout_marginLeft="20dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/icon_room_notify_top" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginRight="@dimen/design_margin"
+        android:background="@drawable/shape_white_radius_8"
+        android:orientation="vertical"
+        android:padding="@dimen/dp_12">
+        <TextView
+            android:id="@+id/mTvNoticeContent"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="asdasdasdasdasd"
+            android:maxLines="10"
+            android:scrollbars="vertical"/>
+
+    </RelativeLayout>
+</LinearLayout>

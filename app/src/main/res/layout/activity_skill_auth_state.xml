@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:id="@+id/mRlApplySkill"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:background="@drawable/icon_skill_apply_step_3"
+        android:visibility="gone"
+        app:layoutheight="0.271" />
+
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_centerInParent="true"
+        android:drawableTop="@drawable/icon_def_empty"
+        android:drawablePadding="@dimen/dp_20"
+        android:gravity="center"
+        android:text="您的资料已提交审核，预计5个工作日内审核完成"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mTvState"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/dp_70"
+        android:layout_marginTop="@dimen/dp_48"
+        android:layout_marginRight="@dimen/dp_70"
+        android:layout_marginBottom="@dimen/dp_40"
+        android:gravity="center"
+        android:text="@string/under_review"
+        android:textColor="@color/comm_text_color_white"
+        android:textStyle="bold"
+        app:stv_corner="@dimen/dp_20"
+        app:stv_solid="@color/main_color_theme_tra_50" />
+</RelativeLayout>

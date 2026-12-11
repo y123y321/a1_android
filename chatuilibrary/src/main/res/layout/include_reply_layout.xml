@@ -1,0 +1,171 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/mLlInput"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        >
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:gravity="center_vertical"
+            android:paddingRight="@dimen/design_margin_top"
+            android:background="@drawable/shape_edit_or_voice_bg"
+           >
+            <EditText
+                android:id="@+id/et_input"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:layout_weight="1"
+                android:background="@null"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:hint="输入新消息"
+                android:maxLength="50"
+                android:singleLine="true"
+                android:text=""
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_voice_input"
+                style="@style/text_subhead_black"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="按住说话"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size"
+                android:visibility="gone" />
+            <ImageView
+                android:id="@+id/iv_emoji"
+                android:layout_width="@dimen/dp_36"
+                android:layout_height="@dimen/dp_36"
+                android:clickable="true"
+                android:layout_marginLeft="@dimen/design_margin_h"
+                android:scaleType="centerInside"
+                android:src="@drawable/btn_emoticon1" />
+        </LinearLayout>
+        <ImageView
+            android:id="@+id/iv_add"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:scaleType="center"
+            android:visibility="gone"
+            android:src="@drawable/chat_add"/>
+        <TextView
+            android:id="@+id/btn_send"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_28"
+            android:layout_marginTop="@dimen/dp_10"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size"
+            android:text="发送"
+            android:textColor="@color/comm_text_color_white"
+           android:background="@drawable/shape_main_max" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:gravity="center_vertical"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_height="@dimen/def_height">
+
+        <ImageView
+            android:id="@+id/iv_voice"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/chat_voice_default" />
+
+        <ImageView
+            android:id="@+id/mIvCamera"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:visibility="gone"
+            android:scaleType="centerInside"
+            android:src="@drawable/chat_take_icture" />
+
+        <ImageView
+            android:id="@+id/mIvVideo"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:scaleType="centerInside"
+            android:visibility="gone"
+            android:src="@drawable/chat_video" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/mIvAlbum"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/chat_album" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:id="@+id/mSpaceGift"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/iv_gift"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/chat_send_gft" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        <ImageView
+            android:id="@+id/mIvVoiceCall"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:clickable="true"
+            android:scaleType="centerInside"
+            android:src="@drawable/chat_voice_call" />
+    </LinearLayout>
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/rl_bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <com.rance.chatui.widget.NoScrollViewPager
+            android:id="@+id/vp_function_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </RelativeLayout>
+
+</LinearLayout>

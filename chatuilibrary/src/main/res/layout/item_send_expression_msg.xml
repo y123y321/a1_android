@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/dp_10">
+
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/iv_failed"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="8dp"
+        android:src="@drawable/msg_state_fail_resend"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_msg_content"
+        app:layout_constraintEnd_toStartOf="@+id/iv_msg_content" />
+
+    <ProgressBar
+        android:id="@+id/pb_sending"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_msg_content"
+        app:layout_constraintEnd_toStartOf="@+id/iv_msg_content"
+        />
+
+    <RelativeLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="@dimen/chat_head_wear_height"
+        android:layout_height="@dimen/chat_head_wear_height"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="@dimen/dp_2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date">
+
+        <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/iv_avatar"
+            android:layout_width="@dimen/chat_head_height"
+            android:layout_height="@dimen/chat_head_height"
+            android:scaleType="centerCrop"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_head_max"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:roundAsCircle="true"
+            fresco:roundWithOverlayColor="@color/head_over"
+            fresco:roundingBorderWidth="0dp" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            app:actualImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvVip"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_margin="2dp"
+            android:src="@drawable/icon_vip_select"
+            android:visibility="invisible" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tv_nick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="8dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:text="昵称"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@+id/mRlHead"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date" />
+
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/iv_msg_content"
+        android:layout_width="100dp"
+        android:layout_height="158dp"
+        android:layout_marginEnd="@dimen/dp_10"
+        android:layout_marginTop="@dimen/chat_content_top"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toStartOf="@+id/mRlHead"
+        app:layout_constraintTop_toBottomOf="@+id/tv_date"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="6dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="144dp"
+            android:layout_weight="1"
+            android:layout_marginTop="33dp"
+            android:id="@+id/rlRank2">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/ivHead2Card"
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="23dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="27dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivHead2"
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:src="@drawable/icon_def_head_max"
+                    app:actualImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+            <ImageView
+                android:layout_width="54dp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_fans_group_rank_border_2"
+                android:layout_centerHorizontal="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="猫咪宝贝"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="12sp"
+                android:gravity="center_horizontal"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_below="@+id/ivHead2Card"
+                android:layout_marginTop="8dp"
+                android:id="@+id/tvName2"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1,232"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:drawableStart="@drawable/icon_fans_group_heart"
+                android:drawablePadding="2dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/tvName2"
+                android:layout_marginTop="4dp"
+                android:id="@+id/tvHeart2"
+                />
+
+            <RelativeLayout
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_below="@+id/tvHeart2"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/icon_fans_level_bg_1"
+                android:id="@+id/rlFans2">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="粉"
+                    android:textColor="#FFFDEA"
+                    android:textSize="8sp"
+                    android:layout_centerInParent="true"
+                    android:textStyle="bold"
+                    android:id="@+id/tvFansName2"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12"
+                    android:textColor="@color/comm_text_color_black_hss"
+                    android:textSize="10sp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:id="@+id/tvFansLevel2"
+                    />
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="154dp"
+            android:layout_weight="1"
+            android:layout_marginTop="12dp"
+            android:id="@+id/rlRank1">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/ivHead1Card"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="26dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="30dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivHead1"
+                    android:layout_width="@dimen/dp_60"
+                    android:layout_height="@dimen/dp_60"
+                    android:src="@drawable/icon_def_head_max"
+                    app:actualImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+            <ImageView
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_fans_group_rank_border_1"
+                android:layout_centerHorizontal="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="猫咪宝贝"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="12sp"
+                android:gravity="center_horizontal"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_below="@+id/ivHead1Card"
+                android:layout_marginTop="8dp"
+                android:id="@+id/tvName1"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1,232"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:drawableStart="@drawable/icon_fans_group_heart"
+                android:drawablePadding="2dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/tvName1"
+                android:layout_marginTop="4dp"
+                android:id="@+id/tvHeart1"
+                />
+
+            <RelativeLayout
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_below="@+id/tvHeart1"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/icon_fans_level_bg_1"
+                android:id="@+id/rlFans1">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="粉"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="8sp"
+                    android:layout_centerInParent="true"
+                    android:textStyle="bold"
+                    android:id="@+id/tvFansName1"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12"
+                    android:textColor="@color/comm_text_color_black_hss"
+                    android:textSize="10sp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:id="@+id/tvFansLevel1"
+                    />
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="144dp"
+            android:layout_weight="1"
+            android:layout_marginTop="33dp"
+            android:id="@+id/rlRank3">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/ivHead3Card"
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="23dp"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="27dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivHead3"
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    android:src="@drawable/icon_def_head_max"
+                    app:actualImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+            <ImageView
+                android:layout_width="54dp"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_fans_group_rank_border_3"
+                android:layout_centerHorizontal="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="猫咪宝贝"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="12sp"
+                android:gravity="center_horizontal"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_below="@+id/ivHead3Card"
+                android:layout_marginTop="8dp"
+                android:id="@+id/tvName3"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1,232"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:drawableStart="@drawable/icon_fans_group_heart"
+                android:drawablePadding="2dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/tvName3"
+                android:layout_marginTop="4dp"
+                android:id="@+id/tvHeart3"
+                />
+
+            <RelativeLayout
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_below="@+id/tvHeart3"
+                android:layout_centerHorizontal="true"
+                android:background="@drawable/icon_fans_level_bg_1"
+                android:id="@+id/rlFans3">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="粉"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="8sp"
+                    android:layout_centerInParent="true"
+                    android:id="@+id/tvFansName3"
+                    android:textStyle="bold"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12"
+                    android:textColor="@color/comm_text_color_black_hss"
+                    android:textSize="10sp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:id="@+id/tvFansLevel3"
+                    />
+            </RelativeLayout>
+
+        </RelativeLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible"
+        android:id="@+id/llEmptyView"
+        android:layout_marginTop="85dp">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_def_empty"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textSize="@dimen/comm_text_size"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="没有看到粉丝哦~"
+            />
+
+    </LinearLayout>
+</LinearLayout>

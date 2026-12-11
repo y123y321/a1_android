@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:layout_width="184dp"
+        android:layout_height="184dp"
+        android:src="@drawable/icon_sign_success_light"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/ivLight"
+        />
+
+    <ImageView
+        android:layout_width="184dp"
+        android:layout_height="184dp"
+        android:src="@drawable/icon_sign_success_score"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/ivScore"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="15积分"
+        android:textColor="#ffd63e"
+        android:textSize="14sp"
+        android:layout_below="@+id/ivLight"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-2dp"
+        android:id="@+id/tvScore"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="签到成功"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="26dp"
+        />
+</RelativeLayout>

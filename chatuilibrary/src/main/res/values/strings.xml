@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warm_prompt">温馨提示</string>
+    <string name="vip_can_send_voice">主播设置了只有VIP会员才可以发送语音哦~，确定购买VIP吗？</string>
+    <string name="vip_can_send_photo">主播设置了只有VIP会员才可以发送图片哦~，确定购买VIP吗？</string>
+    <string name="vip_can_send_video">主播设置了只有VIP会员才可以发送视频哦~，确定购买VIP吗？</string>
+    <string name="exit_room_can_send_voice">退出房间才能发送语音哦~</string>
+    <string name="chat_default_send_gift">深情得不到回复？试试给Ta送个礼物</string>
+    <string name="chat_default_follow">如果喜欢Ta，就关注Ta吧</string>
+    <string name="chat_public_top_hint_1000">上头条置顶，让更多人看到你哦!（%1$s%2$s/条）</string>
+    <string name="refuse">拒绝</string>
+    <string name="to_find_ta">去找Ta</string>
+    <string name="please_5_30s_video">请选择5s-30s的视频</string>
+    <string name="chat_send_multimedia_message">提升你的等级后，才能发送多媒体消息哦~</string>
+    <string name="in_room_can_not_call">在房间中不能拨打电话</string>
+    <string name="follow_each_other_can_voice_call">互相关注后才能拨打语音电话</string>
+    <string name="match_success">匹配成功</string>
+    <string name="match_success_hint">你们超有缘分哦，快打个招呼吧</string>
+    <string name="ablum">相册</string>
+    <string name="video">视频</string>
+    <string name="coupon_broadcast_detail_title">广播券明细</string>
+    <string name="coupon_headline_detail_title">头条券明细</string>
+    <string name="coupon_detail_priority">自动优先使用最早到期券</string>
+    <string name="coupon_broadcast_detail_rule">使用广播券不扣钻石，但仍需遵守广播内容和发送频率规则</string>
+    <string name="coupon_headline_detail_rule">使用头条券不扣钻石，但仍需遵守头条内容和发送频率规则</string>
+</resources>

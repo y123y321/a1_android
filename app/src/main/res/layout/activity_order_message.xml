@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvNewOrder"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginRight="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/dp_12"
+        android:background="@drawable/shape_white_6"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:textSize="@dimen/comm_text_size_s"
+        android:visibility="gone"
+        tools:text="@string/sure" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:isFirstVisible="true">
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+</LinearLayout>

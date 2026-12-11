@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--high light view unique id -->
+    <item name="high_light_view" type="id"/>
+    <item name="cb_item_tag" type="id"></item>
+
+    <item type="id" name="expandable_text"/>
+    <item type="id" name="expand_collapse"/>
+
+    <item name="image_orientation" type="id" />
+    <item name="state_origin" type="id" />
+    <item name="state_default" type="id" />
+    <item name="state_current" type="id" />
+    <item name="state_thumb" type="id" />
+    <item name="state_temp" type="id" />
+    <item name="state_exit" type="id" />
+    <item name="state_touch_drag" type="id" />
+    <item name="state_touch_scale" type="id" />
+    <item name="view_image_watcher" type="id" />
+
+
+    <item name="mz_banner_item_tag" type="id"></item>
+
+    <item name="qmui_window_inset_keyboard_area_consumer" type="id"/>
+</resources>

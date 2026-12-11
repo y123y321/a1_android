@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginTop="@dimen/design_margin_s">
+
+    <TextView
+        android:id="@+id/mTvWeek"
+        android:layout_width="@dimen/dp_80"
+        android:layout_height="@dimen/dp_36"
+        style="@style/comm_text"
+        android:text="周一"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:background="@drawable/shape_white_stork_ccc_max"
+        android:layout_centerInParent="true" />
+</RelativeLayout>

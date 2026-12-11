@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/shape_white_radius_18_top"
+    android:orientation="vertical"
+    android:paddingTop="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="陪伴项目"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="16dp"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_dialog_close"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="10dp"
+                android:padding="6dp"
+                android:id="@+id/ivClose"/>
+        </RelativeLayout>
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvSkillProject"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="对方的性别"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="16dp"
+            android:id="@+id/tvSexHint"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvSex"
+            android:layout_marginTop="12dp"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="对方的等级"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:id="@+id/tvLevelHint"
+            android:textStyle="bold"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="16dp"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvLevel"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="陪伴方式"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="16dp"
+            android:id="@+id/tvTypeHint"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvType"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="陪伴时长"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="16dp"
+            android:id="@+id/tvTimeHint"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvTime"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="希望他/她"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="6dp"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvExpectHer"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="其他期望"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="6dp"
+            />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="144dp"
+            android:background="@drawable/shape_main_line_radius_12"
+            android:layout_marginTop="16dp">
+            <EditText
+                android:id="@+id/mEdSign"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:gravity="top"
+                android:lines="6"
+                android:padding="@dimen/design_margin"
+                android:singleLine="false"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:hint="请输入期望内容"/>
+
+            <TextView
+                android:id="@+id/mTvNum"
+                style="@style/comm_text"
+                android:text="0/50"
+                android:textColor="@color/comm_text_color_black_s"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="16dp"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="12dp"
+                />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="6dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="50.00"
+                android:textColor="@color/home_party_pk_week_2"
+                android:textSize="20sp"
+                android:id="@+id/tvCoinNum"
+                android:layout_centerVertical="true"
+                android:drawableStart="@drawable/icon_tt_coin_ear"
+                android:drawablePadding="4dp"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="银石"
+                android:textColor="@color/home_party_pk_week_2"
+                android:textSize="12sp"
+                android:layout_toEndOf="@+id/tvCoinNum"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="2dp"
+                android:id="@+id/tvCoinName"
+                />
+
+            <TextView
+                android:layout_width="98dp"
+                android:layout_height="40dp"
+                android:text="确定"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="14sp"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/shape_main_max"
+                android:gravity="center"
+                android:id="@+id/tvSure"
+                />
+
+        </RelativeLayout>
+    </LinearLayout>
+
+
+</ScrollView>

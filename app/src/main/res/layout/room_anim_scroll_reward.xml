@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlEggNotify"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_gift_fly"
+    android:gravity="center"
+    android:layout_gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/dp_54"
+    android:visibility="visible">
+
+    <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+        android:id="@+id/qtvSendInfo"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="200dp"
+        android:text="啦啦啦"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_gravity="center_vertical"
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        />
+<!--    <TextView-->
+<!--        android:id="@+id/mTvCopyRight"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:lineSpacingExtra="0dp"-->
+<!--        android:includeFontPadding="false"-->
+<!--        android:layout_marginTop="@dimen/design_margin"-->
+<!--        android:text="Copyright © 2019-2021 Sweet Talk."-->
+<!--        android:textColor="@color/comm_text_color_black_s"-->
+<!--        android:textSize="@dimen/comm_text_size_s" />-->
+
+
+</LinearLayout>

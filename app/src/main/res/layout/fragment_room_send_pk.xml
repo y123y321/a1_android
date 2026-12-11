@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="16dp">
+
+
+    <TextView
+        android:id="@+id/tvSearch"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:background="@drawable/shape_white_radius_18"
+        android:drawableStart="@drawable/icon_search_tip"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:hint="@string/pk_search_hint"
+        android:paddingBottom="6dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:paddingTop="6dp"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_black"
+        android:textColorHint="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <include
+        layout="@layout/common_layout" />
+
+</LinearLayout>

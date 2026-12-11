@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dp_12"
+    android:layout_marginBottom="@dimen/dp_12"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_width="28dp"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:text="1" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/mTvNum"
+        android:scaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundAsCircle="true"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp" />
+
+    <TextView
+        android:id="@+id/mTvGoMic"
+        style="@style/comm_text"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_28"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:background="@drawable/shape_white_stork_main_max"
+        android:gravity="center"
+        android:text="@string/room_on_wheat_mic"
+        android:textColor="@color/main_color_theme"
+        android:textSize="@dimen/comm_text_size_s" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_toRightOf="@id/mIvImg"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:drawablePadding="@dimen/design_margin_top"
+            tools:text="卡斯达拉流口水" />
+
+
+
+</RelativeLayout>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent">
+    
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="@color/transparent"
+        android:id="@+id/rlPkDialogTop">
+        <ImageView
+            android:id="@+id/llPkRule"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:minWidth="84dp"
+            android:paddingLeft="@dimen/design_margin_top"
+            android:paddingRight="@dimen/design_margin_top"
+            android:src="@drawable/icon_pk_rule_hint">
+
+        </ImageView>
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_room_pk_dialog"
+        android:layout_below="@+id/rlPkDialogTop">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_room_pk_dialog_tab_unselect">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:id="@+id/llSendPk"
+                android:background="@drawable/bg_room_pk_dialog_tab_select">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_room_pk"
+                    android:layout_marginEnd="10dp"
+                    android:id="@+id/ivSendPk"
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="发起PK"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="16sp"
+                    android:drawablePadding="10dp"
+                    android:gravity="center"
+                    android:paddingTop="9dp"
+                    android:paddingBottom="9dp"
+                    android:id="@+id/tvSendPk"
+                    />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:id="@+id/llReceivePk"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_room_pk"
+                    android:layout_marginEnd="10dp"
+                    android:visibility="gone"
+                    android:id="@+id/ivReceivePk"
+                    />
+                <TextView
+                    android:id="@+id/tvReceivePk"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="接受PK"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="16sp"
+                    android:paddingTop="9dp"
+                    android:paddingBottom="9dp"
+                    android:gravity="center"
+                    />
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+
+        <com.hn.library.view.viewpager.HnNoScrollViewPager
+            android:id="@+id/mViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
+
+

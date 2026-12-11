@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="添加"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:id="@+id/tvAdd" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/loadingLayout"
+        android:layout_above="@+id/tvAdd"
+        android:layout_margin="16dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_white_radius_12"
+            android:id="@+id/rv" />
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+</RelativeLayout>

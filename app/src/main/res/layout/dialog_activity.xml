@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="277dp"
+    android:layout_height="400dp"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/ivActivity"
+        android:layout_width="match_parent"
+        android:layout_height="353dp"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="0dp"
+        fresco:roundingBorderWidth="0dp" />
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_redpacket_dialog_close"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:id="@+id/ivClose" />
+
+</RelativeLayout>

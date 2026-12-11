@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mRlClick"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <RelativeLayout
+        android:id="@+id/rl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_white_radius_16_top"
+        android:orientation="vertical">
+        <ImageView
+            android:id="@+id/mIvBack"
+            android:layout_width="@dimen/def_height"
+            android:layout_height="@dimen/def_height"
+            android:scaleType="center"
+            android:src="@drawable/icon_black_back" />
+        <TextView
+            android:id="@+id/tv_hint_bind"
+            style="@style/comm_text"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/bind_phone"
+            android:layout_height="@dimen/def_height"
+            android:textColor="@color/skill_text_color"
+            android:textSize="18sp"
+            android:layout_centerHorizontal="true"
+            android:textStyle="bold" />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:src="@drawable/icon_star_new" />
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/mEtPhone"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_50"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="57dp"
+            android:layout_marginTop="@dimen/dp_70"
+            android:layout_marginEnd="58dp"
+            android:background="@drawable/shape_input_radius25_bg"
+            android:gravity="center"
+            android:hint="@string/phone_account"
+            android:imeOptions="actionNone"
+            android:inputType="number"
+            android:maxLength="11"
+            android:paddingRight="8dp"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_mes"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            android:id="@+id/mBtnSendCode"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_50"
+            android:layout_below="@+id/mEtPhone"
+            android:layout_marginStart="57dp"
+            android:layout_marginTop="@dimen/dp_24"
+            android:layout_marginEnd="58dp"
+            android:layout_marginBottom="@dimen/def_height"
+            android:background="@drawable/shape_gradient_login_25"
+            android:gravity="center"
+            android:text="获取验证码"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/mBtnOtherLogin"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_50"
+            android:layout_below="@+id/mBtnSendCode"
+            android:layout_marginStart="57dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="58dp"
+            android:gravity="center"
+            android:text="其它登录方式"
+            android:textColor="@color/skill_text_color"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+
+        <TextView
+            android:id="@+id/mTvSkip"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/mBtnSendCode"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="15dp"
+            android:padding="@dimen/design_margin_h"
+            android:text="@string/skip_now_no_input"
+            android:textColor="@color/comm_text_color_black_s"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+
+</RelativeLayout>

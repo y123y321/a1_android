@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:paddingVertical="@dimen/dp_2"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:layout_width="@dimen/dp_30"
+        android:layout_height="@dimen/dp_30"
+        android:src="@drawable/icon_tab_msg_noselected"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/mIvTab"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/mTvTabName"
+        android:layout_below="@id/mIvTab"
+        android:includeFontPadding="false"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"
+        android:textColor="@drawable/selector_home_tab_color"
+        android:textSize="@dimen/comm_text_size_sh"
+        tools:text="@string/main_msg"/>
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvMsgNum"
+        android:layout_width="@dimen/design_margin_h"
+        android:layout_height="@dimen/design_margin_h"
+        android:layout_marginLeft="-6dp"
+        android:layout_marginTop="1dp"
+        android:layout_toRightOf="@+id/mIvTab"
+        android:src="@drawable/shape_main_unreadnum_bg"
+        android:visibility="gone" />
+</RelativeLayout>

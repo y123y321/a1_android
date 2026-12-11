@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="22dp"
+    android:paddingRight="21dp"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_20_top">
+
+    <TextView
+       android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="筛选"
+        android:textStyle="bold"
+        android:textColor="#0D0C20"
+        android:textSize="@dimen/comm_text_size_h"/>
+
+    <TextView
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="性别"
+        android:textColor="#A8ABB5"
+        android:textSize="@dimen/comm_text_size"/>
+
+    <RadioGroup
+        android:id="@+id/mRgGender"
+        android:layout_marginTop="@dimen/design_margin"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/mRaBoy"
+            android:checked="true"
+            android:text="男生"
+            android:textColor="@drawable/selector_skill_check_text_color"
+            android:background="@drawable/selector_skill_check"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_10"
+            android:button="@null"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content"
+            />
+
+
+        <RadioButton
+            android:id="@+id/mRaGirl"
+            android:checked="false"
+            android:textColor="@drawable/selector_skill_check_text_color"
+            android:background="@drawable/selector_skill_check"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:text="女生"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_10"
+            android:button="@null"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/mRaGenderAll"
+            android:checked="false"
+            android:textColor="@drawable/selector_skill_check_text_color"
+            android:background="@drawable/selector_skill_check"
+            android:text="不限"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_10"
+            android:button="@null"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="等级"
+        android:textColor="#A8ABB5"
+        android:textSize="@dimen/comm_text_size"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecyclerLv"
+        android:layout_marginLeft="-8dp"
+        android:layout_marginRight="-8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+    <TextView
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="其它"
+        android:textColor="#A8ABB5"
+        android:textSize="@dimen/comm_text_size"/>
+
+    <RadioGroup
+        android:id="@+id/mRgOther"
+        android:layout_marginTop="@dimen/design_margin"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/mRaOnline"
+            android:checked="true"
+            android:textColor="@drawable/selector_skill_check_text_color"
+            android:background="@drawable/selector_skill_check"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_10"
+            android:button="@null"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_s"
+            android:text="只看在线" />
+
+        <RadioButton
+            android:id="@+id/mRaFiveMinute"
+            android:checked="false"
+            android:textColor="@drawable/selector_skill_check_text_color"
+            android:background="@drawable/selector_skill_check"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:text="五分钟响应"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_10"
+            android:button="@null"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/mRaSelectAll"
+            android:checked="false"
+            android:textColor="@drawable/selector_skill_check_text_color"
+            android:background="@drawable/selector_skill_check"
+            android:text="不限"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingBottom="@dimen/dp_10"
+            android:button="@null"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content" />
+    </RadioGroup>
+
+
+    <TextView
+        android:id="@+id/mTvSkillSelectSure"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_32"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:layout_marginLeft="@dimen/dp_70"
+        android:layout_marginRight="@dimen/dp_70"
+        android:gravity="center"
+        android:paddingBottom="@dimen/dp_14"
+        android:paddingTop="@dimen/dp_14"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="确认"
+        android:textStyle="bold"
+        android:textColor="#0D0C20"
+        android:textSize="@dimen/comm_text_size_h"
+        android:background="@drawable/skill_select_item_sure_24"/>
+
+</LinearLayout>

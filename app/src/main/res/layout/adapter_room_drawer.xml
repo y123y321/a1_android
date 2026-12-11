@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/shape_white_t80_radius_12"
+    android:orientation="horizontal">
+
+    <RelativeLayout
+        android:id="@+id/rlCover"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_60"
+        android:layout_centerVertical="true"
+        android:layout_gravity="center_vertical"
+        android:layout_margin="@dimen/design_margin_s">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundedCornerRadius="8dp" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImageGif"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            fresco:actualImageScaleType="centerCrop" />
+
+        <ImageView
+            android:id="@+id/mRlSuo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/shape_black_t50_8"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_room_lock_white"
+            android:visibility="gone" />
+
+    </RelativeLayout>
+
+
+    <TextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:layout_toEndOf="@+id/rlCover"
+        android:layout_marginTop="@dimen/dp_10"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_white"
+        android:textStyle="bold"
+        tools:text="扩散到健康撒娇的凯撒扩散到健康撒娇的凯撒" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mTvName"
+        android:layout_toEndOf="@+id/rlCover"
+        android:layout_marginTop="@dimen/dp_14"
+        android:layout_marginEnd="@dimen/dp_10"
+        android:gravity="top"
+        android:orientation="horizontal">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivTagType"
+            android:layout_width="46dp"
+            android:layout_height="15dp"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="8dp"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:viewAspectRatio="3.07"/>
+
+
+        <com.hn.library.recycler.HnNoTouchMeaRecyclerView
+            android:id="@+id/rvRoomHead"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="10dp"
+            android:layout_toEndOf="@+id/ivTagType"
+            android:focusable="false"
+            android:focusableInTouchMode="false" />
+
+
+    </RelativeLayout>
+
+</RelativeLayout>

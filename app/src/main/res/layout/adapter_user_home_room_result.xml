@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mRlClick"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    android:paddingBottom="@dimen/dp_12"
+    android:paddingTop="@dimen/dp_12"
+    android:background="@drawable/icon_skill_item_bg">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="@dimen/dp_70"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/design_margin"
+        android:scaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp"
+        fresco:roundedCornerRadius="6dp" />
+
+    <ImageView
+        android:id="@+id/mRlSuo"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="@dimen/dp_70"
+        android:layout_marginStart="@dimen/design_margin"
+        android:layout_centerVertical="true"
+        android:visibility="invisible"
+        android:background="@drawable/shape_black_t50_8"
+        android:scaleType="centerInside"
+        android:src="@drawable/icon_room_lock_white" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_toRightOf="@id/mIvHead">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/llTitle">
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvRoomName"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:paddingRight="65dp"
+                android:textColor="@color/comm_text_color_black"
+                android:layout_marginBottom="@dimen/design_margin_s"
+                tools:text="sad阿萨德啊 阿萨德 阿萨德 阿萨德asd" />
+
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/llTitle"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:layout_width="wrap_content"
+                android:layout_height="15dp"
+                android:id="@+id/ivTagType"
+                android:layout_centerVertical="true"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:roundAsCircle="false"
+                android:layout_marginEnd="8dp"
+                fresco:viewAspectRatio="3.07"/>
+
+            <ImageView
+                android:id="@+id/mIvAdmin"
+                android:layout_width="@dimen/design_margin_lv_w"
+                android:layout_height="15dp"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:maxHeight="@dimen/design_margin"
+                android:scaleType="fitXY" />
+
+            <LinearLayout
+                android:id="@+id/llUserHomeRoomType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/shape_gradient_live_room_tab"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:paddingEnd="4dp"
+                android:paddingStart="4dp"
+                >
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvGIF"
+                    android:layout_width="@dimen/dp_10"
+                    android:layout_height="@dimen/dp_10"
+                    fresco:actualImageScaleType="fitCenter"
+                    fresco:placeholderImageScaleType="fitCenter"
+                    fresco:roundAsCircle="false"
+                    android:layout_gravity="center" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="直播间啦"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="10sp"
+                    android:layout_marginStart="4dp"
+                    android:id="@+id/tvRoomTypeName"
+                    style="@style/comm_text" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvRoomId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:layout_below="@id/layout"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="131321313" />
+    </RelativeLayout>
+
+
+    <TextView
+        android:id="@+id/mTvRoomCollect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="11sp"
+        android:textColor="@color/white"
+        android:paddingVertical="4dp"
+        android:paddingHorizontal="21dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:background="@drawable/shape_search_uncollect"
+        android:text="收藏"
+        />
+</RelativeLayout>

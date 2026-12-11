@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_8"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_24"
+        android:text="选择退款金额"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_h" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="@dimen/design_margin_h"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvLeft"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            android:gravity="center"
+            android:text="0"
+            android:textSize="@dimen/comm_text_size" />
+
+
+        <com.hn.library.progressbar.seek.BubbleSeekBar
+            android:id="@+id/mSeekBar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_toLeftOf="@id/mTvRight"
+            android:layout_toRightOf="@id/mTvLeft"
+            android:layout_weight="1"
+            app:bsb_max="100"
+            app:bsb_min="0"
+            app:bsb_progress="50"
+            app:bsb_second_track_color="@color/main_color_theme"
+            app:bsb_track_size="4dp" />
+
+        <TextView
+            android:id="@+id/mTvRight"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="0"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/mTvSure"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:layout_marginLeft="@dimen/dp_24"
+        android:layout_marginRight="@dimen/dp_24"
+        android:layout_marginTop="@dimen/dp_24"
+        android:background="@drawable/shape_gradient_main_max"
+        android:gravity="center"
+        android:text="确定"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_h" />
+</LinearLayout>

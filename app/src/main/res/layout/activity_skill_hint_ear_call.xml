@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent"
+    android:orientation="vertical"
+    android:id="@+id/llSkillHintRoot">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_24"
+        android:id="@+id/mViewTop"/>
+
+    <RelativeLayout
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        android:layout_marginTop="@dimen/dp_10"
+        android:id="@+id/mLlBg"
+        android:background="@drawable/icon_skill_notify_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/ivUserHeaderCard"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="8dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivUserHeader"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/icon_def_head_max"
+                app:actualImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+        <TextView
+            android:id="@+id/mTvSkillName"
+            style="@style/comm_text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_toEndOf="@+id/ivUserHeader"
+            android:layout_marginTop="@dimen/dp_12"
+            tools:text="王者荣耀" />
+        <TextView
+            android:id="@+id/mTvDot"
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            tools:text="50.00"
+            android:textSize="@dimen/comm_text_size_h"
+            android:layout_alignBaseline="@id/mTvSkillName"
+            android:textColor="@color/comm_text_color_order_price"
+            android:layout_toEndOf="@+id/mTvSkillName"/>
+        <TextView
+            android:id="@+id/mTvDotName"
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_2"
+            tools:text="银石"
+            android:layout_alignBaseline="@id/mTvDot"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/comm_text_color_order_price"
+            android:layout_toEndOf="@+id/mTvDot"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="文字+语音条"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="10sp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:paddingStart="6dp"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginBottom="8dp"
+            android:paddingEnd="6dp"
+            android:layout_below="@id/ivUserHeader"
+            android:background="@drawable/shape_bg_common_tag"
+            android:layout_toEndOf="@+id/ivUserHeader"
+            android:id="@+id/tvOrderAccompanyType"
+            android:layout_marginEnd="8dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="一小时"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="10sp"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:paddingStart="6dp"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:paddingEnd="6dp"
+            android:layout_below="@id/ivUserHeader"
+            android:background="@drawable/shape_bg_common_tag"
+            android:layout_toEndOf="@+id/tvOrderAccompanyType"
+            android:id="@+id/mTvNum"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="抢单"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/shape_main_max_radius_14"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="24dp"
+            android:id="@+id/mTvAgree"
+            />
+
+        <com.hn.library.view.ExpandView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/evExpect"
+            android:layout_toEndOf="@+id/ivUserHeader"
+            android:layout_below="@+id/tvOrderAccompanyType"
+            android:layout_toStartOf="@+id/mTvAgree"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/select_skill_hint_expand"
+            android:layout_centerHorizontal="true"
+            android:padding="8dp"
+            android:layout_below="@+id/evExpect"
+            android:id="@+id/ivExpand"/>
+
+    </RelativeLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_18_top"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="12dp"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="分享"
+        android:textColor="@color/comm_text_color_black"
+        android:textStyle="bold"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <TextView
+        android:id="@+id/mTvInviteHint"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="朋友的设备/账号是必须从未下载使用过APP哦，否则邀请可能失败～"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_marginBottom="20dp"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvWx"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_wx2"
+            android:gravity="center"
+            android:text="@string/weixin_friend"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvQQ"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_qq2"
+            android:gravity="center"
+            android:text="QQ好友"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvWxCri"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_friend"
+            android:gravity="center"
+            android:text="@string/weixin_pyq"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvQRCode"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_qr"
+            android:gravity="center"
+            android:text="推广二维码"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvShareUrl"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_url2"
+            android:gravity="center"
+            android:text="@string/copy_url"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+    </LinearLayout>
+
+<!--    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvShareUrl"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_url2"
+            android:gravity="center"
+            android:text="@string/copy_url"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+        <TextView
+            android:visibility="invisible"
+            android:id="@+id/mTvSina"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_wb"
+            android:gravity="center"
+            android:text="@string/sina"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_url2"
+            android:gravity="center"
+            android:text="@string/copy_url"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="invisible"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:drawableTop="@drawable/icon_share_url2"
+            android:gravity="center"
+            android:text="@string/copy_url"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="invisible"/>
+
+    </LinearLayout>-->
+</LinearLayout>

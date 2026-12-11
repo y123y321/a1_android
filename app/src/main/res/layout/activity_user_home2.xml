@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="360dp"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/toolbar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fitsSystemWindows="true"
+            app:contentScrim="?attr/colorPrimary"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed"
+            app:toolbarId="@+id/toolbar">
+
+            <com.hn.library.view.group.HnSquareLayout
+                android:id="@+id/mSquareTop"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/icon_userhomme_bg1">
+
+                <com.hn.library.banner.convenientbanner.ConvenientBanner
+                    android:id="@+id/mBanner"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:visibility="visible"
+                    app:autoTurningTime="5000"
+                    app:canLoop="true" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/shape_gradient_userhome" />
+                <LinearLayout
+                    android:id="@+id/mLlFans"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginBottom="@dimen/dp_36"
+                    android:paddingLeft="@dimen/dp_10"
+                    android:paddingRight="@dimen/design_margin">
+
+                    <TextView
+                        android:id="@+id/mTvFansNum"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_10"
+                        android:text="0"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size_h" />
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/design_margin_top"
+                        android:text="@string/fans"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size" />
+
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/mLlFollow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_above="@id/mLlFans"
+                    android:layout_alignParentRight="true"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/dp_10"
+                    android:layout_marginBottom="@dimen/dp_12"
+                    android:paddingRight="@dimen/design_margin">
+                    <TextView
+                        android:id="@+id/mTvFollowNum"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_10"
+                        android:text="0"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size_h" />
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/design_margin_top"
+                        android:text="@string/follow"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size" />
+
+
+
+                </LinearLayout>
+
+                <com.hn.library.view.edit.HnSkinTextView
+                    android:id="@+id/mTvId"
+                    style="@style/comm_text"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginBottom="@dimen/dp_26"
+                    android:layout_height="@dimen/dp_30"
+                    android:paddingLeft="@dimen/dp_12"
+                    android:paddingRight="@dimen/dp_12"
+                    android:background="@drawable/shape_black_t20_max"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="@dimen/comm_text_size"
+                    tools:text="ID:454545" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="wrap_content"
+                    android:id="@+id/mRecyclerGuard"
+                    android:paddingLeft="@dimen/design_margin_h"
+                    android:minWidth="@dimen/dp_90"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="98dp"
+                    android:background="@drawable/shape_white_t70_max_left"
+                    android:layout_height="@dimen/dp_36">
+
+                </androidx.recyclerview.widget.RecyclerView>
+
+                <androidx.appcompat.widget.Toolbar
+                    android:id="@+id/mRlBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="78dp"
+                    android:gravity="center_vertical"
+                    android:paddingTop="28dp"
+                    app:contentInsetLeft="0dp"
+                    app:contentInsetStart="0dp">
+
+                    <androidx.appcompat.widget.AppCompatImageButton
+                        android:id="@+id/mIvBack"
+                        style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_below="@id/mViewTop"
+                        android:src="@drawable/ic_back_black" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/mTvUserName"
+                        style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textSize="18sp"
+                        tools:text="@string/main_title" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="right"
+                        android:gravity="right"
+                        android:layout_below="@id/mViewTop">
+
+                        <androidx.appcompat.widget.AppCompatImageButton
+                            android:id="@+id/mIvMore"
+                            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_alignParentEnd="true"
+                            android:background="@color/transparent"
+                            android:src="@drawable/icon_shared" />
+
+                        <androidx.appcompat.widget.AppCompatImageButton
+                            android:id="@+id/mIvEdit"
+                            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/icon_editor2"
+                            android:layout_toStartOf="@+id/mIvMore"
+                            android:layout_marginEnd="-10dp"/>
+                    </RelativeLayout>
+
+                </androidx.appcompat.widget.Toolbar>
+
+            </com.hn.library.view.group.HnSquareLayout>
+
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <include layout="@layout/activity_user_home_content" />
+
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0fff"
+        android:scaleType="fitXY"
+        android:id="@+id/mSVGAImage"
+        app:autoPlay="true"
+       android:visibility="gone"
+        app:loopCount="0" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

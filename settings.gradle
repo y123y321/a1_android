@@ -1,0 +1,9 @@
+include ':app', ':hnLibrary', ':reslibrary', ':chatuilibrary', ':videoImLibrary',
+          'redpacketlibrary', ':module_debug', ':permission',
+        ':lib_svga2.6.1'
+include ':picturelib'
+include ':glideplugin'
+//include ':boxlibrary'
+//include ':pushlibrary'
+include ':extra'
+include ':SudMGPWrapper'

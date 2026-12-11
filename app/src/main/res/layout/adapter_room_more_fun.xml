@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_height="wrap_content">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:drawableTop="@drawable/icon_room_button_message"
+        android:gravity="center"
+        android:text="@string/room_message"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size_s" />
+</RelativeLayout>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yuyin.live.ui.gift.view.HnGiftHintAspectRatioLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rlBlindBoxV2HintRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginTop="8dp"
+    android:background="@drawable/bg_blind_box_v2_hint"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:id="@+id/llBlindBoxV2HintHeadline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toLeftOf="@id/ivBlindBoxV2Detail"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="6dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvBlindBoxV2HintTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/fivBlindBoxV2HintRewardLogo"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="4dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvBlindBoxV2HintRewardValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/ivBlindBoxV2HintDiamond"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginStart="2dp"
+            android:contentDescription="@null"
+            android:src="@drawable/dada_diamond"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvBlindBoxV2HintSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/llBlindBoxV2HintHeadline"
+        android:layout_above="@id/llBlindBoxV2Progress"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:gravity="center"
+        android:textColor="#EDE6FF"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/ivBlindBoxV2Detail"
+        android:layout_width="45dp"
+        android:layout_height="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:contentDescription="@string/blind_box_v2_detail"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/btn_blind_box_v2_detail" />
+
+    <LinearLayout
+        android:id="@+id/llBlindBoxV2Progress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="35dp"
+        android:layout_marginEnd="35dp"
+        android:layout_marginBottom="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="当前赠送"
+            android:textColor="#EDE6FF"
+            android:textSize="12sp" />
+
+        <ProgressBar
+            android:id="@+id/pbBlindBoxV2Progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="10dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:max="100"
+            android:progressDrawable="@drawable/progress_blind_box_v2" />
+
+        <TextView
+            android:id="@+id/tvBlindBoxV2ProgressValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textColor="#EDE6FF"
+            android:textSize="12sp" />
+    </LinearLayout>
+</com.yuyin.live.ui.gift.view.HnGiftHintAspectRatioLayout>

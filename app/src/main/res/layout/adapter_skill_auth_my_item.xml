@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_margin="@dimen/design_margin_h"
+    android:layout_height="wrap_content"
+    >
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="fitStart"
+        app:actualImageScaleType="centerCrop"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="false"
+        app:viewAspectRatio="1.826" />
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:textColor="@drawable/select_white_black_color_home"
+        android:textSize="@dimen/comm_text_size_h"
+        android:textStyle="bold"
+        android:visibility="gone"
+        tools:text="虚拟恋人" />
+
+    <TextView
+        android:id="@+id/mTvContent"
+        android:visibility="gone"
+        style="@style/comm_text"
+        android:layout_below="@id/mTvTitle"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/dp_2"
+        android:singleLine="false"
+        android:textColor="@drawable/select_white_black_color_home"
+        android:textSize="@dimen/comm_text_size_sh"
+        tools:text="要不要做我女朋友~" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:src="@drawable/icon_skill_auth_state"
+        android:visibility="gone" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_white_radius_12_bottom_border_1"
+        android:paddingStart="8dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="接单中"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="12sp" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvOpen"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/select_open_or_close" />
+    </RelativeLayout>
+
+</RelativeLayout>
+
+

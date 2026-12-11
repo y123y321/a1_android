@@ -1,0 +1,292 @@
+<resources>
+
+    <!--首页Tab start-->
+    <string name="main_square">首页</string>
+    <string name="main_msg">消息</string>
+    <string name="main_mine">我的</string>
+    <string name="main_community">广场</string>
+    <string name="main_live">电台</string>
+    <string name="hot_chat">倾诉</string>
+    <!--首页Tab start-->
+
+
+    <!--    数据空提示start  -->
+    <string name="now_no_data">暂无数据~</string>
+    <string name="now_no_logs">暂无记录~</string>
+    <string name="now_no_cate">暂无分类~</string>
+    <string name="now_no_head_title">还没有获得头衔哦~</string>
+    <string name="now_no_order_message">暂时没有派单消息哦~</string>
+    <string name="now_no_auth_skill">暂无可认证技能~</string>
+    <string name="now_no_rank">暂无排行~</string>
+    <string name="now_no_gift_logs">还没有收取到礼物~</string>
+    <string name="now_no_private_msg">Ni还没有私信消息哦~</string>
+    <string name="now_no_user_info">暂无个人信息~</string>
+    <string name="now_phonograph_info">暂无留声机信息~</string>
+    <string name="now_no_community_detail">暂无动态详情~</string>
+    <string name="now_no_community_delete">此动态已删除~</string>
+    <string name="now_no_community_comment_delete">此评论已删除~</string>
+    <string name="now_no_data_mine_community">快发个帖给大家助助兴哦~</string>
+    <string name="now_no_data_collect_community">曾经有个帖子没收藏，至今追悔莫及~</string>
+    <string name="now_no_data_like_community">看帖不点赞，睫毛都得断~</string>
+    <string name="now_no_data_comment_community">看帖不发言，泡妞没有钱~</string>
+    <string name="now_no_data_community_msg">还没有您的消息哦~</string>
+    <string name="now_no_data_community_gift">暂无人送礼~</string>
+    <string name="now_no_data_community_zan">暂无人点赞~</string>
+    <string name="now_no_data_community">暂无动态~</string>
+    <string name="now_no_data_follow_user_video">快去关注更多的人吧~</string>
+    <string name="no_data">暂无内容哦~</string>
+    <string name="now_no_room_set_wait_try">暂无房间设置，请稍后再试</string>
+    <string name="now_no_discount">暂无优惠券~</string>
+    <string name="now_no_skill_contribution_rank">本月无人下单~</string>
+    <!--    数据空提示end  -->
+
+
+    <!--    单位start  -->
+    <string name="ten_thousand">万</string>
+    <!--    单位end  -->
+
+    <!--账号相关start-->
+    <string name="log_out_nitify">下线通知</string>
+    <string name="login">登录</string>
+    <string name="login_phone">手机验证码登录</string>
+    <string name="login_phone_hint">无须注册，输入手机号即可登陆</string>
+    <string name="log_input_phone">请输入手机号</string>
+    <string name="log_input_okphone">请输入正确的手机号</string>
+    <string name="log_input_ver">请输入验证码</string>
+    <string name="log_input_yzm">请输入验证码</string>
+    <string name="log_aggre">我已阅读并同意</string>
+    <string name="log_pro">《用户协议》</string>
+    <string name="third_party_sdk_collect">第三方SDK收集使用说明</string>
+    <string name="user_info_list_collect">APP收集个人信息清单</string>
+    <string name="user_register_rule">用户协议</string>
+    <string name="recharge_rule">充值服务协议</string>
+    <string name="phone_account">请输入手机号</string>
+    <string name="phone_account_true">请输入正确手机号</string>
+    <string name="send_sms_success_notice_receive">发送短信成功，请注意接收~</string>
+    <string name="update_apk_hint">发现新版本</string>
+    <string name="str_version_new_upload">检测到有最新版本,确定更新吗?</string>
+    <string name="login_failure_again_login">登录状态失效(或已在其他设备登录),请重新登录</string>
+    <!--账号相关end-->
+
+    <!--用户相关start-->
+    <string name="cancel_focus">取消关注</string>
+    <string name="cancle_focus_cannot_receive_live_msg">取消关注,将收不到Ta最新动态哦,是否取消</string>
+    <!--用户相关end-->
+
+
+    <!--礼物-->
+    <string name="live_biggift_send">赠送</string>
+    <string name="live_send">发送</string>
+
+    <string name="bbs_comment_reply_num">共%1$s条回复</string>
+    <string name="community_cancle_collect">是否取消收藏此条动态</string>
+    <string name="community_delete">是否删除这条动态</string>
+    <string name="community_delete_comment">是否删除您的评论?</string>
+    <string name="publish">发布</string>
+    <string name="publish_dynamic">发动态</string>
+
+
+    <string name="i_know">我知道了</string>
+    <string name="used">使用</string>
+    <string name="location">定位</string>
+    <string name="location_you_here_if_use">定位到您在%1$s是否使用?</string>
+    <string name="hint_user">温馨提示</string>
+    <string name="live_input_chat_content">输入聊天内容</string>
+    <string name="live_input_comment_content">输入评论内容</string>
+    <string name="live_add_fri_tips">警惕：加微信、裸聊、看视频都是欺诈行为，勿信。</string>
+    <string name="ta_replay_can_send_private_msg">Ta回复后才能发送私信哦~</string>
+    <string name="app_account">雨音账户</string>
+    <string name="report">举报</string>
+    <string name="input_report_content">请输入举报内容</string>
+    <string name="please_select_report_type">请选择举报类型</string>
+    <string name="delete">删除</string>
+    <string name="delete_success">删除成功</string>
+    <string name="please_user_register_prot">请同意用户协议</string>
+    <string name="now_start_updata">立即更新</string>
+    <string name="cancel">取消</string>
+    <string name="loading">加载中...</string>
+    <string name="all_video_file">所有视频</string>
+    <string name="btn_cancel">取消</string>
+    <string name="sure">确定</string>
+
+
+    <!--<string name="app_name">Project</string>-->
+    <string name="password">0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
+    <string name="password_number">0123456789</string>
+    <string name="title_pick_date">选择日期</string>
+    <string name="date_picker_year">年</string>
+    <string name="date_picker_month">月</string>
+    <string name="date_picker_day">日</string>
+    <string name="date_picker_hour">时</string>
+    <string name="main_title">主标题</string>
+    <string name="sub_title">子标题</string>
+    <string name="i_konw">我知道了</string>
+
+    <string name="letter_yesterday">昨天&#160;</string>
+    <string name="letter_lingc">凌晨&#160;</string>
+    <string name="letter_am">上午&#160;</string>
+    <string name="letter_pm">下午&#160;</string>
+    <string name="letter_eve">晚上&#160;</string>
+    <string name="hint">提示</string>
+
+
+    <string name="message_permission_rationale">允许以下权限以便程序继续执行：\n%1$s</string>
+    <string name="message_permission_publish_dy">允许一下权限才能发布动态哦~</string>
+    <string name="message_permission_always_failed">我们需要以下权限，请在设置中为玩柚开启：\n%1$s</string>
+    <string name="permission_setting">权限设置</string>
+    <string name="install_apk_permission">请授权玩柚安装应用的权限</string>
+    <string name="install_apk_permission_to_set">自动安装失败，请前往设置-完全允许玩柚授权安装应用的权限</string>
+    <string name="upload_fail_to_weixin_upload">更新包下载失败，请前往微信玩柚公众号下载最新版本</string>
+    <string name="load_more_end">上去看看吧</string><!--到底了：）-->
+    <string name="the_file_not_exite">文件不存在</string>
+
+
+    <string name="name">昵称</string>
+    <string name="please_input_your_name">请输入您的昵称</string>
+    <string name="please_choose_your_birth">请选择您的生日</string>
+    <string name="birth">生日</string>
+    <string name="complete">完成</string>
+    <string name="skip_now_no_input">跳过，先不填写</string>
+    <string name="room_is_close">房间已关闭</string>
+
+    <string name="user_coin_not_send_gift_to_recharge">您的%1$s不足，充值后才可继续送礼，是否去充值？</string>
+    <string name="user_score_not_send_gift_to_recharge">您的积分不足，获得积分后才可继续送礼，是否去赚积分？</string>
+    <string name="user_coin_not_enough">余额不足</string>
+    <string name="user_score_not_enough">积分不足</string>
+    <string name="go_to_recharge">去充值</string>
+    <string name="go_to_get_score">赚积分</string>
+    <string name="recharge">充值</string>
+    <string name="expense">消费</string>
+    <string name="send_to">送给</string>
+    <string name="clear_all">清空</string>
+    <string name="my_music_list">我的歌单</string>
+    <string name="add_music">添加音乐</string>
+    <string name="select_music_add">添加</string>
+    <string name="share_music_room">分享音乐</string>
+    <string name="share">分享</string>
+    <string name="public_chat_send_top_hint">本次头条将消耗%1$s%2$s\n您当前头条排号为：%3$s</string>
+
+    <string name="my_bill">我的账单</string>
+    <string name="refund">退款</string>
+    <string name="submit">提交</string>
+    <string name="to_exchange">去兑换</string>
+    <string name="to_recharge">去充值</string>
+    <string name="please_set_word_intro">请设置您的文字介绍</string>
+    <string name="skill_publish_comment">发布评价</string>
+    <string name="refund_dispose">退款详情</string>
+    <string name="server_time">陪伴时间</string>
+    <string name="appeal">申诉</string>
+    <string name="to_server">开始陪伴</string>
+    <string name="submit_result">陪伴结束</string>
+    <string name="refuse_refund">拒绝退款</string>
+    <string name="refuse_reason">拒绝原因</string>
+    <string name="refuse_remark">拒绝说明</string>
+    <string name="now_no_order_detail">暂无订单详情</string>
+    <string name="now_no_order_receiving_log">还没有接单记录哦~</string>
+    <string name="now_no_order_down_log">还没有下单记录哦~</string>
+    <string name="serve_time">陪伴时间</string>
+    <string name="finish_order_num">已完成订单数</string>
+    <string name="unfinish_order_num">未完成订单数</string>
+    <string name="connection_he">联系Ta</string>
+    <string name="change_result">修改结果</string>
+    <string name="predict_income">预计收入</string>
+    <string name="result_appeal">结果驳回</string>
+    <string name="sure_server">同意陪伴</string>
+    <string name="refund_advancee_server">拒绝陪伴</string>
+    <string name="skill_defult_comment_content">这个人很懒，没有填写评价</string>
+    <string name="full_refund">全额退款</string>
+    <string name="rebates">部分退款</string>
+    <string name="please_input_refund_remark">请输入退款说明</string>
+    <string name="input_refuse_refund_remark">请输入拒绝退款说明</string>
+    <string name="order_apply_remark">简单说下你的要求，50字以内</string>
+    <string name="i_need_change_coin">我要兑换</string>
+    <string name="input_phone_or_account">请输入账号/手机号</string>
+    <string name="input_paw">请输入密码</string>
+
+    <string name="select_exchange">选择兑换</string>
+    <string name="now_no_change_skill">暂无法编辑技能</string>
+    <string name="other_have_cancel_video_call">对方已取消语音通话</string>
+    <string name="other_have_refuse_video_call">对方已拒绝语音通话</string>
+    <string name="have_hangup">已挂断</string>
+    <string name="other_have_hangup">对方已挂断</string>
+
+    <string name="expand_string">全文</string>
+    <string name="collapsed_string">收起</string>
+    <string name="load_end">没有更多数据</string>
+    <string name="load_failed">加载失败，请点我重试</string>
+    <string name="copy_success">已复制到剪贴板</string>
+    <string name="upload_file_error_please_wait">上传失败，请稍后重试</string>
+
+    <string name="accompany_project">陪伴项目</string>
+    <string name="accompany_all">全部陪伴</string>
+    <string name="accompany_project_dian">陪伴项目：</string>
+    <string name="accompany_receiver">玩柚达人</string>
+    <string name="level">等级</string>
+    <string name="other">其他</string>
+    <string name="accompany_type">陪伴方式：</string>
+    <string name="accompany_type_no">陪伴方式</string>
+    <string name="accompany_time">陪伴时长：</string>
+    <string name="accompany_time_no">陪伴时长</string>
+    <string name="order_under_time_dian">下单时间：</string>
+    <string name="word">文字</string>
+    <string name="other_expectation">其他期望</string>
+    <string name="pay">支付</string>
+    <string name="this_skill_can_not_down_order">该技能暂不支持接单</string>
+    <string name="do_not_down_order_to_mine">不能给自己下单哦~</string>
+    <string name="sure_pay">确认支付</string>
+    <string name="apply_small_ear">申请达人</string>
+    <string name="buy_accompany">购买陪伴</string>
+    <string name="forbid_account">封号</string>
+    <string name="look_comm">查看评价</string>
+    <string name="order_receiving">接单</string>
+    <string name="order_receiving_log">接单记录</string>
+    <string name="order_log">订单记录</string>
+    <string name="order_receiving_detail">接单详情</string>
+    <string name="order_down_detail">下单详情</string>
+    <string name="refuse">拒绝</string>
+    <string name="income">收入</string>
+    <string name="copy">复制</string>
+    <string name="order_number">订单编号</string>
+    <string name="order_under_time">下单时间</string>
+    <string name="order_start_time">开始时间</string>
+    <string name="order_finish_time">结束时间</string>
+    <string name="now_to_server">立即服务</string>
+    <string name="ckeck_balance">查询余额</string>
+    <string name="order_down_log">下单记录</string>
+    <string name="cancel_order">取消订单</string>
+    <string name="sure_over">确认完成</string>
+    <string name="sure_result">确认结果</string>
+    <string name="again_down_order">再下一单</string>
+    <string name="again_try">重试</string>
+    <string name="comment">评价</string>
+    <string name="payment_alipay">支付宝支付</string>
+    <string name="payment_wechat">微信支付</string>
+    <string name="quit_app">退出APP</string>
+
+    <!--心动信号-->
+    <string name="boss_hang_up_voice_hint">服务还没结束哦，真的要离开吗？</string>
+    <string name="change_technician_hint">网络一线牵，珍惜这段缘!\n真的要狠心换一位达人吗?</string>
+    <string name="change_technician_cancel_hint">狠心换掉</string>
+    <string name="change_technician_confirm_hint">我点错了</string>
+    <string name="call_tips_boss">为了维护良好的绿色交友平台，严禁挑逗，性暗示。\n如对本次服务不满意，结束后请联系客服进行处理。</string>
+    <string name="call_tips_normal">为了维护良好的绿色交友平台，严禁挑逗，性暗示。</string>
+    <string name="call_dropped">通话中断…</string>
+    <string name="call_dropped_tips">好像出现了一些问题打断了通话，去找TA聊聊吧～</string>
+
+    <!--达人视角相关-->
+    <string name="normal_hang_up_voice_hint">服务还没结束确定要离开吗，\n主动离开将会受到平台惩罚。</string>
+    <string name="normal_determine_hint">狠心离开</string>
+    <string name="normal_cancel_hint">我点错了</string>
+    <string name="normal_call_voice_count_down">剩余通话时长%s</string>
+    <string name="normal_leave_hint">老板正在考虑要不要续单哦，\n真的要离开吗？</string>
+
+    <!--丛林寻宝规则-->
+    <string name="lucky_bag_gift_probability">礼物概率</string>
+    <string name="lucky_bag_gift_probability_des">1、丛林福袋仅可以为主播开启，开启后将为主播随机送出一款礼物。\n\n2、开启后主播将收到开出礼物实际价值的魅力值及金币，自己将获得福袋对应的财富值。</string>
+    <string name="lucky_bag_gift_award">寻宝之旅，隐藏奖励</string>
+    <string name="lucky_bag_gift_award_des">1、主播集齐一定数量的丛林之星可额外获取相应价值的礼物。\n\n2、礼物将累计获取，每集齐36颗自动清零重新开始。</string>
+    <string name="lucky_bag_rule_title">玩法说明</string>
+    <string name="lucky_bag_rule_des">1、在使用金币购买福袋后，用户所获得的虚拟礼物即由系统确定完成，平台不提供任何更改、退回、撤销等服务。用户不得要求平台或主播退还所消费的金币及虚拟礼物。\n\n2、开福袋所消耗的金币，将100%用于福袋礼物。\n\n3、福袋功能属于概率游戏，风险及后果需个人承担，建议用户合理参与，请勿沉迷。\n\n4、平台对未成年人未经许可擅自使用福袋服务过程中及所产生的一切后果不承担任何责任。\n\n5、如果用户不同意平台对本说明的相关条款所做的修改，用户有权停止使用福袋功能，如继续使用此功能，则视为用户接受本说明所做的修改。\n\n6、对免责声明的解释，修改及更新权均属于平台所有。</string>
+
+    <string name="gift_tip">送出%1$s</string>
+</resources>

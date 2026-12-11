@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--白天模式主题色-->
+    <color name="colorPrimary">#ffffff</color>
+    <color name="colorPrimaryDark">@color/main_color_theme</color>
+    <color name="colorAccent">@color/main_color_theme</color>
+    <color name="transparent">#00000000</color>
+
+
+    <!--alert-->
+    <color name="alerter_default_success_background">#4CAF50</color>
+    <color name="alert_default_error_background">#F44336</color>
+    <color name="alert_default_text_color">@android:color/white</color>
+    <color name="alert_default_icon_color">@android:color/white</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#ffffff</color>
+    <color name="white_tran_16">#29ffffff</color>
+    <color name="search_bg">#F6F8FA</color>
+
+
+    <!--主题颜色-->
+    <color name="main_color">#F4F5FA</color>
+    <color name="main_color_half">#7FF4F5FA</color>
+    <color name="main_bg">#FFF4F5FA</color>
+    <color name="main_color_theme">#88D0FA</color>
+    <color name="main_color_gradient_theme">#B6A9F8</color>
+    <color name="main_color_theme_tra_50">#7f7A62F6</color>
+    <color name="main_color_theme_tra_70">#4c7A62F6</color>
+    <color name="main_color_theme_tra_80">#337A62F6</color>
+    <color name="main_color_theme_tra_85">#257A62F6</color>
+    <color name="main_color_theme_tra_90">#197A62F6</color>
+    <color name="main_toolbar_color">#ffffff</color>
+    <color name="main_color_theme_light">#F3EEFF</color>
+    <!--条目背景色-->
+    <color name="main_item_bg">#ffffff</color>
+    <color name="main_line_bg">#f4f5fa</color>
+    <color name="main_button_bg">@color/main_color_theme</color>
+    <color name="main_line_h_bg">#f4f5fa</color>
+    <color name="community_detail_bg">#0E0E0E</color>
+
+    <!--其它颜色-->
+    <color name="f0f0f0">#f0f0f0</color>
+    <color name="status_bg">#4cffffff</color>
+
+
+    <!--字体颜色-->
+    <color name="comm_text_color_black_mes">#A8ABB5</color>
+    <color name="comm_text_color_main">@color/main_color_theme</color>
+    <color name="comm_text_color_black">#2b273a</color>
+    <color name="comm_text_color_black_hss">#4c3a4c</color>
+    <color name="comm_text_color_black_hs">#5d5b65</color>
+    <color name="comm_text_color_black_hs_t50">#7f5d5b65</color>
+    <color name="comm_text_color_black_hhs">#969799</color>
+    <color name="comm_text_color_black_s">#acacac</color>
+    <color name="comm_text_color_black_s_90">#19acacac</color>
+    <color name="comm_text_color_black_s_50">#7Facacac</color>
+    <color name="comm_text_color_black_333333">#333333</color>
+    <color name="comm_text_color_black_666666">#666666</color>
+    <color name="comm_text_color_black_999999">#999999</color>
+    <color name="comm_text_color_black_ss">#cccccc</color>
+    <color name="comm_text_color_black_ff161823">#FF161823</color>
+
+    <color name="comm_text_color_red">#FF4281</color>
+    <color name="comm_text_color_red_s">#ff5278</color>
+    <color name="comm_text_color_red_delete">#FFFF2424</color>
+    <color name="comm_text_color_white">#ffffff</color>
+    <color name="comm_text_color_white_t80">#33ffffff</color>
+    <color name="comm_text_color_white_t70">#4cffffff</color>
+    <color name="comm_text_color_white_t60">#66ffffff</color>
+    <color name="comm_text_color_white_t40">#99ffffff</color>
+    <color name="comm_text_color_white_t50">#7fffffff</color>
+    <color name="comm_text_color_white_t30">#b2ffffff</color>
+    <color name="comm_text_color_white_t20">#ccffffff</color>
+    <color name="comm_text_color_white_s">#eeeeee</color>
+    <color name="comm_text_color_white_94ffffff">#94ffffff</color>
+    <color name="comm_text_color_yellow">#fbcf21</color>
+    <color name="comm_text_color_green">#08d5b2</color>
+    <color name="comm_text_color_red_h">#FFFF3737</color>
+    <color name="comm_text_color_yellow_h">#FFFFBF3C</color>
+    <color name="comm_text_color_black_131415">#131415</color>
+    <color name="comm_text_color_black_c5c5c5">#c5c5c5</color>
+    <color name="comm_text_color_red_FFFE2B54">#FFFE2B54</color>
+
+    <color name="comm_text_color_order_price">#FF6B64</color>
+    <color name="comm_bg_ccc">#BFA5FC</color>
+
+    <color name="comm_text_color_rich">#FFFF8106</color>
+    <color name="comm_text_color_charm">#FFF33D60</color>
+    <color name="color_msg_forbidden">#FF3737</color>
+    <color name="comm_text_color_gray_888A95">#888A95</color>
+
+
+
+    <!--公共背景颜色-->
+    <color name="comm_bg_main">@color/main_color</color>
+    <color name="comm_bg_ddd">#dddddd</color>
+    <color name="comm_bg_2D2D3B">#2D2D3B</color>
+
+    <color name="comm_line_main">@color/comm_text_color_main</color>
+    <color name="comm_stroke_color">#FFCCCBD0</color>
+
+    <color name="tab_color_selected">@color/comm_text_color_main</color>
+    <color name="tab_color_unselect">@color/comm_text_color_black_s</color>
+
+    <!--透明色调-->
+    <color name="alp_black">#1e000000</color>
+    <color name="alp_white">#ccffffff</color>
+
+    <!-- 没有被渐变填充区域的颜色 -->
+    <color name="mpc_start_color">#FF00FFED</color>
+    <color name="mpc_end_color">#FFED00FF</color>
+    <color name="mpc_default_color">#1AFFFFFF</color>
+
+    <color name="room_text_color_notice_yellow">#FFEAEA53</color>
+    <color name="room_text_color_green">#29EB80</color>
+    <color name="room_text_color_yellow">#FFFF00</color>
+    <color name="room_text_color_reds">#FF71B4</color>
+    <color name="room_text_color_blues">#3EC6FF</color>
+
+    <color name="room_text_color_owner">@color/main_color_theme</color>
+    <color name="room_text_color_admin">#ffffa115</color>
+    <color name="room_text_color_superadmin">#ffFF6666</color>
+    <color name="room_mic_coin_color">#F95353</color>
+
+
+    <color name="gift_dialog_yellow">#FDDF16</color>
+
+
+    <color name="mq_chat_right_bubble">@color/main_color_theme</color>
+    <color name="mq_activity_title_textColor">@color/comm_text_color_black</color>
+
+
+    <color name="message_auditing">#FF3EDEFE</color>
+    <color name="message_auditing_tra">#7f3EDEFE</color>
+    <color name="message_audit_nopass">#FFFF7878</color>
+    <color name="message_audit_nopass_tra">#7fFF7878</color>
+
+
+    <color name="room_tip_normal">#FF52DF92</color>
+    <color name="room_tip_friend">#FFFF71B4</color>
+    <color name="room_tip_music">#FF6FDFFF</color>
+    <color name="room_tip_team">#FF9966FF</color>
+    <color name="room_tip_radio">#FFFFB75A</color>
+    <color name="room_tip_order">#FFFFB75A</color>
+
+    <color name="room_tip_normal_tra">#D2FFEA</color>
+    <color name="room_tip_friend_tra">#FFE1EF</color>
+    <color name="room_tip_music_tra">#CEF4FF</color>
+    <color name="room_tip_team_tra">#E6E4FF</color>
+    <color name="room_tip_radio_tra">#FFF8C9</color>
+
+
+    <color name="room_boss_bg">#F7B500</color>
+
+
+    <color name="room_boy_color">#3EC6FF</color>
+    <color name="room_mic_color">#19000000</color>
+    <color name="room_girl_color">#FF71B4</color>
+
+    <!--标签-->
+    <color name="comm_color_tip">#FF6B64</color>
+    <!--在线-->
+    <color name="comm_color_online_bg">#29EB80</color>
+    <color name="comm_color_offline_bg">#E5E5E5</color>
+    <!--关注-->
+    <color name="comm_color_follow">#FF6B64</color>
+    <color name="comm_color_followed">#999999</color>
+    <color name="zy_text_color_s">#A8ABB5</color>
+    <color name="skill_text_color">#0D0C20</color>
+    <color name="voice_tip_color">#FF6B64</color>
+    <color name="mine_statusbar_color">#070E38</color>
+    <color name="statusbar_color_other">#26221F</color>
+
+    <color name="knighthood_color">#7891FF</color>
+
+    <color name="community_zan_select_color">#ffFF6B64</color>
+
+
+    <color name="bg_home_top_msg_tip">#66000000</color>
+
+    <color name="color_pink">#FF7FC1</color>
+    <color name="color_blue">#80D9FF</color>
+    <color name="color_gay">#9F7FFF</color>
+
+
+    <color name="tab_color_gay">@color/main_color_theme</color>
+    <color name="tab_color_orange">#FF6B64</color>
+    <color name="tab_color_blue">#3EC6FF</color>
+    <color name="tab_color_pink">#FF71B4</color>
+
+    <color name="rank_color_white">#7Fffffff</color>
+    <color name="color_send_gift_fly">#FDFE5D</color>
+
+    <color name="room_online_follow">#7FFFFFFF</color>
+
+    <color name="skill_girl">#FFC3DF</color>
+    <color name="skill_boy">#B3E9FF</color>
+
+    <color name="pk_red_left">#FF459A</color>
+    <color name="pk_red_right">#FF71D1</color>
+    <color name="pk_blue_left">#70CEFF</color>
+    <color name="pk_blue_right">#3E8CF6</color>
+    <color name="pk_fail">#C7C7C7</color>
+    <color name="pk_fail_deep">#8C8C8C</color>
+
+    <color name="home_party_pk_week_2">#FF5959</color>
+    <color name="comm_room_text_blue">#00FFEB</color>
+
+    <color name="color_half_transparent">#80000000</color>
+    <color name="color_transparent_7">#B2000000</color>
+
+    <color name="color_alchemical">#fffae0a9</color>
+    <color name="color_alchemical_unselect">#AC7562</color>
+
+
+    <color name="color_nugget_luck_start">#FFF282</color>
+    <color name="color_nugget_luck_end">#FF743E</color>
+    <color name="color_nugget_dream_start">#66FFFD</color>
+    <color name="color_nugget_dream_end">#D42AFF</color>
+    <color name="color_nugget_luck_text">#fff5d7af</color>
+    <color name="color_nugget_luck_text_50">#7ff5d7af</color>
+    <color name="color_nugget_dream_text">#AFDAF5</color>
+    <color name="color_nugget_dream_text_50">#7FAFDAF5</color>
+    <color name="color_nugget_luck_text_input">#FBC508</color>
+    <color name="color_nugget_dream_text_input">#AFDAF5</color>
+    <color name="color_nugget_luck_text_coin">#7FFFEED7</color>
+    <color name="color_nugget_dream_text_coin">#7FAFDAF5</color>
+
+    <color name="color_turntable_energy_text">#82ECFF</color>
+
+    <color name="color_fans_group_brand_text_1">#379446</color>
+    <color name="color_fans_group_brand_text_2">#0963D1</color>
+    <color name="color_fans_group_brand_text_3">#D04B02</color>
+    <color name="color_fans_group_brand_text_4">#981370</color>
+    <color name="color_fans_group_brand_text_5">#652BF0</color>
+    <color name="color_fans_group_brand_text_6">#C01610</color>
+
+    <color name="color_relation_ship_lovers_text">#ff79d2</color>
+    <color name="color_relation_ship_friend_text">#9575FF</color>
+    <color name="color_relation_ship_confidante_text">#FF89B4</color>
+    <color name="color_relation_ship_brother_text">#3EC6FF</color>
+    <color name="color_relation_ship_attendant_text">#BA8E73</color>
+
+    <color name="color_relation_ship_lovers_text_t10">#19ff79d2</color>
+    <color name="color_relation_ship_friend_text_t10">#199575FF</color>
+    <color name="color_relation_ship_confidante_text_t10">#19FF89B4</color>
+    <color name="color_relation_ship_brother_text_t10">#193EC6FF</color>
+    <color name="color_relation_ship_attendant_text_t10">#19BA8E73</color>
+
+    <color name="color_circle_progress">#EBEBEB</color>
+    <color name="color_line_vertical">#F2F2F2</color>
+
+    <!--置顶背景颜色-->
+    <color name="color_mes_top">#FAFAFA</color>
+
+    <color name="heartbeat_alert_dialog_text_color">#EFFFFE</color>
+    <color name="heartbeat_alert_dialog_text_light_color">#7BD8FA</color>
+    <color name="heartbeat_alert_dialog_cancel_solid_color">#322D74</color>
+    <color name="heartbeat_alert_dialog_cancel_stroke_color">#7161C7</color>
+    <color name="heartbeat_alert_dialog_cancel_text_color">#7161C7</color>
+    <color name="heartbeat_alert_dialog_confirm_start_color">#F26AFF</color>
+    <color name="heartbeat_alert_dialog_confirm_end_color">#766BFF</color>
+
+    <color name="super_rich_in_room">#FFFF47</color>
+    <color name="super_rich_not_in_room">#E20900</color>
+    <color name="super_rich_rank_text">#f3d19a</color>
+    <color name="super_rich_rank_text_t50">#7ff3d19a</color>
+
+    <color name="heartbeat_normal_text_color">#FF92A8</color>
+    <color name="heartbeat_boss_text_color">#6CACFF</color>
+    <color name="heartbeat_boy_user_color">#6CACFF</color>
+
+    <color name="heartbeat_discount_tag_text_color">#FD6292</color>
+    <color name="lucky_bag_awards_tips_color">#DAFFDB</color>
+    <color name="lucky_bag_recharge_color_color">#FFD63E</color>
+    <color name="lucky_bag_count_color">#FFF3E4</color>
+    <color name="lucky_bag_game_tips_color">#7fE3FFD2</color>
+    <color name="lucky_bag_jungle_star_count_color">#0D5A2F</color>
+    <color name="lucky_bag_current_jungle_star_count_color">#A54A00</color>
+    <color name="lucky_bag_rule_title_color">#DEFCF1</color>
+    <color name="lucky_bag_rule_text_color">#83D8B9</color>
+    <color name="lucky_bag_rule_text_color_tran85">#D983D8B9</color>
+
+    <color name="gift_bg_color">#f205001A</color>
+    <color name="table_unselected">#9497A1</color>
+
+    <color name="skill_color">#66000000</color>
+    <color name="skill_color1">#B369E7FF</color>
+    <color name="skill_color2">#B3668FFF</color>
+    <color name="skill_color3">#B3FFD369</color>
+    <color name="skill_color4">#B3FF6780</color>
+    <color name="skill_color5">#B3ECFFCA</color>
+    <color name="publichat_top">#352667</color>
+
+</resources>

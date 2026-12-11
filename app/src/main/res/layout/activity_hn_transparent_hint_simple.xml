@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_half_transparent"
+    android:id="@+id/rlRootView">
+
+    <LinearLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_centerInParent="true"
+        android:background="@drawable/shape_white_radius_dialog">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="温馨提示"
+            android:textColor="#2F2F2F"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:visibility="visible"
+            android:layout_marginBottom="16dp"
+            android:id="@+id/tvTitle"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginBottom="24dp"
+            android:id="@+id/mTvHintContent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:lineSpacingExtra="@dimen/design_margin_top"
+            tools:text="否确定币？是否确定兑换1000钻石？"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            android:id="@+id/mTvRight"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginStart="10dp"
+            android:gravity="center"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="wo知道了"
+            android:background="@drawable/shape_bg_comm_dialog_sure"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            android:layout_marginBottom="24dp" />
+    </LinearLayout>
+</RelativeLayout>

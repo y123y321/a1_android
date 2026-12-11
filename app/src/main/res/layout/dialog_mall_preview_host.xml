@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/rlRoot"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:layout_width="match_parent"
+        android:layout_height="230dp"
+        android:scaleType="centerCrop"
+        android:layout_centerInParent="true"
+        android:id="@+id/mSVGARoomHostBg"
+        app:autoPlay="true"
+        app:loopCount="0"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHost"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            android:scaleType="fitCenter"
+            app:actualImageScaleType="fitCenter"
+            app:failureImageScaleType="fitCenter"
+            app:placeholderImageScaleType="fitCenter"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvLoadingText"
+        android:text="@string/loading"
+        android:textColor="@color/comm_text_color_white"
+        android:layout_centerInParent="true"
+        android:textSize="20sp"/>
+
+</RelativeLayout>

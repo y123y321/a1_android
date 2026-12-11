@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@drawable/icon_shape_giftwall_tips"
+    android:layout_gravity="center_horizontal"
+    >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="礼物守护者"
+        android:textSize="12sp"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1.礼物点亮周期内累计赠送最多的用户为礼物的守护者；\n2.若赠送数量并列，则最新赠送的用户为守护者；"
+        android:textSize="10sp"
+        android:textColor="@color/white"/>
+</LinearLayout>

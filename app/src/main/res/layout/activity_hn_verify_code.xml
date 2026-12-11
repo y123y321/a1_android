@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/tvVerifyTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="19dp"
+        android:text="请输入验证码"
+        android:textColor="@color/skill_text_color"
+        android:textSize="27sp"
+        android:textStyle="bold" />
+
+    <com.hn.library.view.edit.SplitEditText
+        android:id="@+id/splitEditText"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_60"
+        android:layout_below="@+id/tvVerifyTitle"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="81dp"
+        android:layout_marginEnd="16dp"
+        android:inputType="number"
+        android:textColor="@color/skill_text_color"
+        app:setBorderColor="@color/comm_text_color_black_hs"
+        app:setBorderCornerRadius="12dp"
+        app:setBorderStyle="box"
+        app:setBoxBackgroundColor="@color/transparent"
+        app:setFakeBoldText="true"
+        app:setInputBorderColor="@color/transparent"
+        app:setTextStyle="plain_text" />
+
+    <TextView
+        android:id="@+id/tvVerifyHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/splitEditText"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="32dp"
+        android:text="短信验证码已发送到 ********"
+        android:textColor="@color/comm_text_color_black_mes"
+        android:textSize="14sp" />
+
+
+    <TextView
+        android:id="@+id/tvTimeCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/splitEditText"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="18dp"
+        android:text=""
+        android:textColor="@color/tab_color_unselect"
+        android:textSize="14sp" />
+
+</RelativeLayout>

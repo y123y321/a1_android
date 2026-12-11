@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.HnSquareLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginLeft="@dimen/design_margin_h"
+    android:layout_marginRight="@dimen/design_margin_h">
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="4dp" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvDelete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:padding="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/icon_delete_select_img">
+
+    </com.hn.library.view.image.HnImageView>
+</com.hn.library.view.group.HnSquareLayout>

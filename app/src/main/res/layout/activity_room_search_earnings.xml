@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="98dp"
+            android:background="@drawable/icon_exchange_bg"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/all_room_earnings"
+                android:textColor="@color/comm_text_color_white" />
+
+            <TextView
+                android:id="@+id/mTvAllEarning"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:text="0.00"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_title"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_10"
+            android:background="@color/main_line_h_bg" />
+
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_10"
+            android:gravity="center"
+            android:text="@string/all_logs"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_marginTop="@dimen/dp_10"
+            android:background="@color/main_line_h_bg" />
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/mRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </LinearLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

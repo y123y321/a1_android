@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:paddingBottom="@dimen/design_margin"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/mRlFrame"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:drawableBottom="@drawable/icon_mall_integral_type_bg"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:text="@string/integral_frame"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <TextView
+                    android:id="@+id/mTvFrameMore"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp_12"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:padding="@dimen/design_margin_top"
+                    android:text="@string/look_more"
+                    android:textColor="@color/comm_text_color_black_s" />
+
+            </RelativeLayout>
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerFrame"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_10">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+
+            <RelativeLayout
+                android:id="@+id/mRlBubble"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:drawableBottom="@drawable/icon_mall_integral_type_bg"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:text="@string/integral_bubble"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <TextView
+                    android:id="@+id/mTvBubbleMore"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp_12"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:padding="@dimen/design_margin_top"
+                    android:text="@string/look_more"
+                    android:textColor="@color/comm_text_color_black_s" />
+
+            </RelativeLayout>
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerBubble"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_s">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+
+            <RelativeLayout
+                android:id="@+id/mRlMount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:drawableBottom="@drawable/icon_mall_integral_type_bg"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:text="@string/integral_mount"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <TextView
+                    android:id="@+id/mTvMountMore"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp_12"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:padding="@dimen/design_margin_top"
+                    android:text="@string/look_more"
+                    android:textColor="@color/comm_text_color_black_s" />
+
+            </RelativeLayout>
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerMount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_s">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+            <RelativeLayout
+                android:id="@+id/mRlEnter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:drawableBottom="@drawable/icon_mall_integral_type_bg"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:text="@string/integral_mount"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <TextView
+                    android:id="@+id/mTvEnterMore"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp_12"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:padding="@dimen/design_margin_top"
+                    android:text="@string/look_more"
+                    android:textColor="@color/comm_text_color_black_s" />
+
+            </RelativeLayout>
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerEnter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_s">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+            <RelativeLayout
+                android:id="@+id/mRlSpeck"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:drawableBottom="@drawable/icon_mall_integral_type_bg"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:text="@string/integral_mount"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/comm_text_size_h" />
+
+                <TextView
+                    android:id="@+id/mTvSpeckMore"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp_12"
+                    android:drawablePadding="-23dp"
+                    android:gravity="center"
+                    android:padding="@dimen/design_margin_top"
+                    android:text="@string/look_more"
+                    android:textColor="@color/comm_text_color_black_s" />
+
+            </RelativeLayout>
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerSpeck"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_s">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+
+        </LinearLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

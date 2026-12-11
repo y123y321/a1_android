@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="6dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="13dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/userIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/levelTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="19dp"
+        android:paddingHorizontal="4dp"
+        android:textColor="@color/white"
+        android:textSize="8sp"
+        android:textStyle="bold"
+        app:stv_corner="6dp"
+        app:stv_stroke_color="#FF9937"
+        app:stv_stroke_width="0.5dp" />
+</RelativeLayout>

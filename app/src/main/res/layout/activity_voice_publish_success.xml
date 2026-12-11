@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/icon_voice_publish_bg"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_24">
+
+        <ImageView
+            android:id="@+id/iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_voice_success_em" />
+
+        <ImageView
+            android:id="@+id/mTvAnim"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="-14dp"
+            android:layout_toRightOf="@id/iv"
+            android:src="@drawable/icon_voice_success_dian" />
+    </RelativeLayout>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_20"
+        android:text="发布成功"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="22sp" />
+
+    <com.hn.library.view.roundbutton.RoundButton
+        android:id="@+id/mTvMoreVoice"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_28"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/design_margin"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin"
+        android:text="@string/look_more_voice"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        app:btnCornerRadius="stadium"
+        app:btnPressedRatio="0.8"
+        app:btnSolidColor="#40ffffff" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/mLoadingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/dp_30"
+        android:background="@drawable/shape_white_radius_10_top_t90"
+        app:isFirstVisible="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/dp_20">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:text="TA们都在这里嗨" />
+
+                <TextView
+                    android:id="@+id/mTvMoreRoom"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:padding="@dimen/design_margin_h"
+                    android:text="查看全部"
+                    android:textColor="@color/comm_text_color_black_hs" />
+            </RelativeLayout>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/dp_12"
+                android:layout_marginRight="@dimen/dp_12"
+                android:layout_marginTop="@dimen/dp_10">
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </LinearLayout>
+    </com.hn.library.loadstate.HnLoadingLayout>
+</LinearLayout>

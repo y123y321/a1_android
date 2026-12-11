@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_height="78dp"
+    android:orientation="horizontal">
+    <TextView
+        android:layout_width="26dp"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_centerVertical="true"
+        style="@style/comm_text"
+        android:text="1"
+        android:textStyle="bold"
+        android:id="@+id/mTvNumber"
+        android:textSize="@dimen/comm_text_size_h"
+        android:layout_height="wrap_content"/>
+    <com.hn.library.view.group.HnSquareLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="@dimen/dp_54"
+        android:layout_toRightOf="@id/mTvNumber"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="-4dp"
+        android:layout_marginRight="@dimen/dp_14"
+        android:layout_height="wrap_content">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="@dimen/dp_44"
+            android:layout_height="@dimen/dp_44"
+            android:layout_gravity="center"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_head_max"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:roundAsCircle="true"
+            fresco:roundingBorderWidth="0dp" />
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:id="@+id/mIvRank"
+            android:src="@drawable/icon_community_gift_rank1"/>
+    </com.hn.library.view.group.HnSquareLayout>
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImage"
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="@dimen/dp_40"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginLeft="@dimen/dp_10"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false" />
+
+    <TextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:ellipsize="end"
+        android:maxLength="10"
+        android:paddingRight="66dp"
+        android:layout_toLeftOf="@id/mIvImage"
+        android:layout_toRightOf="@id/mRlHead"
+        android:layout_marginTop="@dimen/dp_20"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="按实际按实际的好事按实际的好事按实际的好事按实际的好事的好事" />
+    <TextView
+        android:id="@+id/mTvGiftName"
+        style="@style/comm_text"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_toLeftOf="@id/mIvImage"
+        android:layout_toRightOf="@id/mRlHead"
+        android:layout_alignParentBottom="true"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@color/comm_text_color_black_hs"
+        tools:text="aasasdasdasdsad" />
+
+</RelativeLayout>

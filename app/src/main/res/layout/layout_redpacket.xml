@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="140dp"
+    android:layout_height="140dp">
+
+    <ImageView
+        android:id="@+id/mIvRedpacketAnim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:layout_margin="@dimen/design_margin_top"
+        android:src="@drawable/icon_redpacket_light" />
+
+    <ImageView
+        android:id="@+id/mIvRedpacket"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:scaleType="center"
+        android:src="@drawable/icon_redpacket_button_2" />
+
+    <com.coorchice.library.SuperTextView
+        style="@style/comm_text"
+        android:id="@+id/mTvRedpacketCount"
+        android:layout_width="68dp"
+        android:layout_height="@dimen/design_margin"
+        android:layout_below="@id/mIvRedpacket"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:gravity="center"
+        android:text="100s 后消失"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        app:stv_corner="@dimen/design_margin_s"
+        app:stv_solid="#8c000000" />
+</RelativeLayout>

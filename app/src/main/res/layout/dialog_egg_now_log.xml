@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shape_0e_radius_8"
+
+
+    android:orientation="vertical"
+    android:padding="@dimen/dp_10">
+
+    <ImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_egg_close" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/design_margin_h"
+        android:textColor="@color/white"
+        android:text="@string/egg_now_winning_log"
+        android:textSize="@dimen/comm_text_size_h" />
+
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/design_margin_h"
+        app:isFirstVisible="true">
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/dp_10"
+            android:background="@drawable/shape_1b_radius_8">
+
+        </androidx.recyclerview.widget.RecyclerView>
+
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+</LinearLayout>
+

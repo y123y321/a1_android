@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="130dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/live_room_set_dialog_topic_bg"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingBottom="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="人声"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:gravity="center_vertical"
+            />
+        <com.hn.library.progressbar.seek.BubbleSeekBar
+            android:id="@+id/sbUserVoice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            app:bsb_max="100"
+            app:bsb_track_color="#FFD7D7D7"
+            app:bsb_second_track_color="@color/main_color_theme"
+            app:bsb_thumb_color="@color/main_color_theme"
+            app:bsb_min="0"
+            app:bsb_progress="50"
+            app:bsb_thumb_radius="@dimen/design_margin_h"
+            app:bsb_thumb_radius_on_dragging="@dimen/design_margin_h"
+            app:bsb_track_size="6dp"
+            app:bsb_second_track_size="4dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+       >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="音乐"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:gravity="center_vertical"
+            />
+        <com.hn.library.progressbar.seek.BubbleSeekBar
+            android:id="@+id/sbMusicVoice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            app:bsb_max="100"
+            app:bsb_track_color="#FFD7D7D7"
+            app:bsb_second_track_color="@color/main_color_theme"
+            app:bsb_thumb_color="@color/main_color_theme"
+            app:bsb_min="0"
+            app:bsb_progress="50"
+            app:bsb_thumb_radius="@dimen/design_margin_h"
+            app:bsb_thumb_radius_on_dragging="@dimen/design_margin_h"
+            app:bsb_track_size="6dp"
+            app:bsb_second_track_size="4dp" />
+    </LinearLayout>
+
+</LinearLayout>

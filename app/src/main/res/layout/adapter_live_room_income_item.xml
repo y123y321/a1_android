@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_below="@+id/tvLookCoin"
+    android:layout_marginTop="16dp">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_live_room_income_left"
+            android:padding="12dp"
+            android:layout_centerVertical="true"
+            android:id="@+id/ivToLeft"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_live_room_income_right"
+            android:padding="12dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:id="@+id/ivToRight"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="2021年4月"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:layout_toEndOf="@+id/ivToLeft"
+            android:layout_toStartOf="@+id/ivToRight"
+            android:gravity="center"
+            android:id="@+id/tvDateTitle"
+            />
+    </RelativeLayout>
+    
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/main_color"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="本月总流水"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="12sp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="28dp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="1000.00"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="4dp"
+        android:layout_marginStart="16dp"
+        android:drawableStart="@drawable/icon_coin_36"
+        android:drawablePadding="4dp"
+        android:id="@+id/tvTotalIncome"
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/rvIncomeInfo"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="32dp" />
+
+</LinearLayout>

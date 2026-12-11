@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_height="wrap_content">
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:id="@+id/mIvAnim"
+            android:src="@drawable/icon_gift_activity_dialog_anim"
+            android:scaleType="fitXY"
+            android:layout_height="match_parent"/>
+        <ImageView
+            android:layout_width="132dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/icon_gift_activity_dialog_item_bg"
+            android:layout_height="106dp"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvItemImg"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="false"
+            />
+
+    </com.hn.library.view.group.HnSquareLayout>
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvItemName"
+        android:textColor="@color/comm_text_color_white"
+        android:layout_marginTop="-20dp"
+        android:singleLine="false"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:text="核桃仁x1"
+        android:gravity="center"
+        />
+</LinearLayout>

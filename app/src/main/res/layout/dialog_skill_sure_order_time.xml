@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/design_margin">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <TextView
+            android:id="@+id/mTvCancel"
+            style="@style/comm_text"
+            android:padding="@dimen/dp_10"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_centerInParent="true"
+            android:text="@string/choose_service_time"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_alignParentRight="true"
+            android:padding="@dimen/dp_10"
+            android:text="@string/sure"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="@dimen/comm_text_size_h" />
+    </RelativeLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/timepicker"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white"
+        android:gravity="center"
+        android:minHeight="150dp"
+        android:orientation="horizontal">
+
+        <com.hn.library.picker.wheel.WheelView
+            android:id="@+id/mWheelDay"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.96" />
+
+        <com.hn.library.picker.wheel.WheelView
+            android:id="@+id/mWheelHour"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <com.hn.library.picker.wheel.WheelView
+            android:id="@+id/mWheelMin"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+</LinearLayout>

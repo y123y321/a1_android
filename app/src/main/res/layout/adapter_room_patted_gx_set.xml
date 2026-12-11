@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coorchice.library.SuperTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_28"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:textColor="@color/comm_text_color_white"
+    android:id="@+id/mTvGx"
+    android:gravity="center"
+    android:layout_margin="@dimen/design_margin_top"
+    android:paddingHorizontal="@dimen/dp_2"
+    app:stv_corner="@dimen/design_margin_h"
+    app:stv_solid="@color/transparent"
+    app:stv_stroke_width="1dp"
+    app:stv_stroke_color="#292676">
+
+</com.coorchice.library.SuperTextView>

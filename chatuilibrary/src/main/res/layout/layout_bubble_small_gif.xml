@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvLeftTop"
+        android:layout_width="30dip"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerInside"
+        fresco:failureImageScaleType="centerInside"
+        fresco:placeholderImageScaleType="centerInside"
+
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="1" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvRightTop"
+        android:layout_width="30dip"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerInside"
+        fresco:failureImageScaleType="centerInside"
+        fresco:placeholderImageScaleType="centerInside"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="1" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvLeftBottom"
+        android:layout_width="30dip"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerInside"
+        fresco:failureImageScaleType="centerInside"
+        fresco:placeholderImageScaleType="centerInside"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="1" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvRightBottom"
+        android:layout_width="30dip"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right|bottom"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerInside"
+        fresco:failureImageScaleType="centerInside"
+        fresco:placeholderImageScaleType="centerInside"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="1" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvBigLeftBottom"
+        android:layout_width="30dip"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="0.64" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvBigRightBottom"
+        android:layout_width="30dip"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right|bottom"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="0.64" />
+</merge>

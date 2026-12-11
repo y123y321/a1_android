@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/rootView"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/bgIv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@drawable/game_capsule_rule_bg"
+        android:scaleType="fitXY"
+        />
+
+    <!--    <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="45dp"
+            android:layout_marginTop="125dp"
+            android:layout_marginBottom="45dp"
+            app:layout_constraintBottom_toBottomOf="@id/bgIv"
+            app:layout_constraintLeft_toLeftOf="@id/bgIv"
+            app:layout_constraintRight_toRightOf="@id/bgIv"
+            app:layout_constraintTop_toTopOf="@id/bgIv">
+
+            <TextView
+                android:id="@+id/tvContent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="5dp"
+                android:textColor="#484848"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </ScrollView>-->
+    <!--    <WebView
+            android:id="@+id/webView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="45dp"
+            android:layout_marginTop="125dp"
+            android:layout_marginBottom="45dp"
+            app:layout_constraintBottom_toBottomOf="@id/bgIv"
+            app:layout_constraintLeft_toLeftOf="@id/bgIv"
+            app:layout_constraintRight_toRightOf="@id/bgIv"
+            app:layout_constraintTop_toTopOf="@id/bgIv"
+            tools:ignore="WebViewLayout" />-->
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="125dp"
+        android:layout_marginBottom="5dp"
+        app:layout_constraintBottom_toBottomOf="@id/bgIv"
+        app:layout_constraintLeft_toLeftOf="@id/bgIv"
+        app:layout_constraintRight_toRightOf="@id/bgIv"
+        app:layout_constraintTop_toTopOf="@id/bgIv">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.facebook.drawee.view.SimpleDraweeView
+                android:id="@+id/content_sdv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.hn.library.view.loading.ZLoadingView
+        android:id="@+id/mZLoadingView"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:indeterminate="true"
+        app:layout_constraintBottom_toBottomOf="@id/bgIv"
+        app:layout_constraintLeft_toLeftOf="@id/bgIv"
+        app:layout_constraintRight_toRightOf="@id/bgIv"
+        app:layout_constraintTop_toTopOf="@id/bgIv"
+        app:z_color="@color/main_color_theme"
+        app:z_type="DoubleCircleBuilder" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:id="@+id/llTitle">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="10张抽奖券"
+            android:textColor="#82ecff"
+            android:textSize="12sp"
+            android:id="@+id/tvNum"
+            />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="活力转盘"
+            android:textColor="#82ecff"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:id="@+id/tvType"
+            />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="2021-8-28 20:04"
+            android:textColor="#82ecff"
+            android:textSize="12sp"
+            android:gravity="end"
+            android:id="@+id/tvTime"
+            />
+
+    </LinearLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/rvRecordChild"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/shape_turntable_reward_record_child_bg"
+        android:layout_below="@+id/llTitle"
+        android:paddingTop="2dp"
+        android:paddingBottom="12dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"/>
+
+</RelativeLayout>

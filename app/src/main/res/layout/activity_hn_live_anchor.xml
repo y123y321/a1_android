@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_live_anchor_rank_bg"
+        android:scaleType="centerCrop"
+        android:id="@+id/ivBg"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/viewTop"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_below="@+id/viewTop"
+        android:id="@+id/rlTitleBar">
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="18sp"
+            android:text="热聊排行榜"
+            android:layout_centerInParent="true"
+            />
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_white_back"
+            android:padding="10dp"
+            android:baselineAlignBottom="true"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="6dp"
+            />
+
+        <TextView
+            android:id="@+id/tvSubTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            android:text="上期榜单"
+            android:layout_marginEnd="8dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:layout_below="@+id/rlTitleBar"
+        android:id="@+id/rl2">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="17dp"
+            android:text="本周TOP 1"
+            android:textColor="@color/comm_text_color_white_t50"
+            android:textSize="12sp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16dp"
+            android:id="@+id/tvTop1Hint"
+            />
+
+        <com.hn.library.tab.SlidingTabLayout
+            android:id="@+id/mSlidTitleTab"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            app:tl_divider_color="@color/transparent"
+            app:tl_divider_padding="16dp"
+            app:tl_indicator_color="@color/white"
+            app:tl_indicator_corner_radius="2dp"
+            app:tl_indicator_height="3dp"
+            app:tl_indicator_width="@dimen/design_margin"
+            app:tl_indicator_width_equal_title="false"
+            app:tl_tab_padding="18dp"
+            app:tl_tab_space_equal="false"
+            app:tl_textBold="BOTH"
+            app:tl_textSelectColor="@color/comm_text_color_white"
+            app:tl_textUnselectColor="@color/comm_text_color_white_t30"
+            app:tl_textsize="@dimen/comm_text_size_h"
+            app:tl_underline_color="@color/transparent"
+            app:tl_underline_height="3dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="奖励说明"
+            android:textColor="@color/comm_text_color_white_t50"
+            android:textSize="12sp"
+            android:drawableEnd="@drawable/icon_gray_back"
+            android:drawablePadding="4dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp"
+            android:id="@+id/tvRewardNotify"
+            />
+
+    </RelativeLayout>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/rl2"
+        android:id="@+id/mViewPager"/>
+
+</RelativeLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvHot"
+        style="@style/comm_text"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:drawableRight="@drawable/icon_search_hot"
+        android:text="按实际的哈克的哈"
+        android:singleLine="true"
+        android:paddingTop="@dimen/design_margin_s"
+        android:paddingBottom="@dimen/design_margin_s"
+        android:textSize="@dimen/comm_text_size_s" />
+</LinearLayout>

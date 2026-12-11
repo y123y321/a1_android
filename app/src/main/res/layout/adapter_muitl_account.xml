@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginTop="16dp"
+    android:id="@+id/rlRoot"
+    android:background="@drawable/shape_multi_account_bg">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvHeadCard"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="8dp"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="centerCrop"
+            app:actualImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_head_max"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:src="@drawable/bbs_selector_new_green_check_click"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="16dp"
+        android:scaleType="centerInside"
+        android:id="@+id/ivCheck" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="小丸子我是昵称"
+        android:layout_toEndOf="@+id/mIvHeadCard"
+        android:layout_marginStart="8dp"
+        android:layout_toStartOf="@+id/ivCheck"
+        android:layout_marginEnd="8dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:textColor="#ff0d0c20"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:id="@+id/tvName"
+        android:layout_marginTop="11dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ID：82713917"
+        android:textColor="#ffa8abb5"
+        android:textSize="12sp"
+        android:layout_toEndOf="@+id/mIvHeadCard"
+        android:layout_marginStart="8dp"
+        android:layout_toStartOf="@+id/ivCheck"
+        android:layout_marginEnd="8dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:layout_below="@+id/tvName"
+        android:layout_marginTop="6dp"
+        android:id="@+id/tvId" />
+
+</RelativeLayout>

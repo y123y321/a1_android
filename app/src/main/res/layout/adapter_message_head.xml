@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvIcon"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="2dp"
+        android:src="@drawable/icon_msg_sys" />
+
+    <TextView
+        android:id="@+id/mTvMsg"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mIvIcon"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:gravity="center_vertical"
+        android:text="@string/service_message"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        tools:text="按时间到拉斯" />
+
+
+    <TextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="-50dp"
+        android:layout_toLeftOf="@id/mIvIcon"
+        android:background="@drawable/shape_unreadnum_bg"
+        android:gravity="center"
+        android:minWidth="14dp"
+        android:minHeight="@dimen/dp_14"
+        android:paddingLeft="@dimen/design_margin_top"
+        android:paddingRight="@dimen/design_margin_top"
+        android:text="9"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="visible" />
+
+</RelativeLayout>

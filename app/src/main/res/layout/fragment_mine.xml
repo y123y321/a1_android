@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical">
+
+        <include layout="@layout/fragment_mine_head" />
+
+
+<!--        <com.hn.library.recycler.HnMeaRecyclerView-->
+<!--            android:id="@+id/mRecycler"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginHorizontal="12.5dp"-->
+<!--            android:layout_marginTop="15dp"-->
+<!--            android:paddingVertical="@dimen/design_margin_h"-->
+<!--            app:bl_corners_radius="15dp"-->
+<!--            app:bl_solid_color="@color/white" />-->
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginHorizontal="11dp"
+            android:layout_marginTop="6dp"
+            app:bl_corners_radius="15dp"
+            app:bl_solid_color="#1B1B1D">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="更多服务"
+                android:layout_marginLeft="12dp"
+                android:layout_marginTop="10dp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:paddingHorizontal="5dp"
+                android:paddingBottom="10dp"
+                />
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mGridView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                 />
+        </LinearLayout>
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:id="@+id/mRlBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12.5dp"
+            android:layout_marginTop="15dp"
+            app:layoutheight="0.227">
+
+            <com.hn.library.banner.mzbanner.MZBannerView
+                android:id="@+id/mBanner"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:canLoopBanner="true"
+                app:indicatorAlign="center"
+                app:middle_page_cover="false"
+                app:open_mz_mode="false" />
+
+        </com.hn.library.view.group.HnRelativeLayout>
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="20dp" />
+    </LinearLayout>
+</ScrollView>

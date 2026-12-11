@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/llRecommendHead"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        style="@style/comm_text"
+        android:textStyle="bold"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:textColor="@color/comm_text_color_black_s"
+        android:text="@string/accompany_project" />
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/llGuideContainer">
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:id="@+id/mRecyclerFun" />
+
+        <!--        <androidx.recyclerview.widget.RecyclerView-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="100dp"-->
+        <!--            android:id="@+id/rvHomeSkill"-->
+        <!--            android:layout_marginStart="@dimen/dp_10" />-->
+
+    </LinearLayout>
+
+</LinearLayout>

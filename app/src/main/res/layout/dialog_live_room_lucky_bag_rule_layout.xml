@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:descendantFocusability="blocksDescendants"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!--礼物概率-->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/permission_dp_15"
+                android:layout_marginTop="@dimen/dp_14"
+                android:drawableLeft="@drawable/icon_lucky_bag_rule_arrows"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:text="@string/lucky_bag_gift_probability"
+                android:textColor="@color/lucky_bag_rule_title_color"
+                android:textSize="@dimen/comm_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_30"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:text="@string/lucky_bag_gift_probability_des"
+                android:textColor="@color/lucky_bag_rule_text_color"
+                android:textSize="13sp" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_30"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:background="@drawable/shape_lucky_bag_gird_bg"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/ll_gift_header"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/dp_34"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/dp_1"
+                    android:paddingTop="@dimen/dp_1"
+                    android:paddingEnd="@dimen/dp_1"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_lucky_bag_gird_header_left"
+                        android:gravity="center"
+                        android:text="礼物名称"
+                        android:textColor="@color/lucky_bag_rule_title_color"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_lucky_bag_gird_header_center"
+                        android:gravity="center"
+                        android:text="价值（金币）"
+                        android:textColor="@color/lucky_bag_rule_title_color"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_lucky_bag_gird_header_right"
+                        android:gravity="center"
+                        android:text="概率"
+                        android:textColor="@color/lucky_bag_rule_title_color"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_gift"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ll_gift_header" />
+
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@+id/guide_gift_left"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintGuide_percent="0.33" />
+
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@+id/guide_gift_right"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintGuide_percent="0.66" />
+
+                <View
+                    android:layout_width="@dimen/dp_1"
+                    android:layout_height="0dp"
+                    android:background="#80FFFFFF"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="@id/guide_gift_left"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:layout_width="@dimen/dp_1"
+                    android:layout_height="0dp"
+                    android:background="#80FFFFFF"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="@id/guide_gift_right"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--寻宝之旅，隐藏奖励-->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/permission_dp_15"
+                android:layout_marginTop="@dimen/dp_20"
+                android:drawableLeft="@drawable/icon_lucky_bag_rule_arrows"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:text="@string/lucky_bag_gift_award"
+                android:textColor="@color/lucky_bag_rule_title_color"
+                android:textSize="@dimen/comm_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_30"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:text="@string/lucky_bag_gift_award_des"
+                android:textColor="@color/lucky_bag_rule_text_color"
+                android:textSize="13sp" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_30"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:background="@drawable/shape_lucky_bag_gird_bg"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/ll_gift_exchange_header"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/dp_34"
+                    android:orientation="horizontal"
+                    android:paddingStart="@dimen/dp_1"
+                    android:paddingTop="@dimen/dp_1"
+                    android:paddingEnd="@dimen/dp_1"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_lucky_bag_gird_header_left"
+                        android:gravity="center"
+                        android:text="礼物名称"
+                        android:textColor="@color/lucky_bag_rule_title_color"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_lucky_bag_gird_header_center"
+                        android:gravity="center"
+                        android:text="价值（金币）"
+                        android:textColor="@color/lucky_bag_rule_title_color"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/shape_lucky_bag_gird_header_right"
+                        android:gravity="center"
+                        android:text="丛林之星数量"
+                        android:textColor="@color/lucky_bag_rule_title_color"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_gift_exchange"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ll_gift_exchange_header" />
+
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@+id/guide_gift_exchange_left"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintGuide_percent="0.33" />
+
+                <androidx.constraintlayout.widget.Guideline
+                    android:id="@+id/guide_gift_exchange_right"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintGuide_percent="0.66" />
+
+                <View
+                    android:layout_width="@dimen/dp_1"
+                    android:layout_height="0dp"
+                    android:background="#80FFFFFF"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="@id/guide_gift_exchange_left"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:layout_width="@dimen/dp_1"
+                    android:layout_height="0dp"
+                    android:background="#80FFFFFF"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="@id/guide_gift_exchange_right"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!--玩法说明-->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/permission_dp_15"
+                android:layout_marginTop="@dimen/dp_20"
+                android:drawableLeft="@drawable/icon_lucky_bag_rule_arrows"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:text="@string/lucky_bag_rule_title"
+                android:textColor="@color/lucky_bag_rule_title_color"
+                android:textSize="@dimen/comm_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dp_30"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/dp_30"
+                android:layout_marginBottom="@dimen/dp_32"
+                android:text="@string/lucky_bag_rule_des"
+                android:textColor="@color/lucky_bag_rule_text_color"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

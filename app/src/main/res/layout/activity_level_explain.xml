@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_radius_12"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="魅力等级是什么？"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="14sp"
+            android:id="@+id/tvTitle"
+            android:layout_marginTop="@dimen/dp_30"
+            />
+
+        <TextView
+            android:visibility="visible"
+            android:id="@+id/mTvContent"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/rich_level_explain_content"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="对应等级与经验值"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="14sp"
+            android:layout_marginTop="24dp"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="16dp"
+            />
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_level_charm_explan"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/ivTitle"
+        />
+</RelativeLayout>

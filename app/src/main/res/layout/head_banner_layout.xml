@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        app:layoutheight="0.213">
+
+        <com.hn.library.banner.mzbanner.MZBannerView
+            android:id="@+id/mBanner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:canLoopBanner="true"
+            app:indicatorAlign="center"
+            app:middle_page_cover="false"
+            app:open_mz_mode="false" />
+
+
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/llEmptyView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/dp_70">
+        <ImageView
+            android:id="@+id/empty_img"
+            android:layout_width="139.3dp"
+            android:layout_height="144.6dp"
+            android:src="@drawable/icon_def_empty"
+            />
+
+        <TextView
+            android:id="@+id/empty_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/empty_text_margin_top"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textSize="@dimen/comm_text_size"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="@string/now_no_party_or_live_rank"
+            />
+
+
+    </LinearLayout>
+
+</LinearLayout>

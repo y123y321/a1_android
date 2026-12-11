@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.recycler.HnMeaRecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mRecycler"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:overScrollMode="never"
+    android:paddingLeft="@dimen/dp_10"
+    android:paddingRight="@dimen/dp_10">
+
+</com.hn.library.recycler.HnMeaRecyclerView>

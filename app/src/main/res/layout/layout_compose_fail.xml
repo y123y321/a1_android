@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:visibility="visible"
+    android:id="@+id/rlFailRootView">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_alchemical_compose_fail_title"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/ivTitle"
+        android:layout_marginTop="10dp"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="147dp"
+        android:layout_marginTop="65dp"
+        android:layout_below="@+id/ivTitle"
+        android:id="@+id/rlFailCenter"
+        android:visibility="visible">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_alchemical_compose_fail_gift_bg"
+            android:id="@+id/ivGiftBg"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:id="@+id/fivGift"
+            android:layout_centerInParent="true"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerInside"
+            app:roundAsCircle="false"
+            />
+
+        <View
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/vvv"/>
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="海底贝壳 x1"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:id="@+id/tvGiftText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="220dp"
+        android:layout_below="@+id/ivTitle"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_alchemical_upgrade_fail_fire_2"
+        android:layout_toStartOf="@+id/ivTitle"
+        android:layout_marginEnd="-22dp"
+        android:id="@+id/ivFailFire1"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_alchemical_upgrade_fail_fire_1"
+        android:layout_toEndOf="@+id/ivTitle"
+        android:layout_marginStart="-26dp"
+        android:layout_marginTop="38dp"
+        android:id="@+id/ivFailFire2"/>
+
+</RelativeLayout>

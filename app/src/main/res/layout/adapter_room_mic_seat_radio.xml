@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="@dimen/design_margin_top"
+    android:clipChildren="false">
+
+    <RelativeLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:layout_centerHorizontal="true"
+        android:clipChildren="false">
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGASpeak"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:scaleX="1"
+            android:scaleY="1"
+            fresco:autoPlay="true"
+            fresco:clearsAfterStop="false"
+            android:visibility="gone"
+            fresco:loopCount="1" />
+
+
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_room_mic_user"
+            fresco:failureImage="@drawable/icon_room_mic_user"
+            fresco:roundAsCircle="true" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvGuardLv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:minHeight="68dp"
+            android:minWidth="68dp"
+            android:src="@drawable/icon_radio_guard_head_1" />
+
+        <TextView
+            android:id="@+id/mTvTimeCount"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            android:layout_centerInParent="true"
+            android:background="@drawable/shape_black_t80_round"
+            android:gravity="center"
+            android:text="180s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone" />
+        <com.hn.library.view.HnHeadWearContainerView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:layout_centerInParent="true" />
+
+        <pl.droidsonroids.gif.GifImageView
+            android:id="@+id/mIvMicEmoji"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_centerInParent="true"
+            android:scaleType="centerInside"
+            android:visibility="gone" />
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvMagical"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            android:visibility="gone"
+            fresco:placeholderImageScaleType="centerCrop"
+            />
+        <ImageView
+            android:id="@+id/mIvCloseMic"
+            android:layout_width="@dimen/design_margin"
+            android:layout_height="@dimen/design_margin"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="12dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/icon_room_close_mic"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+
+    <TextView
+        android:id="@+id/mTvMicName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_14"
+        android:layout_below="@id/mRlHead"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-4dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLength="8"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        tools:text="打瞌睡萨来得快" />
+
+    <TextView
+        android:id="@+id/mTvHeart"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_12"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="3dp"
+        android:paddingRight="3dp"
+        android:text="0.0"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_ss"
+        android:visibility="gone"
+        android:background="@drawable/shape_bg_blind_boy"
+        android:layout_toEndOf="@+id/mRlHead"
+        android:layout_marginTop="13dp"
+        android:layout_marginStart="-29dp"
+        android:drawableStart="@drawable/icon_room_white_heart"
+        android:drawablePadding="2dp"
+        />
+
+</RelativeLayout>

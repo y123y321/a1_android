@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlClick"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <include layout="@layout/bbs_adapter_community_type_head" />
+
+
+    <RelativeLayout
+        android:id="@+id/mRlVideo"
+        android:layout_width="212dp"
+        android:layout_height="317dp"
+        android:layout_marginHorizontal="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <com.videolibrary.jzvd.JzvdStd
+            android:id="@+id/mVideoplayer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </RelativeLayout>
+
+    <include layout="@layout/bbs_adapter_community_type_footer" />
+
+
+</LinearLayout>

@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.refresh.PtrClassicFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ptr_refresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:ptr_mode="refresh">
+
+        <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+            android:id="@+id/scrollable_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:scrollable_maxScroll="-1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/llRecommendHead">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="84dp"
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:id="@+id/mRecyclerFun"/>
+
+
+                <LinearLayout
+                    android:id="@+id/mRlParty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_12"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:visibility="visible"
+                    android:layout_marginTop="@dimen/design_margin_s"
+                    android:layout_marginBottom="@dimen/design_margin_top"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:text="@string/hot_party"
+                        android:textSize="@dimen/comm_text_size_h"
+                        android:textStyle="bold"
+                        android:drawableStart="@drawable/icon_home_party"
+                        android:drawablePadding="@dimen/dp_4"/>
+
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+                    <TextView
+                        style="@style/comm_text"
+                        android:id="@+id/mTvMoreParty"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:layout_alignParentRight="true"
+                        android:text="@string/look_all"
+                        android:textSize="@dimen/comm_text_size_s"
+                        android:textColor="@color/comm_text_color_black_s"
+                        />
+                </LinearLayout>
+
+                <com.hzn.lib.EasyPullLayout
+                    android:id="@+id/mEasyPullParty"
+                    android:layout_width="match_parent"
+                    android:layout_height="142dp"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/design_margin_h"
+                    app:max_offset_right="100dp"
+                    app:trigger_offset_right="70dp"
+                    >
+                    <com.hzn.easypulllayout.listview.LeftAndRightView
+                        android:id="@+id/mPartyRightView"
+                        android:layout_width="70dp"
+                        android:layout_height="match_parent"
+                        app:layout_type="edge_right" />
+                    <com.hn.library.recycler.HnMeaRecyclerView
+                        android:id="@+id/mRecyclerParty"
+                        android:layout_width="match_parent"
+                        app:layout_type="content"
+                        android:layout_height="match_parent" />
+
+                </com.hzn.lib.EasyPullLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_14"
+                android:layout_marginRight="@dimen/design_margin"
+                android:visibility="visible"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="@dimen/design_margin_top"
+                android:layout_marginTop="@dimen/dp_10"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:text="扩列交友"
+                    android:textSize="@dimen/comm_text_size_h"
+                    android:textStyle="bold"
+                    android:drawableStart="@drawable/icon_home_add_friend"
+                    android:drawablePadding="4dp"/>
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:id="@+id/mIvSelect"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:paddingStart="@dimen/dp_4"
+                    android:paddingEnd="@dimen/dp_4"
+                    android:src="@drawable/icon_home_select"
+                    />
+            </LinearLayout>
+
+            <com.hn.library.view.viewpager.SafeViewPager
+                android:id="@+id/mViewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+
+        </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+
+    </com.hn.library.refresh.PtrClassicFrameLayout>

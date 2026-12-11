@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="358dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rlRootClick">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_nugget_luck_reward_bg_light"
+        android:id="@+id/ivBgLight"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/icon_nugget_luck_reward_bg"
+        android:layout_marginTop="92dp"
+        android:id="@+id/rlRootViewParent">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="72dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginEnd="28dp"
+            android:layout_marginBottom="32dp"
+            android:id="@+id/rvReward"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:id="@+id/llRootView"
+            android:layout_centerInParent="true"
+            android:visibility="invisible">
+
+            <RelativeLayout
+                android:layout_width="104dp"
+                android:layout_height="104dp"
+                android:id="@+id/rlRootView"
+                android:background="@drawable/icon_nugget_luck_reward_item_bg">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:layout_centerInParent="true"
+                    android:id="@+id/fivGift"
+                    app:failureImage="@drawable/icon_def_place_one"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImageScaleType="centerCrop"
+                    app:roundAsCircle="false"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="x1"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="12sp"
+                    android:background="@drawable/icon_nugget_luck_reward_num_bg"
+                    android:gravity="center"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentEnd="true"
+                    android:id="@+id/tvNum"
+                    android:visibility="gone"
+                    />
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="深海恋物语"
+                android:textColor="#fffff9f0"
+                android:textSize="12sp"
+                android:layout_marginTop="6dp"
+                android:id="@+id/tvGiftName"
+                />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_nugget_luck_reward_title"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="24dp"
+            android:id="@+id/ivRewardTitle"
+            />
+
+    </RelativeLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_nugget_luck_reward_title_bg"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp"
+        android:id="@+id/ivTitleBg"
+        />
+
+</RelativeLayout>

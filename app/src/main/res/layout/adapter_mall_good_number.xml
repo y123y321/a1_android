@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dp_2"
+    android:layout_marginRight="@dimen/dp_2"
+    android:layout_marginTop="@dimen/design_margin_top">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/icon_mall_white_bg"
+        android:orientation="vertical">
+
+        <com.hn.library.view.group.HnLinearLayout
+            android:id="@+id/mLlSelect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_mall_img_bg_top"
+            android:gravity="center"
+            app:layoutheight="0.4">
+
+            <TextView
+                android:id="@+id/mTvGoodNumber"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_h"
+                android:layout_marginRight="@dimen/design_margin_h"
+                android:drawableLeft="@drawable/icon_goodnumber_type"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="19sp"
+                tools:text="131354164131" />
+        </com.hn.library.view.group.HnLinearLayout>
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:gravity="center"
+            tools:text="看到了时间爱上了解到看到了时间爱上了解到看到了时间爱上了解到看到了时间爱上了解到" />
+
+        <TextView
+            android:id="@+id/mTvPrice"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:layout_marginTop="@dimen/dp_2"
+            android:drawableLeft="@drawable/icon_coin_48"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="131354164131" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mIvSelect"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/icon_good_number_select_bg" />
+</FrameLayout>

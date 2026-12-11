@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:id="@+id/mRlBg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/icon_redpacket_dialog_gift"
+        android:orientation="vertical"
+        fresco:layoutheight="1.288">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/def_height"
+            android:layout_marginRight="@dimen/def_height"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvImg"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/icon_sign_box_open_integral"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="false"
+                fresco:viewAspectRatio="1" />
+
+            <TextView
+                android:id="@+id/mTvName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/mIvImg"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/dp_28"
+                android:textColor="@color/comm_text_color_black_hs"
+                tools:text="【气泡】熊猫呆呆（7天）" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/mLookGift"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/dp_36"
+            android:src="@drawable/icon_redpacket_dialog_look" />
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <ImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_20"
+        android:src="@drawable/icon_redpacket_dialog_close" />
+</LinearLayout>

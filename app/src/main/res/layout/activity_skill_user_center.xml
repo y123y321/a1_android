@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_marginBottom="@dimen/design_margin_s"
+                android:background="@drawable/shape_white_radius_12"
+             />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlFuntion"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            android:background="@color/main_item_bg"
+            android:gravity="center_vertical"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingRight="@dimen/design_margin"
+            android:visibility="visible">
+            <com.hn.library.view.edit.HnSkinCenterTextView
+                android:id="@+id/mTvChat"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="@dimen/dp_40"
+                android:background="@drawable/shape_stork_main_t_max"
+                android:gravity="center"
+                android:text="@string/private_chat_msg"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="@dimen/comm_text_size_h"
+                android:visibility="visible" />
+
+
+            <com.hn.library.view.edit.HnSkinCenterTextView
+                android:id="@+id/mTvGift"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="@dimen/dp_40"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:layout_marginRight="@dimen/dp_10"
+                android:background="@drawable/shape_stork_main_t_max"
+                android:gravity="center"
+                android:text="@string/send_gift"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="@dimen/comm_text_size_h"
+                android:visibility="visible" />
+            <com.hn.library.view.edit.HnSkinCenterTextView
+                android:id="@+id/mTvOrders"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_weight="1.3"
+                android:layout_height="@dimen/dp_40"
+                android:background="@drawable/shape_gradient_main_max"
+                android:drawableLeft="@drawable/icon_get_new_order"
+                android:gravity="center_vertical"
+                android:text="@string/place_an_order"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_h"
+                android:visibility="visible" />
+        </LinearLayout>
+    </LinearLayout>
+</com.hn.library.loadstate.HnLoadingLayout>
+

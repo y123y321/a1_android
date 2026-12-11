@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#3f000000">
+
+    <LinearLayout
+        android:layout_centerInParent="true"
+        android:id="@+id/mRlDialog"
+        android:layout_width="280dp"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:background="@drawable/shape_white_radius_dialog">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="温馨提示"
+            android:textColor="#2F2F2F"
+            android:textSize="16sp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:textStyle="bold"
+            />
+        <TextView
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:id="@+id/mTvContent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:lineSpacingExtra="@dimen/design_margin_top"
+            android:text="为了您的账户安全，请绑定手机号"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_40"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp"
+            >
+
+            <TextView
+                android:id="@+id/mTvLeft"
+                android:layout_width="98dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="10dp"
+                android:gravity="center"
+                android:text="取消"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:background="@drawable/shape_bg_comm_dialog_cancel"
+                android:textSize="@dimen/comm_text_size" />
+
+            <TextView
+                android:id="@+id/mTvRight"
+                android:layout_width="98dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:text="去绑定"
+                android:background="@drawable/shape_bg_comm_dialog_sure"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

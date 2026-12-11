@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:id="@+id/viewTemp"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp" />
+
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/ptr_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:ptr_mode="refresh">
+
+        <com.yuyin.live.widget.scollorlayout.ScrollableRecyclerLayout
+            android:id="@+id/scrollable_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:scrollable_maxScroll="-1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/llRecommendHead">
+
+                <com.hn.library.view.group.HnRelativeLayout
+                    android:layout_width="match_parent"
+                    android:id="@+id/mRlBanner"
+                    android:layout_height="wrap_content"
+                    app:layoutheight="0.213"
+                    android:layout_marginTop="@dimen/dp_10">
+
+                    <com.hn.library.banner.mzbanner.MZBannerView
+                        android:id="@+id/mBanner"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:canLoopBanner="true"
+                        app:indicatorAlign="center"
+                        app:middle_page_cover="false"
+                        app:open_mz_mode="false" />
+
+                </com.hn.library.view.group.HnRelativeLayout>
+
+                <TextView
+                    style="@style/comm_text"
+                    android:textStyle="bold"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/design_margin_s"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:text="@string/accompany_project" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:id="@+id/llGuideContainer">
+
+                    <com.hn.library.recycler.HnMeaRecyclerView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/design_margin_s"
+                        android:layout_marginLeft="@dimen/dp_10"
+                        android:layout_marginRight="@dimen/dp_10"
+                        android:layout_marginBottom="@dimen/design_margin_s"
+                        android:id="@+id/mRecyclerFun" />
+
+                    <com.hn.library.recycler.HnMeaRecyclerView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/rvHomeSkill"
+                        android:layout_marginLeft="@dimen/dp_10"
+                        android:layout_marginRight="@dimen/dp_10"
+                        android:layout_marginBottom="@dimen/design_margin_s" />
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/icon_ear_call_enter"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginBottom="12dp"
+                        android:id="@+id/rlCallEar" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/design_margin_h"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_height="@dimen/dp_36">
+
+                <TextView
+                    android:id="@+id/mTvAccompanyProject"
+                    style="@style/comm_text"
+                    android:layout_marginRight="@dimen/dp_24"
+                    android:layout_height="match_parent"
+                    android:visibility="gone"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:text="@string/accompany_project" />
+
+                <TextView
+                    android:id="@+id/mTvAccompanyReceiver"
+                    style="@style/comm_text"
+                    android:layout_height="match_parent"
+                    android:textStyle="bold"
+                    android:textColor="@drawable/select_black_blacks_color"
+                    android:text="@string/accompany_receiver" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_32"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:text="热门"
+                    android:layout_weight="0.8"
+                    android:layout_width="0dp"
+                    android:gravity="left|center_vertical"
+                    android:paddingLeft="@dimen/design_margin"
+                    android:layout_height="match_parent"
+                    android:textColor="@drawable/select_black_blacks_color"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:id="@+id/mTvAccompanyRecommend" />
+
+                <com.hn.library.view.edit.HnDrawableRightCenterTextView
+                    style="@style/comm_text"
+                    android:text="@string/level"
+                    android:drawableRight="@drawable/select_black_blacks_filter_icon"
+                    android:layout_height="match_parent"
+                    android:drawablePadding="@dimen/dp_2"
+                    android:textColor="@drawable/select_black_blacks_color"
+                    android:layout_weight="1"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:layout_width="0dp"
+                    android:id="@+id/mTvAccompanyLv" />
+
+                <com.hn.library.view.edit.HnDrawableRightCenterTextView
+                    style="@style/comm_text"
+                    android:text="@string/user_sex"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:drawableRight="@drawable/select_black_blacks_filter_icon"
+                    android:layout_height="match_parent"
+                    android:drawablePadding="@dimen/dp_2"
+                    android:textColor="@drawable/select_black_blacks_color"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:id="@+id/mTvAccompanySex" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:text="@string/other"
+                    android:gravity="center_vertical|right"
+                    android:drawableRight="@drawable/select_black_blacks_filter_icon"
+                    android:layout_height="match_parent"
+                    android:paddingRight="@dimen/design_margin"
+                    android:drawablePadding="@dimen/dp_2"
+                    android:layout_weight="1"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:layout_width="0dp"
+                    android:textColor="@drawable/select_black_blacks_color"
+                    android:id="@+id/mTvAccompanyOther" />
+
+            </LinearLayout>
+
+            <com.hn.library.loadstate.HnLoadingLayout
+                android:id="@+id/loading"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:isFirstVisible="true">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </com.hn.library.loadstate.HnLoadingLayout>
+
+        </com.yuyin.live.widget.scollorlayout.ScrollableRecyclerLayout>
+
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+</RelativeLayout>

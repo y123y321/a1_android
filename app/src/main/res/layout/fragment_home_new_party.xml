@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/viewStatus"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        android:visibility="gone"/>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        app:viewAspectRatio="6.38"
+        android:layout_marginStart="13dp"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_main_bg_title"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+       >
+        <RelativeLayout
+            android:id="@+id/titleSearch"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="13dp"
+            android:layout_marginEnd="6dp"
+            android:layout_toStartOf="@id/titleRank"
+            android:background="@drawable/shape_home_search_bg"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="12dp">
+
+            <ImageView
+                android:id="@+id/ivHomeSearch"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_centerVertical="true"
+                android:contentDescription="@null"
+                android:src="@drawable/dada_search" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="7dp"
+                android:layout_toEndOf="@id/ivHomeSearch"
+                android:includeFontPadding="false"
+                android:text="搜索用户或房间"
+                android:textColor="#99FFFFFF"
+                android:textSize="13sp" />
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/titleRank"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="14dp"
+            android:contentDescription="@null"
+            android:scaleType="centerInside"
+            android:src="@drawable/dada_title_rank"
+            android:visibility="visible" />
+    </RelativeLayout>
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/sliding_tab_layout"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        app:tl_indicator_color="#8C59FF"
+        app:tl_indicator_corner_radius="1.25dp"
+        app:tl_indicator_height="3dp"
+        app:tl_indicator_width="17dp"
+        app:tl_tab_padding="8dp"
+        app:tl_tab_space_equal="false"
+        android:layout_marginHorizontal="6dp"
+        app:tl_textBold="SELECT"
+        app:tl_textSelectColor="#FFFFFF"
+        app:tl_textUnselectColor="#99FFFFFF"
+        app:tl_textsize="16sp" />
+
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

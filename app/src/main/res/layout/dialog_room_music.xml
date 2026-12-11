@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_item_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_margin="@dimen/design_margin"
+            android:background="@drawable/shape_main_button_bg_4"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s">
+
+            <ImageView
+                android:id="@+id/mIvMusicModel"
+                android:layout_width="@dimen/dp_36"
+                android:layout_height="@dimen/dp_36"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_music_model_one" />
+
+            <ImageView
+                android:id="@+id/mIvMusicPlay"
+                android:layout_width="@dimen/dp_44"
+                android:layout_height="@dimen/dp_44"
+                android:layout_marginLeft="@dimen/dp_4"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_music_stop" />
+
+            <ImageView
+                android:id="@+id/mIvMusicNext"
+                android:layout_width="@dimen/dp_36"
+                android:layout_height="@dimen/dp_36"
+                android:layout_marginLeft="@dimen/dp_4"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_music_play_next" />
+
+            <ImageView
+                android:id="@+id/mIvMusicSound"
+                android:layout_width="@dimen/dp_30"
+                android:layout_height="@dimen/dp_30"
+                android:layout_marginLeft="@dimen/dp_24"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_music_sound_on" />
+
+            <SeekBar
+                android:id="@+id/mSeekBarSound"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="100"
+                android:maxHeight="@dimen/dp_2"
+                android:minHeight="@dimen/dp_2"
+                android:progress="50"
+                android:progressDrawable="@drawable/shape_seek_bar_progress_white"
+                android:thumb="@drawable/shape_white_round_10"
+                android:thumbOffset="0.0dip" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/mTvMusicName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:singleLine="true"
+            android:textSize="@dimen/comm_text_size_h"
+            android:ellipsize="marquee"
+            android:gravity="center_vertical"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:visibility="gone"
+            tools:text="科技撒暗红色的框架和" />
+
+        <LinearLayout
+            android:id="@+id/mLlPlaying"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_10"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/mTvLeft"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s" />
+
+            <SeekBar
+                android:id="@+id/mSeekBarMusic"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:layout_weight="1"
+                android:max="100"
+                android:maxHeight="@dimen/dp_2"
+                android:minHeight="@dimen/dp_2"
+                android:progress="0"
+                android:progressDrawable="@drawable/shape_seek_bar_progress_main"
+                android:thumb="@drawable/shape_main_round_10"
+                android:thumbOffset="0.0dip" />
+
+            <TextView
+                android:id="@+id/mTvRight"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:text="00:00"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s" />
+        </LinearLayout>
+
+        <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/mHnLoadingLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:isFirstVisible="true">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/design_margin">
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </com.hn.library.loadstate.HnLoadingLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mTvAddMusic"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_36"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:layout_marginLeft="@dimen/dp_36"
+        android:layout_marginRight="@dimen/dp_36"
+        android:background="@drawable/shape_main_button_bg_30"
+        android:gravity="center"
+        android:text="@string/add_music"
+        android:textColor="@color/comm_text_color_white" />
+</RelativeLayout>

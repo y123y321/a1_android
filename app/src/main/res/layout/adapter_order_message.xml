@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="@dimen/dp_12"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:background="@drawable/shape_white_radius_4"
+    android:paddingBottom="@dimen/dp_10"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin"
+    android:paddingTop="@dimen/dp_12">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvSkillImg"
+        android:layout_width="@dimen/dp_20"
+        android:layout_height="@dimen/dp_20"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="true"
+        android:layout_marginRight="@dimen/design_margin_top"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp" />
+    <TextView
+       android:id="@+id/mTvSkillName"
+        android:layout_toRightOf="@id/mIvSkillImg"
+        style="@style/comm_text"
+        tools:text="撒杜拉卡塞的"
+        />
+    <TextView
+        android:id="@+id/mTvSkillPrice"
+        style="@style/comm_text"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="@dimen/dp_2"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="撒杜拉卡塞的"
+        />
+
+    <TextView
+        android:id="@+id/mTvSkillRemark"
+        style="@style/comm_text"
+        android:layout_below="@id/mIvSkillImg"
+        android:layout_toRightOf="@id/mIvSkillImg"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@color/comm_text_color_black_hs"
+        tools:text="撒杜拉卡塞的"
+        />
+
+    <TextView
+        android:id="@+id/mTvTime"
+        android:layout_toRightOf="@id/mIvSkillImg"
+        style="@style/comm_text"
+        tools:text="撒杜拉卡塞的"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_below="@id/mTvSkillRemark"
+        />
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvRoomName"
+        style="@style/comm_text"
+        android:layout_alignParentRight="true"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_below="@id/mTvSkillRemark"
+        android:layout_marginTop="@dimen/dp_18"
+        android:drawablePadding="@dimen/dp_2"
+        android:gravity="center"
+        android:textColor="@color/main_color_theme"
+        android:drawableRight="@drawable/icon_order_message_choice"
+        tools:text="撒杜拉卡塞的"
+        />
+
+</RelativeLayout>

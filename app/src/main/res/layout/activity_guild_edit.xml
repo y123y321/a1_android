@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvSave"
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="保存"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="50dp"
+        android:layout_marginTop="8dp" />
+
+    <ScrollView
+        android:layout_above="@+id/tvSave"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/shape_white_radius_12">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="公会名称"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:layout_marginStart="16dp" />
+
+                <EditText
+                    android:id="@+id/etName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:hint="请输入公会名称"
+                    android:textColor="@color/comm_text_color_black"
+                    android:background="@null"
+                    android:singleLine="true"
+                    android:maxLength="20"
+                    android:textSize="14sp"
+                    android:layout_marginStart="40dp" />
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="公会封面"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:layout_margin="16dp"
+                    android:id="@+id/title" />
+
+                <ImageView
+                    android:id="@+id/ivAdd"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="8dp"
+                    android:src="@drawable/icon_guild_edit_img"
+                    android:layout_below="@+id/title" />
+
+
+                <RelativeLayout
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_below="@+id/title"
+                    android:layout_toEndOf="@+id/ivAdd">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvHead"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:scaleType="centerCrop"
+                        app:actualImageScaleType="centerCrop"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:roundingBorderColor="@color/white"
+                        app:roundingBorderWidth="1dp"
+                        app:roundedCornerRadius="8dp"
+                        app:roundAsCircle="false" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/icon_guild_edit_dlt"
+                        android:layout_alignParentEnd="true"
+                        android:id="@+id/ivDelete"
+                        android:padding="4dp" />
+                </RelativeLayout>
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="16dp"
+                    android:layout_below="@+id/ivAdd" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="对外宣言"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="12dp" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="144dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginEnd="16dp">
+
+                    <EditText
+                        android:id="@+id/mEdSign"
+                        style="@style/comm_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:gravity="top"
+                        android:lines="6"
+                        android:paddingTop="@dimen/design_margin"
+                        android:singleLine="false"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textColorHint="@color/comm_text_color_black_s"
+                        android:hint="这里是对外宣言~" />
+
+                    <TextView
+                        android:id="@+id/mTvNum"
+                        style="@style/comm_text"
+                        android:text="0/8"
+                        android:textColor="@color/comm_text_color_black_s"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="16dp"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginBottom="12dp" />
+                </RelativeLayout>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

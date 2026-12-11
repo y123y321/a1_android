@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/dp_50"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="true"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp"
+        fresco:viewAspectRatio="1" />
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_toRightOf="@id/mIvImg">
+
+        <TextView
+            android:id="@+id/tv_msg_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bbs_shape_voice_bg"
+            android:gravity="center_vertical"
+            android:maxWidth="210dp"
+            android:layout_margin="@dimen/bubble_item_margin"
+            android:paddingBottom="@dimen/bubble_item_pad_top_bottom"
+            android:paddingLeft="@dimen/bubble_item_pad_left_right"
+            android:paddingRight="@dimen/bubble_item_pad_left_right"
+            android:paddingTop="@dimen/bubble_item_pad_top_bottom"
+            android:minWidth="@dimen/design_margin"
+            android:text="你好"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size" />
+
+        <include layout="@layout/layout_bubble_small_gif" />
+    </FrameLayout>
+
+</LinearLayout>

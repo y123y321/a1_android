@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_activity_bg_main"
+        app:viewAspectRatio="0.9816"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="请输入验证码"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="135dp"
+        android:id="@+id/tvVerifyTitle"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="短信已发送到********"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="14sp"
+        android:layout_below="@+id/tvVerifyTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:id="@+id/tvVerifyHint"
+        />
+
+    <com.hn.library.view.edit.SplitEditText
+        android:id="@+id/splitEditText"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:inputType="number"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/comm_text_color_black"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_below="@+id/tvVerifyHint"
+        app:setFakeBoldText="true"
+        app:setBorderStyle="box"
+        app:setTextStyle="plain_text"
+        app:setBoxBackgroundColor="#0c999999"
+        app:setBorderColor="#0c999999"
+        app:setInputBorderColor="#0c999999"
+        app:setBorderCornerRadius="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="14sp"
+        android:layout_below="@+id/splitEditText"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="32dp"
+        android:layout_marginTop="32dp"
+        android:id="@+id/tvTimeCount"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_black_back2"
+        android:padding="10dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="6dp"
+        android:id="@+id/ivBack"
+        />
+</RelativeLayout>

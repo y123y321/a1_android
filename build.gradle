@@ -1,0 +1,54 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+apply from: "config.gradle"
+apply plugin: 'com.alibaba.arouter'
+buildscript {
+    ext.kotlin_version = '1.7.10'
+    repositories {
+        google()
+//        jcenter()
+        maven { url 'https://maven.aliyun.com/nexus/content/groups/public/' }
+        maven { url 'https://maven.aliyun.com/nexus/content/repositories/jcenter' }
+        maven { url 'https://repo1.maven.org/maven2/' }
+//        maven { url 'https://developer.huawei.com/repo/' }
+//        jcenter(){ url 'https://jcenter.bintray.com/'}
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.4.2'//
+        classpath 'com.jakewharton:butterknife-gradle-plugin:10.2.3'//9.0.0-rc2
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+//        classpath 'com.github.dcendents:android-maven-gradle-plugin:2.1'//1.4.1
+//        classpath 'com.jfrog.bintray.gradle:gradle-bintray-plugin:1.7.3'//1.6
+        classpath 'com.alibaba:arouter-register:1.0.2'
+//        classpath 'com.tencent.mm:AndResGuard-gradle-plugin:1.2.21'
+//        classpath 'com.huawei.agconnect:agcp:1.6.0.300'
+//        classpath 'com.didichuxing.doraemonkit:dokitx-plugin:3.3.5'
+
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+//        jcenter()
+        maven { url 'https://maven.aliyun.com/nexus/content/groups/public/' }
+        maven { url 'https://maven.aliyun.com/nexus/content/repositories/jcenter' }
+//        jcenter(){ url 'https://jcenter.bintray.com/'}
+        maven { url 'https://repo1.maven.org/maven2/' }
+        maven { url "https://jitpack.io" }
+        maven { url 'https://artifact.bytedance.com/repository/Volcengine/' }
+//        maven { url 'https://developer.huawei.com/repo/' }
+        mavenCentral()
+
+        flatDir {
+            dirs '../hnLibrary/libs', 'libs'
+        }
+
+    }
+
+
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

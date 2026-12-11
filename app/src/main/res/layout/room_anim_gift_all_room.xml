@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlBigGiftOverall"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal"
+    android:background="@drawable/icon_egg_anim_rare"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:visibility="visible">
+    <!--
+        <com.opensource.svgaplayer.SVGAImageView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="#0fff"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="-20dp"
+            android:id="@+id/mSVGAImage"
+            fresco:autoPlay="true"
+            fresco:loopCount="0" />-->
+
+
+    <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+        android:id="@+id/qtvSendInfo"
+        style="@style/comm_text"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:maxWidth="200dp"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvSendGiftLogo"
+        android:layout_width="23dp"
+        android:layout_height="23dp"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin_s"
+        android:scaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false" />
+
+    <TextView
+        android:id="@+id/mTvSendGiftNum"
+        style="@style/comm_text"
+        android:ellipsize="end"
+        android:textColor="#FFFF00"
+        android:textSize="16sp"
+        tools:text="x1" />
+
+
+</LinearLayout>

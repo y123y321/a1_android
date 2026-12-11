@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        tools:text="已召唤到2个达人"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="14sp"
+        android:gravity="center_vertical"
+        android:layout_marginTop="14dp"
+        android:layout_marginStart="30dp"
+        android:id="@+id/tvHeadText"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="倒计时04：59"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="14sp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="22dp"
+        android:id="@+id/tvTimeCount"
+        android:layout_alignParentEnd="true"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/tvHeadText">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rvUserCard"
+            />
+    </RelativeLayout>
+
+    <com.hn.library.view.HnWaveView
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_alignParentBottom="true"
+        app:color="#FAEDFF"
+        app:fill_mode="bottom"
+        app:omega="0.5"
+        app:phi="1"
+        app:speed="-5" />
+
+
+    <com.hn.library.view.HnWaveView
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_alignParentBottom="true"
+        app:color="#F3DAFF"
+        app:fill_mode="bottom"
+        app:omega="0.8"
+        app:phi="100"
+        app:speed="-5" />
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/mSVGAAnim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:autoPlay="true"
+        app:clearsAfterStop="true"
+        app:loopCount="0" />
+
+
+</RelativeLayout>

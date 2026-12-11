@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="265dp"
+    android:background="@drawable/icon_buyhammer_bg">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/design_margin">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="购买"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/tvTitle"
+            />
+
+        <ImageView
+            android:id="@+id/mIvClose"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:padding="@dimen/design_margin_h"
+            android:src="@drawable/icon_room_close_dialog" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:layout_below="@+id/tvTitle"
+            android:id="@+id/llNum"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="数量"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:layout_marginStart="24dp"
+                />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="27dp"
+                android:gravity="center"
+                >
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mTvMinus"
+                    android:layout_width="27dp"
+                    android:layout_height="match_parent"
+                    app:placeholderImageScaleType="fitXY"
+                    app:placeholderImage="@drawable/icon_buy_del"/>
+
+                <EditText
+                    android:id="@+id/mEtNum"
+                    android:layout_width="@dimen/dp_56"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:inputType="number"
+                    android:maxLength="4"
+                    android:text="10"
+                    android:background="@drawable/shape_egg_buy_num_bg"
+                    android:textColor="#8C59FF"
+                    android:textSize="@dimen/comm_text_size_s" />
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mTvAdd"
+                    android:layout_width="27dp"
+                    android:layout_height="27dp"
+                    android:layout_alignParentRight="true"
+                    app:placeholderImageScaleType="fitXY"
+                    app:placeholderImage="@drawable/icon_buy_add" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_below="@+id/llNum"
+            android:id="@+id/rlPrice">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="价格"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:layout_marginStart="24dp"
+                android:layout_centerVertical="true"
+                />
+
+
+            <TextView
+                android:id="@+id/mTvNeedCoin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/design_margin"
+                android:drawableLeft="@drawable/icon_coin_54"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:gravity="center_vertical"
+                android:text="100"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:layout_alignParentEnd="true"/>
+
+
+
+        </RelativeLayout>
+
+
+        <TextView
+            android:id="@+id/mTvBuyHammer"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_below="@+id/rlPrice"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/shape_btn_buyhammer"
+            android:gravity="center"
+            android:text="@string/now_buy"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_below="@+id/mTvBuyHammer"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="钻石余额：0"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:padding="8dp"
+                android:id="@+id/tvCoin"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="充值"
+                android:textColor="#2B7FD3"
+                android:textSize="12sp"
+                android:id="@+id/tvRecharge"
+                android:padding="8dp"
+                />
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+    <com.hn.library.view.loading.ZLoadingView
+        android:id="@+id/mZLoadingView"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_gravity="center"
+        android:fitsSystemWindows="true"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:z_color="@color/main_color_theme"
+        app:z_type="StarBuilder" />
+</FrameLayout>

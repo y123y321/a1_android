@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.hn.library.recycler.HnMeaRecyclerView
+        android:id="@+id/mRecyclerHead"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:layout_marginRight="@dimen/design_margin_top"
+        android:layout_marginBottom="10dp"
+        android:layout_height="wrap_content"
+       >
+    </com.hn.library.recycler.HnMeaRecyclerView>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mRlNotify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/design_margin"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        >
+
+        <View
+            android:id="@+id/notifyBg"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_icon_notify"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:visibility="visible"
+            android:src="@drawable/icon_message_notify_type"
+            app:layout_constraintTop_toTopOf="@id/notifyTv"
+            app:layout_constraintBottom_toBottomOf="@id/notifyTv"
+            app:layout_constraintRight_toLeftOf="@id/notifyTv"
+            app:layout_constraintLeft_toLeftOf="parent"
+             />
+
+        <TextView
+            android:id="@+id/notifyTv"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_marginLeft="53dp"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:text="开启消息提醒，不错过重要消息"
+            android:textColor="#8C59FF"
+            android:textSize="@dimen/comm_text_size_s"
+            app:layout_constraintBottom_toBottomOf="@id/notifyBg"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/mTvNotifyOpen"
+            app:layout_constraintTop_toTopOf="@id/notifyBg" />
+
+        <TextView
+            android:id="@+id/mTvNotifyOpen"
+            style="@style/comm_text"
+            android:layout_height="23dp"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            android:paddingHorizontal="7dp"
+            android:textColor="#889DFA"
+            android:textSize="@dimen/comm_text_size_s"
+            android:background="@drawable/icon_toopen"
+            app:layout_constraintBottom_toBottomOf="@id/notifyBg"
+            app:layout_constraintLeft_toRightOf="@id/notifyTv"
+            app:layout_constraintTop_toTopOf="@id/notifyBg" />
+
+        <ImageView
+            android:id="@+id/mIvClose"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:src="@drawable/icon_message_notify_close_dada"
+            app:layout_constraintBottom_toBottomOf="@id/notifyBg"
+            app:layout_constraintLeft_toRightOf="@id/mTvNotifyOpen"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/notifyBg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <com.hn.library.loadstate.HnLoadingLayout
+
+        android:id="@+id/mLoadingLayout"
+        android:layout_width="match_parent"
+        android:layout_marginTop="90dp"
+        android:layout_height="wrap_content"
+        app:isFirstVisible="true">
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"/>
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+</LinearLayout>

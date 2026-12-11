@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_90"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/main_item_bg">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvUserImg"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_60"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="@dimen/dp_one_half"
+        android:layout_marginLeft="@dimen/design_margin"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        android:layout_marginRight="@dimen/dp_14"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundWithOverlayColor="@color/main_item_bg"
+        app:roundingBorderWidth="0dp"
+        app:roundAsCircle="true" />
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHeadWear"
+        android:layout_width="74.5dp"
+        android:layout_height="74.5dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="8.5dp"
+        app:actualImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="false" />
+    <com.coorchice.library.SuperTextView
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_24"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:id="@+id/mTvFun"
+        app:stv_solid="@color/main_color_theme"
+        app:stv_corner="@dimen/dp_12"
+        tools:text="去找TA"
+        android:textColor="@color/comm_text_color_white"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:textSize="@dimen/comm_text_size_s"
+        android:gravity="center"
+        android:layout_marginRight="@dimen/design_margin"/>
+
+  <!--  <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/mSVGAImage"
+        android:layout_width="70dp"
+        android:layout_height="44dp"
+        android:background="#0000"
+        android:visibility="gone"
+        app:autoPlay="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_alignParentRight="true"
+            app:clearsAfterStop="true"
+        app:loopCount="2" />-->
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/mSVGAImage"
+        android:layout_width="70dp"
+        android:layout_height="44dp"
+        android:background="#0000"
+        android:visibility="visible"
+        app:autoPlay="true"
+        android:layout_marginLeft="30dp"
+        app:clearsAfterStop="true"
+        app:loopCount="2" />
+
+    <LinearLayout
+        android:id="@+id/mLlTop"
+        android:orientation="horizontal"
+        android:layout_toLeftOf="@id/mTvFun"
+        android:layout_toRightOf="@id/mIvUserImg"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:gravity="center_vertical"
+        android:layout_height="wrap_content">
+
+        <TextView
+           style="@style/comm_text"
+            android:id="@+id/mTvName"
+            android:paddingRight="72dp"
+            tools:text="哈大家打开"/>
+        <com.hn.library.view.edit.HnSkinTextView
+            android:layout_width="34dp"
+            android:layout_height="15dp"
+            android:text="99"
+            android:id="@+id/mTvSexAndAge"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:textColor="@color/room_boy_color"
+            android:layout_marginLeft="-66dp"
+            android:drawablePadding="3dp"
+            android:drawableLeft="@drawable/icon_boy_single"
+            android:background="@drawable/shape_boyblue_30_t80"/>
+        <com.hn.library.view.edit.HnSkinTextView
+           style="@style/comm_level"
+            android:id="@+id/mIvNewUser"
+            android:drawableStart="@drawable/icon_new_user_type"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/comm_text"
+        android:id="@+id/mTvSign"
+        android:layout_toRightOf="@id/mIvUserImg"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_below="@id/mLlTop"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="安静了东京暗绿色款打到家里"
+        android:layout_toLeftOf="@id/mTvFun"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_toRightOf="@id/mIvUserImg"
+        android:layout_alignParentBottom="true"
+        android:layout_toLeftOf="@id/mTvFun"
+        android:layout_marginBottom="@dimen/dp_12"
+        android:layout_height="wrap_content">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvGIF"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            app:actualImageScaleType="fitCenter"
+            app:placeholderImageScaleType="fitCenter"
+            android:layout_marginRight="2dp"
+            android:visibility="gone"
+            app:roundAsCircle="false" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/comm_text"
+            android:id="@+id/mTvType"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="安静了东京暗绿色款打到家里"
+            />
+    </LinearLayout>
+
+
+</RelativeLayout>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/shape_white_radius_12">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="封禁设备"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:layout_marginStart="16dp"
+                    />
+
+                <RadioGroup
+                    android:id="@+id/mRgDeviceModel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/mRbDeviceYes"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:button="@null"
+                        android:checked="true"
+                        android:drawableLeft="@drawable/check_room_pwd_set"
+                        android:drawablePadding="@dimen/design_margin_h"
+                        android:paddingBottom="@dimen/design_margin_h"
+                        android:paddingRight="@dimen/design_margin_h"
+                        android:paddingTop="@dimen/design_margin_h"
+                        android:text="是"
+                        android:textColor="@color/comm_text_color_black_hs" />
+
+                    <RadioButton
+                        android:id="@+id/mRbDeviceNo"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_48"
+                        android:button="@null"
+                        android:drawableLeft="@drawable/check_room_pwd_set"
+                        android:drawablePadding="@dimen/design_margin_h"
+                        android:paddingBottom="@dimen/design_margin_h"
+                        android:paddingRight="@dimen/design_margin_h"
+                        android:paddingTop="@dimen/design_margin_h"
+                        android:text="否"
+                        android:textColor="@color/comm_text_color_black_hs" />
+                </RadioGroup>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                style="@style/home_line"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="封禁IP"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:layout_marginStart="16dp"
+                    />
+
+                <RadioGroup
+                    android:id="@+id/mRgIpModel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/mRbIpYes"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:button="@null"
+                        android:checked="true"
+                        android:drawableLeft="@drawable/check_room_pwd_set"
+                        android:drawablePadding="@dimen/design_margin_h"
+                        android:paddingBottom="@dimen/design_margin_h"
+                        android:paddingRight="@dimen/design_margin_h"
+                        android:paddingTop="@dimen/design_margin_h"
+                        android:text="是"
+                        android:textColor="@color/comm_text_color_black_hs" />
+
+                    <RadioButton
+                        android:id="@+id/mRbIpNo"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_48"
+                        android:button="@null"
+                        android:drawableLeft="@drawable/check_room_pwd_set"
+                        android:drawablePadding="@dimen/design_margin_h"
+                        android:paddingBottom="@dimen/design_margin_h"
+                        android:paddingRight="@dimen/design_margin_h"
+                        android:paddingTop="@dimen/design_margin_h"
+                        android:text="否"
+                        android:textColor="@color/comm_text_color_black_hs" />
+                </RadioGroup>
+            </LinearLayout>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                style="@style/home_line"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="90dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="封禁账号"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="16dp"
+                    />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mTypeRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"/>
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/shape_white_radius_12"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginTop="@dimen/dp_18"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/design_margin"
+                android:text="@string/added_reason"
+                android:textColor="@color/comm_text_color_black_s" />
+
+            <EditText
+                android:id="@+id/mEtReason"
+                android:layout_width="match_parent"
+                android:layout_height="126dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:background="@null"
+                android:gravity="left|top"
+                android:hint="请输入举报原因"
+                android:maxLength="200"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size"
+                android:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                android:layout_height="wrap_content">
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="图片反馈"
+                    android:textColor="@color/comm_text_color_black_s" />
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" * "
+                    android:textColor="@color/comm_text_color_red_h" />
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(最多3张)"
+                    android:textColor="@color/comm_text_color_black_s" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mImageRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/design_margin"
+                />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/mTvCommit"
+            android:layout_width="240dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="@dimen/dp_76"
+            android:layout_marginTop="@dimen/dp_40"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:text="@string/commit"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

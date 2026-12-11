@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_dialog"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_48">
+        <TextView
+            style="@style/comm_text"
+            android:gravity="center"
+            android:layout_centerInParent="true"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold"
+            android:text="@string/violation_prompt" />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="@dimen/dp_26"
+            android:src="@drawable/tx_icon_superadmin_hint"/>
+    </RelativeLayout>
+    <com.hn.library.view.edit.HnEditText
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginHorizontal="@dimen/design_margin"
+        android:background="@drawable/shape_f5_10"
+        android:hint="@string/please_input_violation_prompt_content"
+        android:padding="@dimen/dp_10"
+        android:id="@+id/mEtInput"
+        android:lineSpacingExtra="@dimen/design_margin_top"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColorHint="@color/comm_text_color_black_s"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="top"/>
+
+    <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+        android:id="@+id/mTvContent"
+        style="@style/comm_text"
+        android:visibility="gone"
+        android:layout_height="120dp"
+        android:layout_marginHorizontal="@dimen/design_margin"
+        android:background="@drawable/shape_f5_10"
+        android:layout_width="match_parent"
+        android:singleLine="false"
+        android:padding="@dimen/dp_10"
+        android:textColor="@color/comm_text_color_black_s"
+        android:gravity="top"
+        android:text="@string/room_violation_prompt_content" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/dp_24"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvCancel"
+            style="@style/comm_text"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="@string/cancel"
+            android:layout_width="@dimen/dp_100"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_s"
+            android:background="@drawable/shape_bg_comm_dialog_cancel" />
+
+        <TextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_width="@dimen/dp_100"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="@string/sure"
+            android:textColor="@color/comm_text_color_white"
+            android:textStyle="bold"
+            android:gravity="center"
+           android:background="@drawable/shape_main_max"
+            />
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvKnow"
+            style="@style/comm_text"
+            android:visibility="gone"
+            android:paddingHorizontal="@dimen/def_height"
+            android:layout_marginStart="@dimen/dp_20"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="@string/i_have_konw"
+            android:textColor="@color/comm_text_color_white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/shape_main_max" />
+    </LinearLayout>
+
+</LinearLayout>

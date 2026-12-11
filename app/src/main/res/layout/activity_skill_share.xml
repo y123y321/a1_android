@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    app:isFirstVisible="true">
+
+
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/mRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+                android:id="@+id/scrollable_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                app:scrollable_maxScroll="-1dp">
+
+
+
+                <LinearLayout
+                        android:id="@+id/rlEnterROom"
+                        android:layout_width="match_parent"
+                        android:layout_height="84dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:background="@drawable/bg_skill_title">
+                        <TextView
+                          style="@style/comm_text"
+                            android:text="闪电下单"
+                            android:layout_marginLeft="@dimen/dp_24"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:drawablePadding="8dp"
+                            android:drawableStart="@drawable/icon_shandian"
+                            />
+                        <Space
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"/>
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginEnd="8dp"
+                            app:cardBackgroundColor="@color/transparent"
+                            app:cardCornerRadius="20dp"
+                            app:cardElevation="0dp">
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:id="@+id/mIvHead2"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:scaleType="centerCrop"
+                                android:visibility="gone"
+                                app:actualImageScaleType="centerCrop"
+                                app:failureImage="@drawable/icon_def_head_max"
+                                app:failureImageScaleType="centerCrop"
+                                app:placeholderImageScaleType="centerCrop"
+                                app:placeholderImage="@drawable/icon_def_head_max"
+                                app:roundAsCircle="true"
+                                app:roundWithOverlayColor="@color/main_item_bg"
+                                app:roundingBorderWidth="0dp" />
+                        </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="20dp"
+                        app:cardBackgroundColor="@color/transparent"
+                        app:cardCornerRadius="20dp"
+                        app:cardElevation="0dp">
+
+                        <com.hn.library.fresco.FrescoImageView
+                            android:id="@+id/mIvHead1"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:scaleType="centerCrop"
+                            android:visibility="gone"
+                            app:actualImageScaleType="centerCrop"
+                            app:failureImage="@drawable/icon_def_head_max"
+                            app:failureImageScaleType="centerCrop"
+                            app:placeholderImageScaleType="centerCrop"
+                            app:placeholderImage="@drawable/icon_def_head_max"
+                            app:roundAsCircle="true"
+                            app:roundWithOverlayColor="@color/main_item_bg"
+                            app:roundingBorderWidth="0dp" />
+                    </androidx.cardview.widget.CardView>
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="@dimen/dp_24"
+                            android:src="@drawable/icon_arrow_end"
+                            />
+                    </LinearLayout>
+
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_height="@dimen/dp_60">
+                    <com.hn.library.view.edit.HnSkinTextView
+                        android:id="@+id/mIvAll"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        style="@style/comm_text"
+                        android:text="筛选"
+                        android:paddingLeft="@dimen/design_margin_h"
+                        android:paddingRight="@dimen/design_margin_h"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentEnd="true"
+                        android:drawableEnd="@drawable/icon_filter_arrow_bottom"
+                        android:drawablePadding="4dp"
+                        android:gravity="center_vertical"
+                        android:layout_marginEnd="@dimen/dp_10"
+                        />
+                    <View
+                        android:layout_width="1dp"
+                        android:id="@+id/line"
+                        android:layout_centerVertical="true"
+                        android:layout_toLeftOf="@id/mIvAll"
+                        android:layout_height="10dp"
+                        android:background="@color/main_line_bg"
+                        android:layout_marginRight="@dimen/design_margin_h"
+                        android:layout_marginLeft="@dimen/design_margin_h"
+                        />
+
+                    <com.hn.library.tab.SlidingTabLayout
+                        android:id="@+id/mSlidTab"
+                        android:layout_width="match_parent"
+                        android:layout_toLeftOf="@id/line"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:layout_marginBottom="@dimen/dp_12"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="@dimen/design_margin_top"
+                        android:layout_marginRight="@dimen/design_margin_h"
+                        app:tl_divider_color="@color/transparent"
+                        app:tl_divider_padding="16dp"
+                        app:tl_indicator_color="@color/main_color_theme"
+                        app:tl_indicator_corner_radius="4dp"
+                        app:tl_indicator_height="4dp"
+                        app:tl_indicator_width="12dp"
+                        app:tl_indicator_width_equal_title="false"
+                        app:tl_tab_padding="@dimen/dp_12"
+                        app:tl_tab_space_equal="false"
+                        app:tl_textSelectColor="@color/main_color_theme"
+                        app:tl_textUnselectColor="@color/comm_text_color_black_s"
+                        app:tl_textsize="@dimen/comm_text_size"
+                        app:tl_underline_color="@color/transparent"
+                        app:tl_underline_height="4dp" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_one_half"
+                        android:background="@color/main_line_bg"
+                        android:layout_alignParentBottom="true"/>
+                </RelativeLayout>
+
+
+                <com.hn.library.view.viewpager.SafeViewPager
+                    android:id="@+id/mViewPager"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

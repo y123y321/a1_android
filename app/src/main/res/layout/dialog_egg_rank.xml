@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlPer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shape_0e_radius_8_top"
+
+    android:orientation="vertical">
+    <!--@drawable/gift_bg-->
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height">
+
+        <LinearLayout
+            android:id="@+id/mLlRankTabs"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_32"
+            android:layout_centerInParent="true"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:background="@drawable/shape_rank_tab_bg"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mTvDayRank"
+                android:layout_width="80dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/select_rank_tab_bg"
+                android:gravity="center"
+                android:text="@string/day_rank"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_h" />
+
+            <TextView
+                android:id="@+id/mTvWeekRank"
+                android:layout_width="80dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/select_rank_tab_bg"
+                android:gravity="center"
+                android:text="@string/week_rank"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_h" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/mIvClose"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_gravity="right"
+            android:layout_marginRight="@dimen/dp_10"
+            android:padding="@dimen/design_margin_h"
+            android:src="@drawable/icon_egg_close" />
+    </RelativeLayout>
+
+    <com.yuyin.live.widget.marqueetext.HnMarqueeView
+        android:id="@+id/mMarqueeView"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_36"
+        android:background="#1A5900FF"
+        android:layout_marginHorizontal="16dp"
+        android:paddingHorizontal="16dp"
+        tl:mvAnimDuration="1000"
+        tl:mvDirection="right_to_left"
+        tl:mvInterval="3000"
+        tl:mvSingleLine="true"
+        tl:mvTextColor="#8C59FF">
+
+    </com.yuyin.live.widget.marqueetext.HnMarqueeView>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:scrollbars="none" />
+
+</LinearLayout>

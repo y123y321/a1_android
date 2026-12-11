@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/dp_30"
+    android:layout_height="@dimen/dp_30"
+    android:layout_marginRight="@dimen/design_margin_top"
+    android:layout_marginTop="3dp"
+    android:layout_marginBottom="3dp"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@+id/mIvGuardNo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/icon_userhome_guard_no1"/>
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvGuardHead"
+        android:layout_width="@dimen/dp_28"
+        android:layout_height="@dimen/dp_28"
+        android:background="@drawable/icon_def_head_max"
+        fresco:actualImageScaleType="centerCrop"
+        android:layout_centerVertical="true"
+        android:layout_alignParentBottom="true"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="true"
+        />
+
+</RelativeLayout>

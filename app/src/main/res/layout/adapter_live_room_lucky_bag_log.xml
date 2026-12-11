@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/dp_10"
+    android:layout_marginTop="@dimen/dp_10"
+    android:layout_marginEnd="@dimen/dp_10"
+    android:layout_marginBottom="@dimen/dp_10"
+    android:background="@drawable/shape_lucky_bag_log_item_bg"
+    android:paddingTop="@dimen/design_margin_s"
+    android:paddingBottom="@dimen/design_margin_s">
+
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_lucky_bag_log_date_bg"
+        android:gravity="center_vertical"
+        android:minWidth="135dp"
+        android:minHeight="19dp"
+        android:paddingStart="@dimen/dp_10"
+        android:textColor="#ffd2ffeb"
+        android:textSize="@dimen/comm_text_size_sh"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="2022-4-6 23:59:59" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/fiv_user_head_card"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="@dimen/design_margin_s"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:layout_constraintLeft_toRightOf="@id/tv_wei"
+        app:layout_constraintTop_toBottomOf="@id/tv_date">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/fiv_user_head"
+            android:layout_width="@dimen/dp_24"
+            android:layout_height="@dimen/dp_24"
+            app:roundAsCircle="true" />
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tv_wei"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_10"
+        android:text="为"
+        android:textColor="#D2FFEB"
+        android:textSize="@dimen/comm_text_size_s"
+        app:layout_constraintBottom_toBottomOf="@id/fiv_user_head_card"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fiv_user_head_card" />
+
+    <TextView
+        android:id="@+id/tv_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:textColor="#FEF850"
+        android:textSize="@dimen/comm_text_size_s"
+        android:maxLength="8"
+        app:layout_constraintBottom_toBottomOf="@id/fiv_user_head_card"
+        app:layout_constraintLeft_toRightOf="@id/fiv_user_head_card"
+        app:layout_constraintTop_toTopOf="@id/fiv_user_head_card"
+        tools:text="小迷糊八个字" />
+
+    <TextView
+        android:id="@+id/tv_open_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_4"
+        android:textColor="#D2FFEB"
+        android:textSize="@dimen/comm_text_size_s"
+        app:layout_constraintBottom_toBottomOf="@id/fiv_user_head_card"
+        app:layout_constraintLeft_toRightOf="@id/fiv_user_head_card"
+        app:layout_constraintTop_toTopOf="@id/fiv_user_head_card"
+        tools:text="开启丛林福袋*10" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_gift"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/fiv_user_head_card" />
+</androidx.constraintlayout.widget.ConstraintLayout>

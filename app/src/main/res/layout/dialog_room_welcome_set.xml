@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_8"
+    android:orientation="vertical"
+    android:padding="@dimen/dp_10">
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:layout_marginRight="@dimen/dp_10"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_room_close_dialog" />
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/room_set_welcome"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <com.hn.library.view.edit.HnEditText
+        android:id="@+id/mEtContent"
+        android:layout_width="match_parent"
+        android:layout_height="128dp"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_32"
+        android:background="@null"
+        android:gravity="top"
+        android:hint="@string/please_input_welcome_content"
+        android:imeOptions="actionDone"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_black"
+        android:textColorHint="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size" />
+
+    <TextView
+        android:id="@+id/mTvSure"
+        style="@style/comm_text"
+        android:layout_width="140dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_32"
+        android:background="@drawable/verify_shape_main"
+        android:gravity="center"
+        android:text="@string/finish"
+        android:textColor="@color/comm_text_color_white" />
+</LinearLayout>

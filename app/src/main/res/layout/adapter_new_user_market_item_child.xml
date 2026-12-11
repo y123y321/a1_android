@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/shape_main_color_radius_11"
+    android:layout_marginTop="8dp">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="@dimen/dp_40"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="8dp"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundAsCircle="false"
+        app:roundWithOverlayColor="@color/main_color"
+        app:roundedCornerRadius="10dp" />
+
+    <TextView
+        android:layout_width="54dp"
+        android:layout_height="28dp"
+        android:text="下单"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="11sp"
+        android:layout_centerVertical="true"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="16dp"
+        android:id="@+id/tvOrder" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="虚拟恋人"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:id="@+id/tvSkillName"
+        android:layout_centerVertical="true"
+        android:layout_toEndOf="@+id/mIvHead"
+        android:layout_marginStart="12dp" />
+
+    <TextView
+        android:id="@+id/tvTimeAndPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:text="1元/半小时"
+        android:textColor="@color/home_party_pk_week_2"
+        android:textSize="14sp"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/tvSkillName" />
+
+</RelativeLayout>

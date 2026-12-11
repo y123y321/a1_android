@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.hn.library.view.roundbutton.RoundButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mTvTip"
+    style="@style/comm_text"
+    android:layout_width="wrap_content"
+    android:layout_height="23dp"
+    android:paddingHorizontal="@dimen/dp_12"
+    android:layout_marginEnd="@dimen/design_margin"
+    android:gravity="center"
+    android:textColor="@color/comm_text_color_black"
+    android:textSize="@dimen/comm_text_size_s"
+    app:btnCornerRadius="stadium"
+    app:btnPressedRatio="0.8"
+    app:btnSolidColor="@color/room_tip_friend_tra" />

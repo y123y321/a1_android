@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_gradient_room_to_seat"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    style="@style/comm_room_public_padd"
+    android:id="@+id/llPkInviteRoot">
+
+    <TextView
+        style="@style/comm_text"
+        android:text="上麦可以和主播互动哦~"
+        android:drawableStart="@drawable/icon_room_pk_small"
+        android:drawableEnd="@drawable/icon_arrow_right_white_small"
+        android:textColor="@color/comm_text_color_white"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:textSize="@dimen/comm_text_size_s"
+        android:id="@+id/tvInviteInfo"
+        />
+</LinearLayout>

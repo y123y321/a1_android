@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:gravity="center_vertical">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/mIvBack"
+            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/design_margin_top"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:src="@drawable/icon_black_back" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvOnlineType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="-16dp"
+            android:layout_toRightOf="@id/mIvBack"
+            android:gravity="center_vertical"
+            android:text="@string/online"
+            android:textColor="@color/comm_color_online_bg"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/dp_80"
+            android:layout_marginRight="@dimen/dp_80"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvTitleName"
+                style="@style/comm_text"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:ellipsize="end"
+                android:textSize="18sp"
+                tools:text="@string/main_title" />
+
+            <ImageView
+                android:id="@+id/mIvService"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/design_margin_top"
+                android:src="@drawable/icon_room_service"
+                android:visibility="gone" />
+        </LinearLayout>
+
+
+        <ImageView
+            android:id="@+id/mIvReport"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:padding="@dimen/design_margin_s"
+            android:src="@drawable/icon_userhome_more" />
+
+
+        <ImageView
+            android:id="@+id/mIvFollow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toLeftOf="@id/mIvReport"
+            android:padding="@dimen/design_margin_s"
+            android:src="@drawable/icon_userhome_unfollow_black"
+            android:visibility="visible" />
+
+    </RelativeLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecyclerSkill"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginBottom="@dimen/design_margin_top" />
+
+    <RelativeLayout
+        android:id="@+id/mRlUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:background="@drawable/shape_white_6"
+        android:visibility="gone">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvUserHead"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="@dimen/dp_12"
+            android:layout_marginBottom="16dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="true"
+            fresco:roundWithOverlayColor="@color/main_item_bg"
+            fresco:roundingBorderWidth="0dp" />
+
+        <TextView
+            android:id="@+id/mTvSexAndAge"
+            style="@style/comm_text"
+            android:layout_marginTop="22dp"
+            android:layout_toRightOf="@id/mIvUserHead"
+            android:drawableLeft="@drawable/select_sex_skill_icon"
+            android:drawablePadding="2dp"
+            android:gravity="center_vertical"
+            android:text="99"
+            android:textColor="@drawable/select_sex_text_color"
+            android:textSize="@dimen/comm_text_size_sh" />
+
+        <TextView
+            android:id="@+id/mTvStar"
+            style="@style/comm_text"
+            android:layout_marginLeft="4dp"
+            android:layout_marginTop="20dp"
+            android:layout_toRightOf="@id/mTvSexAndAge"
+            android:textColor="@drawable/select_sex_text_color"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="sadadad" />
+
+        <TextView
+            android:id="@+id/mTvJob"
+            style="@style/comm_text"
+            android:layout_below="@+id/mTvSexAndAge"
+            android:layout_marginTop="6dp"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:layout_marginBottom="@dimen/dp_14"
+            android:layout_toRightOf="@id/mIvUserHead"
+            android:textColor="@drawable/select_sex_text_color"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="sadadad" />
+
+        <TextView
+            android:id="@+id/mTvCity"
+            style="@style/comm_text"
+            android:layout_below="@+id/mTvSexAndAge"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="@dimen/dp_14"
+            android:layout_toRightOf="@id/mTvJob"
+            android:textColor="@drawable/select_sex_text_color"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="sadadad" />
+
+        <TextView
+            android:id="@+id/tvExpand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:drawableEnd="@drawable/select_skill_chat_info_expand"
+            android:drawablePadding="4dp"
+            android:padding="6dp"
+            android:text="展开"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="10sp" />
+
+        <com.hn.library.view.ExpandView
+            android:id="@+id/evUserInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/mIvUserHead"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp" />
+
+    </RelativeLayout>
+
+    <FrameLayout
+        android:id="@+id/mFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </FrameLayout>
+
+
+</LinearLayout>

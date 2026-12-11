@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_mall_item_bg"
+    app:layoutheight="1"
+    android:id="@+id/hrlRootView"
+    android:layout_marginEnd="7dp"
+    android:layout_marginBottom="16dp">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvPrice"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:drawableStart="@drawable/icon_coin_48"
+        android:drawablePadding="3dp"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="131354164131/7天" />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:id="@+id/hrlIv"
+        android:layout_below="@+id/mTvPrice"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="6dp"
+            android:layout_centerVertical="true"
+            app:actualImageScaleType="centerInside"
+            app:placeholderImageScaleType="centerInside"
+            app:roundAsCircle="false"
+            app:viewAspectRatio="1"
+            app:roundedCornerRadius="6dp" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘皮卡丘"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_below="@+id/hrlIv"
+        android:id="@+id/tvName"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp" />
+
+
+</RelativeLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="57dp"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:layout_marginEnd="12dp"
+    android:layout_marginStart="12dp"
+    android:orientation="vertical"
+    android:id="@+id/rlRoot"
+    android:background="@drawable/select_main_white_bg">
+
+    <TextView
+        android:id="@+id/mTvReportType"
+        style="@style/comm_text"
+        android:textSize="@dimen/comm_text_size"
+        tools:text="卡收到货看上的卡上"
+        android:layout_centerInParent="true" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="举报示列"
+        android:textColor="@color/comm_text_color_main"
+        android:textSize="10sp"
+        android:layout_below="@+id/mTvReportType"
+        android:layout_centerHorizontal="true"
+        android:paddingTop="4dp"
+        android:id="@+id/tvReportExample"
+        android:visibility="gone" />
+</RelativeLayout>

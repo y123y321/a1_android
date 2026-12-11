@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="430dp"
+    android:background="@drawable/shape_white_radius_12_top">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_relationship_back_black"
+        android:padding="10dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="6dp"
+        android:id="@+id/ivBack"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="选择你要结成的关系"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:layout_marginTop="17dp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:id="@+id/tvTitle"
+        />
+
+    <ImageView
+        android:id="@+id/ivQuestion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="6dp"
+        android:padding="10dp"
+        android:src="@drawable/icon_relationship_question" />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/tvTitle"
+        android:layout_marginHorizontal="@dimen/dp_10"
+        android:layout_marginTop="25dp"
+        android:id="@+id/loadingLayout"
+        >
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rvRelationShip" />
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+
+</RelativeLayout>

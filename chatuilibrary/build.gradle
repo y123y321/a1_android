@@ -1,0 +1,55 @@
+apply plugin: 'com.android.library'
+def config = rootProject.ext
+android {
+    compileSdkVersion config.compileSdkVersion
+    defaultConfig {
+        minSdkVersion config.minSdkVersion
+        targetSdkVersion config.targetSdkVersion
+        versionCode config.versionCode
+        versionName config.versionName
+        multiDexEnabled true
+        ndk {
+            //noinspection ChromeOsAbiSupport
+            abiFilters "armeabi-v7a", "arm64-v8a"/*,"x86"*/
+        }
+        //Arouter 路由框架配置，用于在module之内、或不同module之间进行跳转
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            resValue "string", "file_authorities", config.applicationId + ".fileprovider"
+            resValue "string", "app_name", config.appName
+        }
+        debug {
+            resValue "string", "file_authorities", config.applicationId + ".fileprovider"
+            resValue "string", "app_name", config.appName
+        }
+    }
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
+}
+dependencies {
+    api fileTree(dir: 'libs', include: ['*.jar'])
+
+    api config.arouter
+    annotationProcessor config.areoutetCompile
+
+
+    //公共库
+//    api project(':pushlibrary')
+    api project(':hnLibrary')
+    api config.androidXConstraintlayout
+
+
+    // 基础功能 (必需)
+}

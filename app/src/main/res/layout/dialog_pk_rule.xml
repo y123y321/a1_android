@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/activity_hn_web_page"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/shape_pk_rule_bg"
+        android:padding="4dp"
+        app:isFirstVisible="true">
+        <FrameLayout
+            android:id="@+id/mFrame"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="18dp"
+        android:src="@drawable/icon_cancel"
+        android:id="@+id/ivCancel"/>
+</RelativeLayout>

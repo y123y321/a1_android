@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginBottom="22dp"
+    android:layout_marginEnd="16dp">
+    <RelativeLayout
+        android:id="@+id/hrlRootView"
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:background="@drawable/icon_nugget_reward_item_luck"
+        android:layout_gravity="center_horizontal">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            android:id="@+id/fivGif"
+            />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/fivGift"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="深海恋物语"
+        android:textColor="#fffff9f0"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="2dp"
+        android:id="@+id/tvRewardName"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="131452"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:drawableStart="@drawable/icon_coin_36"
+        android:drawablePadding="2dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        android:id="@+id/tvRewardCoin"
+        />
+
+</LinearLayout>

@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/design_margin_s"
+        android:layout_marginTop="@dimen/dp_10"
+        android:orientation="horizontal">
+
+
+        <LinearLayout
+            android:id="@+id/mLlRankTwo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="34dp"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+
+            <FrameLayout
+                android:layout_width="84dp"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_12"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImgTwo"
+                        android:layout_width="@dimen/dp_60"
+                        android:layout_height="@dimen/dp_60"
+                        app:actualImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_rank_party_no2" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="58dp"
+                    android:src="@drawable/icon_rank_user_no2" />
+
+                <LinearLayout
+                    android:id="@+id/mLlGIFTwo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="60dp"
+                    android:background="@drawable/shape_white_max"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:paddingHorizontal="@dimen/design_margin_top"
+                    android:paddingVertical="@dimen/dp_2">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvGIFTwo"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_gravity="center_vertical"
+                        app:actualImageScaleType="fitCenter"
+                        app:placeholderImage="@drawable/gif_icon_home_user_inroom"
+                        app:placeholderImageScaleType="fitCenter"
+                        app:roundAsCircle="false" />
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_marginStart="@dimen/dp_2"
+                        android:text="@string/living_in_room"
+                        android:textColor="#FF71B4"
+                        android:textSize="@dimen/comm_text_size_sh" />
+                </LinearLayout>
+            </FrameLayout>
+
+
+            <TextView
+                android:id="@+id/mTvNameTwo"
+                style="@style/comm_text"
+                android:layout_marginTop="@dimen/dp_12"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:layout_marginHorizontal="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="阿萨阿萨阿萨阿萨阿萨阿萨阿萨阿萨" />
+
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumTwo"
+                android:layout_marginTop="@dimen/design_margin_top"
+                style="@style/comm_text"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:singleLine="true"
+                android:textSize="@dimen/comm_text_size_s"
+                android:text="0"
+                android:textColor="@color/comm_text_color_white_t50"
+                />
+
+            <TextView
+                android:id="@+id/mTvGoTwo"
+                style="@style/comm_text"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_24"
+                android:layout_marginTop="@dimen/dp_12"
+                android:background="@drawable/shape_white_max"
+                android:gravity="center"
+                android:text="进房"
+                android:textColor="#8B55FF"
+                android:textSize="@dimen/comm_text_size_s" />
+
+
+
+
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlRankOne"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.2"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="104dp"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_18"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="40dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImgOne"
+                        android:layout_width="@dimen/dp_80"
+                        android:layout_height="@dimen/dp_80"
+                        app:actualImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_rank_party_no1" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="88dp"
+                    android:src="@drawable/icon_rank_user_no1" />
+
+                <LinearLayout
+                    android:id="@+id/mLlGIFOne"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="80dp"
+                    android:background="@drawable/shape_white_max"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:paddingHorizontal="@dimen/design_margin_top"
+                    android:paddingVertical="@dimen/dp_2">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvGIFOne"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_gravity="center_vertical"
+                        app:actualImageScaleType="fitCenter"
+                        app:placeholderImage="@drawable/gif_icon_home_user_inroom"
+                        app:placeholderImageScaleType="fitCenter"
+                        app:roundAsCircle="false" />
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_marginStart="@dimen/dp_2"
+                        android:text="@string/living_in_room"
+                        android:textColor="#FF71B4"
+                        android:textSize="@dimen/comm_text_size_sh" />
+                </LinearLayout>
+            </FrameLayout>
+
+
+            <TextView
+                android:id="@+id/mTvNameOne"
+                style="@style/comm_text"
+                android:layout_marginTop="@dimen/dp_12"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:layout_marginHorizontal="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="阿萨阿萨阿萨阿萨阿萨阿萨阿萨阿萨" />
+
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumOne"
+                android:layout_marginTop="@dimen/design_margin_top"
+                style="@style/comm_text"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="0"
+                android:textSize="@dimen/comm_text_size_s"
+                android:textColor="@color/comm_text_color_white_t50"
+                 />
+
+            <TextView
+                android:id="@+id/mTvGoOne"
+                style="@style/comm_text"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_24"
+                android:layout_marginTop="@dimen/dp_12"
+                android:background="@drawable/shape_white_max"
+                android:gravity="center"
+                android:text="进房"
+                android:textColor="#8B55FF"
+                android:textSize="@dimen/comm_text_size_s" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlRankThree"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="34dp"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <FrameLayout
+                android:layout_width="84dp"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/dp_12"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImgThree"
+                        android:layout_width="@dimen/dp_60"
+                        android:layout_height="@dimen/dp_60"
+                        app:actualImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_rank_party_no3" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="58dp"
+                    android:src="@drawable/icon_rank_user_no3" />
+
+                <LinearLayout
+                    android:id="@+id/mLlGIFThree"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="60dp"
+                    android:background="@drawable/shape_white_max"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:paddingHorizontal="@dimen/design_margin_top"
+                    android:paddingVertical="@dimen/dp_2">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvGIFThree"
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_gravity="center_vertical"
+                        app:actualImageScaleType="fitCenter"
+                        app:placeholderImage="@drawable/gif_icon_home_user_inroom"
+                        app:placeholderImageScaleType="fitCenter"
+                        app:roundAsCircle="false" />
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_marginStart="@dimen/dp_2"
+                        android:text="@string/living_in_room"
+                        android:textColor="#FF71B4"
+                        android:textSize="@dimen/comm_text_size_sh" />
+                </LinearLayout>
+            </FrameLayout>
+
+
+            <TextView
+                android:id="@+id/mTvNameThree"
+                style="@style/comm_text"
+                android:layout_marginTop="@dimen/dp_12"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:layout_marginHorizontal="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="阿萨阿萨阿萨阿萨阿萨阿萨阿萨阿萨" />
+
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumThree"
+                android:layout_marginTop="@dimen/design_margin_top"
+                style="@style/comm_text"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="0"
+                android:textSize="@dimen/comm_text_size_s"
+                android:textColor="@color/comm_text_color_white_t50"
+                />
+
+            <TextView
+                android:id="@+id/mTvGoThree"
+                style="@style/comm_text"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_24"
+                android:layout_marginTop="@dimen/dp_12"
+                android:background="@drawable/shape_white_max"
+                android:gravity="center"
+                android:text="进房"
+                android:textColor="#8B55FF"
+                android:textSize="@dimen/comm_text_size_s" />
+
+
+
+
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_height="@dimen/design_margin"
+        android:id="@+id/mViewLine"
+        android:background="@drawable/shape_white_radius_16_top"/>
+
+
+    <TextView
+        android:id="@+id/mTvEmpty"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/dp_72"
+        android:drawableTop="@drawable/icon_def_empty"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:gravity="center"
+        android:singleLine="false"
+        android:text="@string/now_no_party_or_live_rank"
+        android:textColor="@color/comm_text_color_white" />
+</LinearLayout>

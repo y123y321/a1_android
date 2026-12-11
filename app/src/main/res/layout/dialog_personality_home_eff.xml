@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlCenter"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/mLlBuy"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:background="@drawable/shape_mall_buy_bottom"
+        android:gravity="center">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvPriceAndDay"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/icon_coin_48"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:gravity="center"
+            android:text="0  (0天)"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:layout_above="@id/mLlBuy"
+        android:background="@drawable/shape_white_radius_6_top"
+        >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop"
+            app:actualImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:placeholderImage="@drawable/icon_def_place_one"
+            app:roundAsCircle="false"
+            app:roundedCornerRadius="6dp"
+            app:roundTopLeft="true"
+            app:roundTopRight="true"
+            app:roundBottomLeft="false"
+            app:roundBottomRight="false"
+            app:viewAspectRatio="0.9"
+            />
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/icon_personality_home_eff_bg"/>
+
+
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mButLv"
+            style="@style/RoundButtonLv"
+            android:layout_width="@dimen/dp_50"
+            android:layout_height="22dp"
+            android:layout_alignParentRight="true"
+            android:layout_margin="@dimen/dp_12"
+            android:text="@string/preview"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#7f999999" />
+
+    </RelativeLayout>
+    </ScrollView>
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/mSVGAImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/mLlBuy"
+        app:autoPlay="true"
+        app:loopCount="0" />
+</RelativeLayout>
+

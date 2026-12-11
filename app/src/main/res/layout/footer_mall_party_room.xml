@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="玩柚厅牌照获取请认准官方渠道，\n通过第三方渠道获取玩柚厅牌照造成的损失自行承担"
+    android:textColor="@color/comm_text_color_black_s"
+    android:textSize="12sp"
+    android:gravity="center"
+    android:layout_marginStart="50dp"
+    android:layout_marginEnd="50dp"
+    android:paddingBottom="20dp"
+    android:lineSpacingExtra="4dp"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

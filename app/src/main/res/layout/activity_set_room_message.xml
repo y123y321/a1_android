@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:background="@drawable/shape_white_radius_12">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="@string/room_name" />
+
+                <com.hn.library.view.edit.HnEditText
+                    android:id="@+id/mEtName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="center_vertical"
+                    android:hint="@string/please_input_you_room_name"
+                    android:imeOptions="actionNone"
+                    android:inputType="text"
+                    android:maxLength="20"
+                    android:singleLine="true"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textColorHint="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="112dp"
+                android:layout_marginTop="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:background="@drawable/shape_white_radius_12">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="@string/room_cover" />
+
+                <RelativeLayout
+                    android:layout_width="@dimen/dp_80"
+                    android:layout_height="@dimen/dp_80">
+
+                    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+                        android:id="@+id/mIvImg"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/icon_def_place_one"
+                        android:scaleType="centerCrop"
+                        fresco:actualImageScaleType="centerCrop"
+                        fresco:failureImage="@drawable/icon_def_place_one"
+                        fresco:failureImageScaleType="centerCrop"
+                        fresco:placeholderImageScaleType="centerCrop"
+                        fresco:placeholderImage="@drawable/icon_def_place_one"
+                        fresco:roundAsCircle="false"
+                        fresco:roundWithOverlayColor="@color/main_item_bg"
+                        fresco:roundedCornerRadius="6dp"
+                        fresco:roundingBorderWidth="0dp" />
+
+                    <com.coorchice.library.SuperTextView
+                        android:id="@+id/mImageStateBg"
+                        style="@style/comm_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginBottom="@dimen/dp_20"
+                        android:visibility="gone"
+                        app:stv_corner="6dp"
+                        app:stv_left_top_corner="true"
+                        app:stv_right_top_corner="true"
+                        app:stv_solid="#7f3EDEFE" />
+
+                    <com.coorchice.library.SuperTextView
+                        android:id="@+id/mTvImageState"
+                        style="@style/comm_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_20"
+                        android:layout_alignParentBottom="true"
+                        android:gravity="center"
+                        android:text="@string/under_review"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size_sh"
+                        android:visibility="gone"
+                        app:stv_corner="6dp"
+                        app:stv_left_bottom_corner="true"
+                        app:stv_right_bottom_corner="true"
+                        app:stv_solid="#FF3EDEFE" />
+                </RelativeLayout>
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_marginTop="16dp"
+                android:padding="16dp">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/room_bg" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecyclerBg"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="16dp"/>
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/room_tip" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecyclerTip"
+                    android:layout_width="match_parent"
+                    android:layout_height="24dp"
+                    android:layout_marginTop="16dp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_marginTop="8dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp">
+
+                <LinearLayout
+                    android:id="@+id/mLlMicModel"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_on_wheat_model" />
+
+                    <RadioGroup
+                        android:id="@+id/mRgModel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/mRbRowModel"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:button="@null"
+                            android:checked="true"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="排麦"
+                            android:textColor="@color/comm_text_color_black_hs" />
+
+                        <RadioButton
+                            android:id="@+id/mRbFreedomModel"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp_48"
+                            android:button="@null"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="自由麦"
+                            android:textColor="@color/comm_text_color_black_hs" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_one_half"
+                    android:background="@color/main_line_h_bg" />
+                <LinearLayout
+                    android:id="@+id/mLlOpenState"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_state" />
+
+                    <RadioGroup
+                        android:id="@+id/mRgState"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/mRbTurnon"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:button="@null"
+                            android:checked="true"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/open"
+                            android:textColor="@color/comm_text_color_black_hs" />
+
+                        <RadioButton
+                            android:id="@+id/mRbTurnoff"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp_48"
+                            android:button="@null"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/turnoff"
+                            android:textColor="@color/comm_text_color_black_hs" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_one_half"
+                    android:background="@color/main_line_h_bg" />
+                <LinearLayout
+                    android:id="@+id/mLlLeaveMode"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_leave_mode" />
+
+                    <RadioGroup
+                        android:id="@+id/mRgLeaveModeState"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/mRbLeaveModeOn"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:button="@null"
+                            android:checked="true"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/open"
+                            android:textColor="@color/comm_text_color_black_hs" />
+
+                        <RadioButton
+                            android:id="@+id/mRbLeaveModeOff"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp_48"
+                            android:button="@null"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/turnoff"
+                            android:textColor="@color/comm_text_color_black_hs" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_one_half"
+                    android:background="@color/main_line_h_bg" />
+                <LinearLayout
+                    android:id="@+id/mLlOpenHeart"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/heart_value" />
+
+                    <RadioGroup
+                        android:id="@+id/mRgHeartState"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/mRbHeartOpen"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:button="@null"
+                            android:checked="true"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/open"
+                            android:textColor="@color/comm_text_color_black_hs" />
+
+                        <RadioButton
+                            android:id="@+id/mRbHeartClose"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp_48"
+                            android:button="@null"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/turnoff"
+                            android:textColor="@color/comm_text_color_black_hs" />
+                    </RadioGroup>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_radius_12"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginTop="8dp">
+
+                <LinearLayout
+                    android:id="@+id/mLlPwdChose"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_password" />
+
+                    <RadioGroup
+                        android:id="@+id/mRgPwd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/mRbPublic"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:button="@null"
+                            android:checked="true"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/room_public"
+                            android:textColor="@color/comm_text_color_black_hs" />
+
+                        <RadioButton
+                            android:id="@+id/mRbEncrypt"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/dp_48"
+                            android:button="@null"
+                            android:drawableLeft="@drawable/check_room_pwd_set"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:paddingBottom="@dimen/design_margin_h"
+                            android:paddingRight="@dimen/design_margin_h"
+                            android:paddingTop="@dimen/design_margin_h"
+                            android:text="@string/room_encrypt"
+                            android:textColor="@color/comm_text_color_black_hs" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_one_half"
+                    android:background="@color/main_line_h_bg" />
+                <LinearLayout
+                    android:id="@+id/mLlPwd"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_pwd_set" />
+
+                    <com.hn.library.view.edit.HnEditText
+                        android:id="@+id/mEtPwd"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:digits="@string/password_number"
+                        android:gravity="center_vertical"
+                        android:hint="@string/please_set_your_room_pwd"
+                        android:imeOptions="actionNone"
+                        android:inputType="numberPassword"
+                        android:maxLength="6"
+                        android:text=""
+                        android:textColor="@color/comm_text_color_black"
+                        android:textColorHint="@color/comm_text_color_black_s"
+                        android:textSize="@dimen/comm_text_size" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="40dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

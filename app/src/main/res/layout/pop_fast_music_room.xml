@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="80dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_radius_6_stork_line"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/mIvStandUp"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:gravity="center"
+            android:text="@string/room_sitedown"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <View
+            android:id="@+id/mViewLine1"
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/main_line_h_bg" />
+
+        <TextView
+            android:id="@+id/mIvExit"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:gravity="center"
+            android:text="@string/room_exit"
+            android:textSize="@dimen/comm_text_size" />
+
+    </LinearLayout>
+
+
+</LinearLayout>

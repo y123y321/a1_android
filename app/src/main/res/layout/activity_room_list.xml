@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/main_toolbar_height"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/design_margin_h"
+        android:paddingRight="@dimen/dp_10">
+
+
+
+        <com.hn.library.tab.SlidingTabLayout xmlns:tl="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/mSlidTab"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+
+            android:layout_marginRight="@dimen/dp_10"
+            tl:tl_divider_color="@color/transparent"
+            tl:tl_divider_padding="16dp"
+            tl:tl_indicator_color="@color/main_color_theme"
+            tl:tl_indicator_corner_radius="4dp"
+            tl:tl_indicator_height="0dp"
+            tl:tl_indicator_width="12dp"
+            tl:tl_indicator_width_equal_title="false"
+            tl:tl_tab_padding="@dimen/dp_12"
+            tl:tl_tab_space_equal="false"
+            tl:tl_textSelectColor="@color/comm_text_color_black"
+            tl:tl_textUnselectColor="@color/comm_text_color_black_s"
+            tl:tl_textsize="@dimen/comm_text_size_h"
+            tl:tl_underline_color="@color/transparent"
+            tl:tl_underline_height="0dp" />
+
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvSearch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_10"
+            android:padding="@dimen/design_margin_h"
+            android:src="@drawable/icon_room_search" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvRoom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/design_margin_h"
+            android:src="@drawable/icon_home_room" />
+    </LinearLayout>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </com.hn.library.view.viewpager.SafeViewPager>
+</LinearLayout>

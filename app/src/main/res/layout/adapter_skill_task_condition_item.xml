@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="78dp"
+    android:layout_marginBottom="16dp"
+    android:padding="16dp"
+    android:background="@drawable/shape_white_radius_12">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="服务质量分"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:id="@+id/tvName"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="50"
+        android:textColor="@color/home_party_pk_week_2"
+        android:textSize="14sp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:id="@+id/tvTotal"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="10/"
+        android:textColor="@color/comm_text_color_black"
+        android:layout_alignParentBottom="true"
+        android:layout_toStartOf="@+id/tvTotal"
+        android:id="@+id/tvCurrent"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="每获得1个好评可增加10分"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="12sp"
+        android:layout_alignParentBottom="true"
+        android:layout_toStartOf="@+id/tvCurrent"
+        android:layout_marginEnd="16dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:id="@+id/tvDesc"
+        />
+</RelativeLayout>

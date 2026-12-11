@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:bl_corners_topLeftRadius="28dp"
+    app:bl_corners_topRightRadius="28dp"
+    app:bl_solid_color="#CC000000"
+    android:id="@+id/rlRootView">
+
+    <!-- 背景装饰 -->
+
+    <RelativeLayout
+        android:id="@+id/rGift"
+        android:layout_width="247dp"
+        android:layout_height="334dp"
+        android:layout_centerInParent="true">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivBg"
+            android:layout_width="247dp"
+            android:layout_height="wrap_content"
+            app:viewAspectRatio="0.73"
+            app:placeholderImage="@drawable/icon_egg_gift_bg"
+            app:placeholderImageScaleType="centerCrop"
+            android:layout_centerInParent="true" />
+
+        <!-- 礼物图片 -->
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/fivGift"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/dp_70"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false" />
+
+        <!-- 礼物名称和数量 -->
+        <TextView
+            android:id="@+id/tvGiftNameAndNum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="星空猫 x1"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="5dp"
+            android:layout_above="@id/tvGiftCoin"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- 礼物金币 -->
+        <TextView
+            android:id="@+id/tvGiftCoin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="2000"
+            android:textColor="#FFD63E"
+            android:textSize="14sp"
+            android:layout_above="@id/fivGift"
+            android:layout_marginBottom="5dp"
+            android:drawableStart="@drawable/icon_coin_48"
+            android:drawablePadding="4dp" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivMoreLog"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            app:viewAspectRatio="4.09"
+            app:placeholderImage="@drawable/icon_egg_morelog"
+            app:placeholderImageScaleType="centerInside"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:visibility="visible"
+            />
+
+
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/ivClose"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/icon_egg_close"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="26dp"
+        android:layout_marginTop="26dp"
+        />
+</RelativeLayout>

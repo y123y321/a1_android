@@ -1,0 +1,129 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="AppTTTheme" parent="BaseTheme"></style>
+
+    <style name="SplashTheme" parent="AppTTTheme">
+
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <style name="H5Theme" parent="AppTTTheme">
+        <item name="android:windowBackground">@drawable/h5_bg</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <style name="CallTheme" parent="AppTTTheme">
+        <item name="android:windowBackground">@drawable/tx_icon_call_match_bg</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <!--加载中样式-->
+    <style name="ProgressDialog" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+       
+    <style name="transparentText" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textColor" >#00000000</item>
+
+    </style>
+
+    <style name="ToolBarTitleText" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">normal</item>
+
+    </style>
+
+    <style name="Transparent">
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+
+    <style name="Transparent8">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/transparent</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+
+    <style name="InputDialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="colorControlNormal">@color/colorAccent</item>
+        <item name="android:textColorHint">@color/comm_text_color_black_s</item>
+        <item name="colorControlActivated">@color/colorAccent</item>
+    </style>
+
+    <style name="InputDialogBg">
+
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:windowBackground">@color/alp_black</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="colorControlNormal">@color/colorAccent</item>
+        <item name="android:textColorHint">@color/comm_text_color_black_s</item>
+        <item name="colorControlActivated">@color/colorAccent</item>
+        <!-- 无边框 -->
+        <item name="android:windowFrame">@null</item>
+        <!-- 没有标题 -->
+        <item name="android:windowNoTitle">true</item>
+        <!-- 背景是否半透明 -->
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- 浮于Activity之上 -->
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <style name="TransparentBottomSheetStyle" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/SheetStyle</item>
+    </style>
+
+    <style name="SheetStyle" parent="android:Widget">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="behavior_peekHeight">auto</item>
+        <item name="behavior_hideable">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="behavior_skipCollapsed">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+    <style name="ActivityDialogStyle" parent="Theme.AppCompat.Light.NoActionBar">
+          <!--背景透明-->
+          <!--dialog的整个屏幕的背景是否有遮障层-->
+        <item name="android:backgroundDimEnabled">true</item>
+
+        <item name="android:windowAnimationStyle">@null</item>
+        <!--设置窗口的背景为透明，设置透明背景必须要设置此项-->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!--设置窗口的背景是否为半透明，设置透明背景必须要设置此项-->
+        <item name="android:windowIsTranslucent">true</item>
+        <!--设置状态栏的背景为半透明-->
+        <item name="android:windowTranslucentStatus">false</item>
+    </style>
+  <!--  <style name="ActivityDialogStyle" parent="Theme.AppCompat.Light.NoActionBar">
+          &lt;!&ndash;背景透明&ndash;&gt;
+          &lt;!&ndash;dialog的整个屏幕的背景是否有遮障层&ndash;&gt;
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        &lt;!&ndash; 自定义的AlertDialog主题 &ndash;&gt;
+        <item name="alertDialogTheme">@style/AlertDialogCustom</item>
+        <item name="colorControlHighlight">#ebebeb</item>
+    </style>-->
+
+</resources>

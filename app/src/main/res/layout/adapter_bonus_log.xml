@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/design_margin"
+    android:layout_marginTop="@dimen/dp_12"
+    android:layout_marginEnd="@dimen/design_margin"
+    android:background="@drawable/shape_bonus_log_item_bg"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/design_margin_ss"
+    android:paddingTop="@dimen/design_margin_s"
+    android:paddingEnd="@dimen/design_margin_ss"
+    android:paddingBottom="@dimen/design_margin_s">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/mTvUserName"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_black"
+                android:textStyle="bold"
+                tools:text="用户wwww" />
+
+            <TextView
+                android:id="@+id/mTvUserId"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="主播ID：836521" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/mTvNumber"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:textColor="#3375FF"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold"
+            tools:text="100金币" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@color/color_line_vertical" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvType"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_black_mes"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="活动奖励" />
+
+        <TextView
+            android:id="@+id/mTvStatus"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/comm_text_color_black_mes"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="成功" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mTvTime"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="2026-07-09 12:00:00" />
+
+    <TextView
+        android:id="@+id/mTvRemark"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="备注：活动补贴" />
+</LinearLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.hn.library.tab.SegmentTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_30"
+            android:layout_weight="1"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"
+            tl:tl_bar_color="#4DF1DFFF"
+            tl:tl_indicator_anim_enable="true"
+            tl:tl_indicator_color="#E964F7"
+            tl:tl_bar_stroke_color="@color/transparent"
+            tl:tl_segment_style="STROKE"
+            tl:tl_tab_padding="14dp"
+            tl:tl_tab_padding_top_bottom="24dp"
+            tl:tl_textBold="SELECT"
+            tl:tl_textsize="12sp"
+            tl:tl_textSelectColor="#ffffff"
+            tl:tl_textUnselectColor="#ffffff" />
+
+        <com.hn.library.view.nicespinner.NiceSpinner
+            android:id="@+id/mSpinnerDay"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_30"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/shape_rank_tab_bg"
+            android:drawablePadding="5dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:text="今日"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            tl:textTint="@color/white" />
+    </LinearLayout>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mVp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_weight="1" />
+</LinearLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="85dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/icon_alchemical_record_item_bg_compose"
+    android:id="@+id/rlRootView">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2021-12-12 10:56"
+        android:textColor="@color/color_alchemical"
+        android:textSize="10sp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="18dp"
+        android:id="@+id/tvTime"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center">
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:id="@+id/fivGift"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerInside"
+            app:roundAsCircle="false"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="深海贝壳"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"
+            android:id="@+id/tvGiftName"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="x 11"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"
+            android:id="@+id/tvGiftNum"
+            />
+    </LinearLayout>
+</RelativeLayout>

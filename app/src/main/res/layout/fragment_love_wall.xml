@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="最热表白"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableEnd="@drawable/icon_question_gray"
+        android:id="@+id/tvLoveWallQuestion"
+        android:layout_marginBottom="16dp" />
+
+    <com.hn.library.banner.convenientbanner.ConvenientBanner
+        android:id="@+id/cbBanner"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:visibility="visible"
+        app:autoTurningTime="3000"
+        app:canLoop="true" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="最新表白"
+        android:textColor="@color/comm_text_color_black"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="16dp" />
+
+    <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:isFirstVisible="true">
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+</LinearLayout>

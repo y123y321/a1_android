@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlTop"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/main_toolbar_height"
+    android:gravity="center_vertical"
+    android:paddingStart="@dimen/design_margin_top"
+    android:paddingEnd="@dimen/design_margin">
+
+
+    <ImageView
+        android:id="@+id/mIvHomeTopHeadBg"
+        android:layout_width="72dp"
+        android:layout_height="@dimen/dp_30"
+        android:layout_centerVertical="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/icon_home_top_title"
+        android:visibility="gone" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHomeTopHead"
+        android:layout_width="@dimen/dp_26"
+        android:layout_height="@dimen/dp_26"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/dp_2"
+        android:visibility="gone" />
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        tl:tl_indicator_color="@color/comm_text_color_main"
+        tl:tl_indicator_height="3dp"
+        tl:tl_indicator_style="ARC"
+        tl:tl_tab_padding="@dimen/dp_12"
+        tl:tl_tab_space_equal="false"
+        tl:tl_textBold="BOTH"
+        tl:tl_textSelectColor="@color/comm_text_color_black"
+        tl:tl_textUnselectColor="@color/comm_text_color_black_s"
+        tl:tl_textsize="@dimen/comm_text_size_sub_title" />
+
+    <ImageView
+        android:id="@+id/mIvTopList"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/design_margin_h"
+        android:paddingVertical="@dimen/design_margin_h"
+        android:src="@drawable/icon_home_party_rank" />
+
+    <ImageView
+        android:id="@+id/mIvSearch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dp_10"
+        android:layout_toStartOf="@id/mIvTopList"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_home_top_search" />
+</RelativeLayout>

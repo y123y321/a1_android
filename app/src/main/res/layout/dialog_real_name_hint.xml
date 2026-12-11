@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_12">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实名认证，开通房间"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:id="@+id/tvTitle"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:src="@drawable/icon_dialog_close"
+        android:id="@+id/ivCancel"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="根据有关法律要求，开启直播前，需进行实名认证。建议您尽快完成身份证认证，完整体验房间玩法哦~"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="14sp"
+        android:layout_below="@+id/tvTitle"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:lineSpacingExtra="6dp"
+        android:id="@+id/tvContent"
+        />
+
+    <TextView
+        android:layout_width="98dp"
+        android:layout_height="40dp"
+        android:text="去实名"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:background="@drawable/shape_main_max_radius_20"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/tvContent"
+        android:layout_marginTop="24dp"
+        android:id="@+id/tvToRealNameAuth"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/tvToRealNameAuth"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:paddingBottom="24dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/bbs_selector_green_check_click"
+            android:id="@+id/ivCheck"
+            android:layout_gravity="center_vertical"
+            android:padding="4dp"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="阅读并同意"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="12sp"
+            android:layout_gravity="center_vertical"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="《开播协议》"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="12sp"
+            android:id="@+id/tvRule"
+            android:layout_gravity="center_vertical"
+            />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:background="@color/transparent">
+
+
+
+   <com.hn.library.view.group.HnRelativeLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:layout_below="@+id/topLogo"
+       android:background="@drawable/icon_privatebg"
+       app:layoutheight="1.38"
+       >
+       <TextView
+           style="@style/comm_text"
+           android:layout_centerHorizontal="true"
+           android:layout_marginTop="50dp"
+           android:text="温馨提示"
+           android:textSize="@dimen/comm_text_size_h"
+           android:textStyle="bold"
+           android:visibility="invisible"/>
+       <com.hn.library.view.image.HnImageView
+           android:id="@+id/tvTitle"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_centerHorizontal="true"
+           android:layout_marginTop="@dimen/dp_50"
+           android:src="@drawable/icon_privatebgtitle"/>
+
+       <ImageView
+           android:id="@+id/mIvFinish"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_alignParentRight="true"
+           android:layout_marginTop="12dp"
+           android:layout_marginRight="11dp"
+           android:padding="9dp"
+           android:src="@drawable/icon_cancel_grey" />
+
+       <!--   <View
+              android:id="@+id/viewLine"
+              style="@style/home_line"
+              android:layout_width="match_parent"
+              android:layout_height="1dp"
+              android:layout_below="@+id/tvTitle" />
+      -->
+
+       <ScrollView
+           android:id="@+id/mScrollView"
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"
+           android:layout_below="@+id/tvTitle"
+           android:layout_above="@id/mTvAgree"
+           android:scrollbars="none"
+           android:layout_marginTop="10dp">
+
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:orientation="vertical"
+               android:layout_marginHorizontal="42dp">
+
+
+               <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+                   android:id="@+id/mTvContent"
+                   style="@style/comm_text"
+                   android:layout_width="match_parent"
+                   android:layout_marginTop="@dimen/design_margin_top"
+                   android:singleLine="false"
+                   android:textSize="12sp"
+                   tools:text="@string/private_rule_hint" />
+
+           </LinearLayout>
+
+       </ScrollView>
+
+       <TextView
+           android:id="@+id/mTvAgree"
+           style="@style/comm_text"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginHorizontal="34dp"
+           android:layout_above="@id/mTvNoAgree"
+           android:layout_centerHorizontal="true"
+           android:layout_marginTop="24dp"
+           android:background="@drawable/icon_private_agree"
+           />
+
+       <!--android:text="@string/agree_no"-->
+       <TextView
+           android:id="@+id/mTvNoAgree"
+           style="@style/comm_text"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginHorizontal="34dp"
+           android:layout_marginTop="8dp"
+           android:layout_marginBottom="104dp"
+           android:layout_alignParentBottom="true"
+           android:layout_centerHorizontal="true"
+           android:background="@drawable/icon_private_disagree"
+           />
+
+
+   </com.hn.library.view.group.HnRelativeLayout>
+
+    <ImageView
+        android:id="@+id/topLogo"
+        android:layout_width="116dp"
+        android:layout_height="129dp"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/logo_radius"
+        android:visibility="gone"/>
+</RelativeLayout>

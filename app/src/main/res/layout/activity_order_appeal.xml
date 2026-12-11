@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginRight="@dimen/design_margin"
+            android:background="@drawable/shape_white_radius_12"
+            android:padding="@dimen/design_margin">
+
+            <TextView
+                style="@style/comm_text"
+                android:text="申诉原因" />
+
+            <TextView
+                android:id="@+id/mTvReason"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_alignParentRight="true"
+                android:layout_marginLeft="100dp"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center_vertical|right"
+                android:hint="请选择"
+                android:textColorHint="@color/comm_text_color_black_s" />
+        </RelativeLayout>
+
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:background="@drawable/shape_white_radius_12"
+            android:padding="@dimen/design_margin">
+
+            <EditText
+                android:id="@+id/mEtRemark"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="66dp"
+                android:layout_below="@id/tv"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:background="@null"
+                android:gravity="top"
+                android:hint="@string/order_apply_remark"
+                android:singleLine="false"
+                android:textColorHint="@color/comm_text_color_black_s" />
+
+            <TextView
+                android:id="@+id/tv"
+                style="@style/comm_text"
+                android:text="申诉说明" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_toRightOf="@id/tv"
+                android:text="（选填）"
+                android:textColor="@color/comm_text_color_black_s" />
+
+            <TextView
+                android:id="@+id/mTvRemarkNum"
+                style="@style/comm_text"
+                android:layout_below="@id/mEtRemark"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:text="（0/100）"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:background="@drawable/shape_white_radius_12"
+            android:padding="@dimen/design_margin">
+
+            <TextView
+                android:id="@+id/tv1"
+                style="@style/comm_text"
+                android:text="上传服务凭证" />
+
+            <TextView
+                android:id="@+id/xin"
+                style="@style/comm_text"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:layout_marginTop="-4dp"
+                android:layout_toRightOf="@id/tv1"
+                android:text="*"
+                android:textColor="#FF3737" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:layout_toRightOf="@id/xin"
+                android:text="(最多6张)"
+                android:textColor="@color/comm_text_color_black_s" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tv1"
+                android:layout_marginTop="@dimen/design_margin">
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/mTvSubmit"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginLeft="@dimen/dp_70"
+            android:layout_marginTop="@dimen/dp_40"
+            android:layout_marginRight="@dimen/dp_70"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:text="@string/submit"
+            android:textColor="@color/comm_text_color_white"
+            android:visibility="visible" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="@dimen/def_height" />
+    </LinearLayout>
+
+
+</ScrollView>

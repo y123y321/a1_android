@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/black"
+    android:orientation="vertical">
+
+
+    <com.pili.pldroid.player.widget.PLVideoTextureView
+        android:id="@+id/mVideoViewQn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:visibility="visible" />
+
+    <ProgressBar
+        android:id="@+id/loadingPb"
+        style="@style/Widget.AppCompat.ProgressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:layout_centerInParent="true"
+        android:indeterminateDrawable="@drawable/anim_loading"
+        android:indeterminateDuration="1000"
+        android:indeterminateOnly="true"
+        android:visibility="visible" />
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false" />
+
+    <ImageView
+        android:id="@+id/mIvPlay"
+        android:layout_width="@dimen/def_height"
+        android:layout_height="@dimen/def_height"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:background="@mipmap/playback_stop_nor"
+        android:visibility="gone"
+        android:onClick="onClick" />
+
+
+    <ImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="@dimen/dp_40"
+        android:layout_alignParentRight="true"
+        android:layout_margin="@dimen/design_margin"
+
+        android:background="@drawable/icon_close_video_play"
+        android:onClick="onClick" />
+
+    <RelativeLayout
+        android:layout_width="30dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="@dimen/dp_24"
+        android:layout_marginBottom="@dimen/dp_76"
+        android:layout_height="30dp">
+        <ImageView
+            android:id="@+id/mIvDown"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_chat_msg_down"/>
+        <com.hn.library.progressbar.progress.MagicProgressCircle
+            android:id="@+id/mProgressCircle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:mpc_default_color="@color/transparent"
+            app:mpc_end_color="@color/comm_text_color_white"
+            app:mpc_percent="0.0"
+            app:mpc_foot_over_head="true"
+            app:mpc_start_color="@color/comm_text_color_white"
+            app:mpc_stroke_width="4dp" />
+    </RelativeLayout>
+</RelativeLayout>

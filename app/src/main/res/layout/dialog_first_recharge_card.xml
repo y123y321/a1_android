@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    android:layout_marginStart="42dp"
+    android:layout_marginEnd="42dp">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/ivFirstTitle"
+        android:layout_marginTop="-11dp"
+        android:id="@+id/hslRoot">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_first_gift_light"
+            android:id="@+id/ivLight"/>
+
+        <ImageView
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:src="@drawable/icon_first_coquetry"
+            android:layout_centerInParent="true"
+            android:id="@+id/ivGiftLogo"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="使用撒娇卡让麦上的小姐姐对你撒娇"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_above="@+id/ivGiftLogo"
+            android:id="@+id/tvHintText"
+
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="撒娇卡 x 1"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:layout_below="@+id/ivGiftLogo"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/tvGiftName"
+            />
+
+    </com.hn.library.view.group.HnSquareLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        android:src="@drawable/icon_first_text_girl"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/ivFirstTitle"/>
+
+    <TextView
+        android:layout_width="168dp"
+        android:layout_height="40dp"
+        android:text="立即使用"
+        android:textColor="@color/comm_text_color_main"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:background="@drawable/shape_white_radius_20"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/hslRoot"
+        android:layout_marginTop="-12dp"
+        android:id="@+id/tvUseRightNow"
+        />
+
+</RelativeLayout>

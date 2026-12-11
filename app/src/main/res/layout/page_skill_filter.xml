@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_skill_filter"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="性别"
+            android:textColor="#ff222222"
+            android:textSize="14sp"
+            />
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvFilterSex"
+            android:layout_marginTop="8dp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="价格"
+            android:textColor="#ff222222"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"
+            />
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvFilterPrice"
+            android:layout_marginTop="8dp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="金币价格"
+            android:textColor="#ff222222"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"
+            android:id="@+id/tvCoinPriceTitle"
+            />
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rvFilterCoinPrice"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="@dimen/dp_24"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_32"
+            android:layout_marginTop="14dp">
+
+            <com.coorchice.library.SuperTextView
+                android:id="@+id/mTvReset"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp_40"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/reset"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="@dimen/comm_text_size"
+                app:stv_corner="@dimen/dp_20"
+                app:stv_solid="@color/white"
+                app:stv_stroke_color="@color/comm_text_color_main"
+                app:stv_stroke_width="@dimen/dp_1" />
+
+            <com.coorchice.library.SuperTextView
+                android:id="@+id/mTvSure"
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/dp_40"
+                android:layout_marginLeft="@dimen/design_margin"
+
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="@string/sure"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size"
+                app:stv_corner="@dimen/dp_20"
+                app:stv_solid="@color/comm_text_color_main" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

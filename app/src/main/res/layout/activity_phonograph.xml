@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <RelativeLayout
+        android:id="@+id/rootView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/icon_girl_bg"
+        tools:context="com.yuyin.live.activity.PhonographActivity">
+
+        <View
+            android:id="@+id/viewStatus"
+            android:layout_width="0dp"
+            android:layout_height="24dp" />
+
+        <RelativeLayout
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_44"
+            android:layout_below="@+id/viewStatus"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/backIv"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:padding="10dp"
+                android:src="@drawable/icon_black_back2" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/titleTv"
+                style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:text="留声机"
+                android:textColor="#15171A"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/viewExamplesTv"
+                style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="17dp"
+                android:gravity="center"
+                android:visibility="gone"
+                android:text="查看示例"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="14sp" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/checkState"
+            android:layout_width="match_parent"
+            android:layout_height="25dp"
+            android:layout_below="@+id/toolbar"
+            android:background="@color/home_party_pk_week_2"
+            android:gravity="center"
+            android:text="审核中"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:visibility="invisible" />
+
+        <RelativeLayout
+            android:id="@+id/recordLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/checkState"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="12dp">
+
+            <ImageView
+                android:id="@+id/recordIv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_turntable_girl" />
+
+
+            <ImageView
+                android:id="@+id/noteLeft"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignLeft="@+id/hearIcon"
+                android:layout_centerVertical="true"
+                android:src="@drawable/icon_girl_yf_left" />
+
+            <ImageView
+                android:id="@+id/noteRightOne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignRight="@+id/hearIcon"
+                android:layout_centerVertical="true"
+                android:src="@drawable/icon_girl_yf_right" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_centerInParent="true"
+                app:cardBackgroundColor="@color/transparent"
+                app:cardCornerRadius="60dp"
+                app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/hearIcon"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_head_max"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+            </androidx.cardview.widget.CardView>
+
+        </RelativeLayout>
+
+        <ImageView
+            android:id="@+id/pointerIv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/checkState"
+            android:layout_alignParentRight="true"
+            android:layout_marginLeft="-20dp"
+            android:layout_marginTop="2dp"
+            android:src="@drawable/icon_pointer_girl" />
+
+        <FrameLayout
+            android:layout_width="218dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/recordLayout"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/icon_bubble_bg">
+
+            <com.yuyin.live.widget.HaveAnimationText
+                android:id="@+id/fadeInTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:background="@null"
+                android:gravity="center"
+                android:inputType="text"
+                android:imeOptions="actionDone"
+                android:hint="点击编辑文字标签"
+                android:padding="14dp"
+                android:maxLength="50"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="12sp" />
+
+        </FrameLayout>
+
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="158dp"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shape_sound_recording_bg"
+            android:paddingBottom="8dp">
+
+            <LinearLayout
+                android:id="@+id/bottomBtnGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/ivRerecord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawableTop="@drawable/icon_record_voice_recommon"
+                    android:drawablePadding="19dp"
+                    android:gravity="center"
+                    android:text="重录"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvPlay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="34dp"
+                    android:layout_marginEnd="33dp"
+                    android:drawableTop="@drawable/icon_voice_record_dialog_play_play"
+                    android:drawablePadding="19dp"
+                    android:gravity="center"
+                    android:text="点击试听"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvFinish"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:drawableTop="@drawable/icon_record_voice_finish"
+                    android:drawablePadding="19dp"
+                    android:gravity="center"
+                    android:text="确定"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/rlProgres"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/bottomBtnGroup"
+                android:layout_centerInParent="true"
+                android:visibility="gone">
+
+                <com.yuyin.live.widget.voice.ProgressRecordView
+                    android:id="@+id/prv"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_centerInParent="true"
+                    android:visibility="gone"
+                    app:pr_barPressColor="@color/main_color_theme"
+                    app:pr_barPressWidth="5dp"
+                    app:pr_bgColor="@color/transparent"
+                    app:pr_bgInnerColor="@color/main_color_theme"
+                    app:pr_bgInnerWidth="80dp"
+                    app:pr_bgPressColor="@color/transparent"
+                    app:pr_bgWidth="80dp" />
+
+                <FrameLayout
+                    android:id="@+id/fl"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/shape_oval_white"
+                    android:visibility="visible" />
+
+                <ImageView
+                    android:id="@+id/ivRecord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/icon_voice_record_dialog_pause" />
+
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/durationTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/rlProgres"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                android:text="添加6s-15s的语音"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

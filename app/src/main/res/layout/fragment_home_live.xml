@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoadLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerInParent="true"
+    app:isFirstVisible="true">
+
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/ptr_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:ptr_mode="refresh">
+
+        <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+            android:id="@+id/scroll_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingTop="6dp"
+            app:scrollable_maxScroll="0dp">
+            <!--app:scrollable_maxScroll="-1dp"-->
+
+            <include layout="@layout/include_search_dada" />
+
+            <com.hn.library.tab.SlidingTabLayout
+                android:id="@+id/sliding_tab_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="8dp"
+                app:tl_indicator_color="#6346EF"
+                app:tl_indicator_corner_radius="1.25dp"
+                app:tl_indicator_height="2.5dp"
+                app:tl_indicator_style="NORMAL"
+                app:tl_indicator_width="17dp"
+                app:tl_tab_padding="10dp"
+                app:tl_tab_space_equal="false"
+                app:tl_textBold="SELECT"
+                app:tl_textSelectColor="#2B273A"
+                app:tl_textUnselectColor="#2B273A"
+                app:tl_textsize="15sp" />
+
+            <com.hn.library.view.viewpager.SafeViewPager
+                android:id="@+id/mViewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

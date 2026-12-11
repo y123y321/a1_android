@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/iv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_heartbeat_normal_call_voice_text"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_right_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:background="@drawable/shape_heartbeat_call_replace"
+        android:gravity="center"
+        android:minWidth="@dimen/dp_44"
+        android:minHeight="@dimen/dp_28"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iv_title"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_title"
+        tools:text="换一位\n90s" />
+
+    <!--拨打容器 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_call_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!--用户信息 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_user_info_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_title">
+
+        <TextView
+            android:id="@+id/tv_tips"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_28"
+            android:layout_marginTop="25dp"
+            android:layout_marginRight="@dimen/dp_28"
+            android:background="@drawable/heartbeat_call_tips_bg"
+            android:gravity="center"
+            android:paddingTop="@dimen/design_margin_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:text="为了维护靓号的绿色交友平台，严禁挑逗，性暗示。\n如对本次服务不满意，结束后请联系客服进行处理。"
+            android:textColor="@color/comm_text_color_white_t60"
+            android:textSize="@dimen/comm_text_size_s"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_user_head_stroke"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="23dp"
+            android:src="@drawable/icon_heartbeat_normal_head_stroke"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_tips" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp"
+            app:layout_constraintBottom_toBottomOf="@id/iv_user_head_stroke"
+            app:layout_constraintLeft_toLeftOf="@id/iv_user_head_stroke"
+            app:layout_constraintRight_toRightOf="@id/iv_user_head_stroke"
+            app:layout_constraintTop_toTopOf="@id/iv_user_head_stroke">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/fiv_user_head"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:actualImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_head_max"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true"
+                app:roundingBorderWidth="0dp" />
+
+        </androidx.cardview.widget.CardView>
+        <TextView
+            android:id="@+id/tv_user_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin"
+            android:gravity="center"
+            android:textColor="@color/heartbeat_normal_text_color"
+            android:textSize="@dimen/comm_text_size_sub_title"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_user_head_stroke"
+            tools:text="小小达人" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <!--通话状态容器-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_call_status_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cl_user_info_container" />
+
+
+    <!--控制容器-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_control_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="46dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_mute"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="@dimen/dp_40"
+            android:src="@drawable/icon_heartbeat_mute_close"
+            app:layout_constraintBottom_toTopOf="@id/tv_mute"
+            app:layout_constraintLeft_toLeftOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_mute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="17dp"
+            android:text="静音"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            app:layout_constraintLeft_toLeftOf="@id/iv_mute"
+            app:layout_constraintRight_toRightOf="@id/iv_mute"
+            app:layout_constraintTop_toBottomOf="@id/iv_mute" />
+
+
+        <ImageView
+            android:id="@+id/iv_dropped"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:src="@drawable/icon_heartbeat_dropped"
+            app:layout_constraintBottom_toBottomOf="@id/iv_mute"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/iv_mute" />
+
+
+        <TextView
+            android:id="@+id/tv_dropped"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="17dp"
+            android:text="挂断"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            app:layout_constraintLeft_toLeftOf="@id/iv_dropped"
+            app:layout_constraintRight_toRightOf="@id/iv_dropped"
+            app:layout_constraintTop_toBottomOf="@id/iv_dropped" />
+
+
+        <ImageView
+            android:id="@+id/iv_handset"
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginEnd="@dimen/dp_40"
+            android:src="@drawable/icon_heartbeat_handset_close"
+            app:layout_constraintBottom_toBottomOf="@id/iv_mute"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/iv_mute" />
+
+        <TextView
+            android:id="@+id/tv_handset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="17dp"
+            android:text="免提"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            app:layout_constraintLeft_toLeftOf="@id/iv_handset"
+            app:layout_constraintRight_toRightOf="@id/iv_handset"
+            app:layout_constraintTop_toBottomOf="@id/iv_handset" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

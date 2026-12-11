@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="155dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/clRoot"
+    android:background="@drawable/icon_all_server_first">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/ivHeaderCard"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="4dp"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivHeader"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/icon_def_head_max"
+            app:actualImageScaleType="centerCrop"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="小草莓啦啦"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        app:layout_constraintStart_toEndOf="@+id/ivHeaderCard"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"
+        android:drawableEnd="@drawable/icon_all_server_white"
+        android:drawablePadding="4dp"
+        android:singleLine="true"
+        android:maxLines="1"
+        android:ellipsize="end"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="1000"
+        android:textColor="#ff4f4099"
+        android:textSize="11sp"
+        android:drawableStart="@drawable/icon_coin_36"
+        android:drawablePadding="2dp"
+        android:background="@drawable/icon_broad_cast_coin_bg"
+        android:paddingTop="4dp"
+        android:paddingBottom="3dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvName"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="32dp"
+        android:id="@+id/tvCoin"
+        />
+
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="有没有哥哥来点个歌的呀，全麦才艺啥全麦才艺啥全麦才艺啥全麦才艺啥"
+        android:textColor="#4F4099"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="@+id/ivHeaderCard"
+        app:layout_constraintTop_toBottomOf="@+id/tvCoin"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="57dp"
+        android:layout_marginStart="14dp"
+        android:singleLine="false"
+        android:ellipsize="end"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

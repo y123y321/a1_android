@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp_20"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="14dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvLeft"
+            android:layout_width="@dimen/dp_28"
+            android:layout_height="@dimen/dp_28"
+            android:background="@drawable/icon_def_head_max"
+            android:visibility="visible"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="fitXY"
+            fresco:placeholderImageScaleType="fitXY"
+            fresco:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_gravity="center_vertical|right"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="14dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvRight"
+            android:layout_width="@dimen/dp_28"
+            android:layout_height="@dimen/dp_28"
+            android:background="@drawable/icon_def_head_max"
+            android:visibility="visible"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="fitXY"
+            fresco:placeholderImageScaleType="fitXY"
+            fresco:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/mTvRank"
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="@dimen/dp_40"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="@dimen/dp_14"
+        android:src="@drawable/icon_wall_banner1" />
+</RelativeLayout>
+
+

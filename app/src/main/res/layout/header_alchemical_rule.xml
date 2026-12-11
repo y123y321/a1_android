@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+
+    <Space
+        android:layout_width="12dp"
+        android:layout_height="5dp"
+        android:id="@+id/spaceLeft" />
+
+    <Space
+        android:layout_width="12dp"
+        android:layout_height="5dp"
+        android:id="@+id/spaceRight"
+        android:layout_alignParentEnd="true"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="【升级礼物】
+1、升级礼物需要先将指定礼物集齐，集齐后可将礼物升级；
+2、升级礼物非百分百成功，存在失败概率，如升级失败，则可能失去其中礼物之一；
+3、升级成功获得的礼物会放入背包里面，可自行打赏给其他用户；
+
+【合成礼物】
+1、升级礼物需要先将指定礼物集齐，集齐后可将礼物合成一个礼物；
+2、合成礼物每次需消耗对应数量的'点金石'即可合成成功；
+3、合成礼物会消耗指定的礼物，合成的礼物会放入背包里面，可自行打赏给其他用户；"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:scrollbars="vertical"
+        android:id="@+id/tvContent"
+        android:layout_toEndOf="@+id/spaceLeft"
+        android:layout_toStartOf="@+id/spaceRight"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="【升级礼物成功概率】"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:layout_below="@+id/tvContent"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/tvtitle"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="@drawable/shape_bg_alchemical_rule_single"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:layout_below="@+id/tvtitle"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="6dp"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="礼物名称"
+            android:textColor="#fff5d7af"
+            android:textSize="12sp"
+            android:layout_centerVertical="true"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="概率"
+            android:textColor="#fff5d7af"
+            android:textSize="12sp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+
+</RelativeLayout>

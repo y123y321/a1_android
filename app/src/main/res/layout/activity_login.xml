@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.KeyboardLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F8FA"
+    android:orientation="vertical">
+
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/backIv"
+        style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginTop="24dp"
+        android:paddingTop="@dimen/design_margin_top"
+        android:paddingBottom="@dimen/design_margin_top"
+        android:src="@drawable/icon_white_back"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/bgIv"
+        android:layout_width="match_parent"
+        android:layout_height="168dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/zy_icon_login_bg2" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="42dp"
+        android:layout_marginTop="68dp"
+        android:layout_above="@id/topTv"
+        android:text="手机号登录"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/topTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="42dp"
+        android:layout_marginTop="5dp"
+        android:layout_alignBottom="@id/bgIv"
+        android:text="未注册用户验证后将自动创建账户"
+        android:textColor="#888888"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/mLLBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/cbLoginAgree"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:button="@drawable/check_room_pwd_set_dada"
+            android:checked="false"
+            android:gravity="center"
+            android:paddingStart="@dimen/design_margin_top"
+            android:text="我已阅读并同意 "
+            android:textColor="#A7A6AD"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvLoginRule"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="用户协议"
+            android:textColor="@color/main_text_color"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/and"
+            android:textColor="#A7A6AD"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvPrivateRule"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="隐私政策"
+            android:textColor="@color/main_text_color"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlThird"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/mLLBottom"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/def_height"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/mIvWx"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/zy_icon_wx" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvSina"
+            android:layout_width="@dimen/dp_40"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginLeft="@dimen/dp_32"
+            android:src="@drawable/icon_login_sina"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/mIvQq"
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_40"
+            android:src="@drawable/zy_icon_qq"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/mIvAccount"
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_40"
+            android:src="@drawable/icon_login_pwd"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/mLlThird"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:src="@drawable/icon_login_one_other"
+        android:visibility="gone" />
+
+    <!--
+        android:layout_below="@+id/mRlTop"
+        android:layout_marginTop="60dp"
+    -->
+    <LinearLayout
+        android:id="@+id/mLlPaw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/bgIv"
+        android:layout_marginTop="130dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="38dp"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:bl_corners_radius="20dp"
+            app:bl_solid_color="#FFFFFF">
+
+           <TextView
+                style="@style/comm_text"
+                android:layout_gravity="center_vertical"
+                android:width="66dp"
+                android:gravity="center_horizontal"
+                android:text="+86"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="15dp"
+                 />
+
+            <com.hn.library.view.edit.HnEditText
+                android:id="@+id/et_phone"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:gravity="center_vertical"
+                android:hint="@string/phone_account_zy"
+                android:imeOptions="actionNone"
+                android:inputType="number"
+                android:maxLength="11"
+                android:paddingHorizontal="22dp"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_mes"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:bl_corners_radius="20dp"
+            app:bl_solid_color="#FFFFFF">
+
+
+        <!--    <TextView
+                style="@style/comm_text"
+                android:layout_gravity="center_vertical"
+                android:width="66dp"
+                android:gravity="center_horizontal"
+                android:text="验证码"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="15dp"
+                android:background="@color/comm_text_color_black" />-->
+
+            <com.hn.library.view.edit.HnEditText
+                android:id="@+id/et_pwd"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:gravity="center_vertical"
+                android:hint="请输入验证码"
+                android:imeOptions="actionNone"
+                android:inputType="number"
+                android:lines="1"
+                android:maxLength="6"
+                android:paddingHorizontal="22dp"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_mes"
+                android:textSize="14sp"
+                />
+
+            <com.hn.library.view.HnSendVerifyCodeButton
+                android:id="@+id/mBtnSendCode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="10dp"
+                app:bl_corners_radius="20dp"
+                app:bl_solid_color="#68A0FF"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_login"
+            android:layout_width="match_parent"
+            android:layout_height="57dp"
+            android:layout_marginTop="36dp"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center_horizontal"
+            android:paddingTop="14dp"
+            android:text="验证码登录"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/pwdLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:padding="6dp"
+            android:text="密码登录"
+            android:textColor="@color/main_text_color"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mTvHint"
+        style="@style/comm_text"
+        android:layout_below="@id/mLlPaw"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/icon_login_hint"
+        android:gravity="center"
+        android:paddingTop="@dimen/design_margin_h"
+        android:singleLine="false"
+        android:text="快速进入\n享受听觉盛宴"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        android:visibility="gone" />
+
+
+</com.hn.library.view.group.KeyboardLayout>
+
+
+
+
+

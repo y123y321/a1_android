@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_alignParentBottom="true"
+            android:background="@color/white"
+            android:id="@+id/rlBottom">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/rlCoinPrice">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="99钻石"
+                    android:textColor="@color/comm_text_color_main"
+                    android:textSize="14sp"
+                    android:layout_centerVertical="true"
+                    android:drawableStart="@drawable/icon_coin_48"
+                    android:drawablePadding="4dp"
+                    android:layout_marginStart="16dp"
+                    android:id="@+id/tvCoinNum"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="（7天）"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp"
+                    android:layout_toEndOf="@+id/tvCoinNum"
+                    android:layout_centerVertical="true"
+                    android:id="@+id/tvDay"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="购买"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="14sp"
+                    android:paddingStart="35dp"
+                    android:paddingEnd="35dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:id="@+id/tvBuy"
+                    android:background="@drawable/shape_main_max"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginEnd="16dp"
+                    />
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="官方限量定制"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="14sp"
+                android:layout_marginStart="36dp"
+                android:layout_marginEnd="36dp"
+                android:layout_centerVertical="true"
+                android:id="@+id/tvHint"
+                android:visibility="gone"
+                />
+
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

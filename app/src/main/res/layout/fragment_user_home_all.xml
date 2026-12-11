@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            app:placeholderImage="@drawable/dada_relation_banner"
+            app:placeholderImageScaleType="centerCrop"
+            app:viewAspectRatio="8" />
+        <!--亲密关系-->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="41dp">
+
+
+            <TextView
+                android:id="@+id/tvMyRelationShipTitle"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="18dp"
+                android:textStyle="bold"
+                tools:text="Ta的关系（10）" />
+
+            <TextView
+                android:id="@+id/mTvMore"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="8dp"
+                android:padding="8dp"
+                android:text="查看全部"
+                android:textColor="#9B9EA3"
+                android:textSize="11sp" />
+        </RelativeLayout>
+
+        <com.yuyin.live.widget.NoScrollRecyclerView
+            android:id="@+id/rvRelation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <androidx.legacy.widget.Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60" />
+    </LinearLayout>
+
+
+</ScrollView>

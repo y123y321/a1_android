@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:background="#80FFFFFF"
+        android:layout_height="@dimen/dp_1"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_34"
+        android:orientation="horizontal">
+
+
+        <TextView
+            android:id="@+id/tv_gift_name"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="价值（钻石）"
+            android:textColor="@color/lucky_bag_rule_text_color_tran85"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/tv_gift_coin"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="价值（钻石）"
+            android:textColor="@color/lucky_bag_rule_text_color_tran85"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="价值（钻石）"
+            android:textColor="@color/lucky_bag_rule_text_color_tran85"
+            android:textSize="@dimen/comm_text_size_s" />
+    </LinearLayout>
+</LinearLayout>

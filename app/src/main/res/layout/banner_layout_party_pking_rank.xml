@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/icon_pk_ranking_room"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:id="@+id/llRoom">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvRoom"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:visibility="visible"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="fitXY"
+            fresco:placeholderImageScaleType="fitXY"
+            fresco:roundAsCircle="false" />
+
+        <TextView
+            android:id="@+id/mTvRoom"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="TOP顶级女TOP顶级女神TOP顶级女神神"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="4dp"
+            />
+
+    </LinearLayout>
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:id="@+id/llAcceptRoom">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvAcceptRoom"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:visibility="visible"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="fitXY"
+            fresco:placeholderImageScaleType="fitXY"
+            fresco:roundAsCircle="false" />
+
+        <TextView
+            android:id="@+id/mTvAcceptRoom"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TOP顶级女神TOP顶级女神TOP顶级女神"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="4dp"
+            />
+
+    </LinearLayout>
+
+
+</LinearLayout>
+

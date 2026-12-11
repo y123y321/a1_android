@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="def_coin_name">钻石</string>
+    <string name="def_dot_name">金币</string>
+    <string name="def_diamond_name">银币</string>
+    <string name="again_get_data">点击刷新</string>
+    <string name="message_notification_rationale">评论私信及时接收，精彩活动随时获取</string>
+    <string name="follow_success_collect_user_room">关注用户成功! 是否要收藏TA的聊天室呢？</string>
+    <string name="collect_success">收藏成功</string>
+
+    <string name="expand_string">全文</string>
+    <string name="collapsed_string">收起</string>
+    <string name="let_go_can_look_more">更多</string>
+    <string name="let_go_look_more">松手查看</string>
+</resources>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_8"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="@dimen/dp_10">
+
+    <ImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:layout_marginRight="@dimen/dp_10"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_room_close_dialog" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/room_tip"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvRadio"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/select_room_tip_radio"
+            android:drawablePadding="@dimen/dp_12"
+            android:paddingBottom="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin_h"
+            android:text="@string/radio"
+            android:textColor="@color/room_tip_radio"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="@color/room_tip_radio_tra" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvChat"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_30"
+            android:drawableLeft="@drawable/select_room_tip_nomal"
+            android:drawablePadding="@dimen/dp_12"
+            android:paddingBottom="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin_h"
+            android:text="@string/normal_chat"
+            android:textColor="@color/room_tip_normal"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="@color/room_tip_normal_tra" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvMusic"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/select_room_tip_music"
+            android:drawablePadding="@dimen/dp_12"
+            android:paddingBottom="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin_h"
+            android:text="@string/music"
+            android:textColor="@color/room_tip_music"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="@color/room_tip_music_tra" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvMakeFriend"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_30"
+            android:drawableLeft="@drawable/select_room_tip_make_friend"
+            android:drawablePadding="@dimen/dp_12"
+            android:paddingBottom="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin_h"
+            android:text="@string/making_friends"
+            android:textColor="@color/room_tip_friend"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="@color/room_tip_friend_tra" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mTvTeam"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/select_room_tip_team"
+            android:drawablePadding="@dimen/dp_12"
+            android:paddingBottom="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin_h"
+            android:text="@string/team_battles"
+            android:textColor="@color/room_tip_team"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="@color/room_tip_team_tra" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_30"
+            android:drawableLeft="@drawable/select_room_tip_make_friend"
+            android:drawablePadding="@dimen/dp_12"
+            android:paddingBottom="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingTop="@dimen/design_margin_h"
+            android:text="@string/making_friends"
+            android:textColor="#FFFF71B4"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/mTvSure"
+        style="@style/comm_text"
+        android:layout_width="140dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/dp_40"
+        android:background="@drawable/verify_shape_main"
+        android:gravity="center"
+        android:text="@string/sure_change"
+        android:textColor="@color/comm_text_color_white" />
+
+    <TextView
+        android:id="@+id/mTvMoreSet"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:drawableRight="@drawable/icon_mine_next"
+        android:gravity="center"
+        android:padding="@dimen/design_margin_top"
+        android:text="@string/more_room_set"
+        android:textColor="@color/comm_text_color_main" />
+</LinearLayout>

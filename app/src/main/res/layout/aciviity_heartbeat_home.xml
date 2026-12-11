@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <View
+        android:id="@+id/view_status"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dp_10"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/heartbeat_home_bg_normal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/svg_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:autoPlay="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:loopCount="0" />
+
+    <ImageView
+        android:id="@+id/iv_back"
+        android:layout_width="@dimen/dp_32"
+        android:layout_height="@dimen/dp_32"
+        android:layout_marginStart="@dimen/dp_12"
+        android:background="@drawable/heartbeat_back_bg"
+        android:src="@drawable/icon_heartbeat_back"
+        app:layout_constraintBottom_toBottomOf="@id/ll_tab"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ll_tab" />
+
+    <LinearLayout
+        android:id="@+id/ll_tab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@drawable/heartbeat_tab_bg"
+        android:padding="@dimen/dp_2"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_status">
+
+        <ImageView
+            android:id="@+id/iv_tab_normal"
+            android:layout_width="94dp"
+            android:layout_height="28dp"
+            android:src="@drawable/icon_heartbeat_tab_normal_checked"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@id/iv_tab_super"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_tab_super"
+            android:layout_width="94dp"
+            android:layout_height="28dp"
+            android:src="@drawable/icon_heartbeat_super_tab_unchecked"
+            app:layout_constraintLeft_toRightOf="@id/iv_tab_normal"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </LinearLayout>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottie_sex_switch"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_36"
+        android:scaleX="0.9"
+        android:scaleY="0.9"
+        app:layout_constraintBottom_toBottomOf="@id/ll_tab"
+        app:layout_constraintLeft_toRightOf="@id/ll_tab"
+        app:layout_constraintRight_toLeftOf="@id/tv_rule"
+        app:layout_constraintTop_toTopOf="@id/ll_tab" />
+
+    <TextView
+        android:id="@+id/tv_rule"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:text="规则"
+        android:textColor="@color/white"
+        android:textSize="@dimen/comm_text_size_s"
+        app:layout_constraintBottom_toBottomOf="@id/ll_tab"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ll_tab" />
+
+    <FrameLayout
+        android:id="@+id/fl_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/ll_call_container"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="49dp"
+        app:layout_constraintTop_toBottomOf="@id/ll_tab" />
+
+    <!--呼叫-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ll_call_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_30"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/siv_call"
+            android:layout_width="210dp"
+            android:layout_height="75dp"
+            app:autoPlay="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:loopCount="0" />
+
+        <LinearLayout
+            android:id="@+id/ll_coin_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="21dp"
+            android:gravity="center"
+            app:layout_constraintBottom_toBottomOf="@id/siv_call"
+            app:layout_constraintLeft_toLeftOf="@id/siv_call"
+            app:layout_constraintRight_toRightOf="@id/siv_call">
+
+            <TextView
+                android:id="@+id/tv_discount_coin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="3dp"
+                android:textColor="#FFECAA"
+                android:textSize="@dimen/comm_text_size_s"
+                android:visibility="gone"
+                tools:text="优惠价 10银石 " />
+
+            <TextView
+                android:id="@+id/tv_coin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="（20银石）" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_button_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_end="86dp" />
+
+    <TextView
+        android:id="@+id/tv_discount_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/design_margin_h"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@id/guideline_button_top"
+        app:layout_constraintLeft_toLeftOf="@id/ll_call_container"
+        app:layout_constraintRight_toRightOf="@id/ll_call_container"
+        tools:text="限时半价 2022.4.1～4.7" />
+
+    <ImageView
+        android:id="@+id/iv_discount_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="173dp"
+        android:layout_marginBottom="5dp"
+        android:src="@drawable/icon_heartbeat_discount_new_people"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@id/guideline_button_top"
+        app:layout_constraintLeft_toLeftOf="@id/ll_call_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

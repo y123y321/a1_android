@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="240dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/icon_alchemical_compose_bg"
+    android:id="@+id/rlRootView"
+    android:layout_marginBottom="21dp">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/select_alchemical_gift_name_bg"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/rlGiftName"
+        android:layout_marginTop="4dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="星语星愿"
+            android:textColor="#ff964a00"
+            android:textSize="11sp"
+            android:layout_centerInParent="true"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:id="@+id/tvGiftName"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="96dp"
+        android:background="@drawable/icon_alchemical_compose_result_bg"
+        android:layout_marginStart="29dp"
+        android:layout_marginEnd="23dp"
+        android:layout_below="@+id/rlGiftName"
+        android:layout_marginTop="6dp"
+        android:id="@+id/rlResult">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/fivGift"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="16dp"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingEnd="8dp"
+            android:background="@drawable/icon_alchemical_compose_price_bg"
+            android:layout_alignParentEnd="true"
+            android:gravity="center"
+            android:layout_marginTop="3.5dp"
+            android:layout_marginEnd="3dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2400024000"
+                android:textColor="@color/color_alchemical"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:id="@+id/tvGiftCoin"
+                />
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="match_parent" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="钻石"
+                android:textColor="@color/color_alchemical"
+                android:textSize="7sp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:id="@+id/tvCoinUnit"
+                />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="合成消耗 点金石x150000"
+        android:textColor="@drawable/select_alchemical_gift_consume_text"
+        android:textSize="8sp"
+        android:background="@drawable/select_alchemical_gift_consume_bg"
+        android:paddingTop="5dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="41dp"
+        android:id="@+id/tvAlchemicalConsume"
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="84dp"
+        android:layout_below="@+id/rlResult"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="29dp"
+        android:layout_marginEnd="13dp"
+        android:id="@+id/rvComposeGift"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/viewClick" />
+
+</RelativeLayout>

@@ -1,0 +1,28 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.videolibrary">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:networkSecurityConfig="@xml/jz_network_security_config"
+        android:supportsRtl="true">
+        <activity
+            android:name=".activity.HnChooseVideoActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:launchMode="standard"
+            android:screenOrientation="portrait" />
+
+        <service
+            android:name="com.videolibrary.imservice.HnImListenerService"
+            android:enabled="true"
+            android:exported="true" />
+
+        <!--  消息收发 service -->
+
+
+
+    </application>
+</manifest>

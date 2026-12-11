@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:id="@+id/mLlClick"
+    android:background="#7f000000"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:id="@+id/mRlClick"
+        android:layout_width="match_parent"
+        android:layout_marginLeft="@dimen/def_height"
+        android:layout_marginRight="@dimen/def_height"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/dp_44"
+            android:paddingBottom="@dimen/dp_20"
+            android:background="@drawable/icon_knighthood_upgrade_bg"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_width="match_parent"
+                android:scaleType="center"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_knighthood_upgrade_guang"
+               />
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:id="@+id/mIvClose"
+                android:layout_alignParentRight="true"
+                android:layout_margin="@dimen/dp_14"
+                android:scaleType="center"
+                android:src="@drawable/icon_knighthood_upgrade_close"/>
+
+            <TextView
+                style="@style/comm_text"
+                android:id="@+id/mTvTitle"
+                android:layout_below="@id/mIvClose"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/dp_12"
+                tools:text="恭喜您升级为伯爵"
+                android:textColor="@color/knighthood_color"/>
+            <TextView
+                style="@style/comm_text"
+                android:id="@+id/mTvContent"
+                android:layout_below="@id/mTvTitle"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/design_margin_h"
+                tools:text="获得以下特权"
+                android:textSize="@dimen/comm_text_size_s"
+                android:textColor="@color/comm_text_color_black_s"/>
+            <com.hn.library.view.group.MaxHeightView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/mTvContent"
+                android:id="@+id/maxView"
+                android:layout_marginTop="@dimen/design_margin_s"
+
+                tl:mhv_HeightRatio="0.4">
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/mRecycler"/>
+            </com.hn.library.view.group.MaxHeightView>
+
+            <TextView
+                style="@style/comm_text"
+                android:id="@+id/mTvFailure"
+                android:layout_below="@id/maxView"
+                android:visibility="visible"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="*消费任意金额即可激活特权"
+                android:layout_marginLeft="@dimen/dp_24"
+                android:textColor="@color/knighthood_color"/>
+        </RelativeLayout>
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvLv"
+            android:layout_width="120dp"
+            android:layout_height="96dp"
+            tl:actualImageScaleType="fitCenter"
+            android:layout_centerHorizontal="true"
+            tl:failureImageScaleType="fitCenter"
+            tl:placeholderImageScaleType="fitCenter"
+            tl:roundAsCircle="false"
+            />
+
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="92dp"
+    android:layout_height="92dp"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/shape_white_radius_6">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:scaleType="centerCrop"
+        app:actualImageScaleType="centerCrop"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="false"
+        app:roundBottomLeft="true"
+        app:roundBottomRight="true"
+        app:roundTopLeft="true"
+        app:roundTopRight="true"
+        app:roundedCornerRadius="6dp" />
+
+<!--    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:layout_above="@+id/tvCoin"
+        android:layout_marginHorizontal="4dp"
+        android:layout_marginBottom="1dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:text="虚拟恋人"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp" />-->
+
+    <TextView
+        android:id="@+id/tvCoin"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="4dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:text="1银石/h"
+        android:layout_marginBottom="4dp"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp" />
+
+</RelativeLayout>

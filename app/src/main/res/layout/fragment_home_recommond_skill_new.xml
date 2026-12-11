@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:id="@+id/viewTemp"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp" />
+
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/ptr_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:ptr_mode="refresh">
+
+        <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+            android:id="@+id/scrollable_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            app:scrollable_maxScroll="-1dp">
+
+            <include layout="@layout/layout_home_header_new" />
+
+            <include layout="@layout/layout_home_fix_bar_new" />
+
+            <com.hn.library.view.viewpager.SafeViewPager
+                android:id="@+id/mViewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+</RelativeLayout>

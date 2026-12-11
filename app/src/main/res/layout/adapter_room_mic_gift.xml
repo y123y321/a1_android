@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlMicAll"
+    android:layout_width="48dp"
+    android:layout_height="48dp">
+
+        <View
+            android:id="@+id/mViewSelect"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:visibility="visible"
+            android:layout_centerInParent="true"
+            android:background="@drawable/icon_gift_dialog_mic_select" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_centerInParent="true"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvImg"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:scaleType="centerCrop"
+                    app:failureImage="@drawable/icon_def_place_one"
+                    app:actualImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/mTvMicNum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="主"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="9sp"
+            android:layout_alignParentBottom="true"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="1dp"
+            android:layout_marginBottom="2dp"
+            android:background="@drawable/shape_mic_selector"
+            />
+
+</RelativeLayout>

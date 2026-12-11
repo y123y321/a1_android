@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="570dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/icon_turntable_bg"
+        android:layout_marginTop="21dp">
+
+        <com.hn.library.tab.SegmentTabLayout
+            android:id="@+id/stl"
+            android:layout_width="260dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="40dp"
+            android:layout_centerHorizontal="true"
+            app:tl_indicator_anim_enable="true"
+            app:tl_indicator_bounce_enable="false"
+            app:tl_indicator_corner_radius="15dp"
+            app:tl_indicator_color="#B5AEFF"
+            app:tl_bar_color="#7FB5AEFF"
+            app:tl_textSelectColor="#332487"
+            app:tl_textUnselectColor="@color/comm_text_color_white"
+            app:tl_bar_stroke_width="0dp"
+            app:tl_tab_padding="20dp"/>
+
+        <TextView
+            android:id="@+id/tvGiftNum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/stl"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="10dp"
+            android:drawableStart="@drawable/icon_turntable_fragment_gift"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            tools:text="98042" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="98042"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:gravity="center_vertical"
+            android:drawableStart="@drawable/icon_turntable_fragment_wear"
+            android:drawablePadding="10dp"
+            android:layout_below="@+id/stl"
+            android:layout_toEndOf="@+id/tvGiftNum"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="21dp"
+            android:id="@+id/tvWearNum"
+            />
+
+        <com.yuyin.live.widget.NoScrollViewPager
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/tvGiftNum"
+            android:layout_marginTop="18dp"
+            android:id="@+id/viewPager"/>
+
+    </RelativeLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_turntable_shop_title"
+        android:layout_centerHorizontal="true"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_turntable_rule_back"
+        android:padding="10dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="30dp"
+        android:id="@+id/ivBack"
+        />
+
+</RelativeLayout>

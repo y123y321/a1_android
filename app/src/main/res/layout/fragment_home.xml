@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/ptr_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:ptr_mode="refresh">
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="none"
+            >
+            <LinearLayout
+                android:id="@+id/scroll_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.hn.library.view.group.HnLinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layoutheight="0.363"
+                    android:visibility="gone"
+                    android:paddingTop="13dp"
+                    android:layout_marginHorizontal="15dp">
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/ivQuickHot"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.4"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/icon_quick_roomenter"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.6"
+                        android:orientation="vertical">
+                        <com.hn.library.view.image.HnImageView
+                            android:id="@+id/ivQuickFriend"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/icon_quick_roomenter2"/>
+                        <com.hn.library.view.image.HnImageView
+                            android:id="@+id/ivQuickSkill"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:layout_weight="1"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/icon_quick_roomenter3"/>
+                    </LinearLayout>
+                </com.hn.library.view.group.HnLinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/publicChat"
+                    android:layout_width="match_parent"
+                    android:layout_height="42dp"
+                    android:gravity="center_vertical"
+                    android:layout_marginHorizontal="15dp"
+                    android:layout_marginTop="12dp"
+                    android:visibility="visible"
+                    android:background="@drawable/icon_public_bg">
+
+<!--                    <ImageView-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:src="@drawable/icon_public_title"-->
+<!--                        />-->
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/userHeader"
+                        android:layout_width="@dimen/dp_24"
+                        android:layout_height="@dimen/dp_24"
+                        android:layout_marginLeft="50dp"
+                        app:roundAsCircle="true"
+                        android:layout_gravity="center_vertical"
+                        app:placeholderImage="@drawable/icon_def_place_one"
+                        />
+                    <TextView
+                        android:id="@+id/userName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#C6B6FF"
+                        android:singleLine="true"
+                        android:gravity="center_vertical"
+                        android:paddingLeft="5dp"
+                        android:textSize="13sp"
+                        android:maxLength="8"
+
+                        />
+
+
+
+                    <TextView
+                        android:id="@+id/mTvPublicChat"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:textColor="#FFEC7D"
+                        android:gravity="center_vertical"
+                        android:layout_gravity="center_vertical"
+                        android:includeFontPadding="false"
+                        android:textSize="13sp"
+                        android:singleLine="true"
+                        android:ellipsize="end"
+                        android:layout_marginRight="@dimen/dp_40"
+                        />
+                    <!--            <ImageView-->
+                    <!--                android:layout_width="wrap_content"-->
+                    <!--                android:layout_height="wrap_content"-->
+                    <!--                android:src="@drawable/icon_public_enter"/>-->
+
+                </LinearLayout>
+
+                <com.hn.library.view.group.HnLinearLayout
+                    android:id="@+id/bannerLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:layoutheight="0.2">
+
+                    <com.hn.library.banner.mzbanner.MZBannerView
+                        android:id="@+id/mBanner"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        app:canLoopBanner="true"
+                        app:indicatorAlign="center"
+                        app:middle_page_cover="false"
+                        app:open_mz_mode="false" />
+                </com.hn.library.view.group.HnLinearLayout>
+
+
+                <!--                嘻哈严选-->
+                <RelativeLayout
+                    android:id="@+id/recommendRoot"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="15dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/shape_bg_recommonded"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="@dimen/dp_10"
+                    android:visibility="visible">
+
+                    <com.hn.library.view.image.HnImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:visibility="gone"
+                        android:src="@drawable/icon_recommond_logo" />
+
+                    <LinearLayout
+                        android:id="@+id/layout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.hn.library.view.image.HnImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/icon_main_recommed" />
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rvRecommend"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/layout"
+                        android:layout_marginTop="@dimen/dp_12" />
+
+                </RelativeLayout>
+
+
+
+                <com.hn.library.recycler.HnMeaRecyclerView
+                    android:id="@+id/recyclerview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:overScrollMode="never" />
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

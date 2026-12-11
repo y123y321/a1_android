@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/icon_heartbeat_dialog_bg"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingBottom="13dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tv_des"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_20"
+                android:layout_marginTop="@dimen/dp_72"
+                android:layout_marginRight="@dimen/dp_20"
+                android:gravity="center"
+                android:textColor="@color/heartbeat_alert_dialog_text_color"
+                android:textSize="@dimen/comm_text_size"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="心动时间还剩下最后两分钟，觉得TA还不错的话可以继续下单增加通话时长哦～" />
+
+            <ImageView
+                android:id="@+id/iv_confirm"
+                android:layout_width="210dp"
+                android:layout_height="@dimen/dp_50"
+                android:layout_marginTop="@dimen/dp_44"
+                android:background="@drawable/heartbeat_dialog_button_confirm_shape_25"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_des" />
+
+            <ImageView
+                android:id="@+id/iv_call_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:background="@drawable/icon_heartbeat_renewal_call_text"
+                app:layout_constraintLeft_toLeftOf="@id/iv_confirm"
+                app:layout_constraintRight_toRightOf="@id/iv_confirm"
+                app:layout_constraintTop_toTopOf="@id/iv_confirm" />
+
+            <ImageView
+                android:id="@+id/iv_confirm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/icon_heartbeat_renewal_confirm_text"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/iv_confirm"
+                app:layout_constraintLeft_toLeftOf="@id/iv_confirm"
+                app:layout_constraintRight_toRightOf="@id/iv_confirm"
+                app:layout_constraintTop_toTopOf="@id/iv_confirm" />
+
+            <TextView
+                android:id="@+id/tv_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="7dp"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                app:layout_constraintBottom_toBottomOf="@id/iv_confirm"
+                app:layout_constraintLeft_toLeftOf="@id/iv_confirm"
+                app:layout_constraintRight_toRightOf="@id/iv_confirm"
+                tools:text="（20银石）" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/iv_close"
+        android:layout_width="wrap_content"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_marginEnd="@dimen/permission_dp_15"
+        android:layout_marginTop="@dimen/dp_10"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@drawable/icon_knighthood_close"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="17dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cl_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

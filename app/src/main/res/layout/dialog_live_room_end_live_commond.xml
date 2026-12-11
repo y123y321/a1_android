@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_dialog_live_room_rule"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_marginStart="@dimen/dp_50"
+    android:layout_marginEnd="@dimen/dp_50">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="直播已结束"
+            android:textSize="@dimen/sp_16"
+            android:textColor="@color/comm_text_color_black"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/tvEndLiveTextTitle"
+            android:paddingTop="16dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="去其他直播间逛逛~"
+            android:textColor="#ff999999"
+            android:textSize="@dimen/sp_12"
+            android:layout_below="@+id/tvEndLiveTextTitle"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/tvLiveDuration"
+            />
+
+        <ImageView
+            android:layout_width="@dimen/dp_40"
+            android:layout_height="@dimen/dp_40"
+            android:src="@drawable/icon_live_room_cancel"
+            android:layout_alignParentEnd="true"
+            android:padding="@dimen/dp_10"
+            android:id="@+id/ivClose"
+            android:layout_marginTop="5dp"/>
+    </RelativeLayout>
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="16dp"
+    />
+
+</LinearLayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="16dp"
+    android:layout_marginStart="3dp"
+    android:layout_marginEnd="3dp"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_12">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="7天"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="10sp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:layout_marginEnd="11dp"
+        android:layout_marginTop="11dp"
+        android:id="@+id/tvDay"
+        android:layout_gravity="end"
+        android:visibility="invisible"
+        android:background="@drawable/shape_my_dress_up_outdate_date_bg"
+        />
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layoutheight="0.4593">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            app:actualImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false" />
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="已到期"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        android:id="@+id/tvOutDate"
+        android:layout_gravity="center_horizontal"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="披萨"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:id="@+id/tvName"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="5dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="使用"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:background="@drawable/shape_main_max"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:paddingStart="45dp"
+        android:paddingEnd="45dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/tvUsage"
+        />
+
+</LinearLayout>

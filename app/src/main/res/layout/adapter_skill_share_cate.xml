@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:gravity="center"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:id="@+id/mLlClick"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:orientation="vertical">
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvCate"
+        android:layout_width="@dimen/def_height"
+        android:layout_height="@dimen/def_height"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        />
+
+    <TextView
+        android:id="@+id/mTvCateName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/comm_text"
+        tools:text="sssss"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:layout_marginLeft="@dimen/design_margin_h"
+        android:layout_marginRight="@dimen/design_margin_h" />
+</LinearLayout>

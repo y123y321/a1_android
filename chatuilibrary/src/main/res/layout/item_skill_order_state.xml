@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_marginBottom="@dimen/dp_10"
+    android:layout_marginTop="@dimen/dp_10"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/design_margin_h"
+    android:paddingTop="@dimen/design_margin_h">
+
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:text="2018-02-03 17:54"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="visible" />
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/mLlOrderClick"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:background="@drawable/shape_white_radius_12"
+        android:orientation="vertical"
+        android:padding="@dimen/design_margin">
+
+        <TextView
+            android:id="@+id/mTvStateTitle"
+            style="@style/comm_text"
+            android:textStyle="bold"
+            android:text="订单开始" />
+        <TextView
+            android:id="@+id/mTvStateHint"
+            style="@style/comm_text"
+            android:textColor="@color/comm_text_color_black_s"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_below="@id/mTvStateTitle"
+            android:layout_marginBottom="@dimen/design_margin"
+            tools:text="请在30分钟内付款，避免Ta被别人下单" />
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/tv"
+            android:text="下单时间："
+            android:layout_below="@id/mTvStateHint"/>
+
+        <TextView
+            android:id="@+id/mTvTime"
+            android:layout_toRightOf="@id/tv"
+            style="@style/comm_text"
+            android:layout_below="@id/mTvStateHint"
+            android:text="dddd"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/tv2"
+            android:text="@string/accompany_project_dian"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/mTvTime"/>
+
+        <TextView
+            android:id="@+id/mTvSkillName"
+            android:layout_toRightOf="@id/tv2"
+            style="@style/comm_text"
+            android:layout_below="@id/mTvTime"
+            tools:text="sssss"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:textColor="@color/comm_text_color_black_s" />
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/tv3"
+            android:text="@string/accompany_type"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/mTvSkillName"/>
+
+
+        <TextView
+            android:id="@+id/mTvAccompanyType"
+            android:layout_toRightOf="@id/tv2"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/mTvSkillName"
+            tools:text="sssss"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/tv4"
+            android:text="订单数量："
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/tv3" />
+
+
+        <TextView
+            android:id="@+id/tvOrderTime"
+            android:layout_toEndOf="@id/tv4"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/tv3"
+            tools:text="1"
+            android:textColor="@color/comm_text_color_black_s" />
+
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvSkillOperation"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_28"
+            android:paddingLeft="@dimen/design_margin"
+            android:minWidth="@dimen/dp_76"
+            android:paddingRight="@dimen/design_margin"
+            android:layout_alignParentRight="true"
+            android:layout_below="@+id/tv4"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:gravity="center"
+            android:visibility="gone"
+            android:text=""
+            android:textColor="@color/comm_text_color_white"
+            app:stv_corner="@dimen/design_margin"
+            app:stv_solid="@color/main_color_theme" />
+
+
+
+    </RelativeLayout>
+</LinearLayout>

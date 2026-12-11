@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- 其它背景色或分割线相关 -->
+    <color name="bg_content">#f0f0f0</color>
+    <color name="divider_line">#d9d9d9</color>
+
+    <!-- 字体色 -->
+    <color name="text_title">#1b1b1b</color>
+    <color name="text_content">#818181</color>
+    <color name="text_sub">#919191</color>
+    <color name="text_hint">#c7c7c7</color>
+    <color name="text_black">#404040</color>
+    <color name="count_down">#ffffff</color>
+    <color name="count_down_b">#7f000000</color>
+    <color name="head_over">@color/main_color</color>
+
+    <color name="coupon_detail_light_background">#F2F5F8</color>
+    <color name="coupon_detail_light_banner">#E8E5F9</color>
+    <color name="coupon_detail_light_item">#FFFFFF</color>
+    <color name="coupon_detail_light_primary">#2B273A</color>
+    <color name="coupon_detail_light_secondary">#A7A5AD</color>
+    <color name="coupon_detail_dark_toolbar">#160923</color>
+    <color name="coupon_detail_dark_background">#130D1F</color>
+    <color name="coupon_detail_dark_banner">#2E1C31</color>
+    <color name="coupon_detail_dark_item">#2D253E</color>
+    <color name="coupon_detail_dark_primary">#FFFFFF</color>
+    <color name="coupon_detail_dark_secondary">#91899B</color>
+    <color name="coupon_detail_priority">#8C59FF</color>
+    <color name="coupon_detail_rule">#E28A59</color>
+    <color name="main_tab">#80FFFFFF</color>
+</resources>

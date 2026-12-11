@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.yuyin.live.ui.skill.activity.HnSkillLevelIntroActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="16dp"
+        android:gravity="center_vertical">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_back_black"
+            android:padding="10dp"
+            android:id="@+id/ivBack"
+            />
+        <com.hn.library.tab.SlidingTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            app:tl_divider_color="@color/transparent"
+            app:tl_divider_padding="16dp"
+            app:tl_indicator_color="@color/transparent"
+            app:tl_indicator_corner_radius="3dp"
+            app:tl_indicator_height="5dp"
+            app:tl_indicator_width="@dimen/dp_10"
+            app:tl_indicator_width_equal_title="false"
+            app:tl_tab_padding="8dp"
+            app:tl_tab_space_equal="false"
+            app:tl_textSelectColor="@color/comm_text_color_black"
+            app:tl_textUnselectColor="@color/comm_text_color_black_s"
+            app:tl_textsize="@dimen/comm_text_size_sub_title"
+            app:tl_underline_color="@color/transparent"
+            app:tl_underline_height="5dp" />
+
+    </LinearLayout>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/mViewPager"/>
+
+
+
+</LinearLayout>

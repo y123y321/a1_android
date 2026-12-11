@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_54"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:layout_marginTop="16dp"
+    android:id="@+id/rlRootView">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="1"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="18sp"
+        android:layout_centerVertical="true"
+        android:id="@+id/tvNum"
+        />
+
+    <ImageView
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:id="@+id/ivImage"
+        android:src="@drawable/logo"
+        android:layout_toEndOf="@+id/tvNum"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:layout_marginStart="@dimen/dp_24"
+        android:layout_centerVertical="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="10分"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:id="@+id/tvGrade"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Sw.森晚/全麦优质全麦优质全麦优质全麦优质"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:id="@+id/tvName"
+        android:layout_toEndOf="@+id/ivImage"
+        android:layout_toStartOf="@+id/tvGrade"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="4dp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_toEndOf="@+id/ivImage"
+        android:layout_toStartOf="@+id/tvGrade"
+        android:layout_below="@+id/tvName"
+        android:layout_marginTop="2dp">
+
+        <ImageView
+            android:layout_width="@dimen/dp_24"
+            android:layout_height="@dimen/dp_24"
+            android:src="@drawable/logo"
+            android:id="@+id/ivHostHead"/>
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="我是主播昵称我是主播昵称我是主播昵称我是主播昵称我是主播昵称"
+            android:textColor="@color/comm_text_color_white_t50"
+            android:textSize="12sp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="8dp"
+            android:id="@+id/tvHostName"
+            android:paddingEnd="@dimen/dp_30"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_party_room_pk_mvp"
+            android:layout_marginStart="-26dp"
+            android:layout_gravity="center_vertical"
+            />
+    </LinearLayout>
+
+</RelativeLayout>

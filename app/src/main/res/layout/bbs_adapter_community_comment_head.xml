@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yuyin.live.widget.SwipeMenuLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mSwipeLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:scrollbars="none">
+
+    <RelativeLayout
+        android:id="@+id/mRlClick"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_12">
+
+        <RelativeLayout
+            android:id="@+id/mRlHead"
+            android:layout_width="34dp"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_14"
+            android:layout_height="34dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvImag"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:actualImageScaleType="centerCrop"
+                app:failureImage="@drawable/icon_def_head_max"
+                app:failureImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_head_max"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true"
+                app:roundingBorderWidth="0dp" />
+
+            <ImageView
+                android:id="@+id/mIvVip"
+                android:layout_width="@dimen/dp_12"
+                android:layout_height="@dimen/dp_12"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentRight="true"
+                android:layout_margin="2dp"
+                android:src="@drawable/icon_vip_select"
+                android:visibility="gone" />
+        </RelativeLayout>
+        <include layout="@layout/layout_user_level_and_medal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/mRlHead"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:layout_below="@id/mRlName"/>
+        <TextView
+            android:id="@+id/mTvZanNum"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:clickable="true"
+            android:layout_marginRight="@dimen/design_margin"
+            android:drawableLeft="@drawable/bbs_selector_community_zan_num"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:textColor="@color/comm_text_color_black_s"
+            android:visibility="invisible"
+            tools:text="111.3万" />
+
+        <RelativeLayout
+            android:id="@+id/mRlName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_toLeftOf="@id/mTvZanNum"
+            android:layout_toRightOf="@id/mRlHead">
+
+            <TextView
+                android:id="@+id/mTvName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLength="10"
+                android:paddingRight="36dp"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                tools:text="按实际按实际的好事按实际的好事按实际的好事按实际的好事的好事" />
+
+            <com.hn.library.view.edit.HnSkinCenterTextView
+                android:id="@+id/mTvSexAge"
+               style="@style/comm_level"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="-30dp"
+                android:layout_width="wrap_content"
+                android:layout_toRightOf="@id/mTvName"
+                android:drawableLeft="@drawable/icon_gril_single"
+                 />
+
+
+        </RelativeLayout>
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvAddressAndTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mTvContent"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_toRightOf="@id/mRlHead"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_sh"
+            tools:text="未知" />
+
+
+        <TextView
+            android:id="@+id/mTvContent"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mLlLv"
+            android:layout_marginTop="@dimen/dp_12"
+            android:layout_toRightOf="@id/mRlHead"
+            android:gravity="center_vertical"
+            android:singleLine="false"
+            android:textColor="@color/white"
+            android:layout_marginRight="@dimen/design_margin"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="按实际按实际的好事按实际的好事按实际的好事按实际的好事的好事" />
+
+<!--        <View-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="@dimen/dp_1"-->
+<!--            android:layout_marginLeft="64dp"-->
+<!--            android:layout_below="@id/mTvAddressAndTime"-->
+<!--            android:layout_marginTop="@dimen/dp_12"-->
+<!--            android:background="@color/main_color" />-->
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/mTvDelete"
+        style="@style/comm_text"
+        android:layout_width="@dimen/dp_72"
+        android:layout_height="match_parent"
+        android:background="@color/comm_text_color_red_delete"
+        android:gravity="center"
+        android:text="@string/delete"
+        android:textColor="@color/comm_text_color_white" />
+</com.yuyin.live.widget.SwipeMenuLayout>

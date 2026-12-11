@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_black_t84_6"
+    android:orientation="horizontal"
+   style="@style/comm_room_public_padd">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:src="@drawable/icon_room_red_chat_small"
+        android:layout_marginTop="1dp"
+        android:layout_marginRight="@dimen/design_margin_top"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/mTvConetnt"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_white"
+        tools:text="是看得见阿来得及是看得看阿来得及"
+        android:textSize="@dimen/room_public_chat_size"
+        tools:ignore="MissingConstraints" />
+</LinearLayout>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">玩柚</string>
+    <string name="wanyou_launch_scheme" translatable="false">wanyou004</string>
+</resources>

@@ -1,0 +1,206 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-android-extensions'
+//apply from: 'and_res_guard.gradle'
+def config = rootProject.ext
+android {
+    signingConfigs {
+
+        signconfig {
+            keyAlias 'wy'
+            keyPassword 'abc123!!'
+            storeFile file('wy.jks')
+            storePassword 'abc123!!'
+        }
+    }
+    compileSdkVersion config.compileSdkVersion
+    defaultConfig {
+        applicationId config.applicationId
+        minSdkVersion config.minSdkVersion
+
+        targetSdkVersion config.targetSdkVersion
+        versionCode config.versionCode
+        versionName config.versionName
+        multiDexEnabled true
+
+        testInstrumentationRunner 'com.yuyin.live.RoomLeakTestRunner'
+        vectorDrawables.useSupportLibrary = true
+        ndk {
+            //noinspection ChromeOsAbiSupport
+            abiFilters "armeabi-v7a", "arm64-v8a", "x86", "x86_64"
+        }
+        //Arouter 路由框架配置，用于在module之内、或不同module之间进行跳转
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+        manifestPlaceholders = [
+                qqappid: "1111995017",
+        ]
+
+    }
+
+    buildTypes {
+        release {
+            buildConfigField "boolean", "LOG_DEBUG", "false"
+//            resValue "string", "app_name", config.appName
+            minifyEnabled false
+            crunchPngs false
+            //压缩对其生成的apk
+            zipAlignEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.signconfig
+
+        }
+        debug {
+            buildConfigField "boolean", "LOG_DEBUG", "true"
+//            resValue "string", "app_name", config.appName
+            minifyEnabled false
+            //压缩对其生成的apk
+            zipAlignEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.signconfig
+        }
+    }
+    /**多渠道*/
+    flavorDimensions "default"
+    productFlavors {
+        BPOURMINE {
+            //设置该渠道的渠道标识，要和清单文件中的保持一致
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURMINE"]//自己的渠道
+        }
+        BPOURHUAW {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURHUAW"]//华为的渠道
+        }
+        BPOURHNOR {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURHNOR"]//荣耀的渠道
+        }
+        BPOURTENX {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURTENX"]//应用宝的渠道
+        }
+        BPOURXIAOM {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURXIAOM"]//小米的渠道
+        }
+        BPOURVIVO {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURVIVO"]//vivo的渠道
+        }
+        BPOUROPPO {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUROPPO"]//OPPO 的渠道
+        }
+
+        BPOUR001 {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUR001"]//BPOUR001 的渠道
+        }
+
+        BPOUR002 {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUR002"]//BPOUR002 的渠道
+        }
+
+        BPOUR003 {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUR003"]//BPOUR003 的渠道
+        }
+
+        BPOUR004 {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUR004"]//BPOUR004 的渠道
+        }
+
+        BPOUR005 {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUR005"]//BPOUR005 的渠道
+        }
+
+        BPOUR006 {
+            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOUR006"]//BPOUR006 的渠道
+        }
+//
+//        BPOURZHOU {
+//            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURZHOU"]//360的渠道
+//        }
+//        BPOURBAID {
+//            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURBAID"]////百度的渠道
+//        }
+//        BPOURAALI {
+//            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURAALI"]//阿里分发的渠道
+//        }
+//        BPOURMEIZ {
+//            manifestPlaceholders = [MTA_CHANNEL_VALUE: "BPOURMEIZ"]//魅族 的渠道
+//        }
+    }
+    /**批量处理*/
+    productFlavors.all {
+        flavor -> flavor.manifestPlaceholders = [MTA_CHANNEL_VALUE: name]
+    }
+    /**打包时生成不同渠道名称的apk*/
+    applicationVariants.all { variant ->
+        variant.outputs.all {
+//            outputFileName = "${config.appName}_${variant.buildType.name}_V${defaultConfig.versionName}_${variant.productFlavors[0].name}.apk"
+            outputFileName = "wanyou_${variant.productFlavors[0].name}_V${defaultConfig.versionName}.apk"
+        }
+    }
+
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+    packagingOptions {
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'META-INF/NOTICE'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/LICENSE.txt'
+        exclude 'META-INF/NOTICE.txt'
+        exclude 'lib/x86/libZegoExpressEngine.so'
+        exclude 'lib/x86_64/libZegoExpressEngine.so'
+    }
+
+    dexOptions {
+        jumboMode true
+        javaMaxHeapSize "4g"
+    }
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
+
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+    }
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+    kotlinOptions {
+        jvmTarget = 1.8
+    }
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test:runner:1.4.0'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation files('libs/libshield.aar')
+    implementation config.supportAppcompatV7
+    //路由框架 用于在module之内、或不同module之间进行跳转    若只有一个模块可以不采用此种方式
+    implementation config.arouter
+    implementation files('libs/ZegoExpressEngine.jar')
+    implementation files('libs/ZegoExpressEngine-sources.jar')
+
+    annotationProcessor config.areoutetCompile
+    annotationProcessor rootProject.ext.butterknifeCompiler
+    implementation project(':redpacketlibrary')
+    implementation project(':module_debug')
+    implementation project(':extra')
+    implementation project(':SudMGPWrapper')
+    implementation 'tech.sud.mgp:SudMGP:1.4.6.1211'
+
+    implementation 'com.alibaba:fastjson:1.2.8@jar'
+    implementation 'com.squareup:otto:1.3.8'
+    implementation 'com.bytedance.caijing:dy-pay-sdk-tob:1.1.0.5'
+}

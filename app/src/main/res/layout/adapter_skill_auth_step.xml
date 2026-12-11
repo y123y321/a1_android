@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/mViewLineLeft"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_weight="1"
+            android:background="@color/comm_text_color_black_s" />
+
+        <ImageView
+            android:id="@+id/mIvStep"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_skill_auth_step_now" />
+
+        <View
+            android:id="@+id/mViewLineRight"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_weight="1"
+            android:background="@color/comm_text_color_main" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mTvStepName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:textColor="@drawable/select_black_blacks_color"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_height="wrap_content"
+        android:text="技能认证" />
+</LinearLayout>

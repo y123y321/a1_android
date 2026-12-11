@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.KeyboardLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="@color/transparent"
+        android:id="@+id/rlPkDialogTop" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_white_18_top"
+        android:layout_below="@+id/rlPkDialogTop">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="7dp"
+            android:layout_marginTop="10dp">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_white_back"
+                android:layout_centerVertical="true"
+                android:padding="10dp"
+                android:id="@+id/ivBack" />
+
+            <com.hn.library.view.edit.HnEditText
+                android:id="@+id/mEtSearch"
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="16dp"
+                android:background="@drawable/shape_search_bg"
+                android:drawableLeft="@drawable/icon_search_tip"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:hint="@string/pk_search_hint"
+                android:imeOptions="actionSearch"
+                android:paddingBottom="6dp"
+                android:paddingLeft="12dp"
+                android:paddingRight="12dp"
+                android:paddingTop="6dp"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s"
+                android:layout_toEndOf="@+id/ivBack" />
+        </RelativeLayout>
+
+        <include layout="@layout/common_layout" />
+
+    </LinearLayout>
+
+</com.hn.library.view.group.KeyboardLayout>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="20dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:bl_corners_radius="8dp"
+        app:bl_solid_color="#F4F5FA">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="8dp"
+            android:text="手机号码"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:background="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvPhone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:maxLength="20"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:bl_corners_radius="8dp"
+        app:bl_solid_color="#F4F5FA">
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/etPwd2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+            android:gravity="center_vertical"
+            android:hint="请输入新密码"
+            android:imeOptions="actionNone"
+            android:inputType="textPassword"
+            android:maxLength="20"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:bl_corners_radius="8dp"
+        app:bl_solid_color="#F4F5FA">
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/etAuthCode"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:hint="@string/log_input_ver_zy"
+            android:imeOptions="actionNone"
+            android:inputType="number"
+            android:lines="1"
+            android:maxLength="6"
+            android:paddingHorizontal="16dp"
+            android:singleLine="true"
+            android:textColor="@drawable/select_black_blacks_color"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size" />
+
+        <com.hn.library.view.HnSendVerifyCodeButton
+            android:id="@+id/mBtnSendCode"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:gravity="center" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tvSure"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginHorizontal="36dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:text="确定更改"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="16sp" />
+
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="96dp"
+    android:layout_height="110dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/icon_third_bg"
+    android:id="@+id/llRoot">
+
+    <TextView
+        android:id="@+id/tvDelete"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:gravity="center"
+        android:text="删除歌曲"
+        android:textSize="@dimen/comm_text_size" />
+
+    <TextView
+        android:id="@+id/tvReport"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:gravity="center"
+        android:text="举报"
+        android:textSize="@dimen/comm_text_size" />
+
+</LinearLayout>

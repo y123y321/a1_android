@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:elevation="@dimen/dp_one_half"
+        android:background="@color/main_toolbar_color">
+
+
+        <TextView
+            android:id="@+id/mTvCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:gravity="center"
+            android:padding="@dimen/dp_10"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <com.hn.library.view.edit.HnEditText
+            android:id="@+id/mEtSearch"
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:layout_toLeftOf="@id/mTvCancel"
+            android:background="@drawable/shape_search_bg"
+            android:drawableLeft="@drawable/icon_search_tip"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:hint="@string/search_hint"
+            android:imeOptions="actionSearch"
+            android:paddingBottom="6dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:paddingTop="6dp"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@+id/mRlHistory"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_height="wrap_content">
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:textSize="@dimen/comm_text_size_h"
+            android:text="历史记录" />
+       <ImageView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:id="@+id/mIvDelete"
+           android:layout_alignParentRight="true"
+           android:padding="@dimen/design_margin_top"
+           android:layout_marginRight="@dimen/dp_12"
+           android:src="@drawable/icon_search_delete"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mFlowTag"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_below="@id/mIvDelete"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginBottom="@dimen/dp_10">
+
+        </androidx.recyclerview.widget.RecyclerView>
+        <View
+            android:layout_width="match_parent"
+            android:layout_below="@id/mFlowTag"
+            android:layout_height="@dimen/design_margin_s"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:background="@color/main_color"/>
+    </RelativeLayout>
+
+
+
+
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:id="@+id/mTvFind"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin"
+        android:textSize="@dimen/comm_text_size_h"
+        android:text="热门" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

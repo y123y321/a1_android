@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_new_user_market_head_bg"
+        android:scaleType="fitXY" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:id="@+id/viewStatus" />
+
+    <include
+        layout="@layout/comm_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_below="@id/viewStatus" />
+
+    <com.yuyin.live.widget.scollorlayout.ScrollableRecyclerLayout
+        android:id="@+id/scrollable_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_below="@+id/mToolbarTitle"
+        app:scrollable_maxScroll="-1dp">
+
+        <include layout="@layout/layout_new_user_market_header" />
+
+        <include layout="@layout/layout_new_user_market_fix_bar" />
+
+        <com.hn.library.loadstate.HnLoadingLayout
+            android:id="@+id/mHnLoadingLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white"
+            android:layout_marginBottom="40dp"
+            app:isFirstVisible="true">
+
+            <com.hn.library.refresh.PtrClassicFrameLayout
+                android:id="@+id/mRefresh"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:ptr_mode="refresh">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp" />
+
+            </com.hn.library.refresh.PtrClassicFrameLayout>
+
+        </com.hn.library.loadstate.HnLoadingLayout>
+
+    </com.yuyin.live.widget.scollorlayout.ScrollableRecyclerLayout>
+</RelativeLayout>

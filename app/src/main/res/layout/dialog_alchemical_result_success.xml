@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rlRootView">
+
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="54dp"
+        android:id="@+id/hrlCenter">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_alchemical_bg_1"
+            android:layout_centerInParent="true"
+            android:id="@+id/ivBg1"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_alchemical_bg_2"
+            android:layout_centerInParent="true" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_alchemical_upgrade_success_left_top"
+            android:layout_marginStart="38dp"
+            android:layout_marginTop="56dp"
+            android:id="@+id/ivCloud1"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_alchemical_upgrade_success_left_middle"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="170dp"
+            android:id="@+id/ivCloud2"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_alchemical_upgrade_success_right_bottom"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="17dp"
+            android:layout_marginBottom="65dp"
+            android:id="@+id/ivCloud3"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/fivGift"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            />
+
+
+
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/icon_alchemical_compose_success_title"
+        android:id="@+id/ivTitle"/>
+
+    <TextView
+        android:layout_width="220dp"
+        android:layout_height="40dp"
+        android:text="深海物语"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="16sp"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/shape_bg_compose_success_btn"
+        android:gravity="center"
+        android:layout_below="@+id/hrlCenter"
+        android:id="@+id/tvGiftBtn"
+        android:layout_marginTop="-16dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="合成礼物已放入背包"
+        android:textColor="#fff2d5c1"
+        android:textSize="14sp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/tvGiftBtn"
+        android:layout_marginTop="16dp"
+        android:id="@+id/tvHint"
+        />
+
+</RelativeLayout>

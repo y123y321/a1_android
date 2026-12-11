@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.hn.library.fresco.FrescoImageView
+        app:actualImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_room_bg_nomal_1"
+        android:id="@+id/mIvBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/mSVGARoomBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:autoPlay="true"
+        app:loopCount="0"
+        android:visibility="gone"/>
+
+
+    <View
+        android:id="@+id/mViewTop"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_28" />
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/mToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_below="@id/mViewTop"
+        android:gravity="center_vertical"
+        app:contentInsetLeft="0dp"
+        app:contentInsetStart="0dp">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/mIvBtnBack"
+            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:paddingTop="@dimen/design_margin_top"
+            android:src="@drawable/ic_back_white" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:text="@string/room_message"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="18sp" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/mLoading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/mToolbar"
+
+        app:isFirstVisible="true">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/dp_10"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_80"
+                    android:layout_below="@id/mToolbar"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvRoomCover"
+                        android:layout_width="@dimen/dp_80"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_place_one"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_place_one"
+                        app:roundAsCircle="false" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="@dimen/design_margin">
+
+                        <TextView
+                            android:id="@+id/mTvRoomName"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/comm_text_color_white"
+                            android:textSize="@dimen/comm_text_size"
+                            tools:text="傻大姐就撒快聊的精神可嘉阿来得及几点回家啥的家伙" />
+
+                        <TextView
+                            android:id="@+id/mTvRoomID"
+                            style="@style/comm_text"
+                            android:layout_width="120dp"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/mTvRoomName"
+                            android:layout_marginTop="@dimen/dp_10"
+                            android:drawableLeft="@drawable/icon_room_message_id"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:textColor="@color/comm_text_color_white"
+                            android:textSize="@dimen/comm_text_size_s"
+                            tools:text="3212213132" />
+
+                        <TextView
+                            android:id="@+id/mTvRoomNum"
+                            style="@style/comm_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/mTvRoomName"
+                            android:layout_marginTop="@dimen/dp_10"
+                            android:layout_toRightOf="@id/mTvRoomID"
+                            android:drawableLeft="@drawable/icon_room_message_peoplenum"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:text="0"
+                            android:textColor="@color/comm_text_color_white"
+                            android:textSize="@dimen/comm_text_size_s" />
+
+                        <TextView
+                            android:id="@+id/mTvRoomCollect"
+                            style="@style/comm_text"
+                            android:layout_width="120dp"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/mTvRoomID"
+                            android:layout_marginTop="@dimen/dp_10"
+                            android:drawableLeft="@drawable/icon_room_message_collect"
+                            android:drawablePadding="@dimen/design_margin_h"
+                            android:text="0"
+                            android:textColor="@color/comm_text_color_white"
+                            android:textSize="@dimen/comm_text_size_s" />
+
+                    </RelativeLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/dp_30"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_host"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size" />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        app:cardBackgroundColor="@color/transparent"
+                        app:cardCornerRadius="25dp"
+                        app:cardElevation="0dp">
+
+                        <com.hn.library.fresco.FrescoImageView
+                            android:id="@+id/mIvRoomHostHead"
+                            android:layout_width="@dimen/def_height"
+                            android:layout_height="@dimen/def_height"
+                            android:scaleType="centerCrop"
+                            app:failureImage="@drawable/icon_def_place_one"
+                            app:failureImageScaleType="centerCrop"
+                            app:placeholderImageScaleType="centerCrop"
+                            app:placeholderImage="@drawable/icon_def_place_one"
+                            app:roundAsCircle="true" />
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/dp_30"
+                    android:orientation="horizontal">
+
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_admin"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size" />
+
+                    <com.hn.library.recycler.HnMeaRecyclerView
+                        android:id="@+id/mRecyclerAdmin"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_10">
+
+                    </com.hn.library.recycler.HnMeaRecyclerView>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/dp_30"
+                    android:layout_marginBottom="@dimen/design_margin"
+                    android:orientation="horizontal">
+
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/room_black_set"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="@dimen/comm_text_size" />
+
+                    <com.hn.library.recycler.HnMeaRecyclerView
+                        android:id="@+id/mRecyclerBlack"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_10">
+
+                    </com.hn.library.recycler.HnMeaRecyclerView>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+</RelativeLayout>

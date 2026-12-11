@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="120dp"
+    android:layout_height="148dp"
+    android:orientation="vertical"
+    android:background="@drawable/icon_music_bg_voice2"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp">
+
+    <TextView
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:paddingStart="12dp"
+        android:layout_height="32dp"
+        android:drawableStart="@drawable/icon_random"
+        android:text="随机播放"
+        android:id="@+id/tvModeRandom"
+        android:textSize="12sp"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center" />
+
+    <View style="@style/home_line" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:drawableStart="@drawable/icon_order_cycle"
+        android:text="顺序播放"
+        android:id="@+id/tvModeOrder"
+        android:textSize="12sp"
+        android:paddingStart="12dp"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center" />
+
+    <View style="@style/home_line" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:drawableStart="@drawable/icon_single_cycle"
+        android:text="单曲循环"
+        android:id="@+id/tvModeSingleLoop"
+        android:paddingStart="12dp"
+        android:textSize="12sp"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center" />
+
+    <View style="@style/home_line" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:drawableStart="@drawable/icon_list_cycle"
+        android:text="列表循环"
+        android:id="@+id/tvModeListLoop"
+        android:paddingStart="12dp"
+        android:textSize="12sp"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center" />
+
+</LinearLayout>

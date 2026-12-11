@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlEggNotify"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_gift_fly"
+    android:gravity="center"
+    android:paddingHorizontal="@dimen/dp_54"
+    android:layout_gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:visibility="visible">
+
+    <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+        android:id="@+id/qtvSendInfo"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="200dp"
+        android:text="啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦啦"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_gravity="center_vertical"
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        />
+
+<!--    <RelativeLayout-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="@dimen/dp_40">-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/mTvEggUserName"-->
+<!--            style="@style/comm_text"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="@dimen/dp_2"-->
+<!--            android:ellipsize="end"-->
+<!--            android:maxLength="6"-->
+<!--            android:textColor="#FDFE5D"-->
+<!--            android:textSize="@dimen/comm_text_size"-->
+<!--            tools:text="科技大厦卡的" />-->
+
+<!--        <TextView-->
+<!--            style="@style/comm_text"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_alignBaseline="@id/mTvEggUserName"-->
+<!--            android:layout_marginLeft="@dimen/design_margin_top"-->
+<!--            android:layout_marginTop="@dimen/dp_2"-->
+<!--            android:layout_toRightOf="@id/mTvEggUserName"-->
+<!--            android:text="砸金蛋抽中了"-->
+<!--            android:textColor="@color/comm_text_color_white"-->
+<!--            android:textSize="@dimen/comm_text_size_s" />-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/mTvEggRare"-->
+<!--            style="@style/comm_text"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:layout_marginBottom="@dimen/dp_2"-->
+<!--            android:text="稀有礼物"-->
+<!--            android:layout_marginRight="@dimen/design_margin_top"-->
+<!--            android:textColor="@color/comm_text_color_white"-->
+<!--            android:textSize="@dimen/comm_text_size_s" />-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/mTvEggGiftNameAndCoin"-->
+<!--            style="@style/comm_text"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:layout_marginBottom="@dimen/dp_2"-->
+<!--            android:layout_toRightOf="@id/mTvEggRare"-->
+<!--            android:ellipsize="end"-->
+<!--            android:textColor="#FDFE5D"-->
+<!--            android:textSize="@dimen/comm_text_size_s"-->
+<!--            tools:text="科技大厦卡的" />-->
+<!--    </RelativeLayout>-->
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvEggGiftLogo"
+        android:layout_width="@dimen/dp_20"
+        android:layout_height="@dimen/dp_20"
+        android:layout_marginLeft="2dp"
+        android:layout_marginRight="2dp"
+        android:scaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false" />
+
+    <TextView
+        android:id="@+id/mTvEggGiftNum"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:text="x1"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s" />
+
+</LinearLayout>

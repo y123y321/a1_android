@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto">
+
+
+    <TextView
+        android:id="@+id/mTvHangup"
+        style="@style/comm_text"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:drawablePadding="@dimen/dp_10"
+        android:drawableTop="@drawable/tx_icon_call_hangup"
+        android:gravity="center"
+        android:text="@string/hang_up"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvCloseMic"
+        style="@style/comm_text"
+        android:layout_alignParentBottom="true"
+
+        android:layout_marginBottom="@dimen/dp_28"
+        android:layout_marginLeft="@dimen/dp_40"
+        android:drawablePadding="@dimen/dp_10"
+        android:drawableTop="@drawable/tx_icon_call_voice_speak_close"
+        android:gravity="center"
+        android:text="@string/mute"
+        android:textColor="@color/comm_text_color_white" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvHandsFree"
+        style="@style/comm_text"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:layout_marginRight="@dimen/dp_40"
+        android:drawablePadding="@dimen/dp_10"
+        android:drawableTop="@drawable/tx_icon_call_voice_mic_close"
+        android:gravity="center"
+        android:text="@string/hands_free"
+        android:textColor="@color/comm_text_color_white" />
+
+
+    <com.coorchice.library.SuperTextView
+        style="@style/comm_text"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin"
+        android:paddingBottom="@dimen/design_margin_s"
+        android:paddingTop="@dimen/design_margin_s"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/mTvConnectSuccess"
+        fresco:stv_solid="#19000000"
+        android:textSize="@dimen/comm_text_size_h"
+        fresco:stv_corner="@dimen/design_margin_h"
+        android:layout_above="@id/mTvHangup"
+        android:layout_marginBottom="@dimen/dp_70"
+        android:textColor="@color/comm_text_color_black_s"
+        android:text="@string/have_connection_success"/>
+
+    <ImageView
+        android:id="@+id/mTvSendGift"
+        android:layout_above="@+id/mTvHandsFree"
+        android:src="@drawable/icon_call_send_gift"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="32dp"
+        />
+</RelativeLayout>

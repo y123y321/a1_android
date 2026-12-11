@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_20_top"
+    android:paddingBottom="@dimen/dp_40"
+    android:gravity="center"
+    android:layout_height="wrap_content">
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/dp_40"
+        android:layout_marginBottom="@dimen/dp_30"
+        android:layout_height="136dp"
+        app:isFirstVisible="true">
+    <com.hn.library.picker.wheel.WheelView
+        android:id="@+id/mWheel"
+        android:layout_width="150dp"
+        android:layout_gravity="center"
+        android:layout_height="match_parent"
+        tools:ignore="MissingConstraints" />
+    </com.hn.library.loadstate.HnLoadingLayout>
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:id="@+id/mTvSure"
+        android:background="@drawable/shape_main_max"
+        android:textColor="@color/comm_text_color_white"
+        android:text="@string/sure"
+        android:gravity="center"
+        android:textStyle="bold"
+        />
+</LinearLayout>

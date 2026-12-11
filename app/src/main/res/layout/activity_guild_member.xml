@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:isFirstVisible="true"
+    android:id="@+id/loadingLayout">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="240dp"
+            android:layout_height="44dp"
+            android:text="@string/guild_exit"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:layout_centerHorizontal="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="24dp"
+            android:id="@+id/tvExitGuild" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/mRlSearch">
+
+
+            <TextView
+                android:id="@+id/mTvCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/design_margin_h"
+                android:gravity="center"
+                android:padding="@dimen/dp_10"
+                android:text="@string/cancel"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_h" />
+
+            <com.hn.library.view.edit.HnEditText
+                android:id="@+id/mEtSearch"
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginEnd="@dimen/design_margin_h"
+
+                android:layout_toStartOf="@id/mTvCancel"
+                android:background="@drawable/shape_white_max"
+                android:drawableStart="@drawable/icon_search_tip"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:hint="输入昵称"
+                android:imeOptions="actionSearch"
+                android:paddingLeft="12dp"
+                android:paddingTop="6dp"
+                android:paddingRight="12dp"
+                android:paddingBottom="6dp"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s" />
+
+
+        </RelativeLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="8dp"
+            android:id="@+id/rvMember"
+            android:layout_below="@id/mRlSearch"
+            android:layout_above="@+id/tvExitGuild" />
+    </RelativeLayout>
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

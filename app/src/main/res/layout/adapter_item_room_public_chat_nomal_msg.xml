@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/mLlName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mTvName"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:layout_toRightOf="@id/mIvUserHeadCard"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/mIvGuradType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/design_margin_top"
+            android:scaleType="center"
+            android:src="@drawable/icon_radio_gurad_min_lv_1"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/mIvAdmin"
+            android:layout_width="@dimen/design_margin_lv_w"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_room_service"
+            android:visibility="gone" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mIvNewUser"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:scaleType="fitCenter"
+            android:drawableStart="@drawable/icon_new_user_type"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/mIvGoodNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_goodnumber_type"
+            android:visibility="gone" />
+
+       <include layout="@layout/layout_user_level_and_medal"/>
+
+        <include layout="@layout/layout_fans_brand"
+            android:layout_width="72dp"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mLlName"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:id="@+id/flContent">
+
+        <TextView
+            style="@style/comm_room_public_padd"
+            android:id="@+id/mTvContent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_black_t84_6"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:singleLine="false"
+            android:textSize="@dimen/room_public_chat_size"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_gravity="center"
+            tools:text="市领导卡接收到垃圾啊" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvLeftTop"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvRightTop"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="right"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvLeftBottom"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="bottom"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvRightBottom"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="right|bottom"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvBigLeftBottom"
+            android:layout_width="24dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:scaleType="centerCrop"
+            android:visibility="visible"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:viewAspectRatio="0.9" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvBigRightBottom"
+            android:layout_width="24dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right|bottom"
+            android:visibility="gone"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:viewAspectRatio="0.9" />
+    </FrameLayout>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvUserHeadCard"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginRight="@dimen/design_margin_h"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="16dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.RoomChatAvatarView
+            android:id="@+id/mIvUserHead"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_toRightOf="@id/mIvUserHeadCard"
+        android:includeFontPadding="false"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_white_t20"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="阿斯加德has接口都会" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="内容违规，发送失败"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:drawableStart="@drawable/icon_msg_forbidden_in_room"
+        android:drawablePadding="2dp"
+        android:background="@drawable/shape_bg_red_radius_8"
+        android:paddingTop="1dp"
+        android:paddingBottom="1dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:layout_below="@+id/flContent"
+        android:layout_marginTop="4dp"
+        android:id="@+id/tvForbidden"
+        android:visibility="gone" />
+
+</RelativeLayout>

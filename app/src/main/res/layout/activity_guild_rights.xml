@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    app:isFirstVisible="true">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:id="@+id/viewStatus" />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_bg_guild_rights"
+        android:scaleType="centerCrop" />
+
+    <RelativeLayout
+        android:layout_below="@+id/viewStatus"
+        android:id="@+id/rltit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:gravity="center_vertical"
+        android:background="@color/transparent">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_white_back"
+            android:layout_centerVertical="true"
+            android:padding="10dp"
+            android:id="@+id/ivBack" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="公会权益"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="16sp"
+            android:layout_centerInParent="true" />
+
+    </RelativeLayout>
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:layout_centerHorizontal="true"
+        app:tl_divider_color="@color/transparent"
+        app:tl_divider_padding="16dp"
+        app:tl_indicator_color="#FDDFBD"
+        app:tl_indicator_corner_radius="1.5dp"
+        app:tl_indicator_height="3dp"
+        app:tl_indicator_width="14dp"
+        app:tl_indicator_width_equal_title="false"
+        app:tl_tab_padding="@dimen/dp_12"
+        app:tl_tab_space_equal="false"
+        app:tl_textSelectColor="#FDDFBD"
+        app:tl_textUnselectColor="@color/comm_text_color_white_t50"
+        app:tl_textsize="12sp"
+        app:tl_underline_color="@color/transparent"
+        app:tl_underline_height="5dp"
+        android:layout_below="@id/rltit" />
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:layout_below="@id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/mViewPager" />
+
+</RelativeLayout>

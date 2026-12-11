@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@drawable/shape_white_radius_12">
+
+        <TextView
+            style="@style/comm_text"
+            android:padding="@dimen/design_margin"
+            android:text="@string/refuse_reason" />
+
+        <TextView
+            android:id="@+id/mTvReason"
+            style="@style/comm_text"
+            android:layout_marginLeft="30dp"
+            android:textSize="@dimen/comm_text_size_s"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:drawableRight="@drawable/icon_mine_next"
+            android:hint="请选择"
+            android:padding="@dimen/design_margin"
+            android:layout_gravity="center_vertical"
+            android:singleLine="false"
+            android:gravity="center_vertical|right"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textColorHint="@color/comm_text_color_black_s" />
+    </LinearLayout>
+
+    <RelativeLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginTop="@dimen/design_margin"
+        android:padding="@dimen/design_margin">
+
+        <EditText
+            android:id="@+id/mEtRemark"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="66dp"
+            android:layout_below="@id/tv"
+            android:singleLine="false"
+            android:background="@null"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:gravity="top"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:hint="@string/input_refuse_refund_remark"
+            android:textColorHint="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/tv"
+            style="@style/comm_text"
+            android:text="@string/refuse_remark" />
+
+        <TextView
+            android:layout_toRightOf="@id/tv"
+            style="@style/comm_text"
+            android:text="（选填）"
+            android:textColor="@color/comm_text_color_black_s" />
+        <TextView
+            android:id="@+id/mTvRemarkNum"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/mEtRemark"
+            android:layout_alignParentRight="true"
+            android:text="（0/50）"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/mTvSubmit"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_marginLeft="@dimen/dp_70"
+        android:layout_height="@dimen/dp_40"
+        android:layout_marginRight="@dimen/dp_70"
+        android:layout_gravity="right"
+        android:layout_marginTop="@dimen/dp_40"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:text="@string/sure"
+        android:textColor="@color/comm_text_color_white"
+        android:visibility="visible" />
+
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical">
+
+
+
+
+    <TextView
+        android:id="@+id/mTvDownMic"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:gravity="center"
+        android:text="@string/down_host_mic"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_line_h_bg" />
+
+    <TextView
+        android:id="@+id/mTvClearHeartbeat"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:gravity="center"
+        android:text="@string/clear_heartbeat"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_line_h_bg" />
+
+    <TextView
+        android:id="@+id/mTvTimer"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:gravity="center"
+        android:text="@string/start_countdown"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/design_margin_s"
+        android:background="@color/main_line_h_bg" />
+
+    <TextView
+        android:id="@+id/mTvCancel"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:gravity="center"
+        android:text="@string/cancel"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size" />
+
+
+</LinearLayout>

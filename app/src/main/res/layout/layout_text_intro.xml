@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/design_margin"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/design_margin"
+    android:background="@drawable/shape_white_radius_12"
+    android:paddingRight="@dimen/design_margin"
+    >
+
+    <TextView
+        style="@style/comm_text"
+        android:text="文字介绍" />
+
+    <EditText
+        android:id="@+id/mTvWordIntro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@null"
+        android:gravity="top"
+        android:minHeight="@dimen/dp_76"
+        android:text="阿萨德苦辣都看了阿萨德家楼上的ad加速度ad阿里斯顿爱丽丝打阿萨德"
+        android:maxLength="40"
+        android:textSize="@dimen/comm_text_size"
+        android:hint="介绍一下自己吧～"
+        android:layout_marginTop="@dimen/dp_12"
+        android:lineSpacingExtra="4dp"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textColorHint="@color/comm_text_color_black_s" />
+    <TextView
+        android:id="@+id/mTvRemarkNum"
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:text="0/40"
+        android:layout_gravity="right"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+</LinearLayout>

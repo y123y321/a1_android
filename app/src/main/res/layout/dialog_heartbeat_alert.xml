@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dp_40"
+    android:layout_marginRight="@dimen/dp_40"
+    android:background="@drawable/icon_heartbeat_dialog_bg">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_72"
+        android:paddingBottom="@dimen/dp_20"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_des"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_20"
+            android:layout_marginRight="@dimen/dp_20"
+            android:gravity="center"
+            android:textColor="@color/heartbeat_alert_dialog_text_color"
+            android:textSize="@dimen/comm_text_size"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="网络一线牵，珍惜这段缘!\n真的要狠心换一位达人吗?" />
+
+        <TextView
+            android:id="@+id/tv_cancel"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginTop="@dimen/dp_54"
+            android:background="@drawable/heartbeat_dialog_button_cancal_shape"
+            android:gravity="center"
+            android:text="狠心换掉"
+            android:textColor="@color/heartbeat_alert_dialog_cancel_text_color"
+            android:textSize="@dimen/comm_text_size"
+            app:layout_constraintLeft_toLeftOf="@id/tv_des"
+            app:layout_constraintRight_toLeftOf="@id/tv_confirm"
+            app:layout_constraintTop_toBottomOf="@id/tv_des" />
+
+        <TextView
+            android:id="@+id/tv_confirm"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:background="@drawable/heartbeat_dialog_button_confirm_shape"
+            android:gravity="center"
+            android:text="我点错了"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            app:layout_constraintLeft_toRightOf="@id/tv_cancel"
+            app:layout_constraintRight_toRightOf="@id/tv_des"
+            app:layout_constraintTop_toTopOf="@id/tv_cancel" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

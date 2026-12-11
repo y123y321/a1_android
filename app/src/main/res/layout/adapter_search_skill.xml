@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="@dimen/dp_12"
+    android:layout_marginBottom="@dimen/dp_12">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/dp_70"
+        android:layout_height="match_parent"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:scaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="6dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_toRightOf="@id/mIvHead"
+        android:orientation="horizontal"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_12"
+        android:gravity="center_vertical"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_height="wrap_content">
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvName"
+            android:layout_width="0dp"
+            tools:text="是多久啊丽江大理"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_weight="1"/>
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvSkillName"
+            android:textColor="@color/comm_text_color_black_hs"
+            tools:text="是多久"
+           />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_toRightOf="@id/mIvHead"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_12"
+        android:gravity="center_vertical"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/mRlSkillVoice"
+            android:layout_width="@dimen/dp_70"
+            android:layout_height="@dimen/dp_18"
+            android:background="@drawable/shape_white_stork_main_max"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/dp_2"
+            android:paddingRight="@dimen/design_margin_top">
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/mIvVoicePlay"
+                android:layout_width="@dimen/dp_14"
+                android:layout_height="@dimen/dp_14"
+                android:layout_centerVertical="true"
+                android:src="@drawable/icon_manito_voice_play" />
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/mIvVoiceAnim"
+                android:layout_width="24dp"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:src="@drawable/skill_voice_min_00000" />
+
+            <TextView
+                android:id="@+id/mTvLong"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:textColor="@color/main_color_theme"
+                android:textSize="@dimen/comm_text_size_sh"
+                tools:text="30''" />
+
+        </RelativeLayout>
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvPrice"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/comm_text_color_black_hs"
+            tools:text="是多久"
+            />
+    </LinearLayout>
+</RelativeLayout>

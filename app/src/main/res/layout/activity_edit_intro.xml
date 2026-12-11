@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvHint"
+        style="@style/comm_text"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+
+
+        android:layout_marginTop="@dimen/dp_10"
+        android:gravity="center_vertical"
+        android:text="每7天可以修改一次昵称，一定要慎重哦"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="gone" />
+
+    <EditText
+        android:id="@+id/mEdSign"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:gravity="top"
+        android:lines="6"
+        android:padding="@dimen/design_margin"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_black"
+        android:textColorHint="@color/comm_text_color_black_s" />
+
+    <TextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_gravity="right"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_10"
+        android:text="0/30"
+        android:textColor="@color/comm_text_color_black_s" />
+
+</LinearLayout>

@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/singleLayout"
+        android:layout_width="match_parent"
+        android:layout_height="99.5dp"
+        android:layout_marginHorizontal="15dp">
+        <!-- android:background="@drawable/relation_item_bg4"-->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="27dp"
+            app:cardElevation="0dp"
+            app:contentPadding="1dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/userIcon1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/userName1"
+            android:layout_width="94dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="73dp"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:textColor="#201B13"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="隔壁老王" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="30dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="27dp"
+            app:cardElevation="0dp"
+            app:contentPadding="1dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/userIcon2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/userName2"
+            android:layout_width="94dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="73dp"
+            android:layout_marginRight="10dp"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:textColor="#201B13"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="隔壁老王" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/relationLogo"
+            android:layout_width="93.5dp"
+            android:layout_height="30.5dp"
+            android:layout_marginTop="9dp"
+            app:actualImageScaleType="fitCenter"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="关系剩余"
+            android:textColor="#664C4C"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/timeTv"
+            android:layout_width="109dp"
+            android:layout_height="29.5dp"
+            android:layout_marginTop="67dp"
+            android:gravity="center"
+            android:textColor="#7D4040"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:bl_corners_radius="6.5dp"
+            app:bl_solid_color="#CCFFFFFF"
+            app:bl_stroke_color="#FDECBB"
+            app:bl_stroke_width="1dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="7天24时59分" />
+
+        <LinearLayout
+            android:id="@+id/singleAccelerationStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="2dp"
+                android:contentDescription="@null"
+                android:src="@drawable/icon_intimacy_acceleration_status" />
+
+            <TextView
+                android:id="@+id/singleAccelerationStatusText"
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"
+                android:background="@drawable/shape_intimacy_acceleration_status"
+                android:gravity="center"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:textColor="#FF8736"
+                android:textSize="8sp"
+                tools:text="加速中 6天23时59分" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/multiLayout"
+        android:layout_width="match_parent"
+        android:layout_height="134dp"
+        android:layout_marginHorizontal="15dp">
+        <!-- android:background="@drawable/relation_item_bg5"-->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="27dp"
+            app:cardElevation="0dp"
+            app:contentPadding="1dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/multiUserIcon1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/multiUserName1"
+            android:layout_width="94dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="73dp"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:textColor="#201B13"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="隔壁老王" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginRight="30dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="27dp"
+            app:cardElevation="0dp"
+            app:contentPadding="1dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/multiUserIcon2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/multiUserName2"
+            android:layout_width="94dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="73dp"
+            android:layout_marginRight="10dp"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:maxLines="1"
+            android:textColor="#201B13"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="隔壁老王" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/multiRelationLogo"
+            android:layout_width="93.5dp"
+            android:layout_height="30.5dp"
+            android:layout_marginTop="9dp"
+            app:actualImageScaleType="fitCenter"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="关系剩余"
+            android:textColor="#664C4C"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/multiTimeTv"
+            android:layout_width="109dp"
+            android:layout_height="29.5dp"
+            android:layout_marginTop="67dp"
+            android:gravity="center"
+            android:textColor="#7D4040"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:bl_corners_radius="6.5dp"
+            app:bl_solid_color="#CCFFFFFF"
+            app:bl_stroke_color="#FDECBB"
+            app:bl_stroke_width="1dp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="7天24时59分" />
+
+        <LinearLayout
+            android:id="@+id/multiAccelerationStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="2dp"
+                android:contentDescription="@null"
+                android:src="@drawable/icon_intimacy_acceleration_status" />
+
+            <TextView
+                android:id="@+id/multiAccelerationStatusText"
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"
+                android:background="@drawable/shape_intimacy_acceleration_status"
+                android:gravity="center"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:textColor="#FF8736"
+                android:textSize="8sp"
+                tools:text="加速中 6天23时59分" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginBottom="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

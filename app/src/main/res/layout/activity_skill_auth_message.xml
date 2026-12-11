@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:orientation="vertical">
+        <com.hn.library.view.group.HnRelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:background="@drawable/icon_skill_apply_step_2"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            app:layoutheight="0.271"/>
+        <LinearLayout
+            android:id="@+id/mLlSkillImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_white_radius_12"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:orientation="vertical"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:padding="@dimen/design_margin">
+            <TextView
+                style="@style/comm_text"
+                android:layout_marginBottom="@dimen/design_margin"
+                android:text="上传技能图" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="horizontal"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:layout_marginRight="@dimen/dp_12"
+                    android:orientation="vertical"
+                    >
+
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvSkillImgHint"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:actualImageScaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_place_one"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="fitXY"
+                        app:roundAsCircle="false"
+                        app:placeholderImage="@drawable/icon_def_place_one"
+                        app:roundWithOverlayColor="@color/main_item_bg"
+                        app:roundedCornerRadius="6dp"
+                        app:viewAspectRatio="1.875"
+                        app:roundingBorderWidth="0dp" />
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:text="示例图"
+                        android:textColor="@color/comm_text_color_black_hs"
+                        android:textSize="@dimen/comm_text_size_s" />
+                    <TextView
+                        android:id="@+id/mTvSkillImgHint"
+                        style="@style/comm_text"
+                        android:singleLine="false"
+                        android:text="请上传本平台声音鉴定图片"
+                        android:layout_marginTop="@dimen/design_margin_top"
+                        android:textColor="@color/comm_text_color_black_s"
+                        android:textSize="@dimen/comm_text_size_sh" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/mRlSkillImg"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content"
+
+                    >
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:background="@drawable/shape_line_bg_6"
+                        android:layout_height="wrap_content">
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:src="@drawable/icon_skill_auth_takepicture"/>
+                        <com.hn.library.fresco.FrescoImageView
+                            android:id="@+id/mIvSkillImg"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            app:actualImageScaleType="centerCrop"
+                            app:failureImage="@drawable/icon_def_place_one"
+                            app:failureImageScaleType="centerCrop"
+                            app:placeholderImageScaleType="centerCrop"
+                            app:placeholderImage="@drawable/icon_def_place_one"
+                            app:roundAsCircle="false"
+                            app:roundedCornerRadius="6dp"
+                            app:viewAspectRatio="1.875"
+                            app:roundWithOverlayColor="@color/main_item_bg"
+                            app:roundingBorderWidth="0dp" />
+                    </FrameLayout>
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_marginTop="@dimen/dp_12"
+                        android:text="上传图片"
+                        android:textColor="@color/comm_text_color_black_hs"
+                        android:textSize="@dimen/comm_text_size_s" />
+                    <TextView
+                        style="@style/comm_text"
+                        android:singleLine="false"
+                        android:text="点击进行替换"
+                        android:layout_marginTop="@dimen/design_margin_top"
+                        android:textColor="@color/comm_text_color_black_s"
+                        android:textSize="@dimen/comm_text_size_sh" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingRight="@dimen/design_margin"
+            android:paddingTop="@dimen/design_margin"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:background="@drawable/shape_white_radius_12">
+            <TextView
+                android:id="@+id/tv"
+                style="@style/comm_text"
+                android:layout_marginBottom="@dimen/design_margin"
+                android:text="标签" />
+            <TextView
+                style="@style/comm_text"
+                android:layout_toRightOf="@id/tv"
+                android:textColor="@color/comm_text_color_black_s"
+                android:layout_alignBaseline="@id/tv"
+                android:textSize="@dimen/comm_text_size_s"
+                android:layout_marginBottom="@dimen/design_margin"
+                android:text="（至少选择三个）" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv"
+                    android:id="@+id/mRecycler"
+                    android:visibility="visible"/>
+        </RelativeLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:orientation="vertical"
+            android:background="@drawable/shape_white_radius_12">
+            <TextView
+                style="@style/comm_text"
+                android:text="语音介绍"
+                android:id="@+id/tvhint"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="这个地方写介绍，后台配置后台配置。这个地方写介绍，后台配置后台配置"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="12sp"
+                android:layout_below="@+id/tvhint"
+                android:layout_marginTop="4dp"
+                android:lineSpacingExtra="@dimen/dp_4"
+                android:id="@+id/tvHintText"
+                />
+
+            <TextView
+                android:id="@+id/mTvTimeLone"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0''"
+                android:layout_marginBottom="-4dp"
+                android:textColor="@color/comm_text_color_main"
+                android:layout_centerHorizontal="true"
+                android:layout_above="@id/mRlVoiceRecord"
+                android:textSize="@dimen/comm_text_size_s"
+                android:visibility="visible"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp"
+                />
+
+            <RelativeLayout
+                android:id="@+id/mRlVoiceRecord"
+                android:layout_width="@dimen/dp_60"
+                android:layout_height="@dimen/dp_60"
+                android:layout_above="@id/mTvNoVoice"
+                android:layout_marginBottom="-2dp"
+                android:layout_centerHorizontal="true"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/mIvLayer2"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/shap_skill_record_sound_layer2"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/mIvLayer1"
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/shap_skill_record_sound_layer"
+                    android:visibility="gone" />
+
+                <ImageView
+                    style="@style/comm_text"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/icon_skill_auth_record" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/mTvNoVoice"
+                style="@style/comm_text"
+                android:text="点击录制6-30s"
+                android:textSize="@dimen/comm_text_size_s"
+                android:layout_above="@id/mTvBottom"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_main"
+                android:layout_gravity="center"/>
+
+            <RelativeLayout
+                android:id="@+id/mRlSkillVoice"
+                android:layout_width="110dp"
+                android:layout_height="@dimen/dp_24"
+                android:layout_marginBottom="@dimen/dp_12"
+                android:layout_above="@id/mTvNoVoice"
+                android:background="@drawable/shape_white_stork_main_max"
+                android:orientation="horizontal"
+                android:paddingLeft="@dimen/design_margin_top"
+                android:layout_centerHorizontal="true"
+                android:paddingRight="@dimen/design_margin_h"
+                android:visibility="gone"
+                android:layout_gravity="center">
+
+                <com.hn.library.view.image.HnImageView
+                    android:id="@+id/mIvVoicePlay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/icon_manito_voice_play" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:id="@+id/mIvVoiceAnim"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/skill_voice_min_00000" />
+
+                <TextView
+                    android:id="@+id/mTvLong"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:textColor="@color/main_color_theme"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="30''" />
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_white_radius_12"
+            android:layout_marginTop="@dimen/design_margin"
+            android:padding="@dimen/design_margin"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/comm_text"
+                android:text="文字介绍" />
+
+            <EditText
+                android:id="@+id/mTvWordIntro"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:gravity="top"
+                android:minHeight="@dimen/dp_76"
+                android:maxLength="40"
+                android:layout_marginTop="@dimen/dp_12"
+                android:hint="介绍一下自己吧～"
+                android:singleLine="false"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textColorHint="@color/comm_text_color_black_s" />
+            <TextView
+                android:id="@+id/mTvRemarkNum"
+                style="@style/comm_text"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:text="0/40"
+                android:layout_gravity="right"
+                android:textColor="@color/comm_text_color_black_hs"
+                />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/mTvNext"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginBottom="@dimen/dp_40"
+            android:layout_marginLeft="@dimen/dp_70"
+            android:layout_marginRight="@dimen/dp_70"
+            android:layout_marginTop="@dimen/def_height"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold"
+            android:text="提交审核"
+            android:textColor="@color/comm_text_color_white" />
+    </LinearLayout>
+</ScrollView>

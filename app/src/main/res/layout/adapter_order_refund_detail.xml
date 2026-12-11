@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/dp_10"
+    android:orientation="horizontal">
+
+
+    <com.coorchice.library.SuperTextView
+        android:layout_width="@dimen/design_margin_h"
+        android:layout_height="@dimen/design_margin_h"
+        app:stv_corner="3dp"
+        android:layout_marginTop="@dimen/design_margin_h"
+        app:stv_solid="@color/comm_text_color_black_s" />
+    <TextView
+        android:id="@+id/mTvContent"
+        style="@style/comm_text"
+        android:lineSpacingExtra="@dimen/design_margin_top"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:text="达人同意或超时未处理，系统将退款给您" />
+
+</LinearLayout>

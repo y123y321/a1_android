@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="0"
+        android:endColor="@color/heartbeat_alert_dialog_confirm_end_color"
+        android:startColor="@color/heartbeat_alert_dialog_confirm_start_color" />
+    <corners android:radius="25dp" />
+</shape>

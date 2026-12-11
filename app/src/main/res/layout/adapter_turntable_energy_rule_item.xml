@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="布***"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:id="@+id/tvName"
+        />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="1次"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:id="@+id/tvTimes"
+        />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="08-28 15:21:14"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:id="@+id/tvTime"
+        />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="55"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:id="@+id/tvNum"
+        />
+
+</LinearLayout>

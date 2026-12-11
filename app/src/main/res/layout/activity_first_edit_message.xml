@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0E0E"
+    >
+    <ImageView
+        android:id="@+id/bgIv"
+        android:layout_width="match_parent"
+        android:layout_height="168dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/zy_icon_login_bg3" />
+    <ImageView
+        android:id="@+id/ivBackFinish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="24dp"
+        android:padding="10dp"
+        android:src="@drawable/icon_white_back" />
+    <ImageView
+        style="@style/comm_text"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_marginLeft="27dp"
+        android:layout_alignBottom="@id/bgIv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="30dp"
+        android:padding="10dp"
+        android:src="@drawable/zy_icon_login_title" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_below="@id/bgIv"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/comm_text"
+                android:text="选择你的性别"
+                android:textColor="@color/white" />
+
+            <TextView
+                style="@style/comm_text"
+                android:text="（注册后性别不能修改）"
+                android:textColor="#80FFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="168dp"
+            android:layout_marginTop="@dimen/dp_14"
+            android:gravity="center_horizontal"
+            android:orientation="horizontal">
+
+
+            <FrameLayout
+                android:layout_width="112dp"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:id="@+id/boyLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:gravity="center"
+                    android:paddingVertical="16dp"
+                    android:background="@drawable/bbs_selector_register_boy"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:id="@+id/mIvSelectBoy"
+                        android:layout_width="@dimen/dp_80"
+                        android:layout_height="@dimen/dp_80"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/icon_register_sex_boy" />
+
+                    <TextView
+                        android:id="@+id/mTvSelectBoy"
+                        style="@style/comm_text"
+                        android:layout_height="match_parent"
+                        android:paddingLeft="2dp"
+                        android:layout_marginTop="8dp"
+                        android:text="男柚"
+                        android:textColor="@color/white" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivBoySelected"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:contentDescription="@null"
+                    android:src="@drawable/icon_regist_chose"
+                    android:visibility="gone" />
+
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="112dp"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="48dp"
+                >
+
+                <LinearLayout
+                    android:id="@+id/girlLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:gravity="center"
+                    android:paddingVertical="16dp"
+                    android:background="@drawable/bbs_selector_register_boy"
+                    android:orientation="vertical">
+                    <ImageView
+                        android:id="@+id/mIvSelectGirl"
+                        android:layout_width="@dimen/dp_80"
+                        android:layout_height="@dimen/dp_80"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/icon_register_sex_girl" />
+
+                    <TextView
+                        android:id="@+id/mTvSelectGirl"
+                        style="@style/comm_text"
+                        android:layout_height="match_parent"
+                        android:paddingLeft="2dp"
+                        android:layout_marginTop="8dp"
+                        android:text="女柚"
+                        android:textColor="@color/white" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivGirlSelected"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:contentDescription="@null"
+                    android:src="@drawable/icon_regist_chose"
+                    android:visibility="gone" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginTop="14dp"
+            android:layout_marginStart="15dp"
+            android:text="出生日期"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:id="@+id/mTvBirth"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginHorizontal="35dp"
+            android:gravity="center"
+            android:hint="选择您的生日"
+            android:paddingLeft="@dimen/dp_24"
+            android:paddingRight="@dimen/dp_24"
+            android:textColor="@color/white"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:textSize="15sp"
+            app:bl_corners_radius="22.5dp"
+            app:bl_solid_color="#1AFFFFFF"
+            app:bl_stroke_width="0.5dp" />
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/mTvComplete"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="@dimen/dp_54"
+            android:gravity="center"
+            android:layout_marginHorizontal="35dp"
+            android:text="开始聊天吧"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="16sp"
+            android:background="@drawable/shape_main_max_login" />
+
+    </LinearLayout>
+
+
+</RelativeLayout>

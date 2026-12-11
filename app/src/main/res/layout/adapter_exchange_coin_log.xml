@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_6"
+    android:paddingTop="@dimen/dp_12"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginTop="@dimen/dp_12"
+    android:paddingBottom="@dimen/design_margin_s"
+    >
+
+    <TextView
+        android:id="@+id/mTvPrice"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_20"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="@dimen/design_margin"
+        android:gravity="center"
+        android:singleLine="false"
+        tools:text="今天" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:id="@+id/mTvContent"
+            android:layout_toLeftOf="@+id/mTvPrice"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_10"
+            style="@style/comm_text"
+            tools:text="今天" />
+
+        <TextView
+            android:id="@+id/mTvTime"
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_below="@id/mTvContent"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_marginBottom="@dimen/design_margin_top"
+            tools:text="今天" />
+
+
+
+</RelativeLayout>

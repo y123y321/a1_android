@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="44dp"
+    android:layout_marginEnd="44dp">
+
+    <RelativeLayout
+        android:id="@+id/recordLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/turntableIv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/icon_lyj_nan" />
+
+        <ImageView
+            android:id="@+id/noteLeft"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignLeft="@+id/hearIconCard"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_boy_yf_left" />
+
+        <ImageView
+            android:id="@+id/noteRight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignRight="@+id/hearIconCard"
+            android:layout_centerVertical="true"
+            android:src="@drawable/icon_boy_yf_right" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/hearIconCard"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerInParent="true"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/hearIcon"
+                android:layout_width="@dimen/dp_100"
+                android:layout_height="@dimen/dp_100"
+                android:scaleType="centerCrop"
+                app:actualImageScaleType="centerCrop"
+                app:failureImage="@drawable/icon_def_head_max"
+                app:failureImageScaleType="centerCrop"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <ImageView
+            android:id="@+id/pointer_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="19dp"
+            android:src="@drawable/icon_pointer_girl" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/userNameTv"
+        android:layout_width="72dp"
+        android:layout_height="17dp"
+        android:layout_alignBottom="@+id/recordLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="63dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:singleLine="true"
+        android:textColor="#865871"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        tools:text="我的我的我的我都我的我都我" />
+
+    <TextView
+        android:id="@+id/userIdTv"
+        android:layout_width="47dp"
+        android:layout_height="14dp"
+        android:gravity="center"
+        android:layout_alignBottom="@+id/recordLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="46dp"
+        android:textColor="#865871"
+        android:textSize="10sp"
+        tools:text="ID:123456" />
+
+
+    <FrameLayout
+        android:id="@+id/fl"
+        android:layout_width="218dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/recordLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/icon_bubble_bg">
+
+        <com.yuyin.live.widget.HaveAnimationText
+            android:id="@+id/fadeInTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:background="@null"
+            android:enabled="false"
+            android:gravity="center"
+            android:padding="14dp"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="12sp" />
+
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/starsIv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/fl"
+        android:layout_marginBottom="-5dp"
+        android:layout_toLeftOf="@+id/fl"
+        android:src="@drawable/icon_love_girl" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/fl"
+        android:layout_marginTop="-2dp"
+        android:layout_toLeftOf="@+id/fl"
+        android:src="@drawable/icon_starts_small" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/fl"
+        android:layout_marginBottom="16dp"
+        android:layout_toRightOf="@+id/fl"
+        android:src="@drawable/icon_stars_large" />
+
+
+    <TextView
+        android:id="@+id/startTravelBtn"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="23dp"
+        android:layout_marginEnd="23dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_gradient_main_max"
+        android:gravity="center"
+        android:text="开启浪漫之旅（10s）"
+        android:textColor="@color/white"
+        android:textSize="14sp" />
+
+</RelativeLayout>

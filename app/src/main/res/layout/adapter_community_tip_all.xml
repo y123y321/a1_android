@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    xmlns:tools="http://schemas.android.com/tools">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="10dp"
+        fresco:roundingBorderWidth="0dp"
+        fresco:viewAspectRatio="1.768"
+        />
+    <TextView
+        android:text="正在进行"
+        android:textColor="@color/comm_text_color_white"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:layout_marginEnd="@dimen/design_margin_h"
+        style="@style/comm_text"
+        android:visibility="visible"
+        android:layout_alignParentEnd="true"
+        android:paddingVertical="3dp"
+        android:textSize="@dimen/comm_text_size_s"
+        android:paddingHorizontal="@dimen/design_margin_s"
+        android:id="@+id/mTvCommunityType"
+        android:background="@drawable/shape_black_t70_max"
+        />
+
+    <TextView
+        android:gravity="start"
+        android:id="@+id/mTvTip"
+        android:layout_below="@id/mIvImg"
+        tools:text="撒大大"
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:ellipsize="end"
+        />
+
+    <TextView
+        tools:text="23条动态"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:layout_below="@+id/mTvTip"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:ellipsize="end"
+        style="@style/comm_text"
+        android:id="@+id/tvCommunityNum"
+        />
+</RelativeLayout>

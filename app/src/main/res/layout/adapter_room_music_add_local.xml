@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingRight="@dimen/design_margin"
+    android:paddingTop="@dimen/dp_10"
+    android:paddingBottom="@dimen/dp_10"
+    android:paddingLeft="@dimen/design_margin">
+
+
+    <TextView
+        android:id="@+id/mTvNameItem"
+        style="@style/comm_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:drawableLeft="@drawable/icon_music_list_left"
+        tools:text="是肯定就撒來得及阿拉基"
+        android:gravity="center_vertical"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:singleLine="true" />
+
+    <ImageView
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:padding="6dp"
+        android:src="@drawable/icon_unchecked_grenn"
+        android:id="@+id/ivCheck"/>
+
+</LinearLayout>

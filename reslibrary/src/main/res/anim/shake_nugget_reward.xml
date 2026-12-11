@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="50000000"
+    android:fromYDelta="0"
+    android:interpolator="@anim/cyc_forever"
+    android:toYDelta="60">
+</translate>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.DropDownMenu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dropDownMenu"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:dddividerColor="@color/main_color"
+    app:ddmaskColor="#33000000"
+    app:ddmenuBackgroundColor="@color/white"
+    app:ddmenuMenuHeightPercent="0.7"
+    app:ddmenuSelectedIcon="@drawable/drop_down_selected_icon"
+    app:ddmenuTextSize="@dimen/comm_text_size"
+    app:ddmenuUnselectedIcon="@drawable/drop_down_unselected_icon"
+    app:ddtextSelectedColor="@color/comm_text_color_main"
+    app:ddtextUnselectedColor="@color/comm_text_color_black"
+    app:ddunderlineColor="#F5F5F5" />

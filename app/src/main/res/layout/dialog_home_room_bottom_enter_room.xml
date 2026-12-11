@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="16dp"
+    android:background="@drawable/shape_white_radius_18_top">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+       android:background="@color/white"
+        android:text="直播房"
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center"
+        android:id="@+id/tvMyLiveRoom"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:visibility="gone"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:background="@color/main_item_bg"
+        android:text="派对房"
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center"
+        android:id="@+id/tvPartyRoom"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginTop="8dp"
+        />
+
+
+    <TextView
+        android:id="@+id/mTvCancel"
+        style="@style/comm_text"
+        android:layout_width="240dp"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/shape_main_max_radius_20"
+        android:gravity="center"
+        android:text="@string/cancel"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+</LinearLayout>

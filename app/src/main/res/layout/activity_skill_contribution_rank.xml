@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/design_margin"
+    android:paddingLeft="@dimen/dp_10"
+    android:paddingRight="@dimen/dp_10"
+    android:paddingTop="@dimen/dp_10">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="146dp"
+        android:background="@drawable/shape_white_radius_8"
+        android:gravity="center"
+        android:visibility="gone"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvDotName"
+            android:text="本月收入（币）"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvDot"
+            style="@style/comm_text"
+            android:layout_margin="@dimen/dp_12"
+            android:includeFontPadding="false"
+            android:text="00.00"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/mTvDotHint"
+            style="@style/comm_text"
+            android:text="收入不错哟，继续加油~"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/shape_white_radius_8">
+
+        <TextView
+            android:id="@+id/tv"
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:text="贡献列表"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_h" />
+
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:layout_alignBaseline="@id/tv"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:layout_toRightOf="@id/tv"
+            android:text="(共0人)"
+            android:textColor="@color/comm_text_color_black_s" />
+
+
+        <com.hn.library.loadstate.HnLoadingLayout
+            android:id="@+id/mLoadingLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/tv"
+            android:layout_marginTop="@dimen/design_margin_h"
+            app:isFirstVisible="true">
+
+            <com.hn.library.refresh.PtrClassicFrameLayout
+                android:id="@+id/mRefresh"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:ptr_mode="refresh">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:overScrollMode="never" />
+
+            </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+        </com.hn.library.loadstate.HnLoadingLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coorchice.library.SuperTextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    app:stv_solid="@color/main_line_bg"
+    app:stv_corner="3dp"
+    android:paddingLeft="@dimen/design_margin_h"
+    android:paddingRight="@dimen/design_margin_h"
+    android:layout_marginEnd="8dp"
+    android:id="@+id/mTvTag"
+    android:gravity="center"
+    android:textColor="@color/comm_text_color_black_hs"
+    tools:text="觉得啥啥"
+    android:textSize="@dimen/comm_text_size_sh">
+
+</com.coorchice.library.SuperTextView>

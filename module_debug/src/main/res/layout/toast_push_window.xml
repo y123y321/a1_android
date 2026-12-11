@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ll_log_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FF3C3F41"
+        android:orientation="horizontal"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:id="@+id/llTitleBar">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="推送日志"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="12dp"/>
+
+        <ImageView
+            android:id="@+id/iv_log_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:src="@drawable/logcat_ic_close"
+            android:layout_alignParentEnd="true"/>
+
+        <ImageView
+            android:id="@+id/iv_log_down"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:padding="6dp"
+            android:src="@drawable/logcat_ic_down"
+            android:layout_toStartOf="@+id/iv_log_close"/>
+
+        <ImageView
+            android:id="@+id/iv_log_clean"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:src="@drawable/logcat_ic_clear"
+            android:layout_toStartOf="@+id/iv_log_down"/>
+
+
+
+    </RelativeLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_push_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#2b2b2b"
+            android:dividerHeight="0px"
+            android:fadeScrollbars="true"
+            android:scrollbarSize="1dp"
+            android:scrollbarThumbVertical="@color/logcat_scrollbar_thumb_color"
+            android:scrollbars="vertical"
+            android:verticalScrollbarPosition="left"
+           />
+
+    </FrameLayout>
+
+</LinearLayout>

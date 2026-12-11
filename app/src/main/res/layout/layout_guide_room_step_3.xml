@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="4dp"
+        android:id="@+id/viewTra"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_guide_light_top"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="11dp"
+        android:layout_marginBottom="3dp"
+        android:layout_above="@+id/viewTra"
+        android:id="@+id/ivLightRoomTop2"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_guide_room_mw_3"
+        android:id="@+id/ivMw2"
+        android:layout_above="@+id/ivLightRoomTop2"
+        android:layout_toStartOf="@+id/ivLightRoomTop2"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="18dp"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_guide_home_main_tt2"
+        android:layout_above="@+id/ivMw2"
+        android:layout_marginBottom="1dp"
+        android:id="@+id/ivTt2"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_guide_room_hint_step_3"
+        android:layout_toEndOf="@+id/ivTt2"
+        android:layout_above="@+id/ivTt2"
+        android:layout_marginBottom="-77dp"
+        android:layout_marginStart="-29dp"
+        />
+
+</RelativeLayout>

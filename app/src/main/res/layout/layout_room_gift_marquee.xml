@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_26"
+    android:background="@drawable/shape_main_t20_6"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="@dimen/design_margin_s"
+    android:paddingRight="@dimen/design_margin_s">
+
+    <TextView
+        android:id="@+id/mTvSendName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLength="6"
+        android:textColor="@color/room_text_color_yellow"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="科技大厦卡的" />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLength="6"
+        android:text=" 送给 "
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <TextView
+        android:id="@+id/mTvIncomeName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLength="6"
+        android:textColor="@color/room_text_color_yellow"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="科技大厦卡的" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvGift"
+        android:layout_width="@dimen/dp_24"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:layout_marginRight="@dimen/design_margin_top"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false"
+        fresco:viewAspectRatio="1" />
+
+    <TextView
+        android:id="@+id/mTvGiftName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLength="4"
+        android:textColor="@color/room_text_color_yellow"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="科技大厦卡的" />
+
+    <TextView
+        android:id="@+id/mTvGiftNum"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/room_text_color_yellow"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="科技大厦卡的" />
+</LinearLayout>

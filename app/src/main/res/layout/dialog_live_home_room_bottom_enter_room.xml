@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_56"
+        android:background="@color/main_item_bg"
+        android:text="抱用户上麦"
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center"
+        android:id="@+id/tvHoldingCustomersToWheat"
+        />
+
+
+    <TextView
+        android:id="@+id/mTvCancel"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@color/main_item_bg"
+        android:gravity="center"
+        android:text="@string/cancel"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size" />
+</LinearLayout>

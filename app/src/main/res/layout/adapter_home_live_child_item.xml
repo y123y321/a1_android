@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="6.5dp"
+    android:layout_marginTop="10dp"
+    android:orientation="vertical"
+    tools:background="@color/color_blue">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:id="@+id/mRlLiveContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImgLive"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentBottom="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundedCornerRadius="10dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shape_gradient_black_12_bottom" />
+
+        <ImageView
+            android:id="@+id/mIvPk"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_pking_live_room"
+            android:visibility="invisible"
+            tools:text="情感倾诉" />
+
+
+        <TextView
+            android:id="@+id/mTvUserNameLive"
+            style="@style/comm_text"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="5dp"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:drawablePadding="@dimen/dp_2"
+            android:maxWidth="@dimen/dp_100"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="扩散到健康撒娇的当地哈凯撒" />
+
+        <ImageView
+            android:id="@+id/mTvAnchor"
+            android:layout_width="@dimen/dp_14"
+            android:layout_height="@dimen/dp_14"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/dp_2"
+            android:layout_marginBottom="@dimen/dp_12"
+            android:layout_toEndOf="@id/mTvUserNameLive"
+            android:visibility="gone"
+            android:src="@drawable/icon_live_item_type" />
+
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/tvCategory"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="@dimen/design_margin_s"
+            android:paddingHorizontal="@dimen/design_margin_s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="10sp"
+            tools:text="萌新" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivOrganizationCove"
+            android:layout_width="77dp"
+            android:layout_height="20dp"
+            android:layout_alignParentEnd="true"
+            fresco:placeholderImageScaleType="fitXY"
+            android:visibility="gone"
+            tools:visibility="visible"
+            fresco:viewAspectRatio="0.257"/>
+
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="5dp"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:includeFontPadding="false"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textStyle="bold"
+            fresco:drawableStartCompat="@drawable/icon_home_hot_value_gif_red"
+            tools:text="0" />
+
+
+    </com.hn.library.view.group.HnSquareLayout>
+
+
+    <TextView
+        android:id="@+id/mTvNameLive"
+        style="@style/comm_text"
+        android:layout_above="@id/mTvUserNameLive"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        android:textColor="#2B273A"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        tools:text="酒看你的奥德赛能看到胆大的喵" />
+</LinearLayout>

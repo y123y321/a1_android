@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="69dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_marginTop="@dimen/design_margin_top"
+    android:layout_marginBottom="@dimen/dp_12">
+
+    <RelativeLayout
+        android:layout_width="@dimen/dp_44"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/ivRankNum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/icon_guild_home_rank_1"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tvRankNum"
+            android:text="4"
+            android:visibility="gone"
+            android:layout_centerInParent="true"
+            style="@style/comm_text"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="61dp"
+        android:layout_marginEnd="@dimen/dp_10"
+        android:layout_height="69dp">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_alignParentBottom="true"
+            android:scaleType="centerCrop"
+            app:actualImageScaleType="centerCrop"
+            android:layout_centerInParent="true"
+            app:failureImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:placeholderImage="@drawable/icon_def_place_one"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            app:roundedCornerRadius="@dimen/design_margin_h" />
+        <ImageView
+            android:id="@+id/mIvRankHead"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/icon_guild_home_rank_head_1"/>
+    </RelativeLayout>
+
+
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        style="@style/comm_text"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:maxWidth="120dp"
+        android:text="这里是公会名称"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/showTagIv"
+        android:layout_marginLeft="6dp"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"/>
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvRankLab1"
+        android:layout_width="46dp"
+        android:layout_height="18dp"
+        app:actualImageScaleType="fitXY"
+        android:visibility="gone"
+        app:fadeDuration="300"
+        android:layout_marginEnd="2dp"
+        android:layout_marginTop="@dimen/design_margin_top"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="fitXY"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:placeholderImageScaleType="fitXY"
+        />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvRankLab2"
+        android:layout_width="54dp"
+        android:layout_height="18dp"
+        app:actualImageScaleType="fitXY"
+        android:layout_marginEnd="2dp"
+        android:visibility="gone"
+        app:fadeDuration="300"
+        android:layout_marginTop="@dimen/design_margin_top"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="fitXY"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:placeholderImageScaleType="fitXY"
+        />
+
+    <RelativeLayout
+        android:layout_width="52dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:visibility="visible">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="visible"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false" />
+
+
+
+        <TextView
+            android:id="@+id/tvNameLogo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/dp_10"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="8sp"
+            android:visibility="visible"
+            tools:text="等级名称" />
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlBg"
+    android:background="@drawable/wanfabg">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_back_white"
+        android:layout_marginTop="37dp"
+        android:layout_marginBottom="12dp"
+        android:layout_marginStart="11dp"
+        android:id="@+id/ivBack"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="逢7必过"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="16sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="37dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/tVtitle"
+        />
+
+    <TextView
+        android:id="@+id/tvIWantPlayIt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="我要玩这个"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:paddingTop="9dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="52dp"
+        android:paddingEnd="52dp"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/live_btn_start_bg"
+        android:layout_marginBottom="17dp"
+        android:layout_marginTop="16dp"
+        android:layout_alignParentBottom="true"
+        />
+
+
+    <TextView
+        android:id="@+id/tvContent"
+        android:layout_below="@+id/tVtitle"
+        android:layout_above="@+id/tvIWantPlayIt"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:ellipsize="end"
+        android:lineSpacingExtra="4dp"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:scrollbars="vertical"
+        android:singleLine="false"
+        android:gravity="top"
+        android:text="拉斯加大了说看拉斯加大了说拉斯加大了说看拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见见拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见拉斯加大了说看拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见见拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见拉斯加大了说看拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见见拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见拉斯加大了说看拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见见拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见看见啥空间大垃圾袋拉时间到拉斯加大了说看见见拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见啥空间大垃圾袋拉时间到拉斯加大了说看见" />
+
+</RelativeLayout>

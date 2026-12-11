@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/rlBottom"
+    android:layout_width="match_parent"
+    android:layout_height="82dp"
+    android:layout_alignParentBottom="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginStart="18dp"
+        android:id="@+id/llRankNum">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textColor="@color/super_rich_rank_text"
+            android:textSize="12sp"
+            android:background="@drawable/icon_most_rich_rank_num_bg"
+            android:gravity="center"
+            android:id="@+id/tvRankNum" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="未上榜"
+            android:textColor="@color/super_rich_rank_text_t50"
+            android:textSize="12sp"
+            android:id="@+id/tvRankHint" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_toEndOf="@+id/llRankNum"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="16dp"
+        android:id="@+id/rlHead">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/shape_bg_super_rich_mine_rank_header" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerInParent="true"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:scaleType="centerCrop"
+                app:actualImageScaleType="centerCrop"
+                app:failureImage="@drawable/icon_def_head_max"
+                app:failureImageScaleType="centerCrop"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="325352"
+        android:textColor="@color/super_rich_rank_text"
+        android:textSize="13sp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="32dp"
+        android:id="@+id/tvRankScore" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="玛卡巴卡"
+        android:textColor="#e5d2c1"
+        android:textSize="13sp"
+        android:layout_toStartOf="@+id/tvRankScore"
+        android:layout_toEndOf="@+id/rlHead"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:id="@+id/tvRankName" />
+</RelativeLayout>

@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlTouch"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/mLlHint"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_30"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <com.coorchice.library.SuperTextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:stv_corner="@dimen/design_margin_h"
+                android:paddingLeft="@dimen/dp_10"
+                app:stv_solid="#3EC6FF"
+                app:stv_left_bottom_corner="true"
+                app:stv_left_top_corner="false"
+                app:stv_right_bottom_corner="true"
+                app:stv_right_top_corner="false"
+                android:text="新人必看：社区规则"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+
+            <ImageView
+                android:id="@+id/mIvClose"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/design_margin_h"
+                android:padding="@dimen/design_margin_top"
+                android:scaleType="center"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:src="@drawable/bbs_icon_close_hint" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/mRlTop"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_40">
+
+
+            <com.hn.library.tab.SlidingTabLayout xmlns:tl="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/mSlidTab"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:layout_marginRight="@dimen/design_margin_top"
+                android:layout_marginBottom="@dimen/design_margin_top"
+                tl:tl_divider_color="@color/transparent"
+                tl:tl_divider_padding="16dp"
+                tl:tl_indicator_color="@color/comm_text_color_main"
+                tl:tl_indicator_corner_radius="4dp"
+                tl:tl_indicator_height="4dp"
+                tl:tl_indicator_width="@dimen/dp_14"
+                tl:tl_indicator_width_equal_title="false"
+                tl:tl_tab_space_equal="false"
+                tl:tl_tab_padding="@dimen/dp_12"
+                tl:tl_textSelectColor="@color/comm_text_color_black"
+                tl:tl_textUnselectColor="@color/comm_text_color_black_s"
+                tl:tl_textsize="@dimen/comm_text_size_h"
+                tl:tl_underline_color="@color/transparent"
+                tl:tl_underline_height="4dp" />
+
+        </RelativeLayout>
+
+        <com.hn.library.view.viewpager.SafeViewPager
+            android:id="@+id/home_viewpager"
+
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mIvPublish"
+        android:layout_width="68dp"
+        android:layout_height="68dp"
+        android:layout_marginBottom="162dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="@dimen/design_margin"
+        android:src="@drawable/icon_community_publish_other"/>
+</RelativeLayout>

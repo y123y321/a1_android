@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/design_margin"
+    android:layout_marginVertical="@dimen/dp_12"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvTime"
+        style="@style/comm_text"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="今天" />
+
+    <TextView
+        android:id="@+id/mTvPrice"
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:gravity="center"
+        android:singleLine="false"
+        tools:text="今天" />
+
+    <TextView
+        android:id="@+id/mTvContent"
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin_h"
+        tools:text="今天" />
+
+    <LinearLayout
+        android:id="@+id/mLlHourContent1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvHourPayOld"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="@dimen/comm_text_size_s"
+            android:text="付费老用户：0" />
+
+        <TextView
+            android:id="@+id/mTvHourPayOldCoin"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_marginStart="@dimen/design_margin"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="老用户消费：0" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlHourContent2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvHourPayNew"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_weight="1"
+            android:text="付费新用户：0" />
+
+        <TextView
+            android:id="@+id/mTvHourPayNewCoin"
+            android:textSize="@dimen/comm_text_size_s"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_marginStart="@dimen/design_margin"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="新用户消费：0" />
+
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:layout_marginTop="@dimen/dp_12"
+        android:background="@color/main_line_h_bg"/>
+
+
+</LinearLayout>

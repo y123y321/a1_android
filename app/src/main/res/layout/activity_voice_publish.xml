@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/icon_voice_publish_bg"
+    app:isFirstVisible="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:id="@+id/mRlContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_36"
+            android:layout_marginRight="@dimen/dp_36"
+            android:layout_marginTop="@dimen/dp_20"
+            app:layoutheight="0.86">
+
+            <com.hn.library.view.roundbutton.RoundButton
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:btnCornerRadius="10dp"
+                app:btnPressedRatio="0.8"
+                app:btnSolidColor="#99ffffff"
+                app:btnStrokeColor="#ffffff"
+                app:btnStrokeWidth="1dp" />
+
+            <TextView
+                android:id="@+id/mTvRefresh"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_marginTop="@dimen/dp_24"
+                android:drawableLeft="@drawable/icon_voice_publish_refresh"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:gravity="center"
+                android:padding="@dimen/design_margin_top"
+                android:text="换一换"
+                android:textSize="@dimen/comm_text_size_s" />
+
+            <TextView
+                android:id="@+id/mTvTitle"
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_20"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_marginTop="@dimen/dp_24"
+                android:layout_toLeftOf="@+id/mTvRefresh"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:singleLine="false"
+                android:text="想认识你一几啊"
+                android:textSize="20sp" />
+
+            <View
+                android:id="@+id/mView"
+                android:layout_width="@dimen/dp_28"
+                android:layout_height="@dimen/design_margin_top"
+                android:layout_below="@id/mTvTitle"
+                android:layout_marginLeft="@dimen/dp_20"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:background="@drawable/shape_main_max" />
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/mView"
+                android:layout_marginBottom="@dimen/design_margin_h"
+                android:layout_marginLeft="@dimen/dp_20"
+                android:layout_marginRight="@dimen/dp_20"
+                android:layout_marginTop="@dimen/design_margin">
+
+                <TextView
+                    android:id="@+id/mTvContent"
+                    style="@style/comm_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:lineSpacingExtra="@dimen/design_margin_s"
+                    android:singleLine="false"
+                    android:text="萨克的哈肯德基哈萨克大家还是客户的科技速度较快回升卡见到皇上肯定会刷卡的还是快速打击和凯撒大家还是科技大会上的骄傲开始的哈萨克"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="@dimen/comm_text_size" />
+            </ScrollView>
+
+        </com.hn.library.view.group.HnRelativeLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginLeft="@dimen/dp_36"
+            android:layout_marginRight="@dimen/dp_36"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:layout_weight="1"
+            android:overScrollMode="never"
+            android:scrollbars="none">
+
+            <com.hn.library.view.flowlayout.FlowTagLayout
+                android:id="@+id/mFlowTag"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"></com.hn.library.view.flowlayout.FlowTagLayout>
+        </ScrollView>
+
+
+        <TextView
+            android:id="@+id/mTvTimeLone"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:text="0''"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="invisible" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:layout_marginLeft="@dimen/dp_36"
+            android:layout_marginRight="@dimen/dp_36"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mTvReset"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_20"
+                android:drawablePadding="@dimen/design_margin"
+                android:drawableTop="@drawable/icon_voice_publish_reset"
+                android:gravity="center"
+                android:text="重录"
+                android:textColor="@color/comm_text_color_white"
+                android:visibility="invisible" />
+
+            <TextView
+                android:id="@+id/mTvPublish"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+
+                android:layout_marginTop="@dimen/dp_20"
+                android:drawablePadding="@dimen/design_margin"
+                android:drawableTop="@drawable/icon_voice_publish_sure"
+                android:gravity="center"
+                android:text="@string/publish"
+                android:textColor="@color/comm_text_color_white"
+                android:visibility="invisible" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="94dp"
+                    android:layout_height="94dp">
+
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/mIvLayer2"
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/shape_voicer_recod_anim_layer"
+                        android:visibility="gone" />
+
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/mIvLayer1"
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/shape_voicer_recod_anim_layer"
+                        android:visibility="gone" />
+
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/mIvRecord"
+                        style="@style/comm_text"
+                        android:layout_width="@dimen/dp_70"
+                        android:layout_height="@dimen/dp_70"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/icon_voice_recod" />
+
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/mIvPlay"
+                        style="@style/comm_text"
+                        android:layout_width="@dimen/dp_70"
+                        android:layout_height="@dimen/dp_70"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/icon_voice_play" />
+                </RelativeLayout>
+
+                <TextView
+                    android:id="@+id/mTvCenter"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/design_margin_s"
+                    android:gravity="center"
+                    android:text="重录"
+                    android:textColor="@color/comm_text_color_white" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+    </LinearLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

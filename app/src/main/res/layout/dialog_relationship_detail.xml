@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="316dp"
+        android:layout_height="200dp"
+        android:gravity="center_horizontal">
+
+    <LinearLayout
+        android:id="@+id/llBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_relation_ship_detail_body_lovers"
+        android:orientation="vertical"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_below="@+id/rlTop"
+        android:layout_marginTop="-2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="76dp"
+                android:layout_height="wrap_content"
+                android:text="亲密等级"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:id="@+id/tvLvHint"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LV1"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="10sp"
+                android:layout_marginEnd="10dp"
+                android:id="@+id/tvLvHintLv"
+                />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="42dp">
+
+                <ProgressBar
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:id="@+id/mProgressRb"
+                    android:layout_centerVertical="true"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:progressDrawable="@drawable/progress_relation_lovers"
+                     />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="80/100"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="8sp"
+                    android:layout_centerInParent="true"
+                    android:id="@+id/tvProgress"/>
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="42dp">
+
+            <TextView
+                android:layout_width="76dp"
+                android:layout_height="wrap_content"
+                android:text="关系宣言"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:id="@+id/tvHo"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:padding="8dp"
+                tools:text="月色之恋/相亲交友/全麦优质"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="10sp"
+                android:background="@drawable/bg_relation_ship_lovers_text"
+                android:layout_toEndOf="@+id/tvHo"
+                android:id="@+id/tvRelationText"
+                />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="已经相伴"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="16dp"
+                android:id="@+id/tv1"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="12"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="9sp"
+                android:background="@drawable/bg_relation_ship_lovers_text"
+                android:layout_toEndOf="@+id/tv1"
+                android:layout_centerVertical="true"
+                android:paddingTop="1dp"
+                android:paddingBottom="1dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:id="@+id/tvDays"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="天"
+                android:textColor="@color/color_relation_ship_lovers_text"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:layout_centerVertical="true"
+                android:layout_toEndOf="@+id/tvDays"
+                android:id="@+id/tvSky"
+                />
+
+            <TextView
+                android:layout_width="76dp"
+                android:layout_height="28dp"
+                android:text="亲密空间"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="11sp"
+                android:background="@drawable/bg_relation_ship_lovers_btn"
+                android:gravity="center"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="16dp"
+                android:id="@+id/tvSpace"
+                />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlTop"
+        android:layout_width="match_parent"
+        android:layout_height="66dp">
+
+        <ImageView
+            android:id="@+id/ivTopBg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/bg_relation_ship_detail_header_lovers"
+            android:scaleType="fitXY"/>
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/shape_white_max"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="20dp"
+            />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/fivRelationHeader"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="centerCrop"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="21dp"
+            android:layout_marginEnd="14dp"
+            app:actualImageScaleType="centerCrop"
+            app:failureImage="@drawable/icon_def_head_max"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="true"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_relation_ship_remove_lovers"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="23dp"
+            android:id="@+id/ivRemove"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="我是昵称我是昵称"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:layout_toEndOf="@+id/fivRelationHeader"
+            android:layout_toStartOf="@+id/ivRemove"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:layout_marginTop="11dp"
+            android:layout_marginEnd="8dp"
+            android:id="@+id/tvName"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="情侣"
+            android:textColor="@color/color_relation_ship_lovers_text"
+            android:textSize="10sp"
+            android:id="@+id/tvRelationName"
+            android:background="@drawable/shape_white_8"
+            android:paddingTop="1dp"
+            android:paddingBottom="1dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_below="@+id/tvName"
+            android:layout_toEndOf="@+id/fivRelationHeader"
+            android:layout_marginTop="8dp"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_relation_ship_edit"
+            android:id="@+id/ivEdit"
+            android:layout_toEndOf="@+id/tvRelationName"
+            android:layout_below="@+id/tvName"
+            android:padding="4dp"
+            android:layout_marginTop="6dp"
+            android:visibility="invisible"
+            />
+
+    </RelativeLayout>
+
+</RelativeLayout>

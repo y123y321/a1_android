@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerInParent="true"
+    android:descendantFocusability="blocksDescendants"
+    app:isFirstVisible="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height"
+            android:visibility="gone"
+            android:layout_below="@id/mViewTop">
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/mIvFinish"
+                style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_centerVertical="true"
+                android:paddingTop="@dimen/design_margin_top"
+                android:paddingBottom="@dimen/design_margin_top"
+                android:src="@drawable/icon_white_back" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/mTvTitleName"
+                style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:text=""
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/mTvLiveStart"
+                style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/dp_10"
+                android:ellipsize="end"
+                android:gravity="right"
+                android:text="直播房"
+                android:visibility="gone"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecyclerTip"
+            android:layout_width="match_parent"
+            android:visibility="gone"
+            android:layout_marginTop="@dimen/design_margin_h"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_height="wrap_content" />
+        <View
+            android:layout_width="match_parent"
+            android:visibility="gone"
+            android:id="@+id/mViewLine"
+            android:layout_height="@dimen/design_margin_s"
+            android:background="@color/main_line_h_bg"/>
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+    </LinearLayout>
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

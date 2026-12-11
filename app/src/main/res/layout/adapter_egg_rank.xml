@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_56"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical">
+        <TextView
+            android:id="@+id/mTvRankNum"
+            style="@style/comm_text"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:gravity="center"
+            android:text="4"
+            android:textColor="@color/white"
+            android:visibility="visible" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="@dimen/dp_32"
+            android:layout_height="@dimen/dp_32"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="true"
+            />
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/white"
+            tools:text="开始大家看得见" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/mTvCoin"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:drawableRight="@drawable/icon_coin_48"
+                android:gravity="center_vertical"
+                android:textColor="#9397A4"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="52212" />
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:gravity="center_vertical"
+                android:text="距前1名"
+                android:textColor="#9397A4"
+                android:textSize="@dimen/comm_text_size_sh" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginLeft="50dp"
+        android:layout_gravity="bottom"
+        android:background="#28282A"/>
+</LinearLayout>

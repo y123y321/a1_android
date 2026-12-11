@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="你上传的歌单将会共享给所有用户哦~"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:gravity="center_horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="40dp"
+        android:id="@+id/tvHint" />
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="上传"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:layout_centerHorizontal="true"
+        android:layout_above="@+id/tvHint"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:id="@+id/tvUpload" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/rv"
+        android:layout_above="@+id/tvUpload"
+        android:layout_margin="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/tvUpload"
+        android:layout_margin="16dp"
+        android:text="请先添加歌曲"
+        android:textSize="16sp"
+        android:textColor="@color/comm_text_color_black"
+        android:gravity="center"
+        android:id="@+id/tvEmpty" />
+
+</RelativeLayout>

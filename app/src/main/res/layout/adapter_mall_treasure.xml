@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlClick"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/design_margin_top"
+    android:layout_marginBottom="@dimen/dp_12"
+    android:orientation="vertical">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvGift"
+        android:layout_width="92dp"
+        android:layout_height="92dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerInside"
+        app:roundAsCircle="false" />
+
+
+    <TextView
+        android:id="@+id/mTvNum"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_12"
+        android:background="@drawable/shape_gift_backpack_num_bg"
+        android:gravity="center"
+        android:minWidth="@dimen/dp_24"
+        tools:text="222"
+        android:paddingStart="@dimen/design_margin_top"
+        android:paddingEnd="@dimen/design_margin_h"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/mTvGiftName"
+        style="@style/comm_text"
+        android:layout_below="@id/mIvGift"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="6dp"
+        android:paddingLeft="@dimen/design_margin_top"
+        android:paddingRight="@dimen/design_margin_top"
+        tools:text="就是打开临时登记卡老师的讲课" />
+
+    <TextView
+        android:id="@+id/mTvGiftCoin"
+        style="@style/comm_text"
+        android:layout_below="@id/mTvGiftName"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4dp"
+        android:drawablePadding="@dimen/dp_2"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:paddingLeft="@dimen/design_margin_top"
+        android:paddingRight="@dimen/design_margin_top"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="就是打开临时登记卡老师的讲课" />
+
+    <include layout="@layout/layout_gift_adapter_lab"/>
+    <ImageView
+        android:id="@+id/mIvSuo"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/icon_gift_suo"
+        android:visibility="gone"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4dp"
+        android:scaleType="centerInside"
+        />
+
+    <ImageView
+        android:id="@+id/mIvSelect"
+        android:layout_width="@dimen/design_margin"
+        android:layout_height="@dimen/design_margin"
+        android:src="@drawable/icon_report_check"
+        android:layout_margin="4dp"
+        android:visibility="gone"
+        android:layout_alignParentEnd="true"
+        />
+
+</RelativeLayout>

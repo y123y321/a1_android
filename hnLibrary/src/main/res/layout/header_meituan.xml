@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mLlPer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:paddingBottom="@dimen/design_margin_h"
+    android:paddingTop="@dimen/design_margin_h">
+
+
+    <pl.droidsonroids.gif.GifImageView
+        android:layout_width="56dp"
+        android:id="@+id/ivThird"
+        android:layout_height="56dp"
+        android:visibility="visible"
+        android:scaleType="centerInside"
+        />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/mTvText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="有我的世界，你不在陌生"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvMsg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_h"
+            android:text="@string/cube_ptr_pull_down_to_refresh"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+
+</LinearLayout>

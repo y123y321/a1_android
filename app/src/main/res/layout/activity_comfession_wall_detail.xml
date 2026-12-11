@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <com.hn.library.view.group.KeyboardLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <RelativeLayout
+            android:id="@+id/mLlBottom"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_alignParentBottom="true"
+            android:orientation="horizontal"
+            android:background="@drawable/shap_chat_bottom_bg"
+            >
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:gravity="center_vertical"
+                android:layout_toLeftOf="@id/mTvSend"
+                android:layout_centerVertical="true"
+                android:paddingRight="@dimen/design_margin_h"
+                android:background="@drawable/shap_chatpublic_et_bg"
+                android:layout_height="40dp">
+                <TextView
+                    android:id="@+id/mTvChatMsg"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_weight="1"
+                    android:hint="输入评论内容"
+                    android:paddingLeft="@dimen/dp_12"
+                    android:paddingRight="@dimen/dp_12"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size" />
+
+
+                <ImageView
+                    android:id="@+id/iv_emoji"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:paddingLeft="@dimen/design_margin_s"
+                    android:src="@drawable/btn_emoticon1" />
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/mTvSend"
+                android:layout_width="@dimen/dp_56"
+                android:layout_height="@dimen/dp_30"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:background="@drawable/shape_main_max"
+                android:gravity="center"
+                android:text="@string/live_send"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:visibility="visible" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_one_half"
+                android:background="@color/main_line_bg"/>
+        </RelativeLayout>
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_above="@id/mLlBottom"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </com.hn.library.view.group.KeyboardLayout>
+</com.hn.library.loadstate.HnLoadingLayout>

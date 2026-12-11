@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_8"
+    android:layout_marginLeft="@dimen/design_margin_h"
+    android:layout_marginRight="@dimen/design_margin_h"
+    android:layout_marginBottom="@dimen/dp_12"
+    android:orientation="vertical">
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundedCornerRadius="@dimen/design_margin_s"
+           />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shape_black_t20_8"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s"
+            android:paddingTop="@dimen/design_margin_top"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/mTvSkillName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:visibility="visible"
+                tools:text="扩散到健" />
+            <TextView
+                android:id="@+id/mTvSkillPrice"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                tools:text="30"
+                android:textColor="@color/comm_text_color_white_t40"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:visibility="visible" />
+
+        </LinearLayout>
+    </com.hn.library.view.group.HnRelativeLayout>
+
+
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:includeFontPadding="false"
+            android:layout_marginTop="@dimen/design_margin_h"
+            android:visibility="visible"
+            tools:text="扩散到健康撒娇的扩散到健康撒娇扩散到健康撒娇的扩散到健康撒娇的凯撒凯撒的凯撒凯撒" />
+        <TextView
+            android:id="@+id/mTvIntro"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:visibility="visible"
+            android:includeFontPadding="false"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/comm_text_color_black_s"
+            tools:text="扩散到健康撒娇的扩散到健康撒娇扩散到健康撒娇的扩散到健康撒娇的凯撒凯撒的凯撒凯撒" />
+
+
+
+
+
+</LinearLayout>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"
+    android:background="#00ffffff"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/mLLInput"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+
+        android:background="@color/white"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="35dp"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1"
+            android:background="@drawable/shape_f5_max"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/mEtComm"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="1"
+                android:background="@null"
+                android:paddingLeft="@dimen/dp_12"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:hint="@string/live_input_comment_content"
+                android:imeOptions="actionSend"
+                android:paddingRight="5dp"
+
+                android:singleLine="true"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="15sp" />
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/iv_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="@dimen/design_margin_h"
+                android:layout_gravity="center_vertical"
+                android:paddingLeft="6dp"
+                android:src="@drawable/icon_emoji" />
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/mTvSend"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_30"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:background="@drawable/select_main_gray_bg_max"
+            android:gravity="center"
+            android:text="@string/live_send"
+            android:textColor="@drawable/select_white_black_s_color"
+            android:textSize="14sp"
+            android:visibility="visible" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mllEjom"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <fragment
+            android:name="com.hn.library.emoji.HnEmojiFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal" />
+    </LinearLayout>
+
+</LinearLayout>
+

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mRefresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:background="@color/main_toolbar_color">
+
+        <com.hn.library.tab.SlidingTabLayout xmlns:tl="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/mSlidTab"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:background="@color/transparent"
+            tl:tl_divider_color="@color/transparent"
+            tl:tl_divider_padding="16dp"
+            tl:tl_indicator_color="@color/main_color_theme"
+            tl:tl_indicator_corner_radius="4dp"
+            tl:tl_indicator_height="2dp"
+            tl:tl_indicator_width_equal_title="true"
+            tl:tl_tab_padding="@dimen/design_margin"
+            tl:tl_tab_space_equal="false"
+            tl:tl_textSelectColor="@color/comm_text_color_black"
+            tl:tl_textUnselectColor="@color/comm_text_color_black_s"
+            tl:tl_textsize="@dimen/comm_text_size"
+            tl:tl_underline_color="@color/transparent"
+            tl:tl_underline_height="2dp" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_color" />
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>
+
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_48">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_alignParentBottom="true"
+        android:background="@color/main_line_bg"
+        android:layout_height="@dimen/dp_one_half" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvReason"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:textSize="@dimen/comm_text_size_h"
+        android:layout_marginRight="@dimen/design_margin"
+        android:drawableRight="@drawable/icon_report_check"
+        android:text="已在陪玩中" />
+</RelativeLayout>

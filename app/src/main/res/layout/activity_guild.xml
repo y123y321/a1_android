@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge>
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="240dp"
+            android:layout_height="40dp"
+            android:text="申请签约"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="26dp"
+            android:layout_marginTop="8dp"
+            android:id="@+id/tvApplyGone"
+            android:visibility="gone" />
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/tvApplyGone">
+
+            <com.google.android.material.appbar.AppBarLayout
+                android:id="@+id/appbar"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+                <com.yuyin.live.widget.HnCollapsingToolbarLayout
+                    android:id="@+id/ctlRoot"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:contentScrim="@color/transparent"
+                    app:layout_scrollFlags="scroll|exitUntilCollapsed|snap"
+                    app:scrimVisibleHeightTrigger="160dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageView
+                            android:id="@+id/main.backdrop"
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/tx_icon_guild_deatil_bg"
+                            app:layout_collapseMode="pin"
+                            app:layout_collapseParallaxMultiplier="0.5" />
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="@dimen/dp_12"
+                            android:layout_marginHorizontal="@dimen/design_margin"
+                            android:layout_height="80dp">
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:id="@+id/mIvHead"
+                                android:layout_width="@dimen/dp_80"
+                                android:layout_height="@dimen/dp_80"
+                                android:scaleType="centerCrop"
+                                app:actualImageScaleType="centerCrop"
+                                app:failureImageScaleType="centerCrop"
+                                app:placeholderImageScaleType="centerCrop"
+                                app:roundingBorderColor="@color/white"
+                                app:failureImage="@drawable/icon_def_place_one"
+                                app:placeholderImage="@drawable/icon_def_place_one"
+                                app:roundingBorderWidth="1dp"
+                                android:layout_marginEnd="@dimen/dp_12"
+                                app:roundedCornerRadius="@dimen/dp_10"
+                                app:roundAsCircle="false" />
+
+                            <TextView
+                                android:text="这里是公会名称"
+                                style="@style/comm_text"
+                                android:textColor="@color/comm_text_color_white"
+                                android:textSize="20sp"
+                                android:layout_toEndOf="@+id/mIvHead"
+                                android:id="@+id/tvNmae"
+                                android:textStyle="bold"
+                                android:drawableEnd="@drawable/icon_guild_edit"
+                                android:drawablePadding="4dp"
+                                android:layout_marginTop="14dp" />
+
+                            <TextView
+                                android:id="@+id/tvCreateTime"
+                                style="@style/comm_text"
+                                android:text="2021-10-9 创建"
+                                android:textColor="@color/main_color"
+                                android:textSize="@dimen/comm_text_size_s"
+                                android:layout_toEndOf="@+id/mIvHead"
+                                android:layout_below="@+id/tvNmae"
+                                android:layout_marginTop="@dimen/design_margin_s" />
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:layout_width="@dimen/dp_70"
+                                android:id="@+id/mIvRank"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:visibility="gone"
+                                android:layout_alignParentEnd="true"
+                                app:placeholderImage="@drawable/icon_guild_home_banner2"
+                                app:placeholderImageScaleType="centerCrop"
+                                app:viewAspectRatio="1.67" />
+
+                        </RelativeLayout>
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="106dp"
+                            android:layout_marginBottom="@dimen/dp_20"
+                            android:background="@drawable/shape_bg_guile_notice"
+                            android:layout_marginHorizontal="@dimen/design_margin"
+                            >
+                            <ImageView
+                                android:layout_width="@dimen/dp_32"
+                                android:layout_height="@dimen/dp_30"
+                                android:src="@drawable/tx_icon_guild_deatil_notice"/>
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_marginEnd="@dimen/design_margin"
+                                android:src="@drawable/tx_icon_guild_deatil_notice_other"/>
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/dp_20"
+                                android:layout_marginTop="@dimen/design_margin_h"
+                                android:layout_marginStart="@dimen/dp_32"
+                                android:src="@drawable/tx_icon_guild_deatil_notice_text"/>
+                            <TextView
+                                android:id="@+id/tvGuildSays"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="这里暂时还没有宣言哦～"
+                                android:layout_marginBottom="@dimen/design_margin_s"
+                                android:textColor="@color/comm_text_color_white"
+                                android:textSize="12sp"
+                                android:layout_marginEnd="@dimen/design_margin"
+                                android:layout_marginStart="@dimen/dp_32"
+                                android:layout_marginTop="@dimen/dp_28"
+                                />
+
+
+
+
+                        </RelativeLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_12"
+                        android:layout_alignParentBottom="true"
+                        android:background="@drawable/shape_white_radius_12_top"/>
+                    </RelativeLayout>
+                </com.yuyin.live.widget.HnCollapsingToolbarLayout>
+
+
+            </com.google.android.material.appbar.AppBarLayout>
+
+            <com.yuyin.live.widget.NestedViewPager
+                android:id="@+id/nvp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    </RelativeLayout>
+</merge>

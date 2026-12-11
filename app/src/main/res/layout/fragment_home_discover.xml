@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/ptr_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tl:ptr_mode="refresh">
+        <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+            android:id="@+id/scrollable_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tl:scrollable_maxScroll="-1dp">
+            <include layout="@layout/layout_home_head"/>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_34">
+                <com.hn.library.tab.SlidingTabLayout
+                    android:id="@+id/mSlidTab"
+                    android:layout_width="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="6dp"
+                    android:layout_height="match_parent"
+                    tl:tl_divider_color="@color/transparent"
+                    tl:tl_divider_padding="16dp"
+                    tl:tl_tab_padding="@dimen/dp_12"
+                    tl:tl_tab_space_equal="false"
+                    tl:tl_textSelectColor="@color/tab_color_selected"
+                    tl:tl_textUnselectColor="@color/tab_color_unselect"
+                    tl:tl_indicator_height="0dp"
+                    tl:tl_textsize="@dimen/comm_text_size"
+                    tl:tl_textBold="BOTH"
+                    />
+            </LinearLayout>
+
+
+            <com.hn.library.view.viewpager.SafeViewPager
+                android:id="@+id/mViewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+        </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+
+
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    <!--    <ImageView-->
+    <!--        android:id="@+id/mIvPublish"-->
+    <!--        android:visibility="gone"-->
+    <!--        android:layout_width="68dp"-->
+    <!--        android:layout_height="68dp"-->
+    <!--        android:layout_marginBottom="140dp"-->
+    <!--        android:layout_alignParentEnd="true"-->
+    <!--        android:layout_alignParentBottom="true"-->
+    <!--        android:layout_marginEnd="@dimen/design_margin"-->
+    <!--        android:src="@drawable/icon_community_publish_other"/>-->
+
+
+
+    <com.hn.library.view.group.ShadowLayout
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mSlPublish"
+        android:visibility="gone"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:layout_marginBottom="140dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:hl_cornerRadius="23dp"
+        app:hl_dx="0dp"
+        app:hl_dy="3dp"
+        app:hl_shadowBackColor="#FFF3A5"
+        app:hl_shadowColor="#4DD9C549"
+        app:hl_shadowLimit="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/icon_home_publish"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:paddingLeft="@dimen/dp_20"
+            android:paddingTop="13dp"
+            android:paddingRight="@dimen/dp_20"
+            android:paddingBottom="13dp"
+            android:text="发布"
+            android:textColor="@color/tab_color_selected"/>
+
+    </com.hn.library.view.group.ShadowLayout>
+
+</RelativeLayout>

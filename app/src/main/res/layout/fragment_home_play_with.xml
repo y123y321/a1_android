@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.refresh.PtrClassicFrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ptr_refresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:ptr_mode="refresh">
+
+    <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+        android:id="@+id/scrollable_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:scrollable_maxScroll="-1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/llRecommendHead"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="8dp">
+
+            <RelativeLayout
+                android:id="@+id/rlImGold"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="@drawable/shape_bg_skill_im_gold"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="我的金主"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:id="@+id/rvGoldMaster1"/>
+            </RelativeLayout>
+
+            <Space
+                android:layout_width="14dp"
+                android:layout_height="@dimen/dp_10" />
+
+            <RelativeLayout
+                android:id="@+id/rlActiveGold"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="@drawable/shape_bg_skill_activ_gold"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="活跃金主"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:id="@+id/rvGoldMaster2"/>
+            </RelativeLayout>
+
+            <Space
+                android:layout_width="14dp"
+                android:layout_height="@dimen/dp_10" />
+
+            <RelativeLayout
+                android:id="@+id/rlNewGold"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="@drawable/shape_bg_skill_new_gold"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="新客"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:id="@+id/rvGoldMaster3"/>
+            </RelativeLayout>
+
+        </LinearLayout>
+
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="10dp" />
+
+        <com.hn.library.view.viewpager.SafeViewPager
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/mViewPager" />
+
+<!--        <include-->
+<!--            layout="@layout/layout_skill_gold_filter" />-->
+<!--        <Space-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="4dp" />-->
+
+
+<!--        <com.hn.library.loadstate.HnLoadingLayout-->
+<!--            android:id="@+id/loading"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            app:isFirstVisible="true">-->
+<!--            <androidx.recyclerview.widget.RecyclerView-->
+<!--                android:id="@+id/mRecycler"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="match_parent"/>-->
+
+<!--        </com.hn.library.loadstate.HnLoadingLayout>-->
+    </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+
+</com.hn.library.refresh.PtrClassicFrameLayout>

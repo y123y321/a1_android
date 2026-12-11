@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dp_2"
+    android:layout_marginRight="@dimen/dp_2"
+    android:layout_marginTop="@dimen/design_margin_top"
+    android:background="@drawable/icon_mall_white_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_mall_img_bg_top"
+            app:layoutheight="1">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                app:actualImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_head_max"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="false"
+                app:roundBottomLeft="false"
+                app:roundBottomRight="false"
+                app:roundTopLeft="true"
+                app:roundTopRight="true"
+                app:roundedCornerRadius="6dp" />
+
+            <TextView
+                android:id="@+id/mTvDay"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_18"
+                android:background="@drawable/shape_mall_buyday"
+                android:gravity="center"
+                android:paddingLeft="@dimen/design_margin_s"
+                android:paddingRight="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_sh"
+                tools:text="30天" />
+
+            <ImageView
+                android:id="@+id/mIvPlay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_margin="@dimen/design_margin_h"
+                android:src="@drawable/icon_mall_play"
+                android:visibility="visible" />
+        </com.hn.library.view.group.HnRelativeLayout>
+
+        <TextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:layout_marginTop="@dimen/design_margin_h"
+            android:gravity="center"
+            tools:text="看到了时间爱上了解到看到了时间爱上了解到看到了时间爱上了解到看到了时间爱上了解到" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvPrice"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:drawableLeft="@drawable/icon_coin_48"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="131354164131" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mIvSelect"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/shape_mall_select" />
+</FrameLayout>

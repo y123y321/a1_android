@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ImageView
+        android:id="@+id/mIv"
+        android:layout_width="wrap_content"
+        android:layout_height="174dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@drawable/icon_teenager_chang" />
+
+
+    <TextView
+        android:id="@+id/mTv"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="青少年模式未开启"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_main_title"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/ll_not_open_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_30"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_1"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_2"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_3"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_4"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_5"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/ll_open_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_30"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_6"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:lineSpacingExtra="4dp"
+            android:singleLine="false"
+            android:text="@string/teenagers_rule_5"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/mTvTeenagersRule"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:padding="@dimen/design_margin_h"
+        android:text="了解《玩柚未成年人保护计划》"
+        android:textColor="@color/main_color_gradient_theme"
+        android:textSize="@dimen/comm_text_size_s" />
+
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mTvOpen"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:layout_marginLeft="@dimen/dp_56"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_56"
+        android:layout_marginBottom="@dimen/dp_36"
+        android:background="@drawable/teenagers_button_bg"
+        android:gravity="center"
+        android:text="@string/open_teenagers_model"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+</LinearLayout>

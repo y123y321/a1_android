@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:background="#FF161823"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_32">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/mIvBack"
+            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:paddingTop="@dimen/design_margin_top"
+            android:src="@drawable/ic_back_white" />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:id="@+id/mIvQuestion"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/dp_10"
+            android:padding="@dimen/design_margin_h"
+            android:src="@drawable/icon_white_question"/>
+    </RelativeLayout>
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tl:tl_tab_padding_top_bottom="14dp"
+        tl:tl_indicator_color="#FFFFBF58"
+        tl:tl_indicator_corner_radius="1dp"
+        tl:tl_indicator_height="1dp"
+        tl:tl_indicator_width_equal_title="true"
+        tl:tl_tab_space_equal="false"
+        tl:tl_textSelectColor="#FFFFFFFF"
+        tl:tl_textUnselectColor="#FF888A95"
+        tl:tl_textsize="@dimen/sp_14"
+        tl:tl_textBold="SELECT" />
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

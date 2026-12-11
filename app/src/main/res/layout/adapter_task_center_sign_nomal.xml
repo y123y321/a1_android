@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="3dp"
+    android:layout_marginEnd="3dp">
+
+    <LinearLayout
+        android:id="@+id/mSignLayout"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:background="@drawable/selector_task_center_sign_bg"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/mIvCoin"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginTop="2dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_task_center_integral" />
+
+        <TextView
+            android:id="@+id/mTvCoin"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="+15" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mSignLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp">
+
+        <ImageView
+            android:id="@+id/mIvSignSuccess"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_sign_success"
+            android:visibility="gone" />
+
+
+        <TextView
+            android:id="@+id/mTvDay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="今天"
+            android:textColor="#ffffbf3c"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+
+</RelativeLayout>

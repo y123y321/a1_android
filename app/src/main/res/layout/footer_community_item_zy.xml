@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlCommunityTag"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:background="@drawable/shape_main_t80_10"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:id="@+id/mRlTitleContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        android:layout_marginTop="12dp">
+
+        <ImageView
+            android:id="@+id/mIvHotTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_hot_title" />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_4"
+            android:src="@drawable/icon_hot_title2" />
+        <androidx.legacy.widget.Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_title_horn" />
+    </LinearLayout>
+    
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecyclerTag"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_marginHorizontal="@dimen/dp_12"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <TextView
+            android:id="@+id/mTvCancel"
+            style="@style/comm_text"
+            android:padding="@dimen/dp_10"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_centerInParent="true"
+            android:text="@string/please_select_order_receiving_time"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_alignParentRight="true"
+            android:padding="@dimen/dp_10"
+            android:text="@string/sure"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="@dimen/comm_text_size_h" />
+    </RelativeLayout>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:text="@string/failure_to_accept_orders_within_the_set_time_will_have_negative_effect"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_20"
+        android:gravity="center_vertical"
+        android:minHeight="120dp"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.wheel.WheelPickView
+            android:id="@+id/mWheelStartTime"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheelview_dividerColor="@color/comm_text_color_white"
+            app:wheelview_lineSpacingMultiplier="3"
+            app:wheelview_textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:text="至"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <com.hn.library.view.wheel.WheelPickView
+            android:id="@+id/mWheelEndTime"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:wheelview_dividerColor="@color/comm_text_color_white"
+            app:wheelview_lineSpacingMultiplier="3"
+            app:wheelview_textSize="@dimen/comm_text_size_h" />
+    </LinearLayout>
+</LinearLayout>

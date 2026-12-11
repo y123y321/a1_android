@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="280dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_18_while">
+
+    <TextView
+        android:id="@+id/tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="兑换说明"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/mIvFinish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="11dp"
+        android:padding="9dp"
+        android:src="@drawable/icon_cancel_grey" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="54dp"
+        android:minHeight="239dp">
+
+        <TextView
+            android:id="@+id/mTvContent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="10dp"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/sp_14"
+            tools:text="sadjksajdskdsjadkjdsakjdkjasdkdjskadjsakdjsakdjkdjsakdjksaj" />
+    </ScrollView>
+
+
+</RelativeLayout>

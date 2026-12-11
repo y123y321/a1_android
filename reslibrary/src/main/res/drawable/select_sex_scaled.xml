@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 在 item 标签中直接定义宽高 -->
+    <item
+        android:width="14dp"
+        android:height="14dp"
+        android:gravity="center">
+
+        <!-- 这里引用你原来的 selector -->
+        <selector>
+            <item android:drawable="@drawable/icon_register_sex_girl_logo" android:state_selected="true" />
+            <item android:drawable="@drawable/icon_register_sex_boy_logo" android:state_selected="false" />
+        </selector>
+
+    </item>
+</layer-list>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+
+    <com.hn.library.fresco.FrescoImageView
+        style="@style/comm_text"
+        android:text="获得材料"
+        android:id="@+id/mIvTitle"
+        android:scaleType="fitXY"
+        fresco:actualImageScaleType="fitXY"
+        android:layout_width="200dp"
+        android:layout_height="@dimen/dp_36"
+        android:src="@drawable/icon_gift_activity_dialog_top" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone"
+        android:id="@+id/mRecycler" />
+
+    <RelativeLayout
+        android:layout_width="290dp"
+        android:layout_height="290dp"
+        android:id="@+id/mLlItem"
+        android:layout_marginBottom="-10dp"
+        android:gravity="center"
+        android:layout_marginTop="-40dp"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:id="@+id/mIvAnim"
+            android:scaleType="fitXY"
+            android:src="@drawable/icon_gift_activity_dialog_anim"
+            android:layout_height="match_parent"/>
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/icon_gift_activity_dialog_item_bg"
+            android:layout_height="160dp"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvItemImg"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:scaleType="centerCrop"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="false"
+            />
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvItemName"
+            android:textColor="@color/comm_text_color_white"
+            android:text="核桃仁x1"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_below="@id/mIvItemImg"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            />
+    </RelativeLayout>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:scaleType="centerInside"
+        android:id="@+id/mIvHave"
+        fresco:actualImageScaleType="fitXY"
+        fresco:viewAspectRatio="3.8"
+       />
+
+
+</LinearLayout>

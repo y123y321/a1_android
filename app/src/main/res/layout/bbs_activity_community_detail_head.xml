@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlHeader"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:descendantFocusability="blocksDescendants"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/llEmptyView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:paddingBottom="@dimen/dp_48"
+        android:paddingTop="@dimen/dp_76"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/empty_img"
+            android:layout_width="139.3dp"
+            android:layout_height="144.6dp"
+            android:src="@drawable/icon_def_empty"
+            app:actualImageScaleType="centerCrop"
+            />
+
+        <TextView
+            android:id="@+id/empty_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/empty_text_margin_top"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:textSize="@dimen/comm_text_size"
+            android:textColor="@color/comm_text_color_black_s"
+            android:text="@string/now_no_community_delete"
+            />
+
+    </LinearLayout>
+
+    <com.hn.library.recycler.HnNoTouchMeaRecyclerView
+        android:id="@+id/mPostRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp">
+
+    </com.hn.library.recycler.HnNoTouchMeaRecyclerView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:bl_solid_color="#1B1B1D"
+        app:bl_corners_radius="15dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <RelativeLayout
+            android:id="@+id/mRlGift"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:visibility="gone"
+            android:layout_marginTop="2dp"
+            android:layout_height="@dimen/dp_36">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/comm_text"
+                android:layout_centerVertical="true"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:text="礼物榜"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/comm_text"
+                android:id="@+id/mTvAllGiftNum"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:textColor="@color/comm_text_color_black_s"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:textSize="@dimen/comm_text_size_s"
+                android:text="0人送礼0助力值"/>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlSendGiftRoot"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            >
+            <TextView
+                style="@style/comm_text"
+                android:textColor="@color/white"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/design_margin"
+                android:id="@+id/mTvNoGift"
+                android:text="送个礼物助力一下吧~"/>
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:layout_width="match_parent"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:layout_marginRight="@dimen/design_margin_s"
+                android:id="@+id/mRecyclerGift"
+                android:layout_height="match_parent"/>
+
+            <com.hn.library.fresco.FrescoImageView
+                android:layout_width="@dimen/dp_36"
+                android:layout_height="@dimen/dp_36"
+                android:id="@+id/mIvGiftSend"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/design_margin"
+                android:src="@drawable/gif_room_gift_nomarl_s"
+                app:actualImageScaleType="fitXY"
+                />
+        </RelativeLayout>
+    </LinearLayout>
+
+
+</LinearLayout>
+

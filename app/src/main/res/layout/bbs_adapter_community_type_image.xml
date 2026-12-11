@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlClick"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <include layout="@layout/bbs_adapter_community_type_head" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_height="wrap_content">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImageOne"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundingBorderWidth="0dp"
+            fresco:roundAsCircle="false"
+            android:visibility="gone"
+            fresco:roundedCornerRadius="4dp" />
+
+        <com.hn.library.recycler.HnNoTouchMeaRecyclerView
+            android:id="@+id/mRecyclerItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"/>
+    </RelativeLayout>
+
+
+    <include layout="@layout/bbs_adapter_community_type_footer" />
+
+
+
+
+
+</LinearLayout>

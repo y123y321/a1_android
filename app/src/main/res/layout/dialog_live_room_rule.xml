@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_live_room_rule"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_marginStart="@dimen/dp_50"
+    android:layout_marginEnd="@dimen/dp_50">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        >
+        
+        <ImageView
+            android:layout_width="191dp"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_live_room_rule_bg"
+            android:layout_centerInParent="true"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="规则说明"
+            android:textSize="@dimen/sp_16"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_centerInParent="true" />
+        <ImageView
+            android:layout_width="@dimen/dp_40"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_live_room_cancel"
+            android:layout_alignParentEnd="true"
+            android:padding="@dimen/dp_10"
+            android:id="@+id/ivClose"/>
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="魅力等级不足，麦位无法使用"
+        android:textColor="@color/main_color_theme"
+        android:textSize="@dimen/sp_12"
+        android:layout_marginTop="@dimen/dp_12"
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:id="@+id/rvLiveRoomRule"
+        android:layout_marginBottom="@dimen/dp_26"/>
+
+</LinearLayout>

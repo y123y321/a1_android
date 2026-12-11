@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="24dp"
+    android:paddingBottom="40dp"
+    android:paddingStart="24dp"
+    android:paddingEnd="40dp"
+    android:background="@drawable/shape_white_radius_12_top"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="音乐调节"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/ivMusicVolReduce"
+            android:src="@drawable/icon_room_music_vol_reduce"
+            android:layout_centerVertical="true" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/ivMusicVolAdd"
+            android:src="@drawable/icon_room_music_vol_add"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true" />
+
+        <com.hn.library.view.seekbar.RangeSeekBar
+            android:id="@+id/sbMusic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_toStartOf="@+id/ivMusicVolAdd"
+            android:layout_toEndOf="@+id/ivMusicVolReduce"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            app:rsb_gravity="center"
+            app:rsb_mode="single"
+            app:rsb_progress_radius="2dp"
+            app:rsb_progress_height="6dp"
+            app:rsb_progress_drawable="@drawable/progress"
+            app:rsb_progress_drawable_default="@drawable/progress_defalut"
+            app:rsb_thumb_drawable="@drawable/thumb_activated"
+            app:rsb_thumb_inactivated_drawable="@drawable/thumb_activated"
+            app:rsb_thumb_height="12dp"
+            app:rsb_thumb_width="12dp"
+            app:rsb_thumb_scale_ratio="1.4" />
+
+    </RelativeLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="人声调节"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:layout_marginTop="12dp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/ivMusicVolReduce2"
+            android:src="@drawable/icon_room_music_vol_reduce"
+            android:layout_centerVertical="true" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/ivMusicVolAdd2"
+            android:src="@drawable/icon_room_music_vol_add"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true" />
+
+        <com.hn.library.view.seekbar.RangeSeekBar
+            android:id="@+id/sbPeople"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_toStartOf="@+id/ivMusicVolAdd2"
+            android:layout_toEndOf="@+id/ivMusicVolReduce2"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            app:rsb_gravity="center"
+            app:rsb_mode="single"
+            app:rsb_progress_radius="2dp"
+            app:rsb_progress_height="6dp"
+            app:rsb_progress_drawable="@drawable/progress"
+            app:rsb_progress_drawable_default="@drawable/progress_defalut"
+            app:rsb_thumb_drawable="@drawable/thumb_activated"
+            app:rsb_thumb_inactivated_drawable="@drawable/thumb_activated"
+            app:rsb_thumb_height="12dp"
+            app:rsb_thumb_width="12dp"
+            app:rsb_thumb_scale_ratio="1.4" />
+
+    </RelativeLayout>
+
+</LinearLayout>

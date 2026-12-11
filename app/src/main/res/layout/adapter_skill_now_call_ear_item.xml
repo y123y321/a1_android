@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/comm_text"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        tools:text="132113"
+        android:id="@+id/mTvContent"
+        android:layout_margin="@dimen/design_margin_s"
+        android:background="@drawable/select_ac_red_stork_1_bg_radius_6"
+        android:gravity="center"
+        android:textColor="@drawable/select_ac_red_color"
+        android:textSize="11sp" />
+</LinearLayout>

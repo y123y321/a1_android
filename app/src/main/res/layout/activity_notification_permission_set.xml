@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_gravity="center_horizontal"
+        android:text="@string/system_notice_permission_set"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_marginStart="@dimen/design_margin"
+        android:text="离线通知消息设置\n开启后，通知栏会显示最新消息，建议开启"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin" />
+</LinearLayout>

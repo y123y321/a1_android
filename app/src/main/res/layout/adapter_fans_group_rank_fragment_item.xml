@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginTop="24dp">
+
+    <TextView
+        android:layout_width="42dp"
+        android:layout_height="match_parent"
+        android:text="4"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:id="@+id/tvRankNum"
+        android:gravity="center"
+        />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/ivRankHeadCard"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_toEndOf="@+id/tvRankNum"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivRankHead"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/logo"
+            app:actualImageScaleType="centerCrop"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <include
+        layout="@layout/layout_fans_brand"
+        android:layout_width="72dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_toStartOf="@+id/rlFans"
+        android:layout_toEndOf="@+id/ivRankHeadCard"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="喵咪宝贝"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="12sp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:id="@+id/tvRankName"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1,232"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp"
+            android:layout_marginTop="10dp"
+            android:drawableStart="@drawable/icon_fans_group_heart"
+            android:drawablePadding="2dp"
+            android:id="@+id/tvRankHeart"
+            />
+
+    </LinearLayout>
+
+
+</RelativeLayout>

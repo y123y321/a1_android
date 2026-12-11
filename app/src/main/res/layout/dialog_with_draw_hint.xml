@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_12">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="确认提现"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="单月提现额度不可超过50万人民币，本月可提现额度剩余23000元，是否提现剩余可提现额度？"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="14sp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginTop="8dp"
+        android:lineSpacingExtra="4dp"
+        android:id="@+id/tvHint"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="本次提现手续费￥105"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp"
+        android:id="@+id/tvHintMoney"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        android:layout_marginTop="12dp">
+
+        <TextView
+            android:id="@+id/mTvLeft"
+            android:layout_width="98dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="10dp"
+            android:gravity="center"
+            android:text="取消"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:background="@drawable/shape_bg_comm_dialog_cancel"
+            android:textSize="@dimen/comm_text_size" />
+
+        <TextView
+            android:id="@+id/mTvRight"
+            android:layout_width="98dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:gravity="center"
+            android:text="提现"
+            android:background="@drawable/shape_bg_comm_dialog_sure"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+</LinearLayout>

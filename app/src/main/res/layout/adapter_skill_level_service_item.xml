@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/llServiceRoot">
+
+    <RelativeLayout
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="center">
+
+        <com.hn.library.view.CircleProgressView
+            android:id="@+id/cpView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:startAngle="90"
+            app:progressWidth="5dp"
+            />
+
+        <View
+            android:layout_width="21dp"
+            android:layout_height="1dp"
+            android:background="@color/main_color_theme"
+            android:layout_centerInParent="true"
+            android:id="@+id/viewLine"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="25"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:layout_above="@+id/viewLine"
+            android:id="@+id/tvCurrentText"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="100"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:layout_below="@+id/viewLine"
+            android:id="@+id/tvFullText"
+            />
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="服务质量"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="10sp"
+        android:gravity="center"
+        android:layout_marginTop="14dp"
+        android:id="@+id/tvName"
+        />
+
+</LinearLayout>

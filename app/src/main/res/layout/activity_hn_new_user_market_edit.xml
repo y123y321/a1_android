@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/mLoadingLayout">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rlBottom"
+                android:layout_alignParentBottom="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:visibility="gone"
+                    android:id="@+id/llUpdateBtn">
+
+                    <TextView
+                        android:layout_width="240dp"
+                        android:layout_height="40dp"
+                        android:text="修改资料"
+                        android:textColor="@color/comm_text_color_white"
+                        android:gravity="center"
+                        android:textSize="14sp"
+                        android:background="@drawable/shape_main_max"
+                        android:layout_marginBottom="8dp"
+                        android:layout_marginTop="16dp"
+                        android:id="@+id/tvSave"
+                        android:visibility="visible" />
+
+                    <TextView
+                        android:layout_width="240dp"
+                        android:layout_height="40dp"
+                        android:text="关闭集市"
+                        android:textColor="@color/comm_text_color_main"
+                        android:textSize="14sp"
+                        android:gravity="center"
+                        android:background="@drawable/shape_main_color_border_radius_20"
+                        android:layout_marginBottom="40dp"
+                        android:id="@+id/tvCloseMarket"
+                        android:visibility="visible" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="240dp"
+                    android:layout_height="40dp"
+                    android:text="保存发布"
+                    android:textColor="@color/comm_text_color_white"
+                    android:gravity="center"
+                    android:textSize="14sp"
+                    android:background="@drawable/shape_main_max"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="50dp"
+                    android:layout_marginTop="16dp"
+                    android:visibility="visible"
+                    android:id="@+id/tvCommit" />
+
+            </RelativeLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/rvSkill"
+                android:layout_above="@+id/rlBottom"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp" />
+
+        </RelativeLayout>
+    </com.hn.library.loadstate.HnLoadingLayout>
+</merge>

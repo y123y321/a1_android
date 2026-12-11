@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/shape_black_t84_6"
+    style="@style/comm_room_public_padd">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:visibility="gone"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:textSize="@dimen/room_public_chat_size"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_white"
+            android:text="官方公告：" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvContent"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/room_public_chat_size"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:singleLine="false"
+            android:textColor="@color/room_text_color_yellow"
+            tools:text="asdadoahsdaaaaaaaaaaaaaaaaaaaaaaaaDhasjdioajsidjasjdioiofahssss" />
+
+    </LinearLayout>
+
+</LinearLayout>

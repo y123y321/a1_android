@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="24dp"
+    >
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:id="@+id/iv"
+        app:actualImageScaleType="centerCrop"
+        android:scaleType="center"
+        android:layout_marginVertical="@dimen/design_margin_s"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="12sp"
+        android:layout_below="@+id/iv"
+        tools:text="韩国萨健康大会" />
+
+
+
+</RelativeLayout>

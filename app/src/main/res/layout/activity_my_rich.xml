@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLoading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:isFirstVisible="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="66dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/shape_white_radius_12"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/mTvName"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="56dp"
+                        tools:text="萨达接收到" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_36"
+                        android:layout_marginTop="@dimen/dp_20"
+                        android:layout_marginRight="@dimen/dp_36"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.hn.library.view.image.HnImageView
+                            android:id="@+id/mIvLvLeft"
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/design_margin"
+                            android:src="@drawable/molive_icon_wealth_lv_1" />
+
+
+                        <SeekBar
+                            android:id="@+id/mSeekBar"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="-6dp"
+                            android:layout_marginRight="-6dp"
+                            android:layout_weight="1"
+                            android:max="100"
+                            android:maxHeight="8dp"
+                            android:minHeight="8dp"
+                            android:progress="50"
+                            android:progressDrawable="@drawable/shape_seek_bar_progress_rich"
+                            android:splitTrack="false"
+                            android:thumb="@null"
+                            android:thumbOffset="0dip" />
+
+                        <ImageView
+                            android:id="@+id/mIvLvRight"
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/design_margin"
+                            android:src="@drawable/molive_icon_wealth_lv_2" />
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:id="@+id/mTvNeed"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="@dimen/dp_20"
+                        android:textColor="@color/comm_text_color_black_s"
+                        android:textSize="@dimen/comm_text_size_s"
+                        tools:text="萨达接收到" />
+
+
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/design_margin"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="50dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImg"
+                        android:layout_width="@dimen/dp_100"
+                        android:layout_height="@dimen/dp_100"
+                        android:scaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_head_max"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <ImageView
+                    android:id="@+id/mIvLevel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="66dp"
+                    android:layout_marginEnd="14dp"
+                    android:padding="@dimen/design_margin_s"
+                    android:visibility="gone"
+                    android:src="@drawable/icon_skill_manager_lv_qustion" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/reLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_40">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="8dp"
+                    android:paddingTop="40dp"
+                    android:visibility="visible"
+                    android:background="@drawable/shape_white_radius_12" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_level_rich_title"
+                    android:layout_centerHorizontal="true"
+                    />
+            </RelativeLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginVertical="16dp"
+                android:id="@+id/frameExplain"/>
+
+        </LinearLayout>
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

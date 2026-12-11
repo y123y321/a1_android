@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="70dp"
+    android:layout_height="84dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@drawable/icon_alchemical_gift_bg_child"
+    android:gravity="center_horizontal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="14dp"
+        android:gravity="center"
+        android:paddingTop="2dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            tools:text="3/"
+            android:textColor="@color/color_alchemical_unselect"
+            android:textSize="8sp"
+            android:gravity="center"
+            android:id="@+id/tvHave"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            tools:text="3"
+            android:textColor="@color/color_alchemical"
+            android:textSize="8sp"
+            android:gravity="center"
+            android:id="@+id/tvNeed"
+            />
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="50dp"
+        android:layout_height="50dp">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_alchemical_child_bg"
+        android:id="@+id/ivLight"/>
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:id="@+id/fivGiftChild"
+            android:layout_centerInParent="true"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerInside"
+            app:roundAsCircle="false"
+            />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="47dp"
+        android:layout_height="12dp"
+        tools:text="夏日西瓜夏日西瓜"
+        android:textColor="@color/color_alchemical"
+        android:textSize="8sp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:shadowDx="0"
+        android:shadowDy="1"
+        android:shadowColor="#ffb06d55"
+        android:background="@drawable/shape_bg_alchemical_child_name"
+        android:id="@+id/tvGiftName"
+        />
+
+
+</LinearLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/dp_28"
+        android:layout_marginTop="@dimen/dp_28"
+        android:text="请选择想要加入的战队" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_30"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/mTvOther"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/icon_team_choose_round"
+            android:gravity="center"
+            android:text="@string/random_choose"
+            android:textColor="@color/comm_text_color_white" />
+
+        <TextView
+            android:id="@+id/mTvRed"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_12"
+            android:background="@drawable/icon_team_choose_red"
+            android:gravity="center"
+            android:text="@string/red_choose"
+            android:textColor="@color/comm_text_color_white" />
+
+        <TextView
+            android:id="@+id/mTvBlue"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_12"
+            android:background="@drawable/icon_team_choose_blue"
+            android:gravity="center"
+            android:text="@string/blue_choose"
+            android:textColor="@color/comm_text_color_white" />
+    </LinearLayout>
+</LinearLayout>

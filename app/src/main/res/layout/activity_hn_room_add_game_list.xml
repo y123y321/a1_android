@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.yuyin.live.room.activity.HnRoomAddGameListActivity">
+
+    <RelativeLayout
+        android:id="@+id/rlTitleRoot"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:background="@color/main_toolbar_color"
+        android:gravity="center_vertical"
+        android:layout_alignParentTop="true">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:paddingTop="@dimen/design_margin_top"
+            android:src="@drawable/ic_back_black"
+            android:id="@+id/ibBack"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="18sp"
+            android:layout_centerInParent="true"
+            android:text="房间游戏"
+             />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            style="@style/TextAppearance.AppCompat.Widget.ActionBar.Subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="right"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:gravity="center"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="管理"
+            android:id="@+id/tvManager"/>
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="282dp"
+        android:layout_height="wrap_content"
+        android:text="添加自定义"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="16sp"
+        android:background="@drawable/live_btn_start_bg"
+        android:paddingTop="12dp"
+        android:paddingBottom="11dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="40dp"
+        android:id="@+id/tvAddCustom"
+        android:gravity="center_horizontal"
+        />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/loading"
+        android:layout_below="@+id/rlTitleRoot"
+        android:layout_above="@+id/tvAddCustom"
+        android:layout_marginBottom="36dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rvGameList"
+            />
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+
+</RelativeLayout>

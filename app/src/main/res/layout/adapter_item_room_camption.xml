@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_70"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/main_item_bg">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvUserImg"
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="@dimen/dp_40"
+        android:layout_centerVertical="true"
+        android:layout_marginBottom="@dimen/dp_one_half"
+        android:layout_marginLeft="@dimen/design_margin"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        android:layout_marginRight="@dimen/dp_14"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundWithOverlayColor="@color/main_item_bg"
+        app:roundingBorderWidth="0dp"
+        app:roundAsCircle="true" />
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHeadWear"
+        android:layout_width="54.5dp"
+        android:layout_height="54.5dp"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="8.5dp"
+        app:actualImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="false" />
+    <com.coorchice.library.SuperTextView
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_24"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:id="@+id/mTvFun"
+        app:stv_corner="@dimen/dp_12"
+        tools:text="设为冠名"
+        android:textColor="@color/comm_text_color_white"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:textSize="@dimen/comm_text_size_s"
+        android:gravity="center"
+        android:layout_marginRight="@dimen/design_margin"/>
+<!--    app:stv_solid="@color/main_color_theme"-->
+
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvName"
+        android:paddingRight="72dp"
+        tools:text="哈大家打开"
+        android:layout_toLeftOf="@id/mTvFun"
+        android:layout_toRightOf="@id/mIvUserImg"
+        android:layout_marginTop="15dp"
+        android:textSize="@dimen/sp_14" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_toRightOf="@id/mIvUserImg"
+        android:layout_alignParentBottom="true"
+        android:layout_toLeftOf="@id/mTvFun"
+        android:layout_marginBottom="@dimen/dp_12">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/comm_text"
+            android:id="@+id/mTvType"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="今天赠 4000"
+            android:layout_marginEnd="4dp"
+            />
+
+        <ImageView
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:src="@drawable/icon_coin_48"
+            android:id="@+id/ivCoin"/>
+    </LinearLayout>
+
+
+
+</RelativeLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_18_top">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择可接单时长"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/tvTitle"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_room_close_dialog"
+        android:padding="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="6dp"
+        android:id="@+id/ivClose"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        style="@style/home_line"
+        android:layout_below="@+id/tvTitle"
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tvTitle"
+        android:id="@+id/rvChooseTime"
+        />
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="保存"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/shape_main_max_radius_20"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:id="@+id/tvSave"
+        android:layout_below="@+id/rvChooseTime"
+        />
+
+
+
+
+
+</RelativeLayout>

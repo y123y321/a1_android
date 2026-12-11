@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rance.chatui">
+
+    <uses-permission android:name="android.permission.FLASHLIGHT" />
+
+    <application android:allowBackup="true">
+
+        <activity
+            android:name=".ui.HnLookImageActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden" />
+        <activity
+            android:name=".ui.HnCouponDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+    </application>
+
+</manifest>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/shape_white_radius_12_top"
+    android:paddingTop="16dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:text="拍照"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:id="@+id/tvCamera" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:text="相册"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:id="@+id/tvAlbum" />
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="取消"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:id="@+id/tvCancel" />
+
+
+</LinearLayout>

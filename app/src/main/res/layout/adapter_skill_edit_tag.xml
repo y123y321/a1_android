@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android" >
+    <TextView
+        android:id="@+id/mTvSelect"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin"
+        android:minHeight="@dimen/dp_28"
+        android:paddingTop="@dimen/design_margin_h"
+        android:paddingBottom="@dimen/design_margin_h"
+        android:background="@drawable/select_skill_edit_tag_bg"
+        android:textColor="@drawable/select_white_black_s_color"
+        tools:text="sadad"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        style="@style/comm_text">
+    </TextView>
+</RelativeLayout>

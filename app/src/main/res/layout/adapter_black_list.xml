@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginStart="@dimen/design_margin"
+    android:layout_marginEnd="@dimen/design_margin"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/shape_white_radius_12">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/dp_48"
+        android:layout_height="@dimen/dp_48"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundAsCircle="true"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp" />
+
+    <RelativeLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        android:layout_weight="1">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:drawableEnd="@drawable/icon_gril_single"
+            android:layout_width="wrap_content"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            tools:text="手机号大声疾呼的开始的卡号" />
+
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvRichLv"
+            style="@style/comm_level"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="2dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/molive_icon_charm_lv_1" />
+
+        <ImageView
+            android:id="@+id/mIvCharmLv"
+            style="@style/comm_level"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="4dp"
+            android:layout_toEndOf="@id/mIvRichLv"
+            android:scaleType="fitCenter"
+            android:src="@drawable/molive_icon_wealth_lv_1" />
+
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/mTvRemove"
+        android:layout_width="@dimen/dp_54"
+        android:layout_height="@dimen/dp_28"
+        style="@style/comm_text"
+        android:text="@string/remove_black"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:background="@drawable/shape_main_max"/>
+
+</LinearLayout>

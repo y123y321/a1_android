@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mHnLoadingLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:descendantFocusability="beforeDescendants"
+    android:background="@color/community_detail_bg"
+    app:isFirstVisible="true">
+
+    <com.hn.library.view.group.KeyboardLayout
+        android:layout_width="match_parent"
+        android:id="@+id/mKeyBoard"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/mLlBottom"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shap_chat_bottom_bg"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:gravity="center_vertical"
+                android:layout_toLeftOf="@id/mTvSend"
+                android:layout_centerVertical="true"
+                android:paddingRight="@dimen/design_margin_h"
+                android:background="@drawable/shap_chatpublic_et_bg"
+                android:layout_height="@dimen/dp_40">
+                <TextView
+                    android:id="@+id/mTvChatMsg"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_centerVertical="true"
+                    android:layout_weight="1"
+                    android:hint="没有你的评论，是不完整的... "
+                    android:paddingLeft="@dimen/dp_12"
+                    android:paddingRight="@dimen/dp_12"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textColorHint="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size" />
+
+
+                <ImageView
+                    android:id="@+id/iv_emoji"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_vertical"
+                    android:src="@drawable/btn_emoticon1" />
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/mTvSend"
+                android:layout_width="@dimen/dp_56"
+                android:layout_height="@dimen/dp_30"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_marginLeft="@dimen/design_margin_s"
+                android:gravity="center"
+                android:text="@string/live_send"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:background="@drawable/shape_main_max"
+                android:visibility="visible" />
+        </RelativeLayout>
+
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/mRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@id/mLlBottom"
+            android:layout_marginBottom="@dimen/dp_one_half"
+            app:ptr_mode="refresh">
+
+            <com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout
+                android:id="@+id/scrollable_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <include layout="@layout/bbs_activity_community_detail_head" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:bl_solid_color="#1B1B1D"
+                    app:bl_corners_radius="15dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="24dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        style="@style/comm_text"
+                        android:text="全部评论"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:layout_marginStart="@dimen/design_margin"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginBottom="16dp"/>
+
+                    <com.hn.library.view.viewpager.SafeViewPager
+                        android:id="@+id/mViewPager"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+            </com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </com.hn.library.view.group.KeyboardLayout>
+
+
+</com.hn.library.loadstate.HnLoadingLayout>

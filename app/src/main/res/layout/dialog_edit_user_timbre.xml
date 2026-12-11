@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_18_top">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="音色"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:id="@+id/tvTitle"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="请选择你的音色"
+        android:textColor="@color/comm_text_color_black_hhs"
+        android:textSize="14sp"
+        android:layout_below="@+id/tvTitle"
+        android:id="@+id/tvHintSound"
+        android:layout_marginStart="16dp"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:src="@drawable/icon_dialog_close"
+        android:id="@+id/ivCancel"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvJob"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@+id/tvHintSound"
+        android:layout_margin="@dimen/design_margin"
+         />
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="@string/save"
+        android:textColor="@color/comm_text_color_white"
+        android:background="@drawable/shape_main_max_radius_20"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:id="@+id/tvSave"
+        android:layout_below="@+id/rvJob"
+        />
+
+
+</RelativeLayout>

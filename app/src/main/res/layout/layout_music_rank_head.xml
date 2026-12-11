@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="232dp"
+    android:paddingTop="@dimen/design_margin"
+    android:paddingBottom="@dimen/design_margin"
+    android:orientation="horizontal">
+
+
+
+
+        <RelativeLayout
+            android:id="@+id/mLlRankTwo"
+            android:layout_width="0dp"
+            android:layout_height="136dp"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="40dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:visibility="visible">
+            <com.coorchice.library.SuperTextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:stv_shaderEnable="true"
+                app:stv_shaderMode="topToBottom"
+                app:stv_solid="#FF6749A9"
+                app:stv_corner="100dp"
+                app:stv_left_top_corner="true"
+                app:stv_left_bottom_corner="false"
+                app:stv_right_top_corner="true"
+                app:stv_right_bottom_corner="false"
+                app:stv_shaderStartColor="#FF6749A9"
+                app:stv_shaderEndColor="#00705EFE"/>
+            <FrameLayout
+                android:id="@+id/fl2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_centerHorizontal="true"
+                android:layout_gravity="center">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvImgTwo"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:layout_gravity="center"
+                    app:actualImageScaleType="centerCrop"
+                    app:placeholderImage="@drawable/icon_def_head_max"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_plaf_one_2" />
+
+            </FrameLayout>
+
+
+            <TextView
+                android:id="@+id/mTvNameTwo"
+                style="@style/comm_text"
+                android:layout_below="@id/fl2"
+                android:layout_margin="@dimen/design_margin_h"
+                android:layout_centerHorizontal="true"
+                android:singleLine="true"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_white"
+                tools:text="刻录机的卡刻录机的卡萨量较大萨量较大" />
+            <View
+                android:id="@+id/view2"
+                android:layout_width="@dimen/dp_one_half"
+                android:layout_height="@dimen/dp_12"
+                android:layout_below="@id/mTvNameTwo"
+                android:layout_marginTop="2dp"
+                android:background="#FF6548A7"
+                android:layout_centerHorizontal="true"/>
+            <TextView
+                android:id="@+id/mTvNumTwo"
+                android:layout_width="match_parent"
+                android:layout_toLeftOf="@id/view2"
+                android:gravity="center"
+                style="@style/comm_text"
+                android:layout_below="@id/mTvNameTwo"
+                android:text="0"
+
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+            <TextView
+                android:id="@+id/mTvRateTwo"
+                android:layout_width="match_parent"
+                android:layout_toRightOf="@id/view2"
+                android:gravity="center"
+                style="@style/comm_text"
+                android:layout_below="@id/mTvNameTwo"
+                android:text="100%"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/mLlRankOne"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.24"
+            android:layout_marginBottom="6dp"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginRight="@dimen/dp_12">
+            <com.coorchice.library.SuperTextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:stv_shaderEnable="true"
+                app:stv_shaderMode="topToBottom"
+                app:stv_solid="#FFFF79F1"
+                app:stv_corner="100dp"
+                app:stv_left_top_corner="true"
+                app:stv_left_bottom_corner="false"
+                app:stv_right_top_corner="true"
+                app:stv_right_bottom_corner="false"
+                app:stv_shaderStartColor="#FFFF79F1"
+                app:stv_shaderEndColor="#00905EFE"/>
+            <FrameLayout
+                android:id="@+id/fl1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="2dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_gravity="center">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvImgOne"
+                    android:layout_width="61dp"
+                    android:layout_height="61dp"
+                    android:layout_gravity="center"
+                    app:actualImageScaleType="centerCrop"
+                    app:placeholderImage="@drawable/icon_def_head_max"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_plaf_one_1" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/mTvNameOne"
+                style="@style/comm_text"
+               android:layout_margin="@dimen/design_margin_h"
+                android:singleLine="true"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/fl1"
+                android:textColor="@color/comm_text_color_white"
+                tools:text="刻录机的" />
+            <View
+                android:id="@+id/view1"
+                android:layout_width="@dimen/dp_one_half"
+                android:layout_height="@dimen/dp_12"
+                android:layout_below="@id/mTvNameOne"
+                android:layout_marginTop="10dp"
+                android:background="#FFD363D6"
+                android:layout_centerHorizontal="true"/>
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toLeftOf="@id/view1"
+                android:layout_below="@id/mTvNameOne"
+                android:gravity="center"
+                android:text="抢到数量"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_sh" />
+            <com.hn.library.view.edit.HnSkinTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/view1"
+                android:layout_below="@id/mTvNameOne"
+                android:gravity="center"
+                android:text="接唱成功率"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_sh" />
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumOne"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toLeftOf="@id/view1"
+                android:layout_below="@id/mTvNameOne"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/design_margin"
+                android:text="0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvRateOne"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/view1"
+                android:layout_marginTop="@dimen/design_margin"
+                android:layout_below="@id/mTvNameOne"
+                android:gravity="center"
+                android:text="100%"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/mLlRankThree"
+            android:layout_width="0dp"
+            android:layout_height="136dp"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_weight="1"
+            android:layout_marginTop="62dp"
+            android:visibility="visible">
+            <com.coorchice.library.SuperTextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:stv_shaderEnable="true"
+                app:stv_shaderMode="topToBottom"
+                app:stv_solid="#FF6749A9"
+                app:stv_corner="100dp"
+                app:stv_left_top_corner="true"
+                app:stv_left_bottom_corner="false"
+                app:stv_right_top_corner="true"
+                app:stv_right_bottom_corner="false"
+                app:stv_shaderStartColor="#FF6749A9"
+                app:stv_shaderEndColor="#00705EFE"/>
+            <FrameLayout
+                android:id="@+id/fl3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_gravity="center">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvImgThree"
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:layout_gravity="center"
+                    app:actualImageScaleType="centerCrop"
+                    app:placeholderImage="@drawable/icon_def_head_max"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_plaf_one_3" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/mTvNameThree"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/comm_text"
+                android:gravity="center"
+                android:layout_below="@id/fl3"
+                android:layout_centerHorizontal="true"
+                android:layout_margin="@dimen/design_margin_h"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_white"
+                tools:text="刻录机大" />
+            <View
+                android:id="@+id/view3"
+                android:layout_width="@dimen/dp_one_half"
+                android:layout_height="@dimen/dp_12"
+                android:layout_below="@id/mTvNameThree"
+                android:layout_marginTop="2dp"
+                android:background="#FF6548A7"
+                android:layout_centerHorizontal="true"/>
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumThree"
+                android:gravity="center"
+                style="@style/comm_text"
+                android:text="0"
+                android:layout_toLeftOf="@id/view3"
+                android:layout_below="@id/mTvNameThree"
+                android:layout_width="match_parent"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvRateThree"
+                android:gravity="center"
+                style="@style/comm_text"
+                android:text="100%"
+                android:layout_toRightOf="@id/view3"
+                android:layout_below="@id/mTvNameThree"
+                android:layout_width="match_parent"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+        </RelativeLayout>
+
+
+
+
+
+</LinearLayout>

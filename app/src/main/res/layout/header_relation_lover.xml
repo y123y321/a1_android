@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:id="@+id/rlRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:background="@drawable/icon_relation_ship_lovers_bg"
+        app:layoutheight="0.408">
+
+        <LinearLayout
+            android:id="@+id/llSimpleText"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_marginHorizontal="20dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvCreateTimeTOP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2021.12.31-至今"
+                android:textColor="#ffc193db"
+                android:textSize="8sp" />
+
+            <TextView
+                android:id="@+id/tvCreateTimeBOTTOM"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="- 已8天 -"
+                android:textColor="#ffc193db"
+                android:textSize="8sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="74dp"
+            android:layout_height="match_parent"
+            android:layout_toStartOf="@+id/llSimpleText"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="74dp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="58dp"
+                    android:layout_height="58dp"
+                    android:layout_centerInParent="true"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="29dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/fivRelationHeaderMe"
+                        android:layout_width="58dp"
+                        android:layout_height="58dp"
+                        android:scaleType="centerCrop"
+                        app:actualImageScaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_head_max"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:roundAsCircle="true"/>
+                    <!--
+                        app:roundingBorderColor="#FFCBCB"
+                        app:roundingBorderWidth="1dp" -->
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivRelationBorderMe"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="false" />
+
+                <TextView
+                    android:id="@+id/tvRelationLvMe"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="2dp"
+                    android:gravity="center"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="11sp"
+                    tools:text="LV1" />
+
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tvUserNameMe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="这是自己的昵称这是自己的昵称这是自己的昵称"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="74dp"
+            android:layout_height="match_parent"
+            android:layout_toEndOf="@+id/llSimpleText"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="74dp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="58dp"
+                    android:layout_height="58dp"
+                    android:layout_centerInParent="true"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="29dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/fivRelationHeader"
+                        android:layout_width="58dp"
+                        android:layout_height="58dp"
+                        android:scaleType="centerCrop"
+                        app:actualImageScaleType="centerCrop"
+                        app:failureImage="@drawable/icon_def_head_max"
+                        app:failureImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivRelationBorder"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:scaleType="centerCrop"
+                    app:actualImageScaleType="centerCrop"
+                    app:failureImageScaleType="centerCrop"
+                    app:placeholderImageScaleType="centerCrop"
+                    app:roundAsCircle="false" />
+
+                <TextView
+                    android:id="@+id/tvRelationLv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="2dp"
+                    android:gravity="center"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="11sp"
+                    tools:text="LV1" />
+
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tvUserNameLover"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="这是自己的昵称这是自己的昵称这是自己的昵称"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <TextView
+        android:id="@+id/tvRelationNameLove"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/icon_relation_ship_lovers_p"
+        android:gravity="center"
+        android:text="挚爱"
+        android:textColor="#ffff8fca"
+        android:textSize="12sp" />
+
+</RelativeLayout>
+
+

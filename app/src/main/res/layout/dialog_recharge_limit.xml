@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_dialog"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginHorizontal="@dimen/dp_36"
+        android:gravity="center"
+        android:singleLine="false"
+        android:layout_marginTop="@dimen/dp_18"
+        android:textSize="@dimen/comm_text_size_h"
+        android:textStyle="bold"
+        android:text="@string/hint_user" />
+
+    <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+        android:id="@+id/mTvContent"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="@dimen/dp_36"
+        android:layout_marginTop="@dimen/design_margin"
+        android:singleLine="false"
+        android:text="@string/big_r_recharge_hint" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/dp_20"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvCancel"
+            style="@style/comm_text"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="@string/cancel"
+            android:layout_width="120dp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_s"
+            android:background="@drawable/shape_bg_comm_dialog_cancel" />
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_marginStart="@dimen/dp_20"
+            android:layout_width="120dp"
+            android:paddingVertical="@dimen/dp_12"
+            android:text="同意并充值"
+            android:textColor="@color/comm_text_color_white"
+            android:textStyle="bold"
+            android:gravity="center"
+            fresco:stv_corner="@dimen/dp_24"
+            fresco:stv_shaderEnable="true"
+            fresco:stv_shaderEndColor="#9985FF"
+            fresco:stv_shaderMode="leftToRight"
+            fresco:stv_shaderStartColor="#BCAFFF"
+            fresco:stv_solid="#BCAFFF" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:id="@+id/cl_root"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/iv_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/icon_lucky_bag_dialog_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/svga_glowworm"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:autoPlay="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:loopCount="0" />
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/svga_bag"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:autoPlay="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:loopCount="0" />
+
+
+    <ImageView
+        android:id="@+id/iv_lucky_bag_title"
+        android:layout_width="wrap_content"
+        android:layout_height="93dp"
+        android:src="@drawable/icon_lucky_bag_title"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/tv_lucky_bag_awards_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:background="@drawable/shape_black_t39_13"
+        android:paddingStart="19dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="19dp"
+        android:paddingBottom="4dp"
+        android:text="为心爱的主播开启福袋吧！"
+        android:textColor="@color/lucky_bag_awards_tips_color"
+        android:textSize="@dimen/comm_text_size_s"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_lucky_bag_title" />
+
+    <TextView
+        android:id="@+id/tv_lucky_bag_rule"
+        android:layout_width="@dimen/dp_32"
+        android:layout_height="@dimen/dp_32"
+        android:layout_marginTop="7dp"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:background="@drawable/shape_lucky_bag_rule_bg"
+        android:gravity="center"
+        android:text="玩法"
+        android:textColor="@color/white"
+        android:textSize="@dimen/comm_text_size_sh"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_lucky_bag_title" />
+
+    <TextView
+        android:id="@+id/tv_lucky_bag_log"
+        android:layout_width="@dimen/dp_32"
+        android:layout_height="@dimen/dp_32"
+        android:layout_marginTop="@dimen/dp_20"
+        android:background="@drawable/shape_lucky_bag_rule_bg"
+        android:gravity="center"
+        android:text="记录"
+        android:textColor="@color/white"
+        android:textSize="@dimen/comm_text_size_sh"
+        app:layout_constraintRight_toRightOf="@id/tv_lucky_bag_rule"
+        app:layout_constraintTop_toBottomOf="@id/tv_lucky_bag_rule" />
+
+
+    <ImageView
+        android:id="@+id/iv_lucky_bag_count"
+        android:layout_width="200dp"
+        android:layout_height="@dimen/dp_40"
+        android:layout_marginBottom="@dimen/dp_18"
+        android:src="@drawable/icon_lucky_bag_count_bg"
+        app:layout_constraintBottom_toTopOf="@id/iv_lucky_bag_send"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_current_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:shadowColor="#735b2309"
+        android:shadowDx="0"
+        android:shadowDy="1"
+        android:shadowRadius="3.0"
+        android:text="1"
+        android:textColor="@color/lucky_bag_count_color"
+        android:textSize="@dimen/comm_title_text_size"
+        app:layout_constraintLeft_toLeftOf="@id/iv_lucky_bag_count"
+        app:layout_constraintRight_toRightOf="@id/iv_lucky_bag_count"
+        app:layout_constraintTop_toTopOf="@id/iv_lucky_bag_count" />
+
+    <ImageView
+        android:id="@+id/iv_lucky_bag_arrows"
+        android:layout_width="@dimen/dp_28"
+        android:layout_height="@dimen/dp_28"
+        android:layout_marginTop="@dimen/dp_4"
+        android:layout_marginEnd="@dimen/dp_40"
+        android:src="@drawable/icon_lucky_bag_arrows"
+        app:layout_constraintRight_toRightOf="@id/iv_lucky_bag_count"
+        app:layout_constraintTop_toTopOf="@id/iv_lucky_bag_count" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group_current_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="iv_lucky_bag_arrows,tv_current_count,iv_lucky_bag_count" />
+
+
+    <ImageView
+        android:id="@+id/iv_lucky_bag_send"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:src="@drawable/icon_lucky_bag_send_btn"
+        app:layout_constraintBottom_toTopOf="@id/tv_game_tips"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/ll_current_coin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/design_margin_h"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@id/iv_lucky_bag_send"
+        app:layout_constraintLeft_toLeftOf="@id/iv_lucky_bag_send"
+        app:layout_constraintRight_toRightOf="@id/iv_lucky_bag_send">
+
+        <ImageView
+            android:layout_width="@dimen/dp_14"
+            android:layout_height="@dimen/dp_14"
+            android:layout_marginTop="@dimen/dp_1"
+            android:src="@drawable/icon_coin_48" />
+
+        <TextView
+            android:id="@+id/tv_current_coin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dp_2"
+            android:shadowColor="#DC5F19"
+            android:shadowDx="1"
+            android:shadowDy="5"
+            android:shadowRadius="3.0"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="220" />
+    </LinearLayout>
+
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group_send"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="iv_lucky_bag_send,ll_current_coin" />
+
+    <TextView
+        android:id="@+id/tv_game_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_18"
+        android:text="理性游戏，娱乐为主，适度消费"
+        android:textColor="@color/lucky_bag_game_tips_color"
+        android:textSize="@dimen/comm_text_size_sh"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_coin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_4"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:maxWidth="50dp"
+        android:maxLines="1"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/iv_coin"
+        app:layout_constraintRight_toLeftOf="@id/tv_recharge"
+        tools:text="99999911" />
+
+    <TextView
+        android:id="@+id/tv_recharge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dp_4"
+        android:text="充值"
+        android:textColor="@color/lucky_bag_recharge_color_color"
+        android:textSize="@dimen/comm_text_size_s"
+        app:layout_constraintBottom_toBottomOf="@id/tv_coin"
+        app:layout_constraintLeft_toRightOf="@id/tv_coin"
+        app:layout_constraintTop_toTopOf="@id/tv_coin" />
+
+    <ImageView
+        android:id="@+id/iv_coin"
+        android:layout_width="@dimen/dp_12"
+        android:layout_height="@dimen/dp_12"
+        android:layout_marginStart="@dimen/design_margin"
+        android:src="@drawable/icon_coin_36"
+        app:layout_constraintBottom_toBottomOf="@id/tv_coin"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_coin" />
+
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group_recharge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="iv_coin,tv_recharge,tv_coin" />
+
+
+    <!--数量选择-->
+    <LinearLayout
+        android:id="@+id/count_selector_container"
+        android:layout_width="151dp"
+        android:layout_height="194dp"
+        android:layout_marginBottom="@dimen/dp_4"
+        android:background="@drawable/icon_lucky_bag_selector_bg"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/iv_lucky_bag_count"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_count_99"
+            android:layout_width="120dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="13dp"
+            android:src="@drawable/icon_lucky_bag_count_99" />
+
+        <ImageView
+            android:id="@+id/iv_count_66"
+            android:layout_width="120dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="6dp"
+            android:src="@drawable/icon_lucky_bag_count_66" />
+
+        <ImageView
+            android:id="@+id/iv_count_10"
+            android:layout_width="120dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="6dp"
+            android:src="@drawable/icon_lucky_bag_count_10" />
+
+        <ImageView
+            android:id="@+id/iv_count_1"
+            android:layout_width="120dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="6dp"
+            android:src="@drawable/icon_lucky_bag_count_1" />
+
+        <EditText
+            android:id="@+id/et_count"
+            android:layout_width="120dp"
+            android:layout_height="29dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/lucky_bag_custom_count_bg"
+            android:gravity="center"
+            android:hint="自定义数量"
+            android:inputType="number"
+            android:maxLength="3"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:textColorHint="#A54A00"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_current_jungle_star_count"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:background="@drawable/icon_jungle_star_count_bg"
+        android:gravity="center"
+        android:paddingStart="@dimen/dp_18"
+        android:paddingEnd="@dimen/dp_18"
+        android:shadowColor="#b8fff930"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="3.0"
+        android:textColor="@color/lucky_bag_current_jungle_star_count_color"
+        android:textStyle="bold"
+        android:textSize="@dimen/comm_text_size_h"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/tv_total_jungle_star_count"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:text="当前拥有122颗" />
+
+    <TextView
+        android:id="@+id/tv_total_jungle_star_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="39dp"
+        android:textColor="@color/lucky_bag_jungle_star_count_color"
+        android:textSize="@dimen/comm_text_size"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/tv_game_tips"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:text="已累计获得200颗丛林之星" />
+
+    <!--日志记录-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/log_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:background="@drawable/shape_lucky_bag_log_bg"
+        android:orientation="vertical"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_lucky_bag_title">
+
+
+        <ImageView
+            android:id="@+id/iv_close_log"
+            android:layout_width="@dimen/dp_20"
+            android:layout_height="@dimen/dp_20"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="5dp"
+            android:src="@drawable/icon_lucky_bag_close"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="63dp"
+            android:layout_height="@dimen/dp_1"
+            android:layout_marginEnd="@dimen/dp_4"
+            android:background="@drawable/icon_lucky_bag_log_line_left"
+            app:layout_constraintBottom_toBottomOf="@id/tv_log_title"
+            app:layout_constraintRight_toLeftOf="@id/tv_log_title"
+            app:layout_constraintTop_toTopOf="@id/tv_log_title" />
+
+        <TextView
+            android:id="@+id/tv_log_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:text="只展示最近100条中奖记录"
+            android:textColor="#006949"
+            android:textSize="@dimen/comm_text_size_s"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:layout_width="63dp"
+            android:layout_height="@dimen/dp_1"
+            android:layout_marginStart="@dimen/dp_4"
+            android:background="@drawable/icon_lucky_bag_log_line_right"
+            app:layout_constraintBottom_toBottomOf="@id/tv_log_title"
+            app:layout_constraintLeft_toRightOf="@id/tv_log_title"
+            app:layout_constraintTop_toTopOf="@id/tv_log_title" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_log_list"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_log_title" />
+
+        <TextView
+            android:id="@+id/tv_empty_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableTop="@drawable/icon_def_empty"
+            android:drawablePadding="@dimen/dp_10"
+            android:gravity="center"
+            android:text="这片荒土什么也没有"
+            android:textColor="#006949"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--玩法-->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/rule_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/dp_20"
+        android:background="@drawable/shape_lucky_bag_rule_top_bg"
+        android:orientation="vertical"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_lucky_bag_title">
+
+        <include layout="@layout/dialog_live_room_lucky_bag_rule_layout"/>
+        <ImageView
+            android:id="@+id/iv_close_rule"
+            android:layout_width="@dimen/dp_20"
+            android:layout_height="@dimen/dp_20"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="5dp"
+            android:src="@drawable/icon_lucky_bag_close_rule"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/svga_open_bag"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:loopCount="1" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

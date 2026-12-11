@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/mRg"
+        android:layout_marginStart="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin"
+        android:orientation="horizontal">
+
+        <RadioButton
+            style="@style/comm_text"
+            android:gravity="center"
+            android:button="@null"
+            android:background="@drawable/check_room_earnings_tab"
+            android:paddingVertical="@dimen/design_margin_h"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:text="房间流水"
+            android:id="@+id/mRbAll"
+            android:checked="true"
+            android:textColor="@drawable/check_blacks_white_color"
+            android:textSize="@dimen/comm_text_size" />
+        <RadioButton
+            style="@style/comm_text"
+            android:gravity="center"
+            android:button="@null"
+            android:id="@+id/mRbHour"
+            android:background="@drawable/check_room_earnings_tab"
+            android:paddingVertical="@dimen/design_margin_h"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:text="时段流水"
+            android:layout_marginStart="@dimen/design_margin"
+            android:checked="false"
+            android:textColor="@drawable/check_blacks_white_color"
+            android:textSize="@dimen/comm_text_size" />
+        <RadioButton
+            style="@style/comm_text"
+            android:gravity="center"
+            android:button="@null"
+            android:id="@+id/mRbCattle"
+            android:background="@drawable/check_room_earnings_tab"
+            android:paddingVertical="@dimen/design_margin_h"
+            android:paddingHorizontal="@dimen/dp_12"
+            android:text="套索下单"
+            android:layout_marginStart="@dimen/design_margin"
+            android:checked="false"
+            android:visibility="gone"
+            android:textColor="@drawable/check_blacks_white_color"
+            android:textSize="@dimen/comm_text_size" />
+    </RadioGroup>
+    <LinearLayout
+        android:id="@+id/mLlAllTop"
+        android:layout_width="match_parent"
+        android:layout_height="98dp"
+        android:layout_marginTop="@dimen/design_margin"
+        android:background="@drawable/icon_exchange_bg"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/all_room_earnings"
+            android:textColor="@color/comm_text_color_white" />
+
+        <TextView
+            android:id="@+id/mTvAllEarning"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:text="0.00"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_title"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="98dp"
+        android:layout_marginTop="@dimen/design_margin"
+        android:id="@+id/mLlHourTop"
+        android:visibility="gone"
+        android:gravity="center_vertical"
+        android:background="@drawable/icon_exchange_bg"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/comm_text"
+                android:gravity="center"
+                android:text="本小时流水"
+                android:textColor="@color/comm_text_color_white"
+                />
+
+            <TextView
+                android:id="@+id/mTvHourEarning"
+                style="@style/comm_text"
+                android:gravity="center"
+                android:text="0"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_white"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/comm_text"
+                android:gravity="center"
+                android:text="进房人次"
+                android:textColor="@color/comm_text_color_white"
+                />
+
+            <TextView
+                android:id="@+id/mTvHourPeople"
+                style="@style/comm_text"
+                android:gravity="center"
+                android:text="0"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:textColor="@color/comm_text_color_white"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_10"
+        />
+
+    <LinearLayout
+        android:id="@+id/mLlAllText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="今日流水"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="昨日流水"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="上周流水"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlAllContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvToday"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="0.00" />
+
+        <TextView
+            android:id="@+id/mTvYesToday"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="0.00" />
+
+        <TextView
+            android:id="@+id/mTvLastWeek"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="0.00" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlHourContent1"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dp_20"
+        android:layout_marginTop="@dimen/dp_20"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvHourPayOld"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="@dimen/comm_text_size_s"
+            android:text="付费老用户：0" />
+
+        <TextView
+            android:id="@+id/mTvHourPayOldCoin"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_marginStart="@dimen/design_margin"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="老用户消费：0" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlHourContent2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginHorizontal="@dimen/dp_20"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvHourPayNew"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_weight="1"
+            android:text="付费新用户：0" />
+
+        <TextView
+            android:id="@+id/mTvHourPayNewCoin"
+            android:textSize="@dimen/comm_text_size_s"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_marginStart="@dimen/design_margin"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="新用户消费：0" />
+
+
+    </LinearLayout>
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_10"
+        android:id="@+id/mView"
+         />
+
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginLeft="@dimen/dp_36"
+        android:layout_marginRight="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp_30"
+        android:background="@drawable/shape_f5_tra_4"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="开始时间"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvStartTime"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/dp_24"
+            android:drawableRight="@drawable/icon_room_select_time"
+            android:gravity="center_vertical"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="开始时间" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginLeft="@dimen/dp_36"
+        android:layout_marginRight="@dimen/dp_36"
+        android:layout_marginTop="@dimen/dp_20"
+        android:background="@drawable/shape_f5_tra_4"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="结束时间"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvEndTime"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/dp_24"
+            android:drawableRight="@drawable/icon_room_select_time"
+            android:gravity="center_vertical"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="开始时间" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/mTvCattle"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center"
+        android:text="请选择时间后点击‘查询’"
+        android:visibility="invisible"
+        android:layout_marginTop="@dimen/def_height"
+        android:textColor="@color/comm_text_color_red"
+        android:textSize="@dimen/sp_12" />
+
+    <TextView
+        android:id="@+id/mTvSearch"
+        style="@style/comm_text"
+        android:layout_width="200dp"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/shape_gradient_main_max"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:text="查询"
+        android:textColor="@color/comm_text_color_white" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <com.hn.library.view.edit.HnSkinCenterTextView
+        android:id="@+id/mTvAddNewSkill"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_54"
+        android:layout_marginHorizontal="@dimen/design_margin_h"
+        android:layout_marginBottom="@dimen/dp_32"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/shape_f5_12"
+        android:drawableStart="@drawable/icon_skill_manager_add"
+        android:text="@string/authentication_new_skill"
+        android:textSize="16sp"/>
+</LinearLayout>

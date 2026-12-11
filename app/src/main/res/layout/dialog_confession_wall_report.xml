@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@drawable/shape_white_radius_12">
+    <!--  <LinearLayout-->
+    <!--      android:layout_width="match_parent"-->
+    <!--      android:orientation="vertical"-->
+    <!--      android:gravity="center_horizontal"-->
+    <!--      android:layout_height="wrap_content">-->
+    <!--      <com.coorchice.library.SuperTextView-->
+    <!--          android:layout_width="@dimen/dp_30"-->
+    <!--          android:layout_height="@dimen/design_margin_top"-->
+    <!--          app:stv_corner="3dp"-->
+    <!--          android:layout_marginTop="@dimen/design_margin_s"-->
+    <!--          app:stv_solid="@color/comm_color_offline_bg"/>-->
+
+    <!--      -->
+    <!--  </LinearLayout>-->
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_centerInParent="true"
+        android:layout_marginBottom="@dimen/dp_14"
+        android:text="请选择举报类型"
+        android:textColor="@color/comm_text_color_black_s"
+        android:layout_marginTop="@dimen/dp_18"
+        android:textSize="@dimen/comm_title_text_size" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:text="@string/cancel"
+        android:textSize="14sp"
+        android:textColor="@color/comm_text_color_white"
+        style="@style/comm_text"
+        android:id="@+id/mTvCancel"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:background="@drawable/shape_main_max" />
+</LinearLayout>

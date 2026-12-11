@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="312dp"
+    android:layout_height="305dp"
+    android:orientation="vertical"
+    android:id="@+id/llRootView"
+    android:background="@drawable/icon_nugget_buy_tool_luck"
+    android:gravity="center_horizontal">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_nugget_buy_luck_title_gold"
+        android:layout_marginTop="28dp"
+        android:id="@+id/ivTitle"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:paddingStart="36dp"
+        android:paddingEnd="36dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="数量"
+            android:textColor="@color/color_nugget_luck_text"
+            android:textSize="14sp"
+            android:layout_centerVertical="true"
+            android:id="@+id/tvNumText"
+            />
+
+        <RelativeLayout
+            android:layout_width="92dp"
+            android:layout_height="28dp"
+            android:background="@drawable/icon_nugget_luck_num_bg"
+            android:layout_alignParentEnd="true"
+            android:id="@+id/rlNum">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_luck_sub"
+                android:padding="6dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"
+                android:id="@+id/ivSub"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_nugget_luck_add"
+                android:padding="6dp"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="4dp"
+                android:id="@+id/ivAdd"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:inputType="number"
+                android:layout_centerInParent="true"
+                android:background="@null"
+                android:text="10"
+                android:textSize="14sp"
+                android:textColor="@color/color_nugget_luck_text_input"
+                android:layout_toEndOf="@+id/ivSub"
+                android:layout_toStartOf="@+id/ivAdd"
+                android:gravity="center"
+                android:id="@+id/etInputNum"
+                />
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:paddingStart="36dp"
+        android:paddingEnd="36dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="价格"
+            android:textColor="@color/color_nugget_luck_text"
+            android:textSize="14sp"
+            android:id="@+id/tvPriceHint"
+            />
+
+        <TextView
+            android:id="@+id/tvPriceCoin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:drawableStart="@drawable/icon_coin_36"
+            android:drawablePadding="4dp"
+            android:text=""
+            android:textColor="@color/color_nugget_luck_text_coin"
+            android:textSize="12sp" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="150dp"
+        android:layout_height="40dp"
+        android:background="@drawable/icon_nugget_buy_btn_luck"
+        android:layout_marginTop="30dp"
+        android:id="@+id/rlBuyBtn">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_nugget_luck_tool_silver"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="39dp"
+            android:id="@+id/ivBuyTool"/>
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="钻石余额：0"
+            android:textColor="#fff5d7af"
+            android:textSize="14sp"
+            android:layout_gravity="center_vertical"
+            android:id="@+id/tvHaveCoin"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="充值"
+            android:textColor="#fffbc508"
+            android:textSize="14sp"
+            android:paddingEnd="4dp"
+            android:paddingStart="4dp"
+            android:id="@+id/tvRecharge"
+            />
+    </LinearLayout>
+</LinearLayout>

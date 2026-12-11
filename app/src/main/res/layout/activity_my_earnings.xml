@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_item_bg"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_24"
+            android:text="@string/all_earning_name"
+            android:textColor="@color/comm_text_color_black_hs" />
+
+        <TextView
+            android:id="@+id/mTvAllEarning"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:text="¥ 0.00"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_title"
+            android:textStyle="bold" />
+
+        <com.hn.library.view.group.HnLinearLayout
+            android:id="@+id/mLlGiftEarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_36"
+            android:background="@drawable/icon_earning_gift"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/dp_32"
+            app:layoutheight="0.371">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gift_earning"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_title_text_size" />
+
+            <TextView
+                android:id="@+id/mTvGiftEarning"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_10"
+                android:text="¥ 0.00"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_h" />
+
+
+        </com.hn.library.view.group.HnLinearLayout>
+
+        <com.hn.library.view.group.HnLinearLayout
+            android:id="@+id/mLlSeoEarning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_20"
+            android:background="@drawable/icon_earning_seo"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/dp_32"
+            app:layoutheight="0.371">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/seo_earning"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_title_text_size" />
+
+            <TextView
+                android:id="@+id/mTvSeoEarning"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_10"
+                android:text="¥ 0.00"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_h" />
+
+
+        </com.hn.library.view.group.HnLinearLayout>
+
+        <com.hn.library.view.group.HnLinearLayout
+            android:id="@+id/mLlWithdrawLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginTop="@dimen/dp_20"
+            android:background="@drawable/icon_earning_withdraw_log"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/dp_32"
+            app:layoutheight="0.371">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/withdraw_log"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_title_text_size" />
+
+        </com.hn.library.view.group.HnLinearLayout>
+    </LinearLayout>
+</ScrollView>

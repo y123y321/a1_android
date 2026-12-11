@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/dp_10">
+
+    <TextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:background="@drawable/shape_gradient_invite_red_round"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="@color/comm_text_color_white"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/mTvContent"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_toRightOf="@id/mTvNum"
+        android:lineSpacingExtra="@dimen/design_margin_top"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_black_hs"
+        tools:text="骄傲SDK哈萨克等会撒即可到哈萨克对话框说的就是电视剧卡号撒加速度快的撒开的健康路撒大家谁离开的骄傲凉快圣诞节啦肯定是吉安市劳动局阿拉山口倒垃圾时倒垃圾是登录" />
+
+</RelativeLayout>

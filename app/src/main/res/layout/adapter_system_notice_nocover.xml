@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+   android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/mTvTime"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="false"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="卡接收到会卡死的" />
+<LinearLayout
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/dp_12"
+    android:background="@drawable/shape_white_radius_12"
+    android:padding="@dimen/design_margin"
+    android:layout_height="wrap_content">
+
+
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="false"
+android:textSize="@dimen/comm_text_size_h"
+        tools:text="卡接收到会卡死的卡接收到会卡死的卡接收到会卡死的卡接收到会卡死的" />
+
+
+    <TextView
+        android:id="@+id/mTvContent"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12"
+        android:singleLine="false"
+
+        android:textColor="@color/comm_text_color_black_s"
+        tools:text="卡接收到会卡死的卡接收到会卡死的卡接收到会卡死的卡接收到会卡死的" />
+
+
+    <LinearLayout
+        android:id="@+id/mLlSociety"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:visibility="gone">
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvLeft"
+            android:layout_width="@dimen/dp_50"
+            android:layout_height="@dimen/dp_24"
+            android:layout_marginRight="@dimen/dp_10"
+            android:gravity="center"
+            android:text="拒绝"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:visibility="gone"
+            app:stv_corner="25dp"
+            app:stv_solid="@color/comm_text_color_main" />
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvRight"
+            android:layout_width="@dimen/dp_50"
+            android:layout_height="@dimen/dp_24"
+            android:gravity="center"
+            android:text="接受"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:visibility="gone"
+            app:stv_corner="25dp"
+            app:stv_solid="@color/main_color_theme" />
+
+
+    </LinearLayout>
+</LinearLayout>
+
+</LinearLayout>

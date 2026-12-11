@@ -1,0 +1,50 @@
+apply plugin: 'com.android.library'
+def config = rootProject.ext
+android {
+    compileSdkVersion config.compileSdkVersion
+    buildToolsVersion config.buildToolsVersion
+
+    defaultConfig {
+        minSdkVersion config.minSdkVersion
+        targetSdkVersion config.targetSdkVersion
+        versionCode config.versionCode
+        versionName config.versionName
+        multiDexEnabled true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+    implementation config.supportAppcompatV7
+    implementation config.supportRecyclerView
+    implementation config.androidXActivity
+    implementation config.supportFragment
+    implementation config.androidXViewpager2
+    implementation config.androidXConstraintlayout
+    implementation config.androidXExifinterface
+
+
+    implementation config.androidXTransition
+    implementation config.gson
+    implementation config.glide
+    implementation config.okhttp3
+    implementation 'io.github.lucksiege:camerax:v3.10.6'
+    implementation 'com.davemorrissey.labs:subsampling-scale-image-view-androidx:3.10.0'
+}

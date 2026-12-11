@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:id="@+id/llRootView"
+    android:layout_marginBottom="12dp">
+
+    <RelativeLayout
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:id="@+id/rlRootView"
+        android:background="@drawable/icon_nugget_luck_reward_item_bg">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            android:id="@+id/fivGif"
+            />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerInParent="true"
+            android:id="@+id/fivGift"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:roundAsCircle="false"
+            />
+
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="深海恋物语"
+        android:textColor="#fffff9f0"
+        android:textSize="12sp"
+        android:layout_marginTop="6dp"
+        android:id="@+id/tvGiftName"
+        />
+</LinearLayout>

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:focusableInTouchMode="true"
+    android:background="@color/main_color"
+    android:fillViewport="true"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:descendantFocusability="blocksDescendants"
+        android:paddingTop="4dp"
+        android:paddingHorizontal="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.hn.library.view.group.HnLinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:layoutheight="0.6646"
+                android:gravity="center_vertical"
+                android:paddingStart="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_radius_12">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/icon_guild_room_111" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="本周流水"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tvTihsiDollar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="0"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="24sp" />
+            </com.hn.library.view.group.HnLinearLayout>
+
+            <Space
+                android:layout_width="15dp"
+                android:layout_height="0dp" />
+
+            <com.hn.library.view.group.HnLinearLayout
+                android:layout_width="0dp"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:layoutheight="0.6646"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingStart="16dp">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/icon_guild_room_2" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="上周流水"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tvLastDollar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="0"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="24sp" />
+            </com.hn.library.view.group.HnLinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <com.hn.library.view.group.HnLinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:layoutheight="0.6646"
+                android:gravity="center_vertical"
+                android:paddingStart="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/shape_white_radius_12">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/icon_guild_room_thiscattle" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="本周套索下单"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tvTihsiCattle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="0"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="24sp" />
+            </com.hn.library.view.group.HnLinearLayout>
+
+            <Space
+                android:layout_width="15dp"
+                android:layout_height="0dp" />
+
+            <com.hn.library.view.group.HnLinearLayout
+                android:layout_width="0dp"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:layoutheight="0.6646"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingStart="16dp">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/icon_guild_room_lastcattle" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="上周套索下单"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="12sp"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/tvLastCattle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="0"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/comm_text_color_black_hs"
+                    android:textSize="24sp" />
+            </com.hn.library.view.group.HnLinearLayout>
+        </LinearLayout>
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="收益记录"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp" />
+
+        <com.hn.library.loadstate.HnLoadingLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/shape_white_radius_12"
+            android:layout_marginBottom="40dp"
+            android:layout_marginTop="8dp"
+            android:id="@+id/loadingLayout">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rvRoom"
+                android:paddingTop="4dp"
+                android:paddingBottom="20dp"
+                android:paddingHorizontal="20dp" />
+
+        </com.hn.library.loadstate.HnLoadingLayout>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

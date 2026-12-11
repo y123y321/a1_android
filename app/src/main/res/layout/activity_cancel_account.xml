@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="注销账号有以下风险"
+        android:textColor="@color/comm_text_color_black_s" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+
+        android:layout_marginBottom="@dimen/dp_12"
+        android:layout_marginLeft="@dimen/design_margin_top"
+        android:layout_marginRight="@dimen/design_margin_top"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_weight="1"></androidx.recyclerview.widget.RecyclerView>
+
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mTvCancelAccount"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginBottom="@dimen/def_height"
+        android:gravity="center"
+        android:text="@string/cancel_account_sure_click"
+        android:textColor="@color/comm_text_color_white"
+        app:stv_corner="@dimen/dp_18"
+        app:stv_solid="@color/main_color_theme" />
+
+</LinearLayout>

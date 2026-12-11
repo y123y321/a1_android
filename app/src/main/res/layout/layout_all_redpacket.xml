@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginHorizontal="6dp"
+    android:id="@+id/mHScrollRedpacket"
+    android:layout_marginTop="@dimen/design_margin_top"
+    android:scrollbars="none"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:id="@+id/mLlRedpacketComing"
+        android:layout_width="wrap_content"
+        android:layout_height="69dp"
+        android:background="@drawable/icon_room_redpacket_bg"
+        android:gravity="center_vertical"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+         <ImageView
+             android:id="@+id/mIvRedPacket"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:scaleType="fitXY"
+             android:layout_gravity="top"
+             android:src="@drawable/icon_room_redpacket">
+         </ImageView>
+
+        <TextView
+            android:id="@+id/mTvAllRedpacketName"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:maxWidth="200dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:drawableRight="@drawable/icon_room_redpacket_zuanshi"
+            android:drawablePadding="@dimen/dp_2"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+      />
+
+        <TextView
+            android:id="@+id/mTvGoOtherRoom"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:layout_marginRight="-18dp"
+            android:drawablePadding="2dp"
+            android:drawableRight="@drawable/icon_room_redpacket_all_go"
+            android:paddingLeft="@dimen/design_margin_h"
+            android:paddingRight="@dimen/design_margin_top"
+            android:text="去围观"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_12" />
+
+        <ImageView
+            android:id="@+id/mIvStar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|right"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="5dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/icon_room_redpacket_star"></ImageView>
+    </LinearLayout>
+</HorizontalScrollView>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginStart="@dimen/dp_20"
+    android:layout_marginEnd="@dimen/design_margin"
+    android:paddingBottom="@dimen/design_margin_h"
+    android:paddingTop="@dimen/dp_10"
+     >
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="52" />
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:gravity="center"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@color/comm_text_color_black_hs"
+        tools:text="游戏总场次"
+        android:layout_marginTop="2dp"/>
+
+</LinearLayout>
+

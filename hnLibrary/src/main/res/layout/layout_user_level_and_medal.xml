@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlLv"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/mIvMobileNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/design_margin_lv_h"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:maxHeight="@dimen/design_margin"
+        android:scaleType="fitCenter"
+        android:src="@drawable/icon_goodnumber_type"
+        android:visibility="gone" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvMedal"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:scaleType="centerInside"
+        android:visibility="gone"
+        fresco:actualImageScaleType="centerInside"
+        fresco:failureImageScaleType="centerInside"
+        fresco:placeholderImageScaleType="centerInside"
+        fresco:roundAsCircle="false" />
+
+    <ImageView
+        android:id="@+id/mIvRichLv"
+        style="@style/comm_level"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:scaleType="centerInside"
+        android:src="@drawable/molive_icon_charm_lv_25" />
+
+    <ImageView
+        android:id="@+id/mIvCharmLv"
+        style="@style/comm_level"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:scaleType="centerInside"
+        android:src="@drawable/molive_icon_wealth_lv_26" />
+
+    <RelativeLayout
+        android:layout_width="66dp"
+        android:layout_height="16dp"
+        android:id="@+id/mRlOrgLabor"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:visibility="gone">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvOrgLabor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="visible"
+            fresco:actualImageScaleType="fitXY"
+            fresco:failureImageScaleType="fitXY"
+            fresco:placeholderImage="@drawable/icon_user_home_labor_bg"
+            fresco:placeholderImageScaleType="fitXY"
+            fresco:roundAsCircle="false" />
+
+        <TextView
+            android:id="@+id/mTvLabor"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_marginStart="@dimen/design_margin_s"
+            android:gravity="center"
+            android:layout_centerVertical="true"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_ss"
+            tools:text="玩柚公会" />
+
+    </RelativeLayout>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvLabor"
+        android:layout_width="54dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:scaleType="fitCenter"
+        android:visibility="gone"
+        fresco:actualImageScaleType="fitCenter"
+        fresco:failureImageScaleType="fitCenter"
+        fresco:placeholderImageScaleType="fitCenter"
+        fresco:roundAsCircle="false" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHeadTitle"
+        android:layout_width="60dp"
+        android:layout_height="22dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone"
+        fresco:actualImageScaleType="fitCenter"
+        fresco:failureImageScaleType="fitCenter"
+        fresco:placeholderImageScaleType="fitCenter"
+        fresco:roundAsCircle="false" />
+</LinearLayout>

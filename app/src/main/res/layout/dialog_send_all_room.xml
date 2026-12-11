@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_12">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="全服广播"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:id="@+id/tvTitle"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:drawableEnd="@drawable/icon_question_gray"
+        android:drawablePadding="8dp"
+        android:layout_centerHorizontal="true"
+        />
+
+    <RelativeLayout
+        android:id="@+id/rlEdit"
+        android:layout_width="match_parent"
+        android:layout_height="144dp"
+        android:layout_below="@+id/tvTitle"
+        android:background="@drawable/shape_main_line_radius_12"
+        android:layout_margin="16dp">
+        <EditText
+            android:id="@+id/mEdContent"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="top"
+            android:padding="@dimen/design_margin"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s"
+            android:hint="请输入话题内容～"/>
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:text="0/30"
+            android:textColor="@color/comm_text_color_black_s"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="16dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="12dp"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlMid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/rlEdit"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:background="@drawable/shape_bg_main_tra_radius_14">
+
+            <ImageView
+                android:id="@+id/ivReduce"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:padding="8dp"
+                android:src="@drawable/icon_main_reduce"
+                app:tint="@color/comm_text_color_main" />
+
+            <TextView
+                android:id="@+id/tvCoinNum"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:layout_toEndOf="@+id/ivReduce"
+                android:textColor="@color/comm_text_color_main"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="100" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_main_add"
+                android:layout_centerVertical="true"
+                android:id="@+id/ivAdd"
+                app:tint="@color/comm_text_color_main"
+                android:layout_toEndOf="@+id/tvCoinNum"
+                android:padding="8dp"
+                />
+
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="520"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="14sp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:drawableStart="@drawable/icon_coin_36"
+            android:drawableEnd="@drawable/icon_all_room_right"
+            android:drawablePadding="4dp"
+            android:id="@+id/tvToRecharge"
+            />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/tvCoupon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rlMid"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:id="@+id/rlCouponContent"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="@drawable/shape_broadcast_coupon_row_bg"
+            android:duplicateParentState="true"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <ImageView
+                android:id="@+id/ivCouponRadio"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:layout_centerVertical="true"
+                android:contentDescription="@null"
+                android:duplicateParentState="true"
+                android:scaleType="centerInside"
+                android:src="@drawable/selector_broadcast_coupon_radio" />
+
+            <ImageView
+                android:id="@+id/ivCouponDetailAction"
+                android:layout_width="24dp"
+                android:layout_height="match_parent"
+                android:layout_alignParentEnd="true"
+                android:contentDescription="查看明细"
+                android:padding="5dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/icon_brodcast_rightarrow" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="2dp"
+                android:layout_toEndOf="@id/ivCouponRadio"
+                android:layout_toStartOf="@id/ivCouponDetailAction"
+                android:duplicateParentState="true"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:duplicateParentState="true"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0"
+                        android:text="使用广播券"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:layout_width="12dp"
+                        android:layout_height="12dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="2dp"
+                        android:contentDescription="@null"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/icon_all_broad_cast_coupon_select" />
+
+                    <TextView
+                        android:id="@+id/tvCouponState"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="2dp"
+                        android:duplicateParentState="true"
+                        android:letterSpacing="0"
+                        android:text="· 本次免费"
+                        android:textColor="@drawable/selector_broadcast_coupon_state_text"
+                        android:textSize="9sp" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvCouponDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:letterSpacing="0"
+                    android:maxLines="1"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="8sp"
+                    tools:text="可用 9 张 · 最早 8/12 23:59 到期" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_below="@+id/tvCoupon"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="22dp">
+
+        <com.coorchice.library.SuperTextView
+            style="@style/comm_text"
+            android:layout_width="124dp"
+            android:layout_height="@dimen/dp_40"
+            android:id="@+id/tvCancel"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:text="取消"
+            android:textStyle="bold"
+            app:stv_corner="@dimen/dp_20"
+            app:stv_solid="@color/main_line_bg"
+            android:layout_marginEnd="7dp"
+            />
+
+        <TextView
+            android:layout_width="124dp"
+            android:layout_height="40dp"
+            android:text="发送"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:background="@drawable/shape_gradient_main_max"
+            android:gravity="center"
+            android:id="@+id/tvSend"
+            />
+
+    </LinearLayout>
+
+</RelativeLayout>

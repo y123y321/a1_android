@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/fiv_normal_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:actualImageScaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:roundBottomLeft="true"
+        app:roundBottomRight="true"
+        app:roundTopRight="true"
+        app:roundTopStart="true"
+        app:roundedCornerRadius="@dimen/dp_20"/>
+
+    <ImageView
+        android:id="@+id/iv_normal_bg_stroke"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/heartbeat_stroke_normal"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/fiv_normal_bg"
+        app:layout_constraintLeft_toLeftOf="@id/fiv_normal_bg"
+        app:layout_constraintRight_toRightOf="@id/fiv_normal_bg"
+        app:layout_constraintTop_toTopOf="@id/fiv_normal_bg" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/fiv_super_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:actualImageScaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:roundBottomLeft="true"
+        app:roundBottomRight="true"
+        app:roundTopRight="true"
+        app:roundTopStart="true"
+        app:roundedCornerRadius="@dimen/dp_24" />
+
+    <!--半透明遮罩-->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/mask_guideline"
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.78"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/shape_mask_bg"
+        app:layout_constraintTop_toTopOf="@id/mask_guideline"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/iv_super_bg_stroke"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:actualImageResource="@drawable/icon_heartbeat_super_card_bg"
+        app:actualImageScaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@id/fiv_super_bg"
+        app:layout_constraintLeft_toLeftOf="@id/fiv_super_bg"
+        app:layout_constraintRight_toRightOf="@id/fiv_super_bg"
+        app:layout_constraintTop_toTopOf="@id/fiv_super_bg" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group_normal_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="fiv_normal_bg" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group_super_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        app:constraint_referenced_ids="fiv_super_bg,iv_super_bg_stroke" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/fiv_type"
+        android:layout_width="190dp"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginStart="@dimen/design_margin_top"
+        app:layout_constraintBottom_toTopOf="@id/tv_introduction"
+        app:layout_constraintLeft_toLeftOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_introduction"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_18"
+        android:textColor="@color/white"
+        android:textSize="@dimen/comm_text_size"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="@id/cl_voice_container"
+        tools:text="月亮🌛不睡我不睡" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_voice_container"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:background="@drawable/heartbeat_voice_normal_bg"
+        android:minWidth="84dp"
+        android:paddingStart="@dimen/design_margin_s"
+        android:paddingEnd="@dimen/design_margin_h"
+        app:layout_constraintBottom_toBottomOf="@id/fiv_type"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fiv_type">
+
+        <ImageView
+            android:id="@+id/iv_voice_play"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_skill_voice_play"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/fiv_voice_wave"
+            android:layout_width="0dp"
+            android:layout_height="10dp"
+            android:scaleType="centerInside"
+            app:actualImageScaleType="centerInside"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/iv_voice_play"
+            app:layout_constraintRight_toLeftOf="@id/tv_long"
+            app:layout_constraintTop_toTopOf="parent"
+            app:placeholderImage="@drawable/icon_white_wave_gif_big" />
+
+        <TextView
+            android:id="@+id/tv_long"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00”"
+            android:textColor="@color/white"
+            android:textSize="@dimen/comm_text_size"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="30”" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/mRlHistory"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_height="wrap_content">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:textSize="@dimen/comm_text_size_h"
+            android:text="历史记录" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/mIvDelete"
+            android:layout_alignParentRight="true"
+            android:padding="@dimen/design_margin_top"
+            android:layout_marginRight="@dimen/dp_12"
+            android:src="@drawable/icon_search_delete" />
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:id="@+id/mFlowTag"
+            android:layout_below="@id/mIvDelete"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:layout_height="wrap_content">
+
+        </com.hn.library.recycler.HnMeaRecyclerView>
+
+    </RelativeLayout>
+
+
+    <TextView
+        style="@style/comm_text"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="14sp"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:text="@string/search_result"/>
+
+    <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mLoading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:isFirstVisible="true">
+
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/mRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+</LinearLayout>

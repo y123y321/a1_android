@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mLoadingLayout"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/main_color"
+    app:isFirstVisible="true">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:id="@+id/llRootView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/main_color"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:paddingLeft="@dimen/design_margin"
+                android:paddingRight="@dimen/design_margin"
+                android:paddingTop="@dimen/design_margin"
+                android:paddingBottom="@dimen/design_margin_top"
+                android:background="@drawable/shape_white_radius_12">
+                <TextView
+                    android:id="@+id/tv"
+                    style="@style/comm_text"
+                    android:layout_marginBottom="@dimen/design_margin"
+                    android:text="标签" />
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_toRightOf="@id/tv"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:layout_alignBaseline="@id/tv"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:layout_marginBottom="@dimen/design_margin"
+                    android:text="（至少选择三个）" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv"
+                    android:id="@+id/mRecycler"/>
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:background="@drawable/shape_white_radius_12"
+                android:layout_height="150dp"
+                android:padding="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                >
+                <TextView
+                    style="@style/comm_text"
+                    android:id="@+id/mTvBottom"
+                    android:text=" 展示你的声音，介绍技能相关内容"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerHorizontal="true"
+                    android:includeFontPadding="false"
+                    android:textColor="@color/comm_text_color_black_s" />
+                <TextView
+                    style="@style/comm_text"
+                    android:text="语音介绍"/>
+
+                <TextView
+                    android:id="@+id/mTvNoVoice"
+                    style="@style/comm_text"
+                    android:text="长按录制6-30s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:layout_above="@id/mTvBottom"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="12dp"
+                    android:textColor="@color/comm_text_color_main" />
+
+                <RelativeLayout
+                    android:id="@+id/mRlSkillVoice"
+                    android:layout_width="110dp"
+                    android:layout_height="@dimen/dp_24"
+                    android:layout_marginTop="@dimen/dp_44"
+                    android:layout_marginBottom="@dimen/design_margin"
+                    android:background="@drawable/shape_white_stork_main_max"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/design_margin_top"
+                    android:layout_centerHorizontal="true"
+                    android:paddingRight="@dimen/design_margin_h"
+                    android:visibility="gone">
+
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/mIvVoicePlay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/icon_manito_voice_play" />
+
+                    <com.hn.library.view.image.HnImageView
+                        android:id="@+id/mIvVoiceAnim"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/skill_voice_min_00000" />
+
+                    <TextView
+                        android:id="@+id/mTvLong"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:textColor="@color/main_color_theme"
+                        android:textSize="@dimen/comm_text_size_s"
+                        tools:text="30''" />
+
+                </RelativeLayout>
+
+                <TextView
+                    android:id="@+id/mTvTimeLone"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0''"
+                    android:textColor="@color/comm_text_color_main"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginBottom="-4dp"
+                    android:layout_above="@id/mRlVoiceRecord"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:visibility="visible" />
+
+
+                <RelativeLayout
+                    android:id="@+id/mRlVoiceRecord"
+                    android:layout_width="@dimen/dp_60"
+                    android:layout_height="@dimen/dp_60"
+                    android:layout_marginBottom="-2dp"
+                    android:layout_above="@id/mTvNoVoice"
+                    android:layout_centerHorizontal="true"
+                    android:visibility="visible">
+
+                    <ImageView
+                        android:id="@+id/mIvLayer2"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/shap_skill_record_sound_layer2"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/mIvLayer1"
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/shap_skill_record_sound_layer"
+                        android:visibility="gone" />
+
+                    <ImageView
+                        style="@style/comm_text"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_centerInParent="true"
+                        android:src="@drawable/icon_skill_auth_record" />
+                </RelativeLayout>
+
+            </RelativeLayout>
+
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:padding="@dimen/design_margin"-->
+<!--                android:orientation="vertical"-->
+<!--                android:layout_marginTop="@dimen/design_margin"-->
+<!--                android:background="@drawable/shape_white_radius_12"-->
+<!--                android:paddingRight="@dimen/design_margin">-->
+
+<!--                <TextView-->
+<!--                    style="@style/comm_text"-->
+<!--                    android:text="文字介绍" />-->
+
+<!--                <com.hn.library.view.HnInputEditTextView-->
+<!--                    android:id="@+id/mTvWordIntro"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:background="@null"-->
+<!--                    android:gravity="top"-->
+<!--                    android:minHeight="@dimen/dp_76"-->
+<!--                    android:text="阿萨德苦辣都看了阿萨德家楼上的ad加速度ad阿里斯顿爱丽丝打阿萨德"-->
+<!--                    android:maxLength="40"-->
+<!--                    android:textSize="@dimen/comm_text_size"-->
+<!--                    android:hint="介绍一下自己吧～"-->
+<!--                    android:layout_marginTop="@dimen/dp_12"-->
+<!--                    android:lineSpacingExtra="4dp"-->
+<!--                    android:textColor="@color/comm_text_color_black_hs"-->
+<!--                    android:textColorHint="@color/comm_text_color_black_s" />-->
+<!--                <TextView-->
+<!--                    android:id="@+id/mTvRemarkNum"-->
+<!--                    style="@style/comm_text"-->
+<!--                    android:layout_marginTop="@dimen/design_margin_s"-->
+<!--                    android:text="0/40"-->
+<!--                    android:layout_gravity="right"-->
+<!--                    android:textColor="@color/comm_text_color_black_s"-->
+<!--                    android:textSize="@dimen/comm_text_size_s" />-->
+<!--            </LinearLayout>-->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_40"
+                style="@style/comm_text"
+                android:layout_marginLeft="@dimen/dp_70"
+                android:layout_marginRight="@dimen/dp_70"
+                android:layout_marginTop="@dimen/def_height"
+                android:layout_marginBottom="@dimen/dp_40"
+                android:id="@+id/mTvSave"
+                android:textStyle="bold"
+                android:text="提交审核"
+                android:textColor="@color/comm_text_color_white"
+                android:gravity="center"
+                android:background="@drawable/shape_main_max"
+                />
+
+
+        </LinearLayout>
+
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

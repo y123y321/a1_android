@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvLv"
+        android:layout_width="@dimen/dp_30"
+        android:layout_height="@dimen/design_margin"
+        android:src="@drawable/molive_icon_wealth_lv_1" />
+
+    <TextView
+        android:id="@+id/mTvExp"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:text="500"
+        android:textSize="11sp" />
+</LinearLayout>

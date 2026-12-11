@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <objectAnimator
+        android:propertyName="translationY"
+        android:valueFrom="0dp"
+        android:valueTo="800dp"
+        android:duration="@integer/card_flip_time_full"
+        android:interpolator="@android:interpolator/accelerate_decelerate" />
+</set>

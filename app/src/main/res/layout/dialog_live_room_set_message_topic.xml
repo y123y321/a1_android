@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/live_room_set_dialog_topic_bg"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_44"
+            android:background="@color/main_item_bg"
+            android:text="房间话题"
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/comm_text_color_black"
+            android:gravity="center"
+            android:layout_centerInParent="true"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="取消"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/sp_14"
+            android:gravity="center"
+            android:layout_alignParentStart="true"
+            android:id="@+id/tvCancel"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="确定"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/sp_14"
+            android:gravity="center"
+            android:layout_alignParentEnd="true"
+            android:id="@+id/tvSure"
+            />
+    </RelativeLayout>
+
+
+    <EditText
+        android:id="@+id/mEtContent"
+        android:layout_width="match_parent"
+        android:layout_height="128dp"
+        android:background="@color/white"
+        android:gravity="top"
+        android:hint="请输入话题内容"
+        android:padding="@dimen/design_margin"
+        android:textColor="@color/comm_text_color_black"
+        android:textColorHint="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size" />
+
+    <TextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:layout_gravity="right"
+        android:gravity="right"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:textSize="@dimen/comm_text_size"
+        android:text="0/500字"
+        android:textColor="@color/comm_text_color_black" />
+
+</LinearLayout>

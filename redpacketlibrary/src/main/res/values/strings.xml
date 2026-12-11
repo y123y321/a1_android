@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="to_realname">去认证</string>
+    <string name="send_redpacket">发红包</string>
+    <string name="redpacker_serve_num">手续费约 %1s %2s</string>
+</resources>

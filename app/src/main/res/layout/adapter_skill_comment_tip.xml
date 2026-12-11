@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/comm_text"
+    android:id="@+id/mTvTip"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin"
+    tools:text="阿斯顿几啊"
+    android:paddingTop="@dimen/design_margin_h"
+    android:paddingBottom="@dimen/design_margin_h"
+    android:background="@drawable/select_skill_edit_tag_bg"
+    android:textColor="@drawable/select_white_black_s_color"
+    android:gravity="center"
+    android:textSize="@dimen/comm_text_size_s">
+
+</TextView>

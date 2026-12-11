@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge>
+
+    <com.hn.library.view.group.KeyboardLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/mKeyBoard"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/shape_white_radius_12">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/design_margin_top"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/design_margin"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="*"
+                        android:textColor="@color/comm_text_color_red"
+                        android:textSize="20sp" />
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/design_margin_top"
+                        android:text="请描述您遇到的问题（最多输入150字）"
+                        android:textColor="@color/comm_text_color_black_s"
+                        android:textSize="@dimen/comm_text_size" />
+
+
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/mEtReason"
+                    android:layout_width="match_parent"
+                    android:layout_height="108dp"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:background="@null"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:gravity="left|top"
+                    android:maxLength="150"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textColorHint="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size"
+                    android:visibility="visible" />
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/design_margin"
+                    android:text="@string/report_reson_image_max_four"
+                    android:textColor="@color/comm_text_color_black_s" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/mImageRecycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/design_margin"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/design_margin"
+                    android:layout_marginTop="@dimen/design_margin">
+
+                </androidx.recyclerview.widget.RecyclerView>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_margin="16dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/shape_white_radius_12">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="*"
+                    android:textColor="@color/comm_text_color_red"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/mEtPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin_top"
+                    android:background="@null"
+                    android:hint="您的联系方式（请填写QQ/手机号/邮箱）"
+                    android:singleLine="true"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textColorHint="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size"
+                    android:visibility="visible" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+
+                android:id="@+id/mTvCommit"
+                android:layout_width="240dp"
+                android:layout_height="@dimen/dp_40"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="@dimen/def_height"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:background="@drawable/shape_main_button_bg_30"
+                android:gravity="center"
+                android:text="提交反馈"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </com.hn.library.view.group.KeyboardLayout>
+</merge>

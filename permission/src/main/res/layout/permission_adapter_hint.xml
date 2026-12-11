@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    tools:ignore="MissingDefaultResource">
+    <TextView
+        android:id="@+id/mTvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:singleLine="false"
+        android:textColor="#222222"
+        android:lineSpacingExtra="4dp"
+        android:textSize="14sp"
+        tools:text="兑换100确定兑换1000音次元币？" />
+
+    <TextView
+        android:id="@+id/mTvContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:singleLine="false"
+        android:textColor="#999999"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginTop="8dp"
+        android:textSize="12sp"
+        tools:text="兑换1000音次元币？是否确定兑换1000音次元币？是否确定兑换1000音次元币？是否确定兑换1000音次元币？是否确定兑换1000音次元币？" />
+
+
+</LinearLayout>

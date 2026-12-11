@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="84dp"
+        android:layout_height="wrap_content">
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGASpeak"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            fresco:autoPlay="true"
+            fresco:clearsAfterStop="true"
+            fresco:loopCount="0" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHost"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="fitCenter"
+            fresco:failureImage="@drawable/icon_room_mic_anchor"
+            fresco:failureImageScaleType="fitCenter"
+            fresco:placeholderImageScaleType="fitCenter"
+            fresco:placeholderImage="@drawable/icon_room_mic_anchor"
+            fresco:roundAsCircle="true" />
+
+        <TextView
+            android:id="@+id/mTvHostTimeCount"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_60"
+            android:layout_height="@dimen/dp_60"
+            android:layout_centerInParent="true"
+            android:background="@drawable/shape_black_t80_round"
+            android:gravity="center"
+            android:text="180s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+             />
+
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_centerInParent="true"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false" />
+
+
+        <pl.droidsonroids.gif.GifImageView
+            android:id="@+id/mIvMicHostEmoji"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_centerInParent="true"
+            android:scaleType="centerInside"
+             />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvMicHostMagical"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvCloseHostMic"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="14dp"
+            android:layout_marginRight="14dp"
+            android:src="@drawable/icon_room_close_mic"
+           />
+
+    </com.hn.library.view.group.HnSquareLayout>
+
+</LinearLayout>

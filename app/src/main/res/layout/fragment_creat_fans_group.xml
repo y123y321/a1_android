@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/rlHead"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/shape_white_radius_12"
+        android:visibility="gone">
+
+        <!--        <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/ivMyHeader"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16dp"
+                    app:actualImageScaleType="centerCrop"
+                    app:roundAsCircle="true" />-->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16dp"
+            android:text="粉丝团名称"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/sp_14" />
+
+
+        <TextView
+            android:id="@+id/tvSettingName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:drawableRight="@drawable/icon_arrow_end_gray"
+            android:drawablePadding="4dp"
+            android:paddingStart="16dp"
+            android:paddingTop="5dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="5dp"
+            android:text="点击输出粉丝团名称"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="14sp" />
+
+        <!--        <TextView
+                    android:id="@+id/tvMyFansName"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_toStartOf="@+id/tvSettingName"
+                    android:layout_toEndOf="@+id/ivMyHeader"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:singleLine="true"
+                    android:text="Tt.安静安静安静安静安静安静安静"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="14sp" />-->
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlFoot"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_alignParentBottom="true"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tttttt"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="16dp"
+            android:gravity="center_vertical"
+            android:text="粉丝榜"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_toEndOf="@+id/tttttt"
+            android:gravity="center_vertical"
+            android:text="（关闭后别人不可查看粉丝成员）"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp" />
+
+        <ImageView
+            android:id="@+id/ivOpenOrClose"
+            android:layout_width="46dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/select_open_or_close" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/llMiddle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/rlFoot"
+        android:layout_below="@+id/rlHead"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/shape_white_radius_12"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvFansNum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="粉丝列表（0人）"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="14sp" />
+
+        <com.hn.library.loadstate.HnLoadingLayout
+            android:id="@+id/loading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:isFirstVisible="true">
+
+            <com.hn.library.refresh.PtrClassicFrameLayout
+                android:id="@+id/mRefresh"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="6dp"
+                app:ptr_mode="refresh">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvFansList"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </com.hn.library.refresh.PtrClassicFrameLayout>
+
+        </com.hn.library.loadstate.HnLoadingLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvNoFansGroup"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="开播后才能创建粉丝团哦~"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="visible" />
+
+</RelativeLayout>

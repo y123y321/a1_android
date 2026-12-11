@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:id="@+id/mLlBg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="76dp"
+        android:visibility="invisible"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <androidx.cardview.widget.CardView
+            android:layout_width="@dimen/dp_30"
+            android:layout_height="@dimen/dp_30"
+            android:layout_marginStart="@dimen/dp_24"
+            app:cardBackgroundColor="@android:color/transparent"
+            app:cardCornerRadius="15dp"
+            app:cardElevation="0dp"
+            app:cardPreventCornerOverlap="false">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                app:placeholderImageScaleType="centerCrop"
+                app:placeholderImage="@drawable/icon_def_place_one"
+                app:failureImageScaleType="centerCrop"
+                app:failureImage="@drawable/icon_def_place_one"
+                app:roundAsCircle="true"
+                app:actualImageScaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+        <include
+            android:layout_marginStart="@dimen/design_margin_top"
+            layout="@layout/layout_user_level_and_medal_new"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            style="@style/comm_text"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/comm_text_color_white"
+            tools:text="asadksdadjadj"
+            android:id="@+id/mTvName"
+            tools:ignore="RtlSymmetry" />
+        <Space
+            android:layout_width="60dp"
+            android:layout_height="0dp"/>
+    </LinearLayout>
+
+
+
+</RelativeLayout>

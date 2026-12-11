@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_radius_12_top">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:id="@+id/rltitle">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/ivBack"
+            android:src="@drawable/icon_black_back"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="绑定手机号码"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="16sp"
+            android:layout_centerInParent="true" />
+
+    </RelativeLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="短信已发送到********"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="14sp"
+        android:layout_below="@+id/rltitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:id="@+id/tvVerifyHint" />
+
+    <com.hn.library.view.edit.SplitEditText
+        android:id="@+id/splitEditText"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:inputType="number"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/comm_text_color_black"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_below="@+id/tvVerifyHint"
+        app:setFakeBoldText="true"
+        app:setBorderStyle="box"
+        app:setTextStyle="plain_text"
+        app:setBoxBackgroundColor="#0c999999"
+        app:setBorderColor="#0c999999"
+        app:setInputBorderColor="#0c999999"
+        app:setBorderCornerRadius="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="14sp"
+        android:layout_below="@+id/splitEditText"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="32dp"
+        android:layout_marginTop="32dp"
+        android:id="@+id/tvTimeCount" />
+
+
+</RelativeLayout>

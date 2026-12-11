@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/icon_chat_match_bg"
+    android:id="@+id/rlRoot">
+
+<!--    <com.yuyin.live.widget.fastmatch.TtFastMatchView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:layout_marginTop="60dp"-->
+<!--        android:id="@+id/ttFastView"/>-->
+
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@+id/mSVGAAnim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        app:autoPlay="true"
+        app:clearsAfterStop="true"
+        app:loopCount="0" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_fast_match_fail"
+            android:layout_marginBottom="34dp"
+            android:id="@+id/ivFastMatchFail"
+            android:visibility="gone"
+            />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="108dp"
+            android:layout_height="108dp"
+            android:layout_marginBottom="28dp"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="54dp"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvMatchHead"
+                android:layout_width="108dp"
+                android:layout_height="108dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/icon_def_head_max"
+                android:visibility="gone"
+                app:actualImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            style="@style/comm_text"
+            android:textSize="@dimen/comm_title_text_size"
+            android:textColor="@color/comm_text_color_black"
+            android:layout_marginBottom="8dp"
+            android:textStyle="bold"
+            android:id="@+id/mTvState"
+            android:text="匹配中"/>
+        <TextView
+            style="@style/comm_text"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/comm_text_color_black_s"
+            android:id="@+id/mTvHint"
+            android:text="正在为你寻找合拍的好友，请耐心等候哦~"/>
+
+        <com.coorchice.library.SuperTextView
+            style="@style/comm_text"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:textColor="@color/comm_text_color_white"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/shape_main_max_radius_20"
+            android:id="@+id/mTvCancel"
+            android:gravity="center"
+            android:visibility="gone"
+            app:stv_solid="@color/transparent"
+            app:stv_corner="@dimen/design_margin_top"
+            app:stv_stroke_color="@color/comm_text_color_white"
+            android:text="@string/cancel"/>
+
+        <Space
+            android:layout_width="30dp"
+            android:layout_height="@dimen/dp_30" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_bg_fast_match_bottom"
+        android:layout_alignParentBottom="true"
+        android:scaleType="fitXY"
+        />
+    
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="158dp"
+        android:layout_height="158dp"
+        android:id="@+id/ivGifP"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="108dp"
+        app:actualImageScaleType="centerCrop"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_fast_match_close"
+        android:padding="10dp"
+        android:layout_marginEnd="6dp"
+        android:layout_marginTop="40dp"
+        android:layout_alignParentEnd="true"
+        android:id="@+id/mIvFinish"/>
+
+</RelativeLayout>

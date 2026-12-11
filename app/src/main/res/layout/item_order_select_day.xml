@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="@dimen/dp_48"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:orientation="horizontal"
+	android:gravity="center">
+    
+	<TextView 
+	    android:id="@+id/tempValue"
+	    android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+	    android:gravity="center"
+	    android:textColor="@color/comm_text_color_black"
+		tools:text="2006"
+	    />
+	<TextView
+		android:layout_marginLeft="4dp"
+		android:id="@+id/mTvWeek"
+		android:textSize="@dimen/comm_text_size_sh"
+		android:background="@drawable/shape_order_select_time_select"
+		tools:text="周四"
+		android:textColor="@color/comm_text_color_main"
+		android:gravity="center"
+		android:layout_width="@dimen/dp_32"
+		android:layout_height="@dimen/design_margin"/>
+
+
+</LinearLayout>

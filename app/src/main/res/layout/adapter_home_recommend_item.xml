@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/llRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="5dp"
+    android:paddingVertical="8dp"
+    android:layout_marginHorizontal="2dp"
+    android:layout_marginVertical="8dp"
+    android:orientation="vertical"
+    app:bl_corners_radius="10dp"
+    app:bl_solid_color="#1B1B1D">
+
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            fresco:cardBackgroundColor="@color/transparent"
+            fresco:cardCornerRadius="11dp"
+            fresco:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvImgLive"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:fadeDuration="300"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:roundAsCircle="false"
+                fresco:roundedCornerRadius="10dp" />
+        </androidx.cardview.widget.CardView>
+
+        <ImageView
+            android:id="@+id/mIvImgGifLive"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="gone" />
+
+        <!--        <ImageView
+                    android:id="@+id/ivRankTop"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_margin="@dimen/dp_2"
+                    android:src="@drawable/icon_party_home_hot_1"
+                    android:visibility="gone" />-->
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivTagType"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_44"
+            android:layout_height="@dimen/design_margin"
+            android:layout_margin="4dp"
+            android:layout_alignParentLeft="true"
+            fresco:placeholderImage="@drawable/icon_home_room_type_def"
+            fresco:placeholderImageScaleType="centerCrop" />
+
+
+        <TextView
+            android:id="@+id/tvHotValue"
+            style="@style/comm_text"
+            android:layout_height="14dp"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:layout_margin="4dp"
+            android:drawableStart="@drawable/icon_home_hot_value_gif_red"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:paddingHorizontal="3dp"
+            android:textColor="@color/comm_text_color_white"
+            android:textStyle="bold"
+            android:textSize="11sp"
+            tools:text="89" />
+
+    </com.hn.library.view.group.HnSquareLayout>
+
+    <TextView
+        android:id="@+id/mTvNameLive"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:textSize="@dimen/comm_text_size"
+        tools:text="酒馆FM 做你的喵" />
+
+</LinearLayout>

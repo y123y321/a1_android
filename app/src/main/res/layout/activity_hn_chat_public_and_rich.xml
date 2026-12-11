@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/icon_public_chat_bg"
+    >
+<!--    android:fitsSystemWindows="true"-->
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mViewTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:viewAspectRatio="3.26"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_publicchattoptitle"/>
+    <RelativeLayout
+        android:id="@+id/iv_title"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_white_back"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="13dp"
+            android:padding="6dp"/>
+
+        <com.hn.library.tab.SlidingTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_centerInParent="true"
+            app:tl_divider_color="@color/transparent"
+            app:tl_divider_padding="16dp"
+            app:tl_indicator_color="#8B55FF"
+            app:tl_indicator_corner_radius="5dp"
+            app:tl_indicator_height="3dp"
+            app:tl_indicator_width="@dimen/dp_14"
+            app:tl_indicator_width_equal_title="false"
+            app:tl_tab_padding="@dimen/dp_12"
+            app:tl_tab_space_equal="false"
+            app:tl_textBold="BOTH"
+            app:tl_textSelectColor="@color/comm_text_color_black"
+            app:tl_textUnselectColor="@color/comm_text_color_black_hs"
+            app:tl_textsize="@dimen/comm_text_size_h"
+            app:tl_underline_color="@color/transparent"
+            app:tl_underline_height="5dp"
+            android:visibility="gone"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:layout_width="wrap_content"
+            android:layout_height="21dp"
+            app:viewAspectRatio="4"
+            app:placeholderImageScaleType="fitCenter"
+            android:layout_centerInParent="true"
+            app:placeholderImage="@drawable/icon_publicchat_title"/>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s"
+            android:src="@drawable/icon_question_gray"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp"
+            android:id="@+id/ivQuestion"
+            android:visibility="gone"
+            />
+
+    </RelativeLayout>
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_below="@id/iv_title"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</RelativeLayout>

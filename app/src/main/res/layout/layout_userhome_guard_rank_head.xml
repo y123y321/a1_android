@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="@dimen/design_margin">
+
+
+        <LinearLayout
+            android:id="@+id/mLlRankTwo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:layout_gravity="center"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="27.5dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImgTwo"
+                        android:layout_width="55dp"
+                        android:layout_height="55dp"
+                        app:actualImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_plaf_one_2" />
+
+            </FrameLayout>
+
+
+            <TextView
+                android:id="@+id/mTvNameTwo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:layout_marginRight="@dimen/design_margin_top"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="刻录机的卡萨量较大" />
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumTwo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_2"
+                android:drawableLeft="@drawable/icon_user_home_guard_price"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:orientation="horizontal">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvMedal2"
+                    android:layout_width="23.5dp"
+                    android:layout_height="@dimen/dp_18"
+                    android:visibility="gone"
+                    android:scaleType="fitCenter"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    app:actualImageScaleType="fitCenter"
+                    app:failureImageScaleType="fitCenter"
+                    app:placeholderImageScaleType="fitCenter"
+                    app:roundAsCircle="false"
+                    />
+                <ImageView
+                    android:id="@+id/mIvRichLv2"
+                    style="@style/comm_level"
+                    android:scaleType="fitCenter"
+                    android:layout_width="@dimen/dp_24"
+                    android:layout_height="@dimen/dp_12"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:src="@drawable/molive_icon_charm_lv_1" />
+
+                <ImageView
+                    android:id="@+id/mIvCharmLv2"
+                    style="@style/comm_level"
+                    android:layout_width="@dimen/dp_24"
+                    android:layout_height="@dimen/dp_12"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_wealth_lv_1" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlRankOne"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_weight="1.2"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="61dp"
+                    android:layout_height="61dp"
+                    android:layout_gravity="center"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="31.5dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImgOne"
+                        android:layout_width="61dp"
+                        android:layout_height="61dp"
+                        app:actualImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_plaf_one_1" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/mTvNameOne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:layout_marginRight="@dimen/design_margin_top"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="刻录机的卡萨量较大" />
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumOne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:singleLine="true"
+                android:layout_marginTop="@dimen/dp_2"
+                android:drawableLeft="@drawable/icon_user_home_guard_price"
+                android:text="0"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:id="@+id/mLlLv"
+                android:orientation="horizontal">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvMedal1"
+                    android:layout_width="23.5dp"
+                    android:layout_height="@dimen/dp_18"
+                    android:visibility="gone"
+                    android:scaleType="fitCenter"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    app:actualImageScaleType="fitCenter"
+                    app:failureImageScaleType="fitCenter"
+                    app:placeholderImageScaleType="fitCenter"
+                    app:roundAsCircle="false"
+                    />
+                <ImageView
+                    android:id="@+id/mIvRichLv1"
+                    style="@style/comm_level"
+                    android:layout_width="@dimen/dp_24"
+                    android:layout_height="@dimen/dp_12"
+                    android:scaleType="fitCenter"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:src="@drawable/molive_icon_charm_lv_1" />
+
+                <ImageView
+                    android:id="@+id/mIvCharmLv1"
+                    android:layout_width="@dimen/dp_24"
+                    android:layout_height="@dimen/dp_12"
+                    style="@style/comm_level"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_wealth_lv_1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlRankThree"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="55dp"
+                    android:layout_height="55dp"
+                    android:layout_gravity="center"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="27.5dp"
+                    app:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImgThree"
+                        android:layout_width="55dp"
+                        android:layout_height="55dp"
+                        app:actualImageScaleType="centerCrop"
+                        app:placeholderImage="@drawable/icon_def_head_max"
+                        app:placeholderImageScaleType="centerCrop"
+                        app:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.view.image.HnImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_plaf_one_3" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/mTvNameThree"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:layout_marginRight="@dimen/design_margin_top"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:singleLine="true"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="刻录机的卡萨量较大" />
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvNumThree"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="0"
+                android:layout_marginTop="@dimen/dp_2"
+                android:drawableLeft="@drawable/icon_user_home_guard_price"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s" />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/design_margin_top"
+                android:orientation="horizontal">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvMedal3"
+                    android:layout_width="23.5dp"
+                    android:layout_height="@dimen/dp_18"
+                    android:visibility="gone"
+                    android:scaleType="fitCenter"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    app:actualImageScaleType="fitCenter"
+                    app:failureImageScaleType="fitCenter"
+                    app:placeholderImageScaleType="fitCenter"
+                    app:roundAsCircle="false"
+                    />
+                <ImageView
+                    android:id="@+id/mIvRichLv3"
+                    style="@style/comm_level"
+                    android:scaleType="fitCenter"
+                    android:layout_width="@dimen/dp_24"
+                    android:layout_height="@dimen/dp_12"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:src="@drawable/molive_icon_charm_lv_1" />
+
+                <ImageView
+                    android:id="@+id/mIvCharmLv3"
+                    style="@style/comm_level"
+                    android:layout_width="@dimen/dp_24"
+                    android:layout_height="@dimen/dp_12"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_wealth_lv_1" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+    <View
+        android:id="@+id/mViewLine"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_marginTop="@dimen/dp_20"
+        android:background="@drawable/shape_white_radius_6_top" />
+
+</LinearLayout>

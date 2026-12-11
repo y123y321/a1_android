@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.hn.library.refresh.PtrClassicFrameLayout
+        android:id="@+id/mRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginEnd="16dp"
+        app:ptr_mode="refresh">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rvFansList"
+            android:overScrollMode="never"/>
+    </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="团长隐藏了粉丝团成员"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:id="@+id/tvFansGroupHide"
+        android:visibility="gone"
+        />
+
+</RelativeLayout>

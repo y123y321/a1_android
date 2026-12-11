@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:orientation="vertical"
+                android:clipChildren="false"
+              android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+              android:layout_height="match_parent">
+
+     <com.hn.library.banner.mzbanner.CustomViewPager
+         android:id="@+id/mzbanner_vp"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:clipChildren="false"
+         android:layout_marginLeft="@dimen/dp_40"
+         android:layout_marginRight="@dimen/dp_40"
+         android:padding="0.5dp"
+         >
+
+     </com.hn.library.banner.mzbanner.CustomViewPager>
+
+    <ImageView
+        android:id="@+id/iv_normal_bg_stroke"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="@dimen/dp_40"
+        android:layout_marginRight="@dimen/dp_40"
+        android:background="@drawable/heartbeat_stroke_normal"
+        android:visibility="gone" />
+
+     <RelativeLayout
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:layout_alignParentBottom="true"
+         android:layout_marginBottom="@dimen/dp_10"
+         >
+         <LinearLayout
+             android:id="@+id/banner_indicator_container"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:orientation="horizontal"
+             android:layout_centerHorizontal="true"
+             />
+     </RelativeLayout>
+</RelativeLayout>

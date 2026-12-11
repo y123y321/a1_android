@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_20_top"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/design_margin">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:layout_marginTop="@dimen/dp_10">
+
+        <TextView
+            android:id="@+id/mTvCancel"
+            style="@style/comm_text"
+            android:padding="@dimen/design_margin_s"
+            android:text="@string/cancel"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_centerInParent="true"
+            android:text="选择购买技能"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_alignParentRight="true"
+            android:padding="@dimen/design_margin_s"
+            android:text="@string/sure"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="@dimen/comm_text_size_h" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+       android:visibility="gone"
+        android:text="@string/available_coupon"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_height="200dp"
+        app:isFirstVisible="true">
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+</LinearLayout>

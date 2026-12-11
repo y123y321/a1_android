@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="200dp"
+    android:layout_height="120dp"
+    android:background="@drawable/icon_collocet_room_hint_bg"
+    android:orientation="horizontal"
+    android:paddingBottom="@dimen/design_margin_s">
+
+    <TextView
+        android:id="@+id/mTvCollectRoom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/btn_icon_collect"
+        android:gravity="center"
+        android:textSize="@dimen/comm_text_size_s" />
+</RelativeLayout>

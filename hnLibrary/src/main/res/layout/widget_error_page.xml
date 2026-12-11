@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/error_img"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        app:actualImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_empty"/>
+
+    <TextView
+        android:id="@+id/error_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="@dimen/dp_40"
+        android:textColor="@color/comm_text_color_black_s" />
+
+    <TextView
+        android:id="@+id/error_reload_btn"
+        android:layout_width="140dp"
+        android:layout_height="@dimen/dp_36"
+        android:background="@drawable/verify_shape_main"
+        android:clickable="true"
+        android:gravity="center"
+        android:text="@string/again_get_data"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp" />
+
+</LinearLayout>

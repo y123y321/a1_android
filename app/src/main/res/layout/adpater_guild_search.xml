@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_marginVertical="@dimen/dp_12">
+
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="60dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        app:actualImageScaleType="centerCrop"
+        app:failureImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="false"
+        app:roundedCornerRadius="@dimen/design_margin_h" />
+
+    <TextView
+        android:id="@+id/tvName"
+        style="@style/comm_text"
+        android:text="这里是公会名称"
+        android:textSize="16sp" />
+
+    <androidx.legacy.widget.Space
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="0dp" />
+    <RelativeLayout
+        android:layout_width="54dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:visibility="visible">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="visible"
+            app:actualImageScaleType="centerCrop"
+            app:failureImageScaleType="centerCrop"
+            app:placeholderImageScaleType="centerCrop"
+            app:roundAsCircle="false" />
+
+
+
+        <TextView
+            android:id="@+id/tvNameLogo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/dp_10"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="8sp"
+            android:visibility="visible"
+            tools:text="等级名称" />
+    </RelativeLayout>
+
+</LinearLayout>

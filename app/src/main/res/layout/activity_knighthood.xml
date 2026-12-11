@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tl="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_36"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:layout_marginRight="@dimen/design_margin_s"
+        tl:tl_divider_color="@color/transparent"
+        tl:tl_divider_padding="16dp"
+        tl:tl_indicator_color="#FDDFBD"
+        tl:tl_indicator_corner_radius="4dp"
+        tl:tl_indicator_height="0dp"
+        tl:tl_indicator_width="@dimen/design_margin"
+        tl:tl_indicator_width_equal_title="false"
+        tl:tl_tab_padding="@dimen/dp_12"
+        tl:tl_tab_space_equal="false"
+        tl:tl_textSelectColor="#FDDFBD"
+        tl:tl_textUnselectColor="#938777"
+        tl:tl_textsize="@dimen/comm_text_size_h"
+        tl:tl_underline_color="@color/transparent"
+        tl:tl_underline_height="4dp" />
+
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/design_margin_top" />
+
+
+</LinearLayout>

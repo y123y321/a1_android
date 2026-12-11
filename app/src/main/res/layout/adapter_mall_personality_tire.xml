@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/design_margin"
+    android:orientation="vertical">
+    <RelativeLayout
+        android:id="@+id/mRlFrame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:layout_marginBottom="@dimen/design_margin_h"
+        >
+
+        <TextView
+            android:id="@+id/mTvTitle"
+            style="@style/comm_text"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:drawableBottom="@drawable/icon_mall_integral_type_bg"
+            android:drawablePadding="-23dp"
+            android:gravity="center"
+            android:text="@string/integral_frame"
+            android:textStyle="bold"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            android:id="@+id/mTvFrameMore"
+            style="@style/comm_text"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/dp_12"
+            android:drawablePadding="-23dp"
+            android:gravity="center"
+            android:padding="@dimen/design_margin_top"
+            android:text="@string/look_more"
+            android:textColor="@color/comm_text_color_black_s" />
+
+    </RelativeLayout>
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvHint"
+        android:text="进行中"
+        android:textSize="@dimen/comm_text_size_h"
+        android:layout_marginLeft="@dimen/design_margin"
+        />
+    <com.hn.library.recycler.HnMeaRecyclerView
+        android:id="@+id/mRecyclerFrame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10">
+
+    </com.hn.library.recycler.HnMeaRecyclerView>
+
+</LinearLayout>

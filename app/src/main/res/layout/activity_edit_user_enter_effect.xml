@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="match_parent"
+        android:layout_height="148dp"
+        android:layout_margin="@dimen/design_margin"
+        android:background="@drawable/shape_f0_6_bg">
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGAImage"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height"
+            android:visibility="gone"
+            android:layout_centerInParent="true"
+            android:background="#f0f0f0"
+            app:autoPlay="true"
+            app:loopCount="0" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/mRlHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mRlHead"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="我的入场动效" />
+
+    </RelativeLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/mRlHint">
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+
+</RelativeLayout>

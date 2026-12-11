@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginTop="@dimen/design_margin_h"
+    android:layout_marginRight="@dimen/design_margin">
+
+    <TextView
+        android:id="@+id/tvTime"
+        style="@style/comm_text"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dp_48"
+        android:background="@drawable/shape_white_radius_12"
+        android:drawableRight="@drawable/icon_mine_next"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:foreground="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin"
+        android:text="时间段"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSelectedTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="31dp"
+        android:text="近7天"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s"
+        app:layout_constraintBottom_toBottomOf="@id/tvTime"
+        app:layout_constraintRight_toRightOf="@id/tvTime"
+        app:layout_constraintTop_toTopOf="@id/tvTime" />
+
+    <TextView
+        android:id="@+id/tvInfoTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:text="用户基本信息"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTime" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/dp_10"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvInfoTitle">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape_white_radius_12" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

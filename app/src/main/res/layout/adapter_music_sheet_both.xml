@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="61dp">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_music_new_report"
+        android:padding="4dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="12dp"
+        android:id="@+id/ivReport" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_music_new_add"
+        android:layout_toStartOf="@+id/ivReport"
+        android:padding="4dp"
+        android:layout_marginEnd="4dp"
+        android:layout_centerVertical="true"
+        android:id="@+id/ivAdd" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_toStartOf="@+id/ivAdd"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="Thank you for mThankThankThamThankThankTha "
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:id="@+id/tvName" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="上传者：贾斯丁"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp"
+            android:layout_below="@+id/tvName"
+            android:layout_marginTop="8dp"
+            android:id="@+id/tvUploadUsername" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="大小：2M"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp"
+            android:layout_marginTop="8dp"
+            android:layout_below="@+id/tvName"
+            android:layout_toEndOf="@+id/tvUploadUsername"
+            android:layout_marginStart="12dp"
+            android:id="@+id/tvSIZE" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

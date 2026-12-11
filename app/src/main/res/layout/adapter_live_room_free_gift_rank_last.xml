@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_76"
+    android:id="@+id/mRlP"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        android:layout_width="@dimen/dp_24"
+        android:layout_height="match_parent"
+        android:textSize="@dimen/comm_text_size_h"
+        android:layout_centerVertical="true"
+        android:text="1"
+        android:gravity="center"
+        android:id="@+id/mTvRank"
+        android:layout_marginStart="16dp"
+        style="@style/comm_text"/>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:scaleType="centerCrop"
+        android:layout_toEndOf="@id/mTvRank"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        android:layout_marginStart="3dp"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dp_10"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundedCornerRadius="6dp"
+        fresco:roundingBorderWidth="0dp"
+        />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_toEndOf="@id/mIvImg"
+        tools:text="123456561641564615123456561641564615"
+        android:layout_marginBottom="19dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="8dp"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:layout_toStartOf="@+id/tvEndHint"
+        android:id="@+id/mTvRoomHot"/>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_toEndOf="@id/mIvImg"
+        tools:text="用户昵称用户昵称用户昵称用户昵称"
+        android:layout_marginTop="19dp"
+        android:textSize="@dimen/comm_text_size_s"
+        android:id="@+id/mTvRoomName"
+        android:layout_toStartOf="@+id/tvEndHint"
+        android:layout_marginEnd="8dp"/>
+
+
+    <TextView
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:text="用户昵称用户昵称用户昵称"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="12sp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="28dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:id="@+id/tvEnd"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="热度贡献榜首"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="12sp"
+        android:layout_toStartOf="@+id/tvEnd"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="8dp"
+        android:id="@+id/tvEndHint"
+        />
+
+</RelativeLayout>

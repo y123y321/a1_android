@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="261dp"
+    android:layout_height="265dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rlRootView">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_turntable_reward_only_one_bg"
+        android:layout_alignParentBottom="true"
+        android:id="@+id/ivBg"
+        />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="132dp"
+        android:layout_height="132dp"
+        android:layout_centerInParent="true"
+        android:id="@+id/fivGift"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:actualImageScaleType="centerCrop"
+        app:failureImageScaleType="centerCrop"
+        app:roundAsCircle="false"
+        />
+
+    <TextView
+        android:id="@+id/tvGiftNameAndNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/fivGift"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:text="深海恋物语 x1"
+        android:textColor="#82ECFF"
+        android:textSize="12sp" />
+    <TextView
+        android:id="@+id/tvGiftNameCoin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tvGiftNameAndNum"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:text="深海恋物语 x1"
+        android:visibility="gone"
+        android:drawablePadding="@dimen/design_margin_top"
+        android:drawableStart="@drawable/icon_coin_36"
+        android:textColor="#82ECFF"
+        android:textSize="10sp" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_turntable_reward_only_one_title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:id="@+id/ivTitle"/>
+
+</RelativeLayout>

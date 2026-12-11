@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/mIvSplashImg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/icon_splash_bg"
+            />
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="116dp"
+            android:layout_height="129dp"
+            android:scaleType="centerCrop"
+            android:layout_centerInParent="true"
+            />
+    </RelativeLayout>
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:visibility="gone" />
+
+
+    <com.pili.pldroid.player.widget.PLVideoTextureView
+        android:id="@+id/mVideoView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:background="@color/transparent"
+        android:visibility="gone" />
+    <View
+        android:id="@+id/mViewClick"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/transparent" />
+    <LinearLayout
+        android:id="@+id/mLlSkip"
+        android:layout_width="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_margin="@dimen/dp_10"
+        android:padding="@dimen/design_margin_h"
+        android:visibility="gone"
+        android:layout_height="wrap_content">
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvCountDown"
+            android:layout_width="60dp"
+            android:layout_height="20dp"
+            android:gravity="center"
+            android:text="3 跳过"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            fresco:stv_corner="@dimen/dp_40"
+            fresco:stv_solid="#3f000000" />
+    </LinearLayout>
+
+
+</RelativeLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_50">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        style="@style/comm_text"
+        android:drawableRight="@drawable/icon_mine_next"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:text="平台规则"
+        android:id="@+id/mTvContent"
+        android:textSize="@dimen/comm_text_size_h"
+        />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:id="@+id/mline"
+        android:background="@color/main_line_h_bg"
+        />
+</RelativeLayout>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+
+    >
+
+    <LinearLayout
+        android:id="@+id/mLlName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mTvName"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:layout_toRightOf="@id/mIvUserHeadCard"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/mIvGuradType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/design_margin_top"
+            android:scaleType="center"
+            android:src="@drawable/icon_radio_gurad_min_lv_1"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/mIvAdmin"
+            android:layout_width="@dimen/design_margin_lv_w"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_room_service"
+            android:visibility="gone" />
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mIvNewUser"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:scaleType="fitCenter"
+            android:drawableStart="@drawable/icon_new_user_type"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/mIvGoodNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_goodnumber_type"
+            android:visibility="gone" />
+
+       <include layout="@layout/layout_user_level_and_medal"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/mLlName"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@drawable/shape_black_t84_6"
+        style="@style/comm_room_public_padd"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:src="@drawable/icon_room_red_chat_small"
+            android:layout_marginTop="1dp"
+            android:layout_marginRight="@dimen/design_margin_top"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/mTvContent"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:singleLine="false"
+            android:textSize="@dimen/room_public_chat_size"
+            android:textColor="@color/comm_text_color_white"
+            tools:text="市领导卡接收到垃圾啊" />
+    </LinearLayout>
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvUserHeadCard"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginRight="@dimen/design_margin_h"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="16dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.RoomChatAvatarView
+            android:id="@+id/mIvUserHead"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="true" />
+
+    </androidx.cardview.widget.CardView>
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_toRightOf="@id/mIvUserHeadCard"
+        android:includeFontPadding="false"
+        android:singleLine="true"
+        android:textColor="#ccffffff"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="阿斯加德has接口都会" />
+
+</RelativeLayout>

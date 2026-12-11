@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/rl"
+        android:layout_width="match_parent"
+        android:layout_height="301dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/shape_bind_phone_dia_bg">
+
+        <com.hn.library.view.edit.SplitEditText
+            android:id="@+id/splitEditText"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="137dp"
+            android:layout_marginEnd="16dp"
+            android:inputType="number"
+            android:textColor="@color/skill_text_color"
+            app:setBorderColor="#ffffe018"
+            app:setBorderCornerRadius="12dp"
+            app:setBorderStyle="box"
+            app:setBoxBackgroundColor="#fffff9d6"
+            app:setFakeBoldText="true"
+            app:setInputBorderColor="#fffff9d6"
+            app:setTextStyle="plain_text" />
+
+        <TextView
+            android:id="@+id/tvVerifyHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/splitEditText"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="32dp"
+            android:text="短信验证码已发送到 ********"
+            android:textColor="@color/comm_text_color_black_mes"
+            android:textSize="14sp" />
+
+
+        <TextView
+            android:id="@+id/tvTimeCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/splitEditText"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="18dp"
+            android:text=""
+            android:textColor="@color/tab_color_unselect"
+            android:textSize="14sp" />
+    </RelativeLayout>
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/mLoading"
+        android:layout_width="match_parent"
+        android:layout_height="301dp"
+        android:layout_alignParentBottom="true"
+        app:isFirstVisible="true">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/ivBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="10dp"
+                android:padding="10dp"
+                android:src="@drawable/icon_black_back2" />
+
+            <ImageView
+                android:id="@+id/iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/mLoading"
+                android:layout_alignParentEnd="true"
+                android:layout_gravity="end"
+                android:src="@drawable/icon_star_new" />
+
+            <TextView
+                android:id="@+id/tvVerifyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/dp_20"
+                android:text="输入验证码"
+                android:textColor="@color/skill_text_color"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </FrameLayout>
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+</RelativeLayout>

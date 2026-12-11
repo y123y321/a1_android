@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="82dp"
+    android:layout_marginLeft="@dimen/design_margin">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvImgCard"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerVertical="true"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="25dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="@dimen/def_height"
+            android:layout_height="@dimen/def_height"
+            android:scaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_head_max"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_head_max"
+            fresco:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/mTvOperation"
+        style="@style/comm_text"
+        android:layout_width="@dimen/dp_76"
+        android:layout_height="@dimen/dp_30"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/design_margin"
+        android:background="@drawable/shape_main_button_bg_30"
+        android:gravity="center"
+        android:text="@string/room_adminer_set"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        android:layout_toLeftOf="@id/mTvOperation"
+        android:layout_toRightOf="@id/mIvImgCard">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:gravity="center"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:drawableRight="@drawable/icon_gril_single"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="@string/room_adminer_set" />
+
+
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvRichLv"
+            style="@style/comm_level"
+            android:layout_below="@id/mTvName"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:scaleType="fitCenter"
+            android:src="@drawable/molive_icon_charm_lv_1" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvCharmLv"
+            style="@style/comm_level"
+            android:layout_below="@id/mTvName"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_toRightOf="@id/mIvRichLv"
+            android:scaleType="fitCenter"
+            android:src="@drawable/molive_icon_wealth_lv_1" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:layout_alignParentBottom="true"
+        android:background="@color/main_line_h_bg" />
+</RelativeLayout>

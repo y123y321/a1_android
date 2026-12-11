@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_8_top"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="@string/private_msg"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/comm_text_size_h"
+        android:paddingTop="8dp"
+        android:paddingBottom="6dp"/>
+
+    <ViewFlipper
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:flipInterval="3000"
+        android:id="@+id/vfMessage"
+        android:layout_below="@id/mTvName"
+        android:paddingBottom="8dp"
+        android:measureAllChildren="false"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp"
+                android:id="@+id/viewTemp"/>
+            <LinearLayout
+                android:id="@+id/mLlTopMessage"
+                android:layout_width="match_parent"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:background="@drawable/shape_top_msg_bg"
+                android:layout_marginRight="@dimen/design_margin"
+                android:gravity="center_vertical"
+                android:layout_height="@dimen/dp_40"
+                android:layout_below="@+id/viewTemp">
+                <RelativeLayout
+                    android:layout_width="@dimen/dp_48"
+                    android:background="@drawable/shape_gradient_message_top_bg"
+                    android:layout_height="match_parent">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerInParent="true"
+                        app:cardBackgroundColor="@color/transparent"
+                        app:cardCornerRadius="15dp"
+                        app:cardElevation="0dp">
+
+                        <com.hn.library.fresco.FrescoImageView
+                            android:id="@+id/mIvTopUserHead"
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:visibility="gone"
+                            app:actualImageScaleType="centerCrop"
+                            app:roundAsCircle="true" />
+                    </androidx.cardview.widget.CardView>
+                    <ImageView
+                        android:id="@+id/mIvTopNoUser"
+                        android:layout_width="@dimen/dp_30"
+                        android:layout_height="@dimen/dp_30"
+                        android:src="@drawable/icon_home_no_top"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+                <TextView
+                    android:id="@+id/mTvTopUserName"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:text="@string/now_not_top_msg"
+                    style="@style/comm_text"/>
+                <TextView
+                    android:id="@+id/mTvTopUserContent"
+                    android:layout_marginLeft="@dimen/design_margin_h"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:text="@string/now_not_top_msg_hint"
+                    android:textColor="@color/comm_text_color_black_s"
+                    style="@style/comm_text"/>
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@id/mLlTopMessage"
+                android:layout_marginLeft="48dp"
+                android:layout_marginBottom="-8dp"
+                android:src="@drawable/icon_home_chattop_type"/>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp"
+                android:id="@+id/viewTemp2"/>
+            <LinearLayout
+                android:id="@+id/mLlRichMsg"
+                android:layout_width="match_parent"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:background="@drawable/shape_top_msg_bg"
+                android:layout_marginRight="@dimen/design_margin"
+                android:gravity="center_vertical"
+                android:layout_height="@dimen/dp_40"
+                android:layout_below="@+id/viewTemp2">
+                <RelativeLayout
+                    android:layout_width="@dimen/dp_48"
+                    android:background="@drawable/shape_gradient_rich_top_bg"
+                    android:layout_height="match_parent">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerInParent="true"
+                        app:cardBackgroundColor="@color/transparent"
+                        app:cardCornerRadius="15dp"
+                        app:cardElevation="0dp">
+
+                        <com.hn.library.fresco.FrescoImageView
+                            android:id="@+id/ivHeader"
+                            android:layout_width="@dimen/dp_30"
+                            android:layout_height="@dimen/dp_30"
+                            android:visibility="gone"
+                            app:actualImageScaleType="centerCrop"
+                            app:roundAsCircle="true" />
+                    </androidx.cardview.widget.CardView>
+                    <ImageView
+                        android:layout_width="@dimen/dp_30"
+                        android:layout_height="@dimen/dp_30"
+                        android:src="@drawable/icon_home_no_top"
+                        android:layout_centerInParent="true"/>
+                </RelativeLayout>
+
+                <com.hn.library.view.spantext.QMUISpanTouchFixTextView
+                    android:id="@+id/tvRichInfo"
+                    android:layout_marginLeft="@dimen/design_margin_h"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:text="当前还没有人上榜哦~"
+                    android:singleLine="true"
+                    android:ellipsize="end"
+                    android:textColor="@color/comm_text_color_black_s"
+                    style="@style/comm_text"/>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/icon_into"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="9dp"/>
+                </RelativeLayout>
+            </LinearLayout>
+
+            <ImageView
+                android:layout_above="@+id/mLlRichMsg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="48dp"
+                android:layout_marginBottom="-8dp"
+                android:src="@drawable/icon_rich_rank"/>
+        </RelativeLayout>
+
+    </ViewFlipper>
+
+
+
+    <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_below="@id/vfMessage"
+        android:layout_height="match_parent"
+        app:isFirstVisible="true">
+
+        <com.hn.library.refresh.PtrClassicFrameLayout
+            android:id="@+id/ptr_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:ptr_mode="refresh">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/mRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+            </androidx.recyclerview.widget.RecyclerView>
+        </com.hn.library.refresh.PtrClassicFrameLayout>
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+</RelativeLayout>

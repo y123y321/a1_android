@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_24"
+        android:background="@drawable/shape_white_radius_dialog"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/mTvContent"
+            style="@style/comm_text"
+            android:layout_marginHorizontal="@dimen/dp_36"
+            android:layout_marginTop="@dimen/dp_44"
+            android:textSize="@dimen/comm_text_size_h"
+            android:singleLine="false"
+            android:gravity="center"
+            tools:text="请确认以上信息与实名认证相匹配、且信息无误" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginVertical="@dimen/dp_20"
+            android:gravity="center">
+            <com.coorchice.library.SuperTextView
+                style="@style/comm_text"
+                fresco:stv_corner="@dimen/dp_24"
+                android:id="@+id/mTvCancel"
+                fresco:stv_solid="#EB9CF2"
+                fresco:stv_shaderStartColor="#EB9CF2"
+                fresco:stv_shaderEnable="true"
+                fresco:stv_shaderMode="leftToRight"
+                fresco:stv_shaderEndColor="#CE8EFF"
+                android:textColor="@color/comm_text_color_white"
+                android:textStyle="bold"
+                android:text="@string/i_know"
+
+                android:paddingVertical="@dimen/dp_12"
+                android:paddingHorizontal="@dimen/dp_30"/>
+            <com.coorchice.library.SuperTextView
+                style="@style/comm_text"
+                fresco:stv_corner="@dimen/dp_24"
+                android:id="@+id/mTvSure"
+                fresco:stv_solid="#BCAFFF"
+                android:layout_marginStart="@dimen/dp_20"
+                fresco:stv_shaderStartColor="#BCAFFF"
+                fresco:stv_shaderEnable="true"
+                fresco:stv_shaderMode="leftToRight"
+                fresco:stv_shaderEndColor="#9985FF"
+                android:textColor="@color/comm_text_color_white"
+                android:textStyle="bold"
+                android:text="我已确认"
+                android:paddingVertical="@dimen/dp_12"
+                android:paddingHorizontal="@dimen/dp_30"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/icon_withdraw_hint"
+
+        />
+
+</RelativeLayout>

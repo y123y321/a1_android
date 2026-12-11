@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="6dp">
+
+    <TextView
+        android:layout_width="163dp"
+        android:layout_height="20dp"
+        tools:text="Thank you for Loving me"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:id="@+id/tvName"
+        android:layout_centerVertical="true" />
+
+    <ImageView
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:src="@drawable/bbs_selector_green_check_click"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:scaleType="centerInside"
+        android:id="@+id/ivCheck" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvMd5" />
+
+
+</RelativeLayout>

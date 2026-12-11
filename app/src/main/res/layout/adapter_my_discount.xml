@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.HnRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/design_margin_h"
+    android:layout_marginRight="@dimen/design_margin_h"
+    android:layout_marginTop="@dimen/dp_10"
+    android:background="@drawable/icon_discount_bg"
+
+    android:paddingRight="@dimen/design_margin"
+    app:layoutheight="0.32">
+    <TextView
+        android:id="@+id/mtv"
+        style="@style/comm_text"
+        android:text="￥"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_30"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+
+    <TextView
+        android:id="@+id/mTvPrice"
+        style="@style/comm_text"
+        android:layout_alignBaseline="@id/mtv"
+        android:text="10"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/mtv"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="32sp" />
+    <TextView
+        android:id="@+id/mTvTitle"
+        style="@style/comm_text"
+        android:layout_marginLeft="130dp"
+        android:layout_marginTop="@dimen/dp_14"
+        android:text="新人优惠券"
+        android:textSize="@dimen/comm_text_size_h" />
+
+    <TextView
+        android:id="@+id/mTvHint"
+        android:layout_marginLeft="130dp"
+        style="@style/comm_text"
+        android:layout_below="@id/mTvTitle"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:text="不限品种"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <TextView
+        android:id="@+id/mTvTime"
+        style="@style/comm_text"
+        android:layout_marginLeft="130dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp_18"
+        android:text="有效期：2019-10-31 到期"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+
+    <ImageView
+        android:id="@+id/mIvUseType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="22dp"
+        android:src="@drawable/icon_discount_useed" />
+</com.hn.library.view.group.HnRelativeLayout>

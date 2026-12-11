@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:background="@color/main_item_bg">
+
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/dp_20"
+            android:layout_toRightOf="@id/mIvHead"
+            android:text="服务满意度"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecyclerStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:layout_toRightOf="@id/mIvHead" />
+
+        <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/mIvHead"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_56"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/dp_24"
+            android:layout_marginRight="@dimen/dp_20"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="true"
+            fresco:roundWithOverlayColor="@color/main_item_bg"
+            fresco:roundingBorderWidth="0dp" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_marginTop="@dimen/dp_10"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerTip"
+                android:layout_width="match_parent"
+                android:padding="@dimen/dp_12"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_white_radius_8"
+                android:layout_marginBottom="@dimen/dp_10" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:background="@drawable/shape_white_radius_8"
+                android:orientation="vertical"
+                android:layout_height="210dp">
+                <EditText
+                    android:id="@+id/mEdReason"
+                    android:layout_width="match_parent"
+                    android:background="@null"
+                    android:hint="说说你的体验心得，分享给其它小伙伴吧~"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:padding="@dimen/design_margin"
+                    android:gravity="top"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textColorHint="@color/comm_text_color_black_s"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"/>
+                <CheckBox
+                    android:id="@+id/mCbPublic"
+                    style="@style/comm_text"
+                    android:checked="true"
+                    android:paddingRight="@dimen/design_margin_top"
+                    android:button="@drawable/select_check_green"
+                    android:paddingBottom="@dimen/design_margin_top"
+                    android:paddingTop="@dimen/design_margin_top"
+                    android:paddingLeft="@dimen/design_margin_h"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginBottom="@dimen/dp_12"
+                    android:textSize="@dimen/comm_text_size"
+                    android:text="公开评价" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_40"
+                style="@style/comm_text"
+                android:id="@+id/mTvSubmit"
+                android:background="@drawable/shape_gradient_main_max"
+                android:gravity="center"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_marginTop="@dimen/dp_40"
+                android:layout_marginBottom="@dimen/dp_30"
+                android:textColor="@color/comm_text_color_white"
+                android:text="@string/publish"/>
+        </LinearLayout>
+
+
+    </ScrollView>
+
+</LinearLayout>

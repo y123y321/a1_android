@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+<!--    <domain-config cleartextTrafficPermitted="true">-->
+<!--        <domain includeSubdomains="true">fengkongcloud.com</domain>-->
+<!--        <domain includeSubdomains="true">thirdqq.qlogo.cn</domain>-->
+<!--        <domain includeSubdomains="true">thirdwx.qlogo.cn</domain>-->
+<!--        <domain includeSubdomains="true">tiantong-1259630769.cos.ap-guangzhou.myqcloud.com</domain>-->
+<!--        <domain includeSubdomains="true">tiantong-1259630769.picgz.myqcloud.com</domain>-->
+<!--        <domain includeSubdomains="true">sns.whalecloud.com</domain>-->
+
+<!--    </domain-config>-->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

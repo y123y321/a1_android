@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_40"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:visibility="gone"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        style="@style/comm_text"
+        android:text="智能排序"
+        android:layout_weight="0.8"
+        android:layout_width="0dp"
+        android:gravity="left|center_vertical"
+        android:paddingLeft="18dp"
+        android:layout_height="match_parent"
+        android:textColor="@drawable/select_black_blacks_color"
+        android:textSize="@dimen/comm_text_size_s"
+        android:id="@+id/mTvAccompanyRecommend"/>
+
+
+    <com.hn.library.view.edit.HnDrawableRightCenterTextView
+        style="@style/comm_text"
+        android:text="@string/user_sex"
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:drawableEnd="@drawable/select_black_blacks_filter_icon"
+        android:layout_height="match_parent"
+        android:drawablePadding="@dimen/dp_2"
+        android:textColor="@drawable/select_black_blacks_color"
+        android:textSize="@dimen/comm_text_size_s"
+        android:id="@+id/mTvAccompanySex"/>
+
+    <com.hn.library.view.edit.HnDrawableRightCenterTextView
+        style="@style/comm_text"
+        android:text="@string/other"
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:drawableEnd="@drawable/select_black_blacks_filter_icon"
+        android:layout_height="match_parent"
+        android:drawablePadding="@dimen/dp_2"
+        android:textColor="@drawable/select_black_blacks_color"
+        android:textSize="@dimen/comm_text_size_s"
+        android:id="@+id/mTvAccompanyOther"/>
+
+</LinearLayout>

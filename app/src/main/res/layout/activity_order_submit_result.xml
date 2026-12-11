@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin">
+
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="@dimen/dp_56"
+            android:layout_height="@dimen/dp_56"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/dp_12"
+            android:background="@drawable/icon_def_head_max"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundedCornerRadius="@dimen/design_margin_s" />
+
+        <LinearLayout
+            android:id="@+id/mLlPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="22dp"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mTvSkillPrice"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text="30"
+                android:textStyle="bold"
+                android:textColor="@color/comm_text_color_red_s"
+                android:textSize="@dimen/comm_title_text_size"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/mTvCoinName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin_top"
+                android:singleLine="true"
+                android:text="金币/小时"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/mRlName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_marginTop="24dp"
+            android:layout_toLeftOf="@id/mLlPrice"
+            android:layout_toRightOf="@id/mIvImg">
+
+            <com.hn.library.view.edit.HnSkinTextView
+                android:id="@+id/mTvName"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:drawableRight="@drawable/icon_boy_single"
+                android:maxLength="8"
+                android:singleLine="true"
+                android:textSize="@dimen/comm_text_size_h"
+                android:visibility="visible"
+                tools:text="扩散到健康" />
+
+            <TextView
+                android:id="@+id/mTvId"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/mTvName"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:text="ID：88888"
+                android:textColor="@color/comm_text_color_black_s"
+                android:visibility="visible" />
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_radius_12"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:orientation="vertical"
+        android:paddingRight="@dimen/design_margin"
+        android:paddingLeft="@dimen/design_margin">
+
+        <RelativeLayout
+            android:id="@+id/mRlRefundType"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height">
+
+            <TextView
+                style="@style/comm_text"
+                android:text="当前购买技能"
+                android:layout_centerVertical="true"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                android:id="@+id/mTvSkillName"
+                style="@style/comm_text"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:text="英雄联盟" />
+
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:background="@color/main_line_bg" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height">
+
+            <TextView
+                style="@style/comm_text"  android:layout_centerVertical="true"
+                android:text="需完成订单数"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                android:layout_centerVertical="true"
+                android:id="@+id/mTvAllOrderNum"
+                style="@style/comm_text"
+                android:layout_alignParentRight="true"
+                android:text="2（两小时）" />
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:background="@color/main_line_bg" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_centerVertical="true"
+                android:text="已完成订单数"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                android:id="@+id/mTvFinishOrderNum"
+                style="@style/comm_text"
+                android:gravity="center"
+                android:layout_height="match_parent"
+                android:paddingLeft="@dimen/dp_30"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:drawableRight="@drawable/icon_mine_next"
+                android:layout_alignParentRight="true"
+                android:text="2" />
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:background="@color/main_line_bg" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height">
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_centerVertical="true"
+                android:text="未完成订单数"
+                android:textColor="@color/comm_text_color_black_hs" />
+
+            <TextView
+                android:id="@+id/mTvUnFinishOrderNum"
+                style="@style/comm_text"
+                android:gravity="center"
+                android:layout_height="match_parent"
+                android:paddingLeft="@dimen/design_margin"
+                android:layout_alignParentRight="true"
+                android:text="0" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:textSize="@dimen/comm_text_size_s"
+        android:singleLine="false"
+        android:text="请如实填写结果，如恶意填写上述信息，一经核实，将给予封号处罚。"
+        android:textColor="@color/comm_text_color_order_price"/>
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_80"
+        android:background="@color/main_item_bg"
+        android:paddingLeft="@dimen/design_margin"
+        android:paddingRight="@dimen/design_margin">
+
+        <TextView
+            android:id="@+id/allprice"
+            style="@style/comm_text"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:layout_marginTop="@dimen/dp_20"
+            android:text="@string/all_price_mao" />
+
+        <TextView
+            android:id="@+id/mTvAllPrice"
+            style="@style/comm_text"
+            android:layout_alignBaseline="@id/allprice"
+            android:layout_toRightOf="@id/allprice"
+            android:text="0"
+            android:textColor="@color/comm_text_color_order_price"
+            android:textSize="@dimen/comm_text_size_main_title" />
+
+        <TextView
+            android:id="@+id/mTvBottomCoinName"
+            style="@style/comm_text"
+            android:layout_alignBaseline="@id/mTvAllPrice"
+            android:layout_marginLeft="@dimen/design_margin_top"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:layout_marginTop="@dimen/dp_20"
+            android:layout_toRightOf="@id/mTvAllPrice"
+            android:text="金币"
+            android:textColor="@color/comm_text_color_order_price" />
+
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/dp_18"
+            android:text="结果将发给老板核对，核对后不可更改"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <TextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_width="108dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/shape_gradient_main_max"
+            android:gravity="center"
+            android:text="@string/submit"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h" />
+    </RelativeLayout>
+</LinearLayout>

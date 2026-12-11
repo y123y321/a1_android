@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_gradient_room_to_seat"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    style="@style/comm_room_public_padd">
+
+    <TextView
+        style="@style/comm_text"
+        android:text="上麦可以和主播互动哦~"
+        android:drawableLeft="@drawable/icon_notice"
+        android:textColor="@color/comm_text_color_white"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:textSize="@dimen/comm_text_size_s"
+        />
+    <TextView
+        android:id="@+id/mTvToSeatHint"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/design_margin"
+        android:text="立即上麦"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:background="@drawable/shape_white_max"
+        android:layout_marginLeft="@dimen/design_margin_s"
+        android:textColor="#FF56BEFF"
+        android:paddingLeft="@dimen/design_margin_h"
+        android:gravity="center"
+        android:paddingRight="@dimen/design_margin_h"/>
+</LinearLayout>

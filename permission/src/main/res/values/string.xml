@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Copyright 2017 Zhenjie Yan
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<resources>
+    <string name="permission_name_calendar">Calendar</string>
+    <string name="permission_name_camera">Camera</string>
+    <string name="permission_name_contacts">Accounts/Contacts</string>
+    <string name="permission_name_location">Location</string>
+    <string name="permission_name_microphone">Microphone</string>
+    <string name="permission_name_phone">Phone</string>
+    <string name="permission_name_call_log">Call Log</string>
+    <string name="permission_name_sensors">Body Sensors</string>
+    <string name="permission_name_activity_recognition">Activity Recognition</string>
+    <string name="permission_name_sms">SMS</string>
+    <string name="permission_name_storage">Storage</string>
+
+    <string name="permission_requesting">Requesting permissions…</string>
+
+    <string name="permission_name_calendar_title">日历权限申请说明</string>
+    <string name="permission_name_camera_title">相机权限申请说明</string>
+    <string name="permission_name_contacts_title">手机账号/通讯录权限申请说明</string>
+    <string name="permission_name_location_title">位置信息权限申请说明</string>
+    <string name="permission_name_microphone_title">麦克风权限申请说明</string>
+    <string name="permission_name_phone_title">电话权限申请说明</string>
+    <string name="permission_name_call_log_title">通话记录权限申请说明</string>
+    <string name="permission_name_sensors_title">身体传感器权限申请说明</string>
+    <string name="permission_name_activity_recognition_title">健身运动权限申请说明</string>
+    <string name="permission_name_sms_title">短信权限申请说明</string>
+    <string name="permission_name_storage_title">存储空间权限申请说明</string>
+    <string name="permission_name_calendar_content">日历权限申请说明</string>
+    <string name="permission_name_camera_content">为了拍摄照片、视频录制发送的功能目的，需获取摄像头权限，不授权无法使用上述功能。</string>
+    <string name="permission_name_contacts_content">手机账号/通讯录权限申请说明</string>
+    <string name="permission_name_location_content">为了匹配附近的用户，或让附近的用户发现您；需获取位置权限，不授权将影响您上述部分功能。</string>
+    <string name="permission_name_microphone_content">为了发送语音消息、录制语音签名、语音通话、直播间交流的功能目的，需获取麦克风权限，不授权无法使用上述功能</string>
+    <string name="permission_name_phone_content">电话权限申请说明</string>
+    <string name="permission_name_call_log_content">通话记录权限申请说明</string>
+    <string name="permission_name_sensors_content">身体传感器权限申请说明</string>
+    <string name="permission_name_activity_recognition_content">健身运动权限申请说明</string>
+    <string name="permission_name_sms_content">短信权限申请说明</string>
+    <string name="permission_name_storage_content">为了上传头像、发布或保存图片与视频的功能目的，需申请设备存储权限和相机权限，不授权将无法使用上述功能。</string>
+</resources>

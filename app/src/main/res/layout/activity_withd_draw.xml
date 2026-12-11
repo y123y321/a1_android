@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/comm_text"
+                android:text="提现金额"
+                android:textSize="@dimen/comm_text_size_h"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/mTvHintWithDraw"
+                style="@style/comm_text"
+                android:layout_marginStart="@dimen/design_margin_top"
+                android:text="@string/withdraw_money_low"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mLlWithdraw"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:background="@drawable/shape_f5_10"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/design_margin">
+
+
+            <com.hn.library.view.edit.HnEditText
+                android:id="@+id/mEtMoney"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:background="@null"
+                android:drawableLeft="@drawable/icon_withdraw_money"
+                android:drawablePadding="@dimen/design_margin_s"
+                android:gravity="center_vertical"
+                android:hint="@string/withdraw_money_low_hint"
+                android:imeOptions="actionNext"
+                android:inputType="number"
+                android:textColor="@color/comm_text_color_black"
+                android:textColorHint="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_h" />
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_one_half"
+                android:background="#10000000" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_40"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:text="可提现金额" />
+
+                <TextView
+                    android:id="@+id/mTvAllMoney"
+                    style="@style/comm_text"
+                    android:layout_marginStart="@dimen/design_margin_top"
+                    android:text="888.00元" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/mTvAllWithdraw"
+                    style="@style/comm_text"
+                    android:layout_height="match_parent"
+                    android:paddingStart="@dimen/dp_10"
+                    android:text="全部提现"
+                    android:textColor="@color/main_color_theme"
+                    android:textSize="@dimen/comm_text_size" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_32"
+            android:layout_marginTop="@dimen/dp_20"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/comm_text"
+                android:text="提现方式"
+                android:textSize="@dimen/comm_text_size_h"
+                android:textStyle="bold" />
+
+            <androidx.legacy.widget.Space
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/mTvChangeAccount"
+                style="@style/comm_text"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_horizontal"
+                android:drawableStart="@drawable/icon_withdraw_edit"
+                android:drawablePadding="@dimen/design_margin_top"
+                android:gravity="center"
+                android:text="修改提现账号"
+                android:textSize="@dimen/comm_text_size_s" />
+        </LinearLayout>
+
+        <com.hn.library.tab.SegmentTabLayout
+            android:id="@+id/mSlidTab"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="10dp"
+            android:background="@color/transparent"
+            app:tl_bar_color="@color/main_line_bg"
+            app:tl_bar_stroke_color="@color/transparent"
+            app:tl_bar_stroke_width="0dp"
+            app:tl_divider_color="@color/transparent"
+            app:tl_divider_width="0dp"
+            app:tl_indicator_color="@color/main_color_theme"
+            app:tl_indicator_corner_radius="20dp"
+            app:tl_segment_iconMargin="6dp"
+            app:tl_segment_style="STROKE_CORNER"
+            app:tl_tab_space_equal="true"
+            app:tl_textBold="SELECT"
+            app:tl_textSelectColor="@color/main_color_theme"
+            app:tl_textUnselectColor="@color/comm_text_color_black_s"
+            app:tl_textsize="15sp"
+            app:tl_underline_color="@color/transparent"
+            app:tl_underline_height="0dp" />
+
+        <com.hn.library.view.viewpager.SafeViewPager
+            android:id="@+id/mViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="164dp" />
+
+        <LinearLayout
+            android:id="@+id/channelLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:background="@drawable/shape_f5_10"
+            android:orientation="vertical"
+            android:paddingBottom="12dp"
+            android:visibility="gone">
+
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="40dp">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="14dp"
+                    android:text="提现类型"
+                    android:textStyle="bold" />
+            </FrameLayout>
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/dp_10"
+            android:text="提现说明"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp" />
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_10"
+            android:singleLine="false"
+            android:text="@string/with_draw_hint_content"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/mTvCommit"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_48"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginHorizontal="@dimen/dp_48"
+            android:layout_marginTop="@dimen/dp_40"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:text="@string/sure_with_draw"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvWithdrawNum"
+            style="@style/comm_text"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/dp_10"
+            android:text="@string/with_draw_num_1s_3"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:gravity="center">
+
+            <CheckBox
+                android:id="@+id/mCbSelect"
+                style="@style/comm_text"
+                android:button="@null"
+                android:checked="true"
+                android:drawableStart="@drawable/select_withdraw_select"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:paddingTop="@dimen/design_margin_top"
+                android:paddingBottom="@dimen/design_margin_top"
+                android:text="我已阅读并同意"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/mTvRule"
+                style="@style/comm_text"
+                android:paddingTop="@dimen/design_margin_top"
+                android:paddingBottom="@dimen/design_margin_top"
+                android:text="《零工经济合作伙伴协议》"
+                android:textColor="@color/main_color_theme"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height" />
+    </LinearLayout>
+</ScrollView>

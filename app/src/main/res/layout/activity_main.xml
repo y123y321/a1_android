@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E0E0E">
+
+    <ImageView
+        android:id="@+id/mIvMainBg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"
+        android:src="@drawable/icon_discover_bg" />
+
+    <com.hn.library.view.viewpager.HnNoScrollViewPager
+        android:id="@+id/mViewPager"
+        android:layout_below="@+id/mViewTopStatue"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="52dp"
+        android:layout_height="match_parent"
+        />
+
+
+    <!--悬浮按钮-->
+    <LinearLayout
+        android:id="@+id/mLlTab"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_alignParentBottom="true"
+        android:paddingLeft="@dimen/dp_10"
+        android:paddingRight="@dimen/dp_10"
+        android:background="@drawable/main_tab_bg"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <com.hn.library.view.HnHomeTabLayout
+            android:id="@+id/mTabHome"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+        <com.hn.library.view.HnHomeTabLayout
+            android:id="@+id/mTabLive"
+            android:visibility="gone"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+        <com.hn.library.view.HnHomeTabLayout
+            android:id="@+id/mTabParty"
+            android:visibility="visible"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+
+        <com.hn.library.view.HnHomeTabLayout
+            android:id="@+id/mTabMsg"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+        <com.hn.library.view.HnHomeTabLayout
+            android:id="@+id/mTabMine"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+    <!--<View
+        android:id="@+id/mViewLine"
+        style="@style/home_line"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="52dp"
+        android:visibility="visible" />-->
+    <include layout="@layout/layout_redpacket_hint" />
+
+    <include
+        layout="@layout/layout_ear_call_move_view"
+        android:layout_width="85dp"
+        android:layout_height="92dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="60dp" />
+
+
+</RelativeLayout>

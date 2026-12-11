@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="248dp"
+    android:orientation="vertical"
+    android:id="@+id/llRootView"
+    android:background="@drawable/icon_turntable_buy_tool_bg_energy"
+    android:gravity="center_horizontal">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_turntable_buy_tool_title_energy"
+        android:layout_marginTop="21dp"
+        android:id="@+id/ivTitle"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:paddingStart="36dp"
+        android:paddingEnd="36dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="数量"
+            android:textColor="@color/color_turntable_energy_text"
+            android:textSize="14sp"
+            android:layout_centerVertical="true"
+            android:id="@+id/tvNumText"
+            />
+
+        <RelativeLayout
+            android:layout_width="92dp"
+            android:layout_height="28dp"
+            android:background="@drawable/icon_turntable_energy_num_bg"
+            android:layout_alignParentEnd="true"
+            android:id="@+id/rlNum">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_turntable_energy_sub"
+                android:padding="6dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="4dp"
+                android:id="@+id/ivSub"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_turntable_energy_add"
+                android:padding="6dp"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="4dp"
+                android:id="@+id/ivAdd"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:inputType="number"
+                android:layout_centerInParent="true"
+                android:background="@null"
+                android:text="10"
+                android:textSize="14sp"
+                android:textColor="@color/color_turntable_energy_text"
+                android:id="@+id/etInputNum"
+                android:layout_toEndOf="@+id/ivSub"
+                android:layout_toStartOf="@id/ivAdd"
+                android:gravity="center"
+                />
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:paddingStart="36dp"
+        android:paddingEnd="36dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="价格"
+            android:textColor="@color/color_turntable_energy_text"
+            android:textSize="14sp"
+            android:id="@+id/tvPriceHint"
+            />
+
+        <TextView
+            android:id="@+id/tvPriceCoin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:drawableStart="@drawable/icon_coin_36"
+            android:drawablePadding="4dp"
+            android:text=""
+            android:textColor="@color/color_turntable_energy_text"
+            android:textSize="12sp" />
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="33dp"
+        android:text="立即购买"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="16sp"
+        android:background="@drawable/shape_turntable_buy_bg_energy"
+        android:paddingStart="31dp"
+        android:paddingEnd="31dp"
+        android:id="@+id/tvBuy"
+        android:layout_marginTop="26dp"
+        android:gravity="center"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="钻石余额：0"
+            android:textColor="@color/color_turntable_energy_text"
+            android:textSize="12sp"
+            android:layout_gravity="center_vertical"
+            android:id="@+id/tvHaveCoin"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="充值"
+            android:textColor="#FFF600"
+            android:textSize="12sp"
+            android:paddingEnd="4dp"
+            android:paddingStart="4dp"
+            android:id="@+id/tvRecharge"
+            />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.coorchice.library.SuperTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mTvTag"
+    style="@style/comm_text"
+    android:layout_marginEnd="@dimen/design_margin"
+    android:layout_marginBottom="@dimen/dp_10"
+    android:drawableStart="@drawable/icon_hot_title"
+    android:drawablePadding="@dimen/dp_2"
+    android:paddingHorizontal="@dimen/design_margin_h"
+    android:paddingVertical="@dimen/design_margin_top"
+    android:singleLine="true"
+    android:text="我問發射點發生上的那時的啊打算離開的阿松大歷的灑家"
+    android:textColor="#0D0C20"
+    android:textSize="@dimen/comm_text_size_s"
+    app:stv_corner="@dimen/design_margin"
+    app:stv_solid="@color/comm_text_color_white_t80" />
+

@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLoadingLayout"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    fresco:isFirstVisible="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/main_item_bg"
+        android:padding="@dimen/design_margin">
+        <TextView
+            style="@style/comm_text"
+            android:text="头饰"
+            android:textSize="@dimen/comm_text_size_h" />
+        <RelativeLayout
+            android:id="@+id/mRlFrame"
+            android:layout_width="match_parent"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_height="100dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvFrame"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_mall_img_bg"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="false"
+                fresco:roundWithOverlayColor="@color/main_item_bg"
+                fresco:roundedCornerRadius="4dp"
+                fresco:roundingBorderWidth="0dp"
+              />
+            <TextView
+                android:id="@+id/mTvUse1"
+                style="@style/comm_text"
+                android:text="使用中"
+                android:layout_width="@dimen/dp_40"
+                android:layout_height="@dimen/dp_18"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:textColor="@color/comm_text_color_white"
+                android:gravity="center"
+                android:background="@drawable/shape_mall_mine_now"/>
+            <TextView
+                android:id="@+id/mIvGo1"
+               style="@style/comm_text"
+                android:layout_alignParentRight="true"
+                android:text="@string/look_more"
+                android:layout_centerVertical="true"
+                android:textSize="@dimen/comm_text_size_s"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:textColor="@drawable/check_black_black_s"
+                android:drawableRight="@drawable/icon_black_right" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/dp_24"
+                android:layout_marginRight="@dimen/dp_10"
+                android:layout_toLeftOf="@id/mIvGo1"
+                android:layout_toRightOf="@id/mIvFrame"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/mTvFrameName"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/comm_text_size_h"
+                    tools:text="撒可見度哈" />
+
+                <TextView
+                    android:id="@+id/mTvFrameTime"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/design_margin_s"
+                    android:textColor="@color/comm_text_color_red_h"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="撒可見度" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/dp_28"
+            android:text="座驾"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_h" />
+        <RelativeLayout
+            android:id="@+id/mRlMount"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/design_margin"
+           >
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvMount"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_mall_img_bg"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="false"
+                fresco:roundWithOverlayColor="@color/main_item_bg"
+                fresco:roundedCornerRadius="4dp"
+                fresco:roundingBorderWidth="0dp"
+                />
+            <TextView
+                android:id="@+id/mTvUse2"
+                style="@style/comm_text"
+                android:text="使用中"
+                android:layout_width="@dimen/dp_40"
+                android:layout_height="@dimen/dp_18"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:textColor="@color/comm_text_color_white"
+                android:gravity="center"
+                android:background="@drawable/shape_mall_mine_now"/>
+            <TextView
+                android:id="@+id/mIvGo2"
+                style="@style/comm_text"
+                android:layout_alignParentRight="true"
+                android:text="@string/look_more"
+                android:layout_centerVertical="true"
+                android:textSize="@dimen/comm_text_size_s"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:textColor="@drawable/check_black_black_s"
+                android:drawableRight="@drawable/icon_black_right" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/dp_24"
+                android:layout_marginRight="@dimen/dp_10"
+                android:layout_toLeftOf="@id/mIvGo2"
+                android:layout_toRightOf="@id/mIvMount"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/mTvMountName"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/comm_text_size_h"
+                    tools:text="撒可見度哈克就是是在洛杉磯的" />
+
+                <TextView
+                    android:id="@+id/mTvMountTime"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/design_margin_s"
+                    android:textColor="@color/comm_text_color_red_h"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="撒可見度哈克就是" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+        <TextView
+         style="@style/comm_text"
+            android:text="气泡"
+            android:layout_marginTop="@dimen/dp_28"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size_h" />
+        <RelativeLayout
+            android:id="@+id/mRlBubble"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+      >
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvBubble"
+                android:layout_width="@dimen/dp_100"
+                android:layout_height="match_parent"
+                android:background="@drawable/shape_mall_img_bg"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="false"
+                fresco:roundWithOverlayColor="@color/main_item_bg"
+                fresco:roundedCornerRadius="4dp"
+                fresco:roundingBorderWidth="0dp"
+           />
+            <TextView
+                style="@style/comm_text"
+                android:text="使用中"
+                android:layout_width="@dimen/dp_40"
+                android:layout_height="@dimen/dp_18"
+                android:textSize="@dimen/comm_text_size_sh"
+                android:textColor="@color/comm_text_color_white"
+                android:gravity="center"
+                android:background="@drawable/shape_mall_mine_now"/>
+            <TextView
+                android:id="@+id/mIvGo3"
+                style="@style/comm_text"
+                android:layout_alignParentRight="true"
+                android:text="@string/look_more"
+                android:layout_centerVertical="true"
+                android:textSize="@dimen/comm_text_size_s"
+                android:drawablePadding="@dimen/design_margin_h"
+                android:textColor="@drawable/check_black_black_s"
+                android:drawableRight="@drawable/icon_black_right" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginRight="@dimen/dp_10"
+                android:layout_toLeftOf="@id/mIvGo3"
+                android:layout_toRightOf="@id/mIvBubble"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/mTvBubbleName"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/comm_text_size_h"
+                    tools:text="撒可見度哈克就是是在洛杉磯的" />
+
+                <TextView
+                    android:id="@+id/mTvBubbleTime"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/design_margin_s"
+                    android:textColor="@color/comm_text_color_red_h"
+                    android:textSize="@dimen/comm_text_size_s"
+                    tools:text="撒可見度哈克就是" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+            <TextView
+                style="@style/comm_text"
+                android:text="发言光波"
+                android:layout_marginTop="@dimen/dp_28"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size_h" />
+            <RelativeLayout
+                android:id="@+id/mRlSpeak"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                >
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvSpeak"
+                    android:layout_width="@dimen/dp_100"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/shape_mall_img_bg"
+                    android:scaleType="centerCrop"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImage="@drawable/icon_def_place_one"
+                    fresco:failureImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:placeholderImage="@drawable/icon_def_place_one"
+                    fresco:roundAsCircle="false"
+                    fresco:roundWithOverlayColor="@color/main_item_bg"
+                    fresco:roundedCornerRadius="4dp"
+                    fresco:roundingBorderWidth="0dp"
+                    />
+                <TextView
+                    style="@style/comm_text"
+                    android:text="使用中"
+                    android:layout_width="@dimen/dp_40"
+                    android:layout_height="@dimen/dp_18"
+                    android:textSize="@dimen/comm_text_size_sh"
+                    android:textColor="@color/comm_text_color_white"
+                    android:gravity="center"
+                    android:background="@drawable/shape_mall_mine_now"/>
+                <TextView
+                    android:id="@+id/mIvGo5"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:text="@string/look_more"
+                    android:layout_centerVertical="true"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:textColor="@drawable/check_black_black_s"
+                    android:drawableRight="@drawable/icon_black_right" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:layout_toLeftOf="@id/mIvGo5"
+                    android:layout_toRightOf="@id/mIvSpeak"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/mTvSpeakName"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/comm_text_size_h"
+                        tools:text="撒可見度哈克就是是在洛杉磯的" />
+
+                    <TextView
+                        android:id="@+id/mTvSpeakTime"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/design_margin_s"
+                        android:textColor="@color/comm_text_color_red_h"
+                        android:textSize="@dimen/comm_text_size_s"
+                        tools:text="撒可見度哈克就是" />
+
+                </LinearLayout>
+
+
+            </RelativeLayout>
+
+            <TextView
+                style="@style/comm_text"
+                android:text="@string/user_home_effects"
+                android:layout_marginTop="@dimen/dp_28"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size_h" />
+
+            <RelativeLayout
+                android:id="@+id/mRlHomeEff"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                >
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvHomeEff"
+                    android:layout_width="@dimen/dp_100"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/shape_mall_img_bg"
+                    android:scaleType="centerCrop"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImage="@drawable/icon_def_place_one"
+                    fresco:failureImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:placeholderImage="@drawable/icon_def_place_one"
+                    fresco:roundAsCircle="false"
+                    fresco:roundWithOverlayColor="@color/main_item_bg"
+                    fresco:roundedCornerRadius="4dp"
+                    fresco:roundingBorderWidth="0dp"
+                    />
+                <TextView
+                    style="@style/comm_text"
+                    android:id="@+id/mTvUse7"
+                    android:text="使用中"
+                    android:layout_width="@dimen/dp_40"
+                    android:layout_height="@dimen/dp_18"
+                    android:textSize="@dimen/comm_text_size_sh"
+                    android:textColor="@color/comm_text_color_white"
+                    android:gravity="center"
+                    android:background="@drawable/shape_mall_mine_now"/>
+                <TextView
+                    android:id="@+id/mIvGo7"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:text="@string/look_more"
+                    android:layout_centerVertical="true"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:textColor="@drawable/check_black_black_s"
+                    android:drawableRight="@drawable/icon_black_right" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:layout_toLeftOf="@id/mIvGo7"
+                    android:layout_toRightOf="@id/mIvHomeEff"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/mTvHomeEffName"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/comm_text_size_h"
+                        tools:text="撒可見度哈克就是是在洛杉磯的" />
+
+                    <TextView
+                        android:id="@+id/mTvHomeEffTime"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/design_margin_s"
+                        android:textColor="@color/comm_text_color_red_h"
+                        android:textSize="@dimen/comm_text_size_s"
+                        tools:text="撒可見度哈克就是" />
+
+                </LinearLayout>
+
+
+            </RelativeLayout>
+
+            <TextView
+                style="@style/comm_text"
+                android:text="@string/head_title"
+                android:layout_marginTop="@dimen/dp_28"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size_h" />
+            <RelativeLayout
+                android:id="@+id/mRlHeadTitle"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                >
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvHeadTitle"
+                    android:layout_width="@dimen/dp_100"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/shape_mall_img_bg"
+                    android:scaleType="centerCrop"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImage="@drawable/icon_def_place_one"
+                    fresco:failureImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:placeholderImage="@drawable/icon_def_place_one"
+                    fresco:roundAsCircle="false"
+                    fresco:roundWithOverlayColor="@color/main_item_bg"
+                    fresco:roundedCornerRadius="4dp"
+                    fresco:roundingBorderWidth="0dp"
+                    />
+                <TextView
+                    style="@style/comm_text"
+                    android:id="@+id/mTvUse6"
+                    android:text="使用中"
+                    android:layout_width="@dimen/dp_40"
+                    android:layout_height="@dimen/dp_18"
+                    android:textSize="@dimen/comm_text_size_sh"
+                    android:textColor="@color/comm_text_color_white"
+                    android:gravity="center"
+                    android:background="@drawable/shape_mall_mine_now"/>
+                <TextView
+                    android:id="@+id/mIvGo6"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:text="@string/look_more"
+                    android:layout_centerVertical="true"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:textColor="@drawable/check_black_black_s"
+                    android:drawableRight="@drawable/icon_black_right" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/design_margin"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:layout_toLeftOf="@id/mIvGo6"
+                    android:layout_toRightOf="@id/mIvHeadTitle"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/mTvHeadTitleName"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/comm_text_size_h"
+                        tools:text="撒可見度哈克就是是在洛杉磯的" />
+
+                    <TextView
+                        android:id="@+id/mTvHeadTitleTime"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/design_margin_s"
+                        android:textColor="@color/comm_text_color_red_h"
+                        android:textSize="@dimen/comm_text_size_s"
+                        tools:text="撒可見度哈克就是" />
+
+                </LinearLayout>
+
+
+            </RelativeLayout>
+
+            <TextView
+                style="@style/comm_text"
+                android:text="入场特效"
+                android:layout_marginTop="@dimen/dp_28"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="@dimen/comm_text_size_h" />
+            <RelativeLayout
+                android:id="@+id/mRlEnter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin"
+                >
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvEnter"
+                    android:layout_width="match_parent"
+                    android:layout_marginBottom="@dimen/dp_10"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/shape_mall_img_bg"
+                    android:scaleType="centerCrop"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:failureImage="@drawable/icon_def_place_one"
+                    fresco:failureImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:placeholderImage="@drawable/icon_def_place_one"
+                    fresco:roundAsCircle="false"
+                    fresco:roundWithOverlayColor="@color/main_item_bg"
+                    fresco:roundedCornerRadius="4dp"
+                    fresco:roundingBorderWidth="0dp"
+                    fresco:viewAspectRatio="3.12"
+                    />
+                <TextView
+                    style="@style/comm_text"
+                    android:text="使用中"
+                    android:layout_width="@dimen/dp_40"
+                    android:layout_height="@dimen/dp_18"
+                    android:textSize="@dimen/comm_text_size_sh"
+                    android:textColor="@color/comm_text_color_white"
+                    android:gravity="center"
+                    android:background="@drawable/shape_mall_mine_now"/>
+                <TextView
+                    android:id="@+id/mIvGo4"
+                    style="@style/comm_text"
+                    android:layout_alignParentRight="true"
+                    android:text="@string/look_more"
+                    android:layout_centerVertical="true"
+                    android:layout_below="@id/mIvEnter"
+                    android:textSize="@dimen/comm_text_size_s"
+                    android:drawablePadding="@dimen/design_margin_h"
+                    android:layout_marginTop="@dimen/dp_20"
+                    android:textColor="@drawable/check_black_black_s"
+                    android:drawableRight="@drawable/icon_black_right" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/dp_10"
+                    android:layout_toLeftOf="@id/mIvGo4"
+                    android:layout_below="@id/mIvEnter"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/mTvEnterName"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/comm_text_size_h"
+                        tools:text="撒可見度哈克就是是在洛杉磯的" />
+
+                    <TextView
+                        android:id="@+id/mTvEnterTime"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/design_margin_s"
+                        android:textColor="@color/comm_text_color_red_h"
+                        android:textSize="@dimen/comm_text_size_s"
+                        tools:text="撒可見度哈克就是" />
+
+                </LinearLayout>
+            </RelativeLayout>
+
+    </LinearLayout>
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

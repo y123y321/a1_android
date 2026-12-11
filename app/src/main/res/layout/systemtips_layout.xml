@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tl="http://schemas.android.com/tools"
+    android:id="@+id/loading"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    app:isFirstVisible="true">
+
+<!--    <include-->
+<!--        android:id="@+id/toolbar"-->
+<!--        layout="@layout/include_activity_title" />-->
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_centerInParent="true"
+        app:tl_divider_color="@color/transparent"
+        app:tl_divider_padding="16dp"
+        app:tl_indicator_color="@color/black"
+        app:tl_indicator_corner_radius="5dp"
+        app:tl_indicator_height="3dp"
+        app:tl_indicator_width="@dimen/dp_14"
+        app:tl_indicator_width_equal_title="false"
+        app:tl_tab_padding="@dimen/dp_12"
+        app:tl_tab_space_equal="false"
+        app:tl_textBold="BOTH"
+        app:tl_textSelectColor="@color/comm_text_color_black"
+        app:tl_textUnselectColor="@color/comm_text_color_black_hs"
+        app:tl_textsize="@dimen/comm_text_size_h"
+        app:tl_underline_color="@color/transparent"
+        app:tl_underline_height="5dp" />
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_below="@id/mSlidTab"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/dp_20"/>
+
+
+</LinearLayout>

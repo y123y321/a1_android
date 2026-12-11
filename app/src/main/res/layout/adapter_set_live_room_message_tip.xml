@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.roundbutton.RoundButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mTvTip"
+    style="@style/comm_text"
+    android:layout_width="@dimen/dp_60"
+    android:layout_height="22dp"
+    android:layout_marginRight="@dimen/design_margin"
+    android:gravity="center"
+    android:textColor="@color/white"
+    android:textSize="@dimen/comm_text_size_s"
+    android:background="@drawable/live_set_message_tab_bg"
+    app:btnCornerRadius="stadium"
+    app:btnPressedRatio="0.8"
+     />

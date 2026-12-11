@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="88dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/selector_intimacy_acceleration_relation"
+        android:duplicateParentState="true"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+        <LinearLayout
+            android:id="@+id/layoutLeftUser"
+            android:layout_width="62dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivLeftAvatar"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                app:roundAsCircle="true" />
+
+            <TextView
+                android:id="@+id/tvLeftName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="11sp"
+                tools:text="我是开心" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutRightUser"
+            android:layout_width="62dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentEnd="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivRightAvatar"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                app:roundAsCircle="true" />
+
+            <TextView
+                android:id="@+id/tvRightName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="1"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="11sp"
+                tools:text="我是星星" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_toStartOf="@id/layoutRightUser"
+            android:layout_toEndOf="@id/layoutLeftUser"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivRelationTitle"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                app:actualImageScaleType="fitCenter" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="关系剩余"
+                android:textColor="#8C59FF"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/tvRelationRemaining"
+                android:layout_width="wrap_content"
+                android:layout_height="18dp"
+                android:layout_marginTop="2dp"
+                android:background="@drawable/shape_intimacy_acceleration_time"
+                android:gravity="center"
+                android:minWidth="72dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:textColor="#8C59FF"
+                android:textSize="9sp"
+                tools:text="9天23时9分" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutAccelerationStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="18dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="2dp"
+                android:contentDescription="@null"
+                android:src="@drawable/icon_intimacy_acceleration_status" />
+
+            <TextView
+                android:id="@+id/tvAccelerationStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"
+                android:background="@drawable/shape_intimacy_acceleration_status"
+                android:gravity="center"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:textColor="#FF8736"
+                android:textSize="8sp"
+                tools:text="加速中 6天23时59分" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

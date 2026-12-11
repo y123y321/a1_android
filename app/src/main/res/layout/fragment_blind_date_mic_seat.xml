@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvStepOne"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_76"
+            android:layout_height="match_parent"
+            android:background="@drawable/icon_blind_step_select"
+            android:gravity="center"
+            android:text="自我介绍"
+            android:textColor="@color/comm_text_color_white" />
+
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/icon_blind_lightning" />
+
+        <TextView
+            android:id="@+id/mTvStepTwo"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@drawable/icon_blind_step_unselect"
+            android:gravity="center"
+            android:maxWidth="116dp"
+            android:minWidth="@dimen/dp_80"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingRight="@dimen/design_margin_s"
+            android:text="进入心动选择"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh" />
+
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/icon_blind_lightning" />
+
+        <TextView
+            android:id="@+id/mTvStepThree"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_76"
+            android:layout_height="match_parent"
+            android:background="@drawable/icon_blind_step_unselect"
+            android:gravity="center"
+            android:text="心动公布"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10">
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvBlindHint"
+            android:layout_width="92dp"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:src="@drawable/icon_blind_hint" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerLeft"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="26dp"
+                android:layout_weight="1">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+
+
+            <com.hn.library.recycler.HnMeaRecyclerView
+                android:id="@+id/mRecyclerRight"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="26dp"
+                android:layout_weight="1">
+
+            </com.hn.library.recycler.HnMeaRecyclerView>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="2dp"
+        android:layout_marginTop="@dimen/dp_2">
+
+        <TextView
+            android:id="@+id/mTvUserJoin"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_28"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/shape_gradient_blind_join_max"
+            android:gravity="center"
+            android:minWidth="84dp"
+            android:text="@string/blind_i_want_to_attend"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/mTvHostWaitNum"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_28"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/shape_white_t80_max"
+            android:gravity="center"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingRight="@dimen/dp_12"
+            android:text="0人等待"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+
+</LinearLayout>

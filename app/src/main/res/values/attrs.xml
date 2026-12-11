@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <attr name="indexBarTextSize" format="dimension" />
+
+    <declare-styleable name="IndexBar">
+        <attr name="indexBarTextSize" />
+        <attr name="indexBarPressBackground" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="SwipeMenuLayoutList">
+        <attr name="swipeEnableList" format="boolean"/>
+        <attr name="iosList" format="boolean"/>
+        <attr name="leftSwipeList" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="ScrollableViewPagerLayout">
+        <attr name="scrollable_maxScroll"          format="dimension" />
+        <attr name="scrollable_scrollerFlywheel"   format="boolean" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MarqueeViewStyle">
+        <attr name="mvInterval" format="integer|reference"/>
+        <attr name="mvAnimDuration" format="integer|reference"/>
+
+
+        <attr name="mvTextSize" format="dimension|reference"/>
+        <attr name="mvTextColor" format="color|reference"/>
+        <attr name="mvSingleLine" format="boolean"/>
+        <attr name="mvFont" format="reference"/>
+        <attr name="mvGravity">
+            <enum name="left" value="0"/>
+            <enum name="center" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+        <attr name="mvDirection">
+            <enum name="bottom_to_top" value="0"/>
+            <enum name="top_to_bottom" value="1"/>
+            <enum name="right_to_left" value="2"/>
+            <enum name="left_to_right" value="3"/>
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="verticalProgress">
+        <attr name="progress_radius" format="dimension" />
+        <attr name="progress_border_width" format="dimension" />
+        <attr name="progress_gradient_enable" format="boolean" />
+        <attr name="progress_border_enable" format="boolean" />
+        <attr name="progress_start_color" format="color" />
+        <attr name="progress_solid_color" format="color" />
+        <attr name="progress_end_color" format="color" />
+        <attr name="progress_border_color" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="VchatAudioStateView">
+        <attr name="audioTextColor" format="color" />
+        <attr name="audioTextSize" format="dimension|reference" />
+        <attr name="audioBackgroundColor" format="color" />
+        <attr name="audioCorners" format="dimension" />
+        <attr name="audioStrokeColor" format="color" />
+        <attr name="audioStrokeWidth" format="dimension|reference" />
+        <attr name="audioTubeFillColor" format="color" />
+        <attr name="audioTubeColor" format="color" />
+        <attr name="audioTextCancelColor" format="color" />
+        <attr name="audioTubeLineWidth" format="dimension|reference" />
+        <attr name="audioNormalDesc" format="string|reference" />
+        <attr name="audioCancelDesc" format="string|reference" />
+    </declare-styleable>
+
+    <declare-styleable name="ProgressRecordView">
+        <attr name="pr_barPressWidth" format="dimension" />
+        <attr name="pr_bgInnerWidth" format="dimension" />
+        <attr name="pr_bgWidth" format="dimension" />
+        <attr name="pr_bgAlwaysShow" format="boolean" />
+        <attr name="pr_barPressColor" format="color" />
+        <attr name="pr_bgPressColor" format="color" />
+        <attr name="pr_bgInnerColor" format="color" />
+        <attr name="pr_bgColor" format="color" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="228dp"
+    android:layout_height="142dp"
+    android:gravity="center_vertical" >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:paddingLeft="@dimen/dp_32"
+        android:background="@drawable/icon_free_gift_rank_pop_bg"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/comm_text"
+            android:text="上1小时房间 热度排名"
+            android:layout_marginTop="@dimen/design_margin"
+            android:textSize="@dimen/comm_text_size_s" />
+        <TextView
+            android:id="@+id/mTvRank"
+            style="@style/comm_text"
+            android:text="获得名次：未上榜"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:textSize="@dimen/comm_text_size_s" />
+        <TextView
+            android:id="@+id/mTvHot"
+            style="@style/comm_text"
+            android:text="总热度：0"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:textSize="@dimen/comm_text_size_s" />
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvRankState"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:textColor="#FFFF6B64"
+            android:drawableRight="@drawable/icon_free_gift_rank_up"
+            android:drawablePadding="2dp"
+            android:text="较上1小时"
+            android:textSize="@dimen/comm_text_size_sh"/>
+    </LinearLayout>
+</LinearLayout>

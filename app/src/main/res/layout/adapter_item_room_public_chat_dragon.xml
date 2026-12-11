@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_black_t84_6"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    style="@style/comm_room_public_padd">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:textSize="@dimen/room_public_chat_size"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:singleLine="false"
+            android:textColor="@color/room_text_color_green"
+            android:text="官方公告：" />
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:textSize="@dimen/room_public_chat_size"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_white"
+            android:text="好运来袭，" />
+
+        <TextView
+            android:id="@+id/mTvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:maxLength="6"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            tools:text="sjdhsjhdjsahdsjdhsjhdjsahdjshjshjshjsh " />
+
+        <TextView
+            android:id="@+id/gameName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:text="在转盘游戏" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/dp_2">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            style="@style/comm_text"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:text="获得" />
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:textSize="@dimen/room_public_chat_size"
+            android:singleLine="false"
+            android:textColor="@color/room_text_color_green"
+            tools:text="送给" />
+    </LinearLayout>
+
+</LinearLayout>

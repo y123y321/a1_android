@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/dp_12"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginTop="@dimen/dp_12"
+    android:scrollbars="none">
+
+    <TextView
+        android:id="@+id/mTvSongName"
+        style="@style/comm_text"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        tools:text="大大大" />
+    <TextView
+        style="@style/comm_text"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_below="@id/mTvSongName"
+        android:id="@+id/tv"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:text="原唱：" />
+
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvUserName"
+        android:textSize="@dimen/comm_text_size_s"
+        android:layout_below="@id/mTvSongName"
+        android:layout_toRightOf="@id/tv"
+        android:textColor="@color/comm_text_color_black_hs"
+        tools:text="大大大" />
+</RelativeLayout>

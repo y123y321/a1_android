@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dp_12"
+    android:orientation="horizontal">
+
+
+    <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/mIvImage"
+        android:layout_width="@dimen/dp_34"
+        android:layout_height="@dimen/dp_34"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/dp_14"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        android:layout_marginTop="2dp"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundAsCircle="true"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp" />
+
+    <TextView
+        android:id="@+id/mTvName"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_toRightOf="@id/mIvImage"
+        android:textColor="@color/comm_text_color_black_hs"
+        tools:text="asdsdsasdsdsadsadasdasdsdsadsadasdasdsdsadsadasdadsadasd" />
+    <include layout="@layout/layout_user_level_and_medal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/mIvImage"
+        android:layout_below="@id/mTvName"
+        android:layout_marginTop="@dimen/design_margin_top"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_1"
+        android:layout_marginLeft="64dp"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_below="@id/mLlLv"
+        android:layout_marginBottom="@dimen/design_margin_h"
+        android:background="@color/main_color" />
+</RelativeLayout>

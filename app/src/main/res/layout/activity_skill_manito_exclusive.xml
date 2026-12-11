@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:id="@+id/mScrollView"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    app:scrollable_maxScroll="-1dp">
+    <RelativeLayout
+        android:id="@+id/rlScrollHead"
+        android:layout_width="match_parent"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/mRl1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="58dp"
+            android:orientation="horizontal"
+            android:background="@drawable/shape_white_radius_12">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="58dp"
+                android:id="@+id/llName">
+                <TextView
+                    style="@style/comm_text"
+                    android:id="@+id/mTvName"
+                    android:textStyle="bold"
+                    tools:text="杀戮是煎熬吧"/>
+                <ImageView
+                    android:id="@+id/mIvLvLeft"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_skill_lv_1"
+                    android:layout_marginStart="4dp"/>
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rvLevel"
+                android:layout_below="@+id/llName"
+                android:layout_marginBottom="20dp"
+                android:layout_marginTop="14dp"
+                />
+
+
+        </RelativeLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/design_margin_s"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvImg"
+                android:layout_width="@dimen/dp_100"
+                android:layout_height="@dimen/dp_100"
+                android:scaleType="centerCrop"
+                android:src="@drawable/icon_def_head_max"
+                app:actualImageScaleType="centerCrop"
+                app:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>
+    <View
+        android:layout_width="1dp"
+        android:layout_height="1dp"/>
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/mViewPager"/>
+
+</com.yuyin.live.widget.scollorlayout.ScrollableViewPagerLayout>

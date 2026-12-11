@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginHorizontal="@dimen/design_margin"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/design_margin_s"
+        android:visibility="gone">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/rlCreate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:layoutheight="2.096"
+            app:placeholderImage="@drawable/icon_guild_home_create"
+            app:placeholderImageScaleType="centerCrop"
+            app:viewAspectRatio="2.096"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/rlGuild"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            app:placeholderImage="@drawable/icon_guild_home_reward"
+            app:placeholderImageScaleType="centerCrop"
+            app:viewAspectRatio="2.096"/>
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/rlGuide"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:placeholderImage="@drawable/icon_guild_home_guide"
+            app:placeholderImageScaleType="centerCrop"
+            app:viewAspectRatio="2.096"/>
+    </LinearLayout>
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        app:layoutheight="0.293"
+        android:id="@+id/mRlTab"
+        android:background="@drawable/tx_icon_guild_rank_tab1"
+        android:layout_height="wrap_content">
+        <com.hn.library.view.group.HnLinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            app:layoutheight="0.229"
+            android:paddingVertical="@dimen/design_margin"
+            android:id="@+id/mLlTab1"
+            android:layout_alignParentBottom="true"
+            android:gravity="center"
+           >
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:id="@+id/mTvTabMouth1"
+                android:layout_weight="1"
+                android:textColor="#FFA109"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:paddingStart="@dimen/dp_40"
+                android:layout_height="match_parent"
+                android:text="@string/this_mouth_rank"
+                />
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:id="@+id/mTvTabDay1"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:text="@string/this_week_rank"
+
+                />
+        </com.hn.library.view.group.HnLinearLayout>
+        <com.hn.library.view.group.HnLinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            app:layoutheight="0.229"
+            android:visibility="gone"
+            android:id="@+id/mLlTab2"
+            android:paddingVertical="@dimen/design_margin"
+            android:layout_alignParentBottom="true"
+            android:gravity="center"
+            >
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:id="@+id/mTvTabMouth2"
+                android:layout_weight="1"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_white"
+                android:layout_height="match_parent"
+                android:text="@string/this_mouth_rank"
+                />
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="0dp"
+                android:id="@+id/mTvTabDay2"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFA109"
+                android:gravity="center"
+                android:paddingEnd="@dimen/dp_40"
+                android:text="@string/this_week_rank"
+
+                />
+        </com.hn.library.view.group.HnLinearLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/mIvSearch"
+            android:layout_margin="@dimen/design_margin_s"
+            android:layout_alignParentEnd="true"
+            android:padding="@dimen/design_margin_s"
+            android:src="@drawable/tx_icon_search_white"/>
+
+    </com.hn.library.view.group.HnRelativeLayout>
+
+
+
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>
+

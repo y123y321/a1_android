@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mRlClick"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    >
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:layout_marginTop="16dp"
+        android:drawableEnd="@drawable/icon_gril_single"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:layout_toEndOf="@id/rlHeader"
+        tools:text="sjdhsjhdjsahdjshjsh"
+        tools:ignore="RelativeOverlap" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginStart="@dimen/dp_20"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:layout_toEndOf="@id/rlHeader"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp"
+        android:layout_alignParentBottom="true">
+
+        <ImageView
+            android:id="@+id/mIvAdmin"
+            android:layout_width="@dimen/design_margin_lv_w"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:maxHeight="@dimen/design_margin"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_room_service" />
+
+        <ImageView
+            android:id="@+id/mIvGoodNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/design_margin_lv_h"
+            android:layout_below="@id/mTvName"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:maxHeight="@dimen/design_margin"
+            android:scaleType="fitCenter"
+            android:src="@drawable/icon_goodnumber_type" />
+
+        <include layout="@layout/layout_user_level_and_medal"/>
+
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvIsGame"
+            android:drawableLeft="@drawable/icon_gaming"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:paddingHorizontal="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_btn_gamming"
+            android:textSize="8sp"
+            android:visibility="gone"
+            tools:text="游戏中" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="86dp"
+        android:background="#3fffffff" />
+
+    <RelativeLayout
+        android:id="@+id/rlHeader"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_60"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/design_margin">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="59dp"
+            android:layout_height="59dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            fresco:cardBackgroundColor="@color/transparent"
+            fresco:cardCornerRadius="29.5dp"
+            fresco:cardElevation="0dp">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead"
+                android:layout_width="59dp"
+                android:layout_height="59dp"
+                android:scaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="19dp"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:src="@drawable/icon_cp_rank_dialog"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/ivCp"
+            />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="15dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:id="@+id/rlOnlineUserEnd"
+        android:orientation="vertical"
+        android:gravity="right"
+        android:focusable="false"
+        android:focusableInTouchMode="false">
+
+        <TextView
+            android:id="@+id/tvFollow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="关注"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="12sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:background="@drawable/live_btn_start_bg"
+            />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvRight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:paddingBottom="@dimen/dp_10"
+            android:src="@drawable/icon_expand"
+            />
+
+
+    </LinearLayout>
+
+</RelativeLayout>

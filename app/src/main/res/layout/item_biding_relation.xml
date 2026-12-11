@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="37dp">
+
+    <TextView
+        android:id="@+id/contentTv"
+        android:layout_width="50dp"
+        android:layout_height="27.5dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="0.5dp"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        app:bl_corners_radius="5dp"
+        app:bl_solid_color="#80FFFFFF"
+        app:bl_stroke_color="#AEAEAE"
+        app:bl_stroke_width="0.5dp" />
+
+    <TextView
+        android:id="@+id/checkedContentTv"
+        android:layout_width="55.5dp"
+        android:layout_height="32dp"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/room_relation_item_bg"
+        android:gravity="center"
+        android:paddingTop="0.5dp"
+        android:paddingBottom="4dp"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/disableContentTv"
+        android:layout_width="50dp"
+        android:layout_height="27.5dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="0.5dp"
+        android:gravity="center"
+        android:textColor="#6B6B6B"
+        android:textSize="13sp"
+        android:visibility="gone"
+        app:bl_corners_radius="5dp"
+        app:bl_solid_color="#80504C4B"
+        app:bl_stroke_color="#6B6B6B"
+        app:bl_stroke_width="0.5dp" />
+</FrameLayout>

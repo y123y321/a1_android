@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_radius_12"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="派单中心"
+        android:textSize="@dimen/comm_text_size_h"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:src="@drawable/icon_dialog_close"
+        android:id="@+id/mIvCancel"/>
+
+    <RelativeLayout
+        android:id="@+id/mRlSkill"
+        android:layout_width="match_parent"
+        android:layout_below="@id/mIvCancel"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin"
+        android:background="@drawable/shape_f5_tra_4"
+        android:layout_height="@dimen/dp_44">
+        <com.hn.library.view.nicespinner.NiceSpinner
+            android:id="@+id/mSpinnerSkill"
+            android:layout_width="match_parent"
+            android:paddingRight="@dimen/dp_10"
+            android:textSize="@dimen/comm_text_size"
+            android:layout_height="match_parent"
+            android:textColor="@color/comm_text_color_black"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:text="加速度哈记得哈"
+            />
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_centerVertical="true"
+            android:text="陪伴项目"
+            android:textColor="@color/comm_text_color_black_hs"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlType"
+        android:layout_width="match_parent"
+        android:layout_below="@id/mRlSkill"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin"
+        android:visibility="gone"
+        android:background="@drawable/shape_f5_tra_4"
+        android:layout_height="@dimen/dp_44">
+
+        <com.hn.library.view.nicespinner.NiceSpinner
+            android:id="@+id/mSpinnerType"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:paddingRight="@dimen/dp_10"
+            android:text="加速度哈记得哈"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size" />
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_centerVertical="true"
+            android:text="陪伴方式"
+            android:textColor="@color/comm_text_color_black_hs"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rlTime"
+        android:layout_width="match_parent"
+        android:layout_below="@id/rlType"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/design_margin"
+        android:background="@drawable/shape_f5_tra_4"
+        android:layout_height="@dimen/dp_44">
+        <com.hn.library.view.nicespinner.NiceSpinner
+            android:layout_width="match_parent"
+            android:paddingRight="@dimen/dp_10"
+            android:textSize="@dimen/comm_text_size"
+            android:layout_height="match_parent"
+            android:textColor="@color/comm_text_color_black"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:text="加速度哈记得哈"
+            android:id="@+id/mSpinnerTime"
+
+            />
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_centerVertical="true"
+            android:text="陪伴时长"
+            android:textColor="@color/comm_text_color_black_hs"
+            />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/mRlSex"
+        android:layout_width="match_parent"
+        android:layout_below="@id/rlTime"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@drawable/shape_f5_tra_4"
+        android:layout_height="@dimen/dp_44">
+        <com.hn.library.view.nicespinner.NiceSpinner
+            android:id="@+id/mSpinnerSex"
+            android:layout_width="match_parent"
+            android:paddingRight="@dimen/dp_10"
+            android:textSize="@dimen/comm_text_size"
+            android:layout_height="match_parent"
+            android:textColor="@color/comm_text_color_black"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:text="加速度哈记得哈"
+            />
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_centerVertical="true"
+            android:text="性别"
+            android:textColor="@color/comm_text_color_black_hs"
+            />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlNum"
+        android:layout_width="match_parent"
+        android:layout_below="@id/mRlSex"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:background="@drawable/shape_f5_tra_4"
+android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingRight="@dimen/dp_10"
+        android:layout_height="@dimen/dp_44">
+
+        <TextView
+            style="@style/comm_text"
+            android:layout_marginLeft="@dimen/dp_10"
+            android:layout_centerVertical="true"
+            android:text="单价"
+            android:textColor="@color/comm_text_color_black_hs"
+            />
+        
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        
+        <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            style="@style/comm_text"
+            android:id="@+id/mEtMin"
+            android:gravity="center"
+            android:maxLength="4"
+            android:inputType="number"
+            android:maxWidth="80dp"
+            android:minWidth="@dimen/dp_36"/>
+        <View
+            android:layout_width="@dimen/design_margin_s"
+            android:layout_height="@dimen/dp_1"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginRight="@dimen/dp_12"
+            android:background="@color/comm_text_color_black"/>
+
+        <EditText
+            android:id="@+id/mEtMax"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            style="@style/comm_text"
+        android:maxLength="4"
+            android:inputType="number"
+            android:maxWidth="80dp"
+            android:minWidth="@dimen/dp_36"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/mLlRemark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mLlNum"
+        android:background="@drawable/shape_f5_tra_4"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginTop="@dimen/design_margin_s"
+        android:paddingLeft="@dimen/dp_10"
+        android:paddingRight="@dimen/dp_10"
+        android:paddingTop="@dimen/design_margin_s"
+        android:paddingBottom="@dimen/design_margin_s"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/hint"
+            style="@style/comm_text"
+            android:text="其他期望："
+            android:textColor="@color/comm_text_color_black_hs" />
+        <EditText
+            android:id="@+id/mEtRemark"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:minHeight="@dimen/dp_40"
+            android:maxHeight="@dimen/def_height"
+            android:hint="简单描述老板需求"
+            android:singleLine="false"
+            android:maxLength="20"
+            android:layout_marginTop="@dimen/dp_10"
+            android:gravity="top"
+            android:textColorHint="@color/comm_text_color_black_s" />
+
+
+
+        <TextView
+            android:id="@+id/mTvRemarkNum"
+            style="@style/comm_text"
+            android:layout_alignParentRight="true"
+            android:layout_below="@id/mEtRemark"
+            android:layout_marginTop="@dimen/dp_10"
+            android:text="0/20"
+            android:layout_gravity="right"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_below="@id/mLlRemark"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginBottom="@dimen/dp_20">
+        <com.coorchice.library.SuperTextView
+            android:layout_width="@dimen/dp_100"
+            android:layout_height="@dimen/dp_40"
+            app:stv_corner="@dimen/dp_20"
+            app:stv_solid="@color/main_line_bg"
+            style="@style/comm_text"
+            android:id="@+id/tvCancel"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:text="取消发单"
+            android:textStyle="bold"
+            />
+
+        <Space
+            android:layout_width="20dp"
+            android:layout_height="match_parent" />
+
+        <com.coorchice.library.SuperTextView
+            android:layout_width="@dimen/dp_100"
+            android:layout_height="@dimen/dp_40"
+            app:stv_corner="@dimen/dp_20"
+            app:stv_solid="@color/main_color_theme_tra_50"
+            style="@style/comm_text"
+            android:id="@+id/mTvSure"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:text="确定发单"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
+
+
+</RelativeLayout>

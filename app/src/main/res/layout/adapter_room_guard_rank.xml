@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_54"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:gravity="center_vertical"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_width="@dimen/dp_20"
+        android:gravity="center"
+        android:drawableLeft="@drawable/icon_guard_rank_1" />
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/def_height"
+        android:layout_height="@dimen/def_height"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:scaleType="centerCrop"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundAsCircle="true" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/mTvHostName"
+            style="@style/comm_text"
+            android:textSize="@dimen/comm_text_size"
+            tools:text="撒大大撒旦萨达" />
+
+        <TextView
+            android:id="@+id/mTvGuardNum"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="撒大大撒旦萨达" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/mIvLv3"
+        android:layout_width="@dimen/dp_36"
+        android:visibility="gone"
+        android:layout_height="@dimen/dp_36"
+        android:scaleType="centerCrop"
+        android:src="@drawable/icon_radio_gurad_min_lv_3" />
+
+    <ImageView
+        android:id="@+id/mIvLv2"
+        android:layout_width="@dimen/dp_36"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginLeft="-10dp"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        android:src="@drawable/icon_radio_gurad_min_lv_2" />
+
+    <ImageView
+        android:id="@+id/mIvLv1"
+        android:layout_width="@dimen/dp_36"
+        android:layout_height="@dimen/dp_36"
+        android:visibility="gone"
+        android:layout_marginLeft="-10dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/icon_radio_gurad_min_lv_1" />
+</LinearLayout>

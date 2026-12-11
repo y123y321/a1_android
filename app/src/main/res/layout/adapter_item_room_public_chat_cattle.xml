@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_black_t84_6"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    style="@style/comm_room_public_padd">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:textSize="@dimen/room_public_chat_size"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:singleLine="false"
+            android:textColor="@color/room_text_color_green"
+            android:text="官方公告："
+            android:visibility="gone"/>
+        <TextView
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:textSize="@dimen/room_public_chat_size"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_white"
+            android:text="牛气！"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/mTvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:textColor="@color/comm_text_color_white"
+            tools:text="sjdhsjhdjsahdsjdhsjhdjsahdjshjshjshjsh " />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:text="在荒漠捕牛中成功捕获"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/dp_2"
+        android:visibility="gone">
+        <TextView
+            android:id="@+id/mTvCattle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:text="大黑牛(x5)"
+            android:textColor="@color/room_text_color_green"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            style="@style/comm_text"
+            android:textSize="@dimen/room_public_chat_size"
+            android:focusable="false"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:text="，获得了" />
+            />
+
+        <TextView
+            android:id="@+id/mTvNumGiftName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:textSize="@dimen/room_public_chat_size"
+            android:singleLine="false"
+            android:textColor="@color/room_text_color_green"
+            tools:text="券x2" />
+
+        <TextView
+            android:id="@+id/GoGame"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+            android:textSize="@dimen/room_public_chat_size"
+            android:singleLine="false"
+            android:textColor="#f0f001"
+            android:layout_marginLeft="@dimen/dp_10"
+            tools:text="  去看看 >" />
+    </LinearLayout>
+
+</LinearLayout>

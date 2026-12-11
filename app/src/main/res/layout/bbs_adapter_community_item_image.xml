@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.group.HnSquareLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlChild"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/design_margin_top"
+    android:layout_marginRight="@dimen/design_margin_top"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImageItem"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundingBorderWidth="0dp"
+        fresco:roundAsCircle="false"
+        fresco:roundedCornerRadius="4dp" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvPlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:src="@drawable/bbs_icon_play"
+        android:visibility="gone" />
+
+
+</com.hn.library.view.group.HnSquareLayout>

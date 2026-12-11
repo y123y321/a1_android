@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/design_margin"
+    android:layout_marginTop="@dimen/dp_10">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvItem"
+        style="@style/text_body"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center"
+        android:drawablePadding="@dimen/design_margin_h"
+        android:drawableTop="@drawable/chat_album"
+        android:gravity="center"
+        android:textSize="@dimen/comm_text_size_s"
+
+        tools:text="相册" />
+</RelativeLayout>

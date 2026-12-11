@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_76"
+    xmlns:tools="http://schemas.android.com/tools">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvRoomImg"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/design_margin_h"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundedCornerRadius="2dp"
+        fresco:roundingBorderWidth="0dp"
+        fresco:roundAsCircle="false" />
+    <TextView
+        android:id="@+id/mTvRoomName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/comm_text"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/mIvRoomImg"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="所在公会房间正在热聊中"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/comm_text"
+        android:layout_above="@id/mTvRoomName"
+        android:layout_marginBottom="2dp"
+        android:layout_toRightOf="@id/mIvRoomImg"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:text="所在公会房间正在热聊中"/>
+
+    <TextView
+        android:id="@+id/mTvRoomGo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/comm_text"
+        android:layout_marginTop="2dp"
+        android:layout_below="@id/mTvRoomName"
+        android:layout_centerVertical="true"
+        android:layout_toRightOf="@id/mIvRoomImg"
+        android:textColor="@color/main_color_theme"
+        android:textSize="@dimen/comm_text_size_sh"
+        android:text="去看看>"/>
+</RelativeLayout>
+
+

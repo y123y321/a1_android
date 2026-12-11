@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+
+    android:paddingBottom="@dimen/design_margin_top"
+    android:layout_height="wrap_content"
+    android:clipChildren="false">
+
+    <RelativeLayout
+        android:id="@+id/mRlHead"
+        android:layout_width="74dp"
+        android:layout_height="74dp"
+        android:layout_centerHorizontal="true"
+        android:clipChildren="false">
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGASpeak"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleX="1"
+            android:scaleY="1"
+            fresco:autoPlay="true"
+            android:visibility="gone"
+            fresco:clearsAfterStop="false"
+            fresco:loopCount="1" />
+        <androidx.cardview.widget.CardView
+            android:id="@+id/mIvHeadCard"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerInParent="true"
+            fresco:cardBackgroundColor="@color/transparent"
+            fresco:cardCornerRadius="24dp"
+            fresco:cardElevation="0dp">
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead"
+                android:layout_width="@dimen/dp_48"
+                android:layout_height="@dimen/dp_48"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="true" />
+        </androidx.cardview.widget.CardView>
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvShine"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="true" />
+
+        <TextView
+            android:id="@+id/mTvTimeCount"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_48"
+            android:layout_height="@dimen/dp_48"
+            android:layout_centerInParent="true"
+            android:background="@drawable/shape_black_t80_round"
+            android:gravity="center"
+            android:text="180s"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone" />
+
+        <com.hn.library.view.HnHeadWearContainerView
+            android:id="@+id/mIvHeadWear"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_centerInParent="true" />
+
+
+        <pl.droidsonroids.gif.GifImageView
+            android:id="@+id/mIvMicEmoji"
+            android:layout_width="@dimen/dp_54"
+            android:layout_height="@dimen/dp_54"
+            android:layout_centerInParent="true"
+            android:scaleType="centerInside"
+            android:visibility="gone" />
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvMagical"
+            android:layout_width="@dimen/dp_54"
+            android:layout_height="@dimen/dp_54"
+            android:layout_centerInParent="true"
+            android:scaleType="centerCrop"
+            fresco:failureImageScaleType="centerCrop"
+            android:visibility="gone"
+            fresco:placeholderImageScaleType="centerCrop"
+             />
+        <ImageView
+            android:id="@+id/mIvCloseMic"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/icon_room_close_mic"
+            android:visibility="gone" />
+        <com.coorchice.library.SuperTextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_14"
+            fresco:stv_corner="@dimen/design_margin_s"
+            android:layout_marginTop="-10dp"
+            android:id="@+id/mTvIsBoss"
+            android:text="@string/boss_seat"
+            android:paddingLeft="@dimen/design_margin_h"
+            android:paddingRight="@dimen/design_margin_h"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/mIvHeadCard"
+            style="@style/comm_text"
+            android:visibility="gone"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:gravity="center"
+            fresco:stv_solid="@color/room_boss_bg"/>
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:id="@+id/mLlName"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_14"
+        android:layout_below="@id/mRlHead"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="-6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvMicNum"
+            style="@style/comm_text"
+            android:layout_width="@dimen/dp_12"
+            android:layout_height="@dimen/dp_12"
+            fresco:stv_shaderStartColor="#001F35"
+            fresco:stv_shaderEndColor="#003E78"
+            fresco:stv_shaderMode="leftToRight"
+            fresco:stv_shaderEnable="true"
+            fresco:stv_corner="@dimen/dp_12"
+            android:gravity="center"
+            android:text="8"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_ss"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/mTvMicName"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            tools:text="打瞌睡萨来得快" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lnTvHeart"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mLlName"
+        android:layout_marginTop="2dp"
+        android:gravity="center"
+        android:paddingHorizontal="5dp"
+        android:paddingVertical="2dp"
+        android:background="@drawable/shape_bg_room_heart_value"
+        android:layout_centerHorizontal="true">
+        <com.hn.library.view.image.HnImageView
+            android:layout_width="7dp"
+            android:layout_height="7dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_seat_value"/>
+        <TextView
+            android:id="@+id/mTvHeart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="14dp"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="8sp"
+            android:visibility="visible"
+            android:layout_below="@id/mLlName"
+            />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlSave"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/icon_qcode_bg"
+    android:gravity="center"
+    android:orientation="vertical">
+
+
+    <com.hn.library.view.group.HnLinearLayout
+        android:id="@+id/mLlCenter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="40dp"
+        android:layout_marginRight="40dp"
+        android:background="@drawable/icon_qcode_card"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layoutheight="1.294">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:text="邀请二维码"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="20sp" />
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mViewLine"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:layerType="software"
+            android:src="@drawable/shape_line_dash" />
+
+        <com.hn.library.view.group.HnRelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_54"
+            android:layout_marginRight="@dimen/dp_54"
+            android:layout_marginTop="@dimen/dp_24"
+            android:background="@color/comm_text_color_white"
+            app:layoutheight="1">
+
+            <com.hn.library.view.image.HnImageView
+                android:id="@+id/mIvQRCode"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+
+        </com.hn.library.view.group.HnRelativeLayout>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:text="甜言蜜语，通通说给你听"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="13sp" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:text="长按此图，识别图中二维码"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s" />
+
+
+    </com.hn.library.view.group.HnLinearLayout>
+
+
+    <TextView
+        android:id="@+id/mTvSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mLlCenter"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/dp_26"
+        android:background="@drawable/icon_qcode_button"
+        android:gravity="center"
+        android:text="保存图片"
+        android:textColor="@color/comm_text_color_main"
+        android:textSize="@dimen/comm_text_size" />
+
+</LinearLayout>

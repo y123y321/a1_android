@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tool="http://schemas.android.com/tools"
+    android:background="@color/main_color"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/mViewTop"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_24"
+        android:background="@color/comm_text_color_white" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:background="@color/comm_text_color_white">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/mIvFinish"
+            style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:paddingTop="@dimen/design_margin_top"
+            android:paddingBottom="@dimen/design_margin_top"
+            android:src="@drawable/icon_black_back" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/mTvTitleName"
+            style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:text="公会奖金管理"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvRecord"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/design_margin_s"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/design_margin_s"
+            android:text="记录"
+            android:textColor="@color/comm_text_color_black_hhs"
+            android:textSize="@dimen/comm_text_size" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/mLlContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@id/mTvConfirm"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_72"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/design_margin"
+                android:background="@drawable/shape_white_8"
+                android:paddingStart="@dimen/design_margin_ss"
+                android:paddingTop="@dimen/design_margin_s"
+                android:paddingEnd="@dimen/design_margin_ss"
+                android:paddingBottom="@dimen/design_margin_s">
+
+                <TextView
+                    android:id="@+id/mTvAvailableHint"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="当前可发放金币"
+                    android:textColor="@color/comm_text_color_black_mes"
+                    android:textSize="@dimen/sp_12" />
+
+                <TextView
+                    android:id="@+id/mTvManagerTag"
+                    style="@style/comm_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dp_24"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="@dimen/design_margin"
+                    android:background="@drawable/shape_dot_send_manager_tag"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/design_margin_h"
+                    android:text="公会负责人"
+                    android:textColor="#3375FF"
+                    android:textSize="@dimen/sp_12"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_toStartOf="@id/mTvManagerTag"
+                    android:gravity="center_vertical"
+                    android:layout_alignParentLeft="true"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/dp_20"
+                        android:layout_height="@dimen/dp_20"
+                        android:src="@drawable/icon_dot_30" />
+
+                    <TextView
+                        android:id="@+id/mTvAvailableDot"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/design_margin_h"
+                        android:includeFontPadding="false"
+                        android:text="0.00"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="148dp"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/design_margin"
+                android:background="@drawable/shape_white_8"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/design_margin_ss"
+                android:paddingEnd="@dimen/design_margin_ss">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_56"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/comm_text"
+                            android:layout_width="92dp"
+                            android:layout_height="wrap_content"
+                            android:text="主播ID"
+                            android:textColor="@color/comm_text_color_black"
+                            android:textSize="@dimen/comm_text_size"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/mEtAnchorId"
+                            style="@style/comm_text"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:hint="请输入旗下主播ID"
+                            android:imeOptions="actionDone"
+                            android:inputType="number"
+                            android:maxLength="12"
+                            android:singleLine="true"
+                            android:textColor="@color/comm_text_color_black"
+                            android:textColorHint="@color/comm_text_color_black_ss"
+                            android:textSize="@dimen/comm_text_size" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/mTvAnchorIdError"
+                        style="@style/comm_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_36"
+                        android:gravity="center_vertical"
+                        android:visibility="gone"
+                        android:textColor="#669BFF"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_1"
+                    android:background="@color/color_line_vertical" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_width="92dp"
+                        android:layout_height="wrap_content"
+                        android:text="发放数量"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textSize="@dimen/comm_text_size"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/mEtSendDot"
+                        style="@style/comm_text"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:hint="请输入金币数量"
+                        android:inputType="number"
+                        android:maxLength="9"
+                        android:singleLine="true"
+                        android:textColor="@color/comm_text_color_black"
+                        android:textColorHint="@color/comm_text_color_black_ss"
+                        android:textSize="@dimen/comm_text_size" />
+
+                    <TextView
+                        android:id="@+id/mTvAll"
+                        style="@style/comm_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:paddingStart="@dimen/design_margin_s"
+                        android:text="全部"
+                        android:textColor="#3375FF"
+                        android:textSize="@dimen/comm_text_size" />
+                </LinearLayout>
+            </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lnDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginEnd="@dimen/design_margin"
+            android:background="@drawable/shape_white_8"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            android:paddingStart="@dimen/design_margin_ss"
+            android:paddingEnd="@dimen/design_margin_ss">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivAvater"
+                android:layout_width="@dimen/dp_44"
+                android:layout_height="@dimen/dp_44"
+                app:placeholderImageScaleType="centerCrop"
+                android:layout_marginVertical="15dp"
+                app:placeholderImage="@drawable/icon_def_place_one"
+                app:failureImage="@drawable/icon_def_place_one"
+                app:roundAsCircle="true"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="@dimen/dp_20">
+
+                <TextView
+                    android:id="@+id/tvName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:text="糖糖"/>
+
+                <TextView
+                    android:id="@+id/tvDesc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:textSize="11sp"
+                    android:text="ID: 836521 · 星河公会"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_gravity="center_vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:textSize="10sp"
+                android:textColor="#669BFF"
+                android:text="旗下主播"
+                android:paddingHorizontal="5dp"
+                android:paddingVertical="2dp"
+                app:bl_corners_radius="10dp"
+                app:bl_solid_color="#1A669BFF"
+                />
+        </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/mLlSendType"
+                android:layout_width="match_parent"
+                android:layout_height="74dp"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/design_margin"
+                android:background="@drawable/shape_white_8"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/design_margin_ss"
+                android:paddingEnd="@dimen/design_margin_ss">
+
+                <TextView
+                    style="@style/comm_text"
+                    android:layout_width="92dp"
+                    android:layout_height="wrap_content"
+                    android:text="发放类型"
+                    android:textColor="@color/comm_text_color_black"
+                    android:textSize="@dimen/comm_text_size"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/mTvSendType"
+                    style="@style/comm_text"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:text="请选择发放类型"
+                    android:textColor="@color/comm_text_color_black_ss"
+                    android:textSize="@dimen/comm_text_size" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/icon_mine_next" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/design_margin"
+                android:layout_marginTop="@dimen/design_margin_s"
+                android:layout_marginEnd="@dimen/design_margin"
+                android:lineSpacingExtra="2dp"
+                android:text="仅支持发放给当前公会旗下签约主播。"
+                android:textColor="@color/comm_text_color_black_mes"
+                android:visibility="visible"
+                android:textSize="@dimen/sp_12" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/mTvConfirm"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/def_height"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/dp_30"
+            android:layout_marginEnd="@dimen/dp_30"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:background="@drawable/shape_main_max"
+            android:gravity="center"
+            android:text="确认发放"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h" />
+    </RelativeLayout>
+</LinearLayout>

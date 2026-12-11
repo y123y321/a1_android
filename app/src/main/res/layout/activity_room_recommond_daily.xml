@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:background="#7f000000"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="match_parent">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/viewClose" />
+
+    <LinearLayout
+        android:id="@+id/mLl"
+        android:layout_width="275dp"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:background="@drawable/shape_white_radius_18"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <com.hn.library.fresco.FrescoImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                fresco:placeholderImage="@drawable/icon_room_exit_collect_top"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:roundTopRight="true"
+                fresco:roundTopLeft="true"
+                fresco:roundedCornerRadius="18dp"
+                fresco:viewAspectRatio="1.42"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="53dp"
+                android:id="@+id/rvRecommondRoom"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="嗨聊中，加入我们呀！"
+                android:textColor="#fff978c0"
+                android:textSize="13sp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="6dp"
+                />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:textColor="@color/comm_text_color_white"
+            android:text="邀请你进入房间"
+            android:gravity="center"
+            android:id="@+id/mTvEnterRoom"
+            style="@style/comm_text"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/shape_main_max_recommon_btn"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:paddingStart="27dp"
+            android:paddingEnd="27dp"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="wrap_content"
+            android:layout_height="15dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center"
+            android:id="@+id/rvIndicator"/>
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_room_exit_collect_cancel"
+        android:layout_below="@id/mLl"
+        android:padding="@dimen/design_margin_h"
+        android:layout_marginTop="@dimen/dp_10"
+        android:id="@+id/mIvClose"
+        android:layout_centerHorizontal="true"
+        />
+
+
+
+</RelativeLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@drawable/item_room_game_list_bg2"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="14dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp"
+    android:layout_marginBottom="8dp">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="逢7必过"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="14sp"
+            android:id="@+id/tvTitle"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_arrow_right"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="99的数字里面随机说一个数字99的数字里面随机说一个数字99的数字里面随机说一个数字99的数字里面随机说一个数字99的数字里面随机说一个数字"
+        android:textColor="#7Fffffff"
+        android:textSize="12sp"
+        android:layout_marginTop="11dp"
+        android:id="@+id/tvContent"
+        />
+
+</LinearLayout>

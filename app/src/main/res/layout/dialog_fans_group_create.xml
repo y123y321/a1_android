@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_18_top"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/ttttitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="编辑粉丝团名称"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/ivCancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:padding="10dp"
+        android:src="@drawable/icon_dialog_close" />
+
+    <RelativeLayout
+        android:id="@+id/rlEdit"
+        android:layout_width="match_parent"
+        android:layout_height="119dp"
+        android:layout_below="@+id/ttttitle"
+        android:layout_margin="16dp"
+        android:background="@drawable/shape_main_line_radius_12">
+
+        <EditText
+            android:id="@+id/mEdSign"
+            style="@style/comm_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="top"
+            android:hint="取一个属于自己的粉团名吧～"
+            android:lines="6"
+            android:padding="@dimen/design_margin"
+            android:singleLine="false"
+            android:textColor="@color/comm_text_color_black"
+            android:textColorHint="@color/comm_text_color_black_s" />
+
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="12dp"
+            android:text="0/4"
+            android:textColor="@color/comm_text_color_black_s" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tvSave"
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:layout_below="@+id/rlEdit"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/shape_main_max_radius_20"
+        android:gravity="center"
+        android:text="保存"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp" />
+
+</RelativeLayout>

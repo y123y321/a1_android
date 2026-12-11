@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <com.hn.library.fresco.FrescoImageView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:fresco="http://schemas.android.com/apk/res-auto"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:id="@+id/ivHead"
+        android:layout_centerInParent="true"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="true"
+        fresco:roundingBorderWidth="0.5dp"
+        fresco:roundingBorderColor="@color/main_item_bg"
+      />

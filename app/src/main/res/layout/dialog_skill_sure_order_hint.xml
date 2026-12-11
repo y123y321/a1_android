@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/dp_24"
+    android:background="@drawable/shape_white_radius_dialog"
+    android:orientation="vertical">
+
+
+
+  <TextView
+     style="@style/comm_text"
+
+      android:textSize="@dimen/comm_text_size_h"
+      android:textStyle="bold"
+      android:singleLine="false"
+      android:layout_marginBottom="@dimen/dp_40"
+      android:layout_marginTop="@dimen/dp_40"
+      android:layout_marginLeft="@dimen/dp_32"
+      android:layout_marginRight="@dimen/dp_32"
+      android:id="@+id/mTvContent"
+      android:text="@string/skill_sure_order_finish_hint"/>
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        android:layout_below="@id/mTvContent"
+        android:id="@+id/space"
+        android:layout_centerHorizontal="true"/>
+    <com.coorchice.library.SuperTextView
+        style="@style/comm_text"
+        android:id="@+id/mTvCancel"
+        android:layout_below="@id/mTvContent"
+        android:layout_toLeftOf="@id/space"
+        android:paddingLeft="@dimen/dp_32"
+        android:paddingRight="@dimen/dp_32"
+        android:paddingTop="@dimen/dp_10"
+        android:paddingBottom="@dimen/dp_10"
+        app:stv_corner="@dimen/dp_30"
+        android:textStyle="bold"
+        app:stv_solid="@color/main_line_bg"
+        android:text="先不"
+        />
+    <com.coorchice.library.SuperTextView
+        style="@style/comm_text"
+        android:id="@+id/mTvSure"
+        android:layout_below="@id/mTvContent"
+        android:layout_toRightOf="@id/space"
+        android:paddingLeft="@dimen/dp_32"
+        android:paddingRight="@dimen/dp_32"
+        android:paddingTop="@dimen/dp_10"
+        android:paddingBottom="@dimen/dp_10"
+        app:stv_corner="@dimen/dp_30"
+        android:textStyle="bold"
+        android:textColor="@color/comm_text_color_white"
+        app:stv_solid="@color/main_color_theme"
+        android:text="@string/sure"
+        />
+</RelativeLayout>

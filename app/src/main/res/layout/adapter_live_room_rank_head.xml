@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="27dp">
+
+    <ImageView
+        android:id="@+id/mIvGuardNo"
+        android:layout_width="27dp"
+        android:layout_height="27dp"
+        android:src="@drawable/icon_room_rank_1" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="23dp"
+        android:layout_height="23dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="0.5dp"
+        android:layout_marginBottom="0.5dp"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="11.5dp"
+        app:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvGuardHead"
+            android:layout_width="23dp"
+            android:layout_height="23dp"
+            app:actualImageScaleType="centerCrop"
+            app:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

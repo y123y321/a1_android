@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_8_top"
+    android:maxHeight="360dp"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/design_margin_top">
+
+
+    <com.hn.library.loadstate.HnLoadingLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/loading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:isFirstVisible="true">
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </com.hn.library.recycler.HnMeaRecyclerView>
+
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/design_margin_s"
+        android:background="@color/main_line_h_bg" />
+
+    <TextView
+        android:id="@+id/mTvCancel"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:maxHeight="@dimen/dp_44"
+
+        android:minHeight="@dimen/dp_44"
+        android:text="@string/cancel" />
+</LinearLayout>

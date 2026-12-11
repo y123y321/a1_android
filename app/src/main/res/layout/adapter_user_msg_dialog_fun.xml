@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.hn.library.view.edit.HnSkinTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mTvFun"
+    style="@style/comm_text"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:drawablePadding="@dimen/design_margin_s"
+    android:layout_marginLeft="@dimen/dp_20"
+    android:layout_marginRight="@dimen/design_margin"
+    android:drawableTop="@drawable/icon_room_user_admin"
+    android:gravity="center"
+    android:paddingBottom="@dimen/design_margin_h"
+    android:paddingTop="@dimen/dp_10"
+    android:textSize="@dimen/comm_text_size_s"
+    tools:text="@string/room_admin_set" />

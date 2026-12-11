@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.view.edit.HnSkinTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/comm_text"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_40"
+    android:drawablePadding="@dimen/design_margin_h"
+    android:drawableRight="@drawable/drop_down_unselected_icon"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:textColor="@color/comm_text_color_black"
+    android:textSize="@dimen/comm_text_size"
+    tools:text="综合排序">
+
+</com.hn.library.view.edit.HnSkinTextView>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="94dp"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/icon_skill_item_bg"
+    android:layout_marginBottom="8dp"
+    android:layout_marginStart="11dp"
+    android:layout_marginEnd="11dp"
+    >
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_60"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="12dp"
+        android:layout_centerVertical="true"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_place_one"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_place_one"
+        fresco:roundAsCircle="false"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundedCornerRadius="6dp"
+        fresco:roundingBorderWidth="0dp"
+        />
+
+    <TextView
+        android:layout_width="66dp"
+        android:layout_height="28dp"
+        android:text="打招呼"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="11sp"
+        android:background="@drawable/shape_main_max_radius_14"
+        android:gravity="center"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="16dp"
+        android:id="@+id/tvSayHello"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="大饼喜礼盒"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="14sp"
+        android:layout_toStartOf="@+id/tvSayHello"
+        android:layout_toEndOf="@+id/mIvHead"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="12dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:id="@+id/tvName"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_toStartOf="@+id/tvSayHello"
+        android:layout_toEndOf="@+id/mIvHead"
+        android:layout_below="@+id/tvName"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="4dp"
+        android:id="@+id/llInfo">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="19"
+            android:textSize="10sp"
+            android:textColor="@drawable/select_sex_text_color"
+            android:drawableLeft="@drawable/select_sex_skill_icon"
+            android:drawablePadding="1dp"
+            android:id="@+id/tvSex"
+            />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="10dp"
+            style="@style/home_line"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_gravity="center_vertical"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="在线"
+            android:textColor="@color/room_text_color_green"
+            android:textSize="10sp"
+            android:id="@+id/tvOnlineFlg"
+            />
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="这个人很懒，没有签名哦～"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="10sp"
+        android:layout_toEndOf="@+id/mIvHead"
+        android:layout_below="@+id/llInfo"
+        android:layout_marginTop="4dp"
+        android:id="@+id/tvSign"
+        />
+
+</RelativeLayout>

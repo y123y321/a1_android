@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_10_bottom"
+    android:orientation="vertical"
+    android:padding="@dimen/design_margin">
+
+    <TextView
+        style="@style/comm_text"
+        android:text="@string/online_state"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mTvOnline"
+        style="@style/comm_text"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_24"
+        android:layout_marginTop="@dimen/dp_12"
+        android:gravity="center"
+        android:text="@string/online"
+        android:textColor="@color/comm_text_color_main"
+        android:textSize="@dimen/comm_text_size_s"
+        app:stv_corner="@dimen/dp_12"
+        app:stv_solid="#33CC96FF" />
+
+
+
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="@string/coin_price"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size_s" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecyclerPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_12">
+
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:orientation="horizontal">
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvReset"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_40"
+
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/reset"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="@dimen/comm_text_size_s"
+            app:stv_corner="@dimen/dp_20"
+            app:stv_solid="@color/white"
+            app:stv_stroke_color="@color/comm_text_color_main"
+            app:stv_stroke_width="@dimen/dp_1" />
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvSure"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginLeft="@dimen/design_margin"
+
+            android:layout_weight="2"
+            android:gravity="center"
+            android:text="@string/sure"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            app:stv_corner="@dimen/dp_20"
+            app:stv_solid="@color/comm_text_color_main" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/design_margin"
+    android:id="@+id/mLlClick"
+    android:foreground="?attr/selectableItemBackground"
+    android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/mIvHeadCard"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/dp_10"
+        fresco:cardBackgroundColor="@color/transparent"
+        fresco:cardCornerRadius="24dp"
+        fresco:cardElevation="0dp">
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvHead"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="true" />
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:id="@+id/llname"
+        android:layout_marginTop="@dimen/design_margin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/mIvHeadCard"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvName"
+            android:drawablePadding="@dimen/design_margin_h"
+            style="@style/comm_text"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:layout_width="0dp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginRight="@dimen/dp_26"
+            android:layout_height="wrap_content"
+            tools:text="khsdkhasdkjhasdkhsa" />
+        <TextView
+            android:id="@+id/mTvTime"
+            style="@style/comm_text"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="2222222" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llcontent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/mIvHeadCard"
+        android:layout_below="@id/llname"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="@dimen/design_margin"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/mTvMsg"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:textSize="@dimen/comm_text_size_s"
+            android:textColor="@color/comm_text_color_black_s"
+            tools:text="khsdkhasdkjhasdkhsa" />
+        <TextView
+            android:id="@+id/mTvNum"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:minWidth="14dp"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/dp_14"
+            android:paddingLeft="@dimen/design_margin_top"
+            android:paddingRight="@dimen/design_margin_top"
+            android:background="@drawable/shape_unreadnum_bg"
+            android:gravity="center"
+            android:text="9"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:visibility="invisible" />
+
+
+    </LinearLayout>
+
+</RelativeLayout>

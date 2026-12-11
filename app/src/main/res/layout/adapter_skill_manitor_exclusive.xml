@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginTop="@dimen/design_margin_h"
+    android:layout_marginBottom="@dimen/design_margin">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:orientation="vertical">
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvTitle"
+
+            tools:text="私聊用户且回复（0/5）"/>
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvContent"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/comm_text_color_black_s"
+            android:visibility="gone"
+            tools:text="接受并完成5个订单"/>
+
+        <com.hn.library.progressbar.progress.MagicProgressBar
+            android:layout_width="180dp"
+            android:layout_height="@dimen/design_margin_s"
+            android:id="@+id/mProgressRb"
+            android:layout_marginTop="12dp"
+            fresco:mpb_background_color="#FFF3EEFF"
+            fresco:mpb_percent="0"
+            fresco:mpb_fill_color="@color/main_color_theme"
+            />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end"
+        android:layout_alignParentRight="true">
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvIntegral"
+            android:textColor="@color/home_party_pk_week_2"
+            android:layout_marginTop="@dimen/design_margin_h"
+            tools:text="积分+100" />
+
+        <TextView
+            android:id="@+id/mTvGet"
+            android:layout_width="60dp"
+            android:layout_height="@dimen/dp_28"
+            android:background="@drawable/shape_main_max_t50"
+            android:layout_marginTop="@dimen/design_margin_top"
+            style="@style/comm_text"
+            android:text="领取"
+            android:minHeight="@dimen/dp_28"
+            android:minWidth="@dimen/dp_60"
+            android:layout_alignParentRight="true"
+            android:layout_below="@id/mTvIntegral"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s" />
+    </LinearLayout>
+
+</RelativeLayout>

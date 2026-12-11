@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlCenter"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_white_radius_6_top"
+        app:layoutheight="0.83">
+
+
+        <com.opensource.svgaplayer.SVGAImageView
+            android:id="@+id/mSVGAImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/design_margin_h"
+            android:layout_marginRight="@dimen/design_margin_h"
+            android:background="#fff"
+            app:autoPlay="true"
+            app:loopCount="0" />
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mButLv"
+            style="@style/RoundButtonLv"
+            android:layout_width="@dimen/dp_50"
+            android:layout_height="22dp"
+            android:layout_alignParentRight="true"
+            android:layout_margin="@dimen/dp_12"
+            android:text="@string/preview"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            app:btnCornerRadius="stadium"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#7f999999" />
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlBuy"
+
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:background="@drawable/shape_mall_buy_bottom"
+        android:gravity="center">
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvPriceAndDay"
+            style="@style/comm_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableLeft="@drawable/icon_coin_48"
+            android:drawablePadding="@dimen/design_margin_h"
+            android:gravity="center"
+            android:text="0  (0天)"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size" />
+    </LinearLayout>
+</LinearLayout>
+

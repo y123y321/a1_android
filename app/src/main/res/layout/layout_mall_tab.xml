@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.hn.library.view.edit.HnSkinTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mTabName"
+    style="@style/comm_text"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:drawablePadding="-6dp"
+    android:gravity="center|bottom"
+    android:text="个性头饰"
+    android:textColor="@color/comm_text_color_white"
+    android:textSize="@dimen/comm_text_size_s" />

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mRlClick"
+    android:layout_width="match_parent"
+    android:layout_height="92dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/shape_white_radius_12">
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvHead"
+        android:layout_width="@dimen/dp_60"
+        android:layout_height="@dimen/dp_60"
+        android:layout_marginLeft="@dimen/design_margin"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:failureImage="@drawable/icon_def_head_max"
+        fresco:failureImageScaleType="centerCrop"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:roundWithOverlayColor="@color/main_item_bg"
+        fresco:roundingBorderWidth="0dp"
+        fresco:roundAsCircle="true" />
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/design_margin_s"
+        android:layout_marginEnd="@dimen/design_margin"
+        android:orientation="vertical">
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvName"
+            style="@style/comm_text"
+            android:drawableEnd="@drawable/icon_gril_single"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:includeFontPadding="false"
+            android:layout_marginBottom="@dimen/design_margin_h"
+            android:textColor="@color/white"
+            tools:text="sjdhsjhdjsahdjsd" />
+
+        <include layout="@layout/layout_user_level_and_medal"/>
+
+        <com.hn.library.view.edit.HnSkinTextView
+            android:id="@+id/mTvId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:singleLine="true"
+            android:textColor="@color/comm_text_color_black_s"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="sjdhsjhdjsahdjsd" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_userhome_follow_white"
+        android:padding="10dp"
+        android:layout_marginEnd="6dp"
+        android:visibility="gone"
+        android:id="@+id/mTvFollow"/>
+</LinearLayout>

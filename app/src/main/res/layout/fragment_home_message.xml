@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/viewStatus"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.hn.library.tab.SlidingTabLayout
+        android:id="@+id/mSlidTab"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginLeft="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewStatus"
+        app:tl_indicator_color="#6346EF"
+        app:tl_indicator_corner_radius="1.25dp"
+        app:tl_indicator_height="2.5dp"
+        app:tl_indicator_style="NORMAL"
+        app:tl_indicator_width="0dp"
+        app:tl_tab_padding="10dp"
+        app:tl_tab_space_equal="false"
+        app:tl_textBold="SELECT"
+        app:tl_textSelectColor="#FFFFFF"
+        app:tl_textUnselectColor="#FFFFFF"
+        app:tl_textsize="17sp" />
+
+
+    <ImageView
+        android:id="@+id/mTvNeglect"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp_10"
+        android:src="@drawable/icon_message_clear_msg"
+        app:layout_constraintBottom_toBottomOf="@id/mSlidTab"
+        app:layout_constraintRight_toLeftOf="@id/mTvPaiDan"
+        app:layout_constraintTop_toTopOf="@id/mSlidTab" />
+
+    <ImageView
+        android:id="@+id/mTvPaiDan"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp_10"
+        android:src="@drawable/icon_message_paidan"
+        app:layout_constraintBottom_toBottomOf="@id/mSlidTab"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/mSlidTab" />
+
+    <!--        <ImageView
+                android:id="@+id/mIvAttention"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/dp_12"
+                android:layout_toStartOf="@+id/mTvNeglect"
+                android:padding="@dimen/design_margin_h"
+                android:src="@drawable/zy_icon_attention" />
+
+            <ImageView
+                android:id="@+id/mIvHotChat"
+                style="@style/comm_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:padding="@dimen/design_margin_h"
+                android:src="@drawable/zy_icon_hot_chat"
+                android:visibility="gone" />-->
+
+
+    <com.hn.library.view.viewpager.SafeViewPager
+        android:id="@+id/mViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/mSlidTab" />
+
+    <!--    <com.yuyin.live.room.view.HnMoveLinerLayout
+            android:id="@+id/mLlMoveView"
+            android:layout_width="111dp"
+            android:layout_height="43dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="14dp"
+            android:background="@drawable/icon_fast_match_enrer"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="gone" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

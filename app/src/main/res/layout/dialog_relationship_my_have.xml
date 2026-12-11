@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="478dp"
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_radius_12_top">
+
+    <ImageView
+        android:id="@+id/ivBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginStart="6dp"
+        android:src="@drawable/icon_relationship_back_black" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="我的关系"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:layout_marginTop="17dp"
+        android:layout_centerHorizontal="true"
+        />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_relationship_question"
+        android:padding="10dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="6dp"
+        android:layout_alignParentEnd="true"
+        android:id="@+id/ivQuestion" />
+
+    <TextView
+        android:layout_width="240dp"
+        android:layout_height="40dp"
+        android:background="@drawable/shape_main_max"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="24dp"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="14sp"
+        android:text="编辑"
+        android:gravity="center"
+        android:id="@+id/tvConfirm"
+        />
+
+    <com.hn.library.loadstate.HnLoadingLayout
+        android:id="@+id/loadingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/ivBack"
+        android:layout_above="@+id/tvConfirm"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="6dp"
+        android:layout_centerVertical="true">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rv" />
+    </com.hn.library.loadstate.HnLoadingLayout>
+
+
+
+</RelativeLayout>

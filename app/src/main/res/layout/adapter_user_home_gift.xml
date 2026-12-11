@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginHorizontal="@dimen/dp_14"
+    >
+
+    <com.hn.library.fresco.FrescoImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_giftwall_item_bg"
+        app:viewAspectRatio="0.562"
+        />
+
+    <LinearLayout
+        android:id="@+id/layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/mTvGiftName"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            tools:text="大多数111111"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:layout_centerHorizontal="true"
+            />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImage"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            app:failureImage="@drawable/icon_def_place_one"
+            app:failureImageScaleType="centerCrop"
+            app:roundedCornerRadius="0dp"
+            app:roundAsCircle="true"
+            app:roundingBorderColor="@color/transparent"
+            app:roundingBorderWidth="0dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/mTvGiftNum"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/mTvGiftName"
+            android:textColor="#FFF4BD"
+            android:textSize="15sp"
+            tools:text="x 2"
+            android:paddingLeft="@dimen/design_margin_top"
+            android:paddingRight="@dimen/design_margin_top"
+            android:layout_marginBottom="4dp"
+            />
+
+        <LinearLayout
+            android:id="@+id/lvProtect"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:layout_marginHorizontal="14dp"
+            android:gravity="center_vertical"
+            android:background="@drawable/ico_giftwall_protect">
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/ivProtect"
+                android:layout_width="@dimen/dp_12"
+                android:layout_height="@dimen/dp_12"
+                app:placeholderImage="@drawable/icon_def_place_one"
+                app:placeholderImageScaleType="centerCrop"
+                app:roundAsCircle="true"/>
+            <TextView
+                android:id="@+id/tvProtect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="暂无守护者"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:textColor="#ff000000"
+                android:layout_marginLeft="5dp"
+                android:textSize="8sp"
+                />
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            >
+            <TextView
+                android:id="@+id/mTvAllRoom"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="全服"
+                android:gravity="center"
+                android:textSize="7sp"
+                android:textColor="#FFF4BD"
+                android:visibility="gone"
+                android:paddingHorizontal="5dp"
+                android:paddingVertical="@dimen/dp_2"
+                android:background="@drawable/shape_bg_gift_lab_word"
+                />
+            <TextView
+                android:id="@+id/mLabel"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="骑士"
+                android:gravity="center"
+                android:textSize="7sp"
+                android:textColor="#FFF4BD"
+                android:visibility="invisible"
+                android:paddingHorizontal="5dp"
+                android:paddingVertical="@dimen/dp_2"
+                android:background="@drawable/shape_bg_gift_lab_word"
+                />
+
+            <TextView
+                android:id="@+id/mTvWall"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="表白"
+                android:gravity="center"
+                android:textSize="7sp"
+                android:textColor="@color/comm_text_color_white"
+                android:visibility="invisible"
+                android:paddingHorizontal="5dp"
+                android:paddingVertical="@dimen/dp_2"
+                android:background="@drawable/shape_bg_gift_lab_wall"
+                />
+
+            <TextView
+                android:id="@+id/mTvActivity"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="活动"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="7sp"
+                android:visibility="invisible"
+                android:paddingHorizontal="5dp"
+                android:paddingVertical="@dimen/dp_2"
+                android:background="@drawable/shape_bg_gift_lab_activity"
+                />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:id="@+id/lockLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="15dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/shape_giftwall_lock_bg">
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/icon_giftwall_lock"/>
+    </LinearLayout>
+
+</RelativeLayout>

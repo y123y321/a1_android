@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlClick"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="12.5dp"
+    android:paddingTop="10dp"
+    android:orientation="vertical"
+    android:paddingBottom="5dp"
+    app:bl_corners_radius="5dp"
+    app:bl_solid_color="@color/transparent">
+    <!--        android:background="@drawable/icon_skill_item_bg"-->
+
+    <include layout="@layout/bbs_adapter_community_type_head" />
+
+    <include layout="@layout/bbs_adapter_community_type_footer" />
+
+</LinearLayout>

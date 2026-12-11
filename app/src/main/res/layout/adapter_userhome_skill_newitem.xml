@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mRlRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal"
+    >
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:placeholderImageScaleType="centerCrop"
+        app:viewAspectRatio="1.64"
+        app:roundAsCircle="false"
+        app:roundedCornerRadius="@dimen/dp_12"
+        />
+
+<!--    <com.hn.library.fresco.FrescoImageView-->
+<!--        android:id="@+id/mIvImg"-->
+<!--        android:layout_width="@dimen/dp_24"-->
+<!--        android:layout_height="@dimen/dp_24"-->
+<!--        android:layout_marginEnd="@dimen/design_margin_top"-->
+<!--        app:actualImageScaleType="centerCrop"-->
+<!--        app:failureImage="@drawable/icon_def_place_one"-->
+<!--        app:failureImageScaleType="centerCrop"-->
+<!--        app:placeholderImage="@drawable/icon_def_place_one"-->
+<!--        app:placeholderImageScaleType="centerCrop"-->
+<!--        app:roundAsCircle="false" />-->
+
+
+    <RelativeLayout
+        android:id="@+id/lvChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:layout_alignBottom="@id/mIvImg">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvChat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:placeholderImageScaleType="centerCrop"
+            app:viewAspectRatio="7.45"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="去找Ta"
+            android:textColor="#ffffffff"
+            android:drawablePadding="4dp"
+            android:layout_centerInParent="true"
+            android:drawableRight="@drawable/icon_arrow_right_white"
+            android:textSize="15sp"
+            />
+    </RelativeLayout>
+
+
+
+
+
+
+
+    <com.coorchice.library.SuperTextView
+        android:id="@+id/mTvOrders"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="@dimen/dp_12"
+        android:layout_marginBottom="6dp"
+        android:visibility="gone"
+        android:paddingLeft="@dimen/dp_12"
+        android:paddingTop="7dp"
+        android:paddingRight="@dimen/dp_12"
+        android:paddingBottom="7dp"
+        android:text="下单陪伴"
+        android:textColor="@color/skill_text_color"
+        android:textSize="14sp"
+        app:stv_corner="18dp"
+        app:stv_solid="#FFED7C" />
+
+
+</RelativeLayout>

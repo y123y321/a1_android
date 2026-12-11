@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="52dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginEnd="26dp">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:id="@+id/ivHeader"/>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:text="As.晓晴"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="12sp"
+        android:layout_marginTop="8dp"
+        android:gravity="center_horizontal"
+        android:id="@+id/tvUserName"
+        />
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:text="玩柚中"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="10sp"
+        android:id="@+id/tvStatus"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="4dp"
+        />
+</LinearLayout>

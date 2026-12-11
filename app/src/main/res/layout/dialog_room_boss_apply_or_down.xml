@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/shape_white_8_top"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+    <TextView
+        style="@style/comm_text"
+        android:id="@+id/mTvTitle"
+        android:layout_marginTop="@dimen/design_margin"
+        android:text="上麦点单"
+        android:textSize="@dimen/comm_text_size_h" />
+    <FrameLayout
+        android:layout_width="200dp"
+        android:layout_height="132dp"
+        android:layout_marginTop="@dimen/dp_20">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_room_boss_apply" />
+        <com.hn.library.fresco.FrescoImageView xmlns:fresco="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/mIvImg"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="centerCrop"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginBottom="9dp"
+            android:background="@drawable/icon_def_head_max"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            android:layout_marginLeft="0.5dp"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="true"
+            android:visibility="gone"
+            fresco:roundingBorderWidth="0dp"
+            />
+        <com.coorchice.library.SuperTextView
+            android:layout_width="@dimen/dp_34"
+            android:layout_height="@dimen/dp_14"
+            app:stv_corner="@dimen/design_margin_s"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginBottom="@dimen/design_margin_h"
+            android:text="@string/boss"
+            style="@style/comm_text"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            android:gravity="center"
+            app:stv_solid="@color/room_boss_bg"/>
+
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="164dp"
+        android:layout_height="@dimen/dp_34"
+        android:layout_marginTop="@dimen/dp_18"
+        android:layout_marginBottom="@dimen/design_margin"
+        style="@style/comm_text"
+        android:textSize="@dimen/comm_text_size_s"
+        android:text="申请上麦"
+        android:id="@+id/mTvApply"
+        android:gravity="center"
+        android:textColor="@color/comm_text_color_white"
+        android:background="@drawable/shape_main_max"/>
+
+</LinearLayout>

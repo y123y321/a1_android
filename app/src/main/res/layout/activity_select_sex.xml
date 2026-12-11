@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_item_bg"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/def_height"
+    android:paddingRight="@dimen/def_height">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/mTvHint"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/design_margin_top"
+        android:layout_marginTop="@dimen/login_empty_height"
+        android:text="选择性别"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/mTvHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/mLlCenter"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/dp_76"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:text="选中性别之后不能更改，请谨慎选择"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:textSize="@dimen/comm_text_size" />
+
+    <LinearLayout
+        android:id="@+id/mLlCenter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mIvMan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="@dimen/dp_12"
+            android:drawableTop="@drawable/select_sex_man"
+            android:gravity="center"
+            android:text="我是男生"
+            android:textColor="@drawable/select_blue_black_hs_color"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/dp_30"
+            android:layout_marginRight="@dimen/dp_30"
+            android:text="or"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/mIvWoMan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="@dimen/dp_12"
+            android:drawableTop="@drawable/select_sex_woman"
+            android:gravity="center"
+            android:text="我是女生"
+            android:textColor="@drawable/select_red_black_hs_color"
+            android:textSize="@dimen/comm_text_size_h" />
+    </LinearLayout>
+
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="@dimen/dp_90"
+        android:src="@drawable/icon_default_arrows_button" />
+
+</LinearLayout>

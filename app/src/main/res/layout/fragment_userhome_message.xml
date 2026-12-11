@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mScrollView"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:scrollbars="none">
+
+        <!--个人信息-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:gravity="center_vertical"
+            android:text="个人资料"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/comm_text_size"
+            android:textStyle="bold"
+            android:layout_marginLeft="@dimen/design_margin"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_14"
+            android:layout_marginBottom="@dimen/dp_24"
+            android:orientation="horizontal"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin">
+
+            <com.hn.library.view.roundbutton.RoundButton
+                android:id="@+id/mTvUserAge"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_20"
+                android:paddingLeft="@dimen/dp_12"
+                android:paddingRight="@dimen/dp_12"
+                android:text="年龄"
+                android:textColor="#FFFF71B4"
+                android:textSize="@dimen/comm_text_size_s"
+                app:btnCornerRadius="stadium"
+                app:btnPressedRatio="0.8"
+                app:btnSolidColor="#FFFFE1EF" />
+
+            <com.hn.library.view.roundbutton.RoundButton
+                android:id="@+id/mTvUserLove"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_20"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:maxLength="2"
+                android:paddingLeft="@dimen/dp_12"
+                android:paddingRight="@dimen/dp_12"
+                android:text="城市"
+                android:textColor="#FFFFAF30"
+                android:textSize="@dimen/comm_text_size_s"
+                app:btnCornerRadius="stadium"
+                app:btnPressedRatio="0.8"
+                app:btnSolidColor="#FFFFF8C9" />
+
+            <com.hn.library.view.roundbutton.RoundButton
+                android:id="@+id/mTvUserJob"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_20"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:maxLength="5"
+                android:paddingLeft="@dimen/dp_12"
+                android:paddingRight="@dimen/dp_12"
+                android:text="职业"
+                android:textColor="#17BEEE"
+                android:textSize="@dimen/comm_text_size_s"
+                app:btnCornerRadius="stadium"
+                app:btnPressedRatio="0.8"
+                app:btnSolidColor="#CEF4FF" />
+
+            <com.hn.library.view.roundbutton.RoundButton
+                android:id="@+id/mTvUserStar"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dp_20"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:maxLength="3"
+                android:paddingLeft="@dimen/dp_12"
+                android:paddingRight="@dimen/dp_12"
+                android:text="星座"
+                android:textColor="#08D5B2"
+                android:textSize="@dimen/comm_text_size_s"
+                app:btnCornerRadius="stadium"
+                app:btnPressedRatio="0.8"
+                app:btnSolidColor="#D2FFEA" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/mTvEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="visible"
+            android:layout_marginTop="@dimen/dp_80">
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/empty_img"
+                android:layout_width="139.3dp"
+                android:layout_height="144.6dp"
+                android:src="@drawable/icon_def_empty"
+                app:actualImageScaleType="centerCrop"
+                />
+
+            <TextView
+                android:id="@+id/empty_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/empty_text_margin_top"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:textSize="@dimen/comm_text_size"
+                android:textColor="@color/comm_text_color_black_s"
+                android:text="@string/now_no_data_community"
+                />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/mTvImage"
+            style="@style/comm_text"
+            android:text="图文"
+            android:layout_width="match_parent"
+            android:paddingTop="@dimen/design_margin_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:visibility="gone"
+            android:drawableRight="@drawable/icon_user_community_more"
+            android:layout_marginRight="@dimen/design_margin"
+            android:textStyle="bold"
+            />
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:id="@+id/mRecyclerImage"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            style="@style/comm_text"
+            android:id="@+id/mTvVoice"
+            android:layout_width="match_parent"
+            android:paddingTop="@dimen/design_margin_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:gravity="center_vertical"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/design_margin"
+            android:visibility="gone"
+            android:text="声控"
+            android:textStyle="bold"
+            android:drawableRight="@drawable/icon_user_community_more"
+            />
+
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:id="@+id/mRecyclerVoice"
+            android:layout_width="match_parent"
+            android:visibility="gone"
+            android:layout_height="wrap_content"/>
+
+
+        <LinearLayout
+            android:id="@+id/llEmptyView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="60dp">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_def_empty"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:textSize="@dimen/comm_text_size"
+                android:textColor="@color/comm_text_color_black_s"
+                android:text="TA还没有发布过动态~"
+                />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</ScrollView>

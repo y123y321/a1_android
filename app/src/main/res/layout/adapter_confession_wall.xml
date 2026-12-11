@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mLlClick"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="194dp"
+        android:background="@drawable/icon_wall_img_bg">
+
+        <TextView
+            android:id="@+id/mTvTime"
+            style="@style/comm_text"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/icon_wall_time_frame"
+            android:gravity="center"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_s"
+            tools:text="刚刚" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvGiftImg"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_below="@id/mTvTime"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/dp_20"
+            android:scaleType="centerCrop"
+            fresco:actualImageScaleType="fitCenter"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="fitCenter"
+            fresco:placeholderImageScaleType="fitCenter"
+            fresco:placeholderImage="@drawable/icon_def_place_one"
+            fresco:roundAsCircle="false" />
+
+        <LinearLayout
+            android:id="@+id/mLlSend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mTvTime"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginRight="@dimen/dp_12"
+            android:layout_toLeftOf="@id/mIvGiftImg"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <com.hn.library.view.group.HnSquareLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_below="@id/mTvTime"
+                    android:layout_centerInParent="true"
+                    fresco:cardBackgroundColor="@color/transparent"
+                    fresco:cardCornerRadius="22dp"
+                    fresco:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvSendHead"
+                        android:layout_width="@dimen/dp_44"
+                        android:layout_height="@dimen/dp_44"
+                        android:scaleType="centerCrop"
+                        fresco:actualImageScaleType="centerCrop"
+                        fresco:failureImage="@drawable/icon_def_place_one"
+                        fresco:failureImageScaleType="centerCrop"
+                        fresco:placeholderImageScaleType="centerCrop"
+                        fresco:placeholderImage="@drawable/icon_def_place_one"
+                        fresco:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvSendHeadWear"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:roundAsCircle="false" />
+            </com.hn.library.view.group.HnSquareLayout>
+
+            <TextView
+                android:id="@+id/mTvSendName"
+                style="@style/comm_text"
+                android:layout_marginTop="-2dp"
+                android:layout_marginBottom="@dimen/design_margin_top"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="按时间定好" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvSendMedal"
+                    android:layout_width="27.5dp"
+                    android:layout_height="22dp"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:scaleType="fitCenter"
+                    android:visibility="gone"
+                    fresco:actualImageScaleType="fitCenter"
+                    fresco:failureImageScaleType="fitCenter"
+                    fresco:placeholderImageScaleType="fitCenter"
+                    fresco:roundAsCircle="false" />
+
+                <ImageView
+                    android:id="@+id/mIvSendRichLv"
+                    style="@style/comm_level"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_charm_lv_1" />
+
+                <ImageView
+                    android:id="@+id/mIvSendCharmLv"
+                    style="@style/comm_level"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_wealth_lv_1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mTvTime"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:layout_marginRight="@dimen/dp_12"
+            android:layout_toRightOf="@id/mIvGiftImg"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <com.hn.library.view.group.HnSquareLayout
+                android:layout_width="60dp"
+                android:layout_height="60dp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_below="@id/mTvTime"
+                    android:layout_centerInParent="true"
+                    fresco:cardBackgroundColor="@color/transparent"
+                    fresco:cardCornerRadius="22dp"
+                    fresco:cardElevation="0dp">
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvToHead"
+                        android:layout_width="@dimen/dp_44"
+                        android:layout_height="@dimen/dp_44"
+                        android:scaleType="centerCrop"
+                        fresco:actualImageScaleType="centerCrop"
+                        fresco:failureImage="@drawable/icon_def_place_one"
+                        fresco:failureImageScaleType="centerCrop"
+                        fresco:placeholderImageScaleType="centerCrop"
+                        fresco:placeholderImage="@drawable/icon_def_place_one"
+                        fresco:roundAsCircle="true" />
+                </androidx.cardview.widget.CardView>
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvToHeadWear"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    fresco:actualImageScaleType="centerCrop"
+                    fresco:placeholderImageScaleType="centerCrop"
+                    fresco:roundAsCircle="false" />
+            </com.hn.library.view.group.HnSquareLayout>
+
+            <TextView
+                android:id="@+id/mTvToName"
+                style="@style/comm_text"
+                android:layout_marginTop="-2dp"
+                android:layout_marginBottom="@dimen/design_margin_top"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="按时间定好" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.hn.library.fresco.FrescoImageView
+                    android:id="@+id/mIvToMedal"
+                    android:layout_width="27.5dp"
+                    android:layout_height="22dp"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:scaleType="fitCenter"
+                    android:visibility="gone"
+                    fresco:actualImageScaleType="fitCenter"
+                    fresco:failureImageScaleType="fitCenter"
+                    fresco:placeholderImageScaleType="fitCenter"
+                    fresco:roundAsCircle="false" />
+
+                <ImageView
+                    android:id="@+id/mIvToRichLv"
+                    style="@style/comm_level"
+                    android:layout_marginRight="@dimen/design_margin_top"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_charm_lv_1" />
+
+                <ImageView
+                    android:id="@+id/mIvToCharmLv"
+                    style="@style/comm_level"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/molive_icon_wealth_lv_1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="@dimen/dp_28"
+            android:gravity="top"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_quotes_1" />
+
+            <TextView
+                android:id="@+id/mTvContent"
+                style="@style/comm_text"
+                android:paddingLeft="@dimen/design_margin_h"
+                android:paddingRight="@dimen/design_margin_h"
+                android:text="卡萨丁哈看的好卡的很" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_quotes_2" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_30"
+        android:orientation="horizontal">
+
+        <com.hn.library.view.edit.HnSkinCenterTextView
+            android:id="@+id/mTvComment"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#F5F1FF"
+            android:drawableLeft="@drawable/icon_wall_comment"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:gravity="center_vertical"
+            android:text="@string/comment"
+            android:textColor="@color/comm_text_color_black_s" />
+
+        <com.hn.library.view.edit.HnSkinCenterTextView
+            android:id="@+id/mTvLike"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FCF6FF"
+            android:drawableLeft="@drawable/icon_wall_fabulous_unchecked"
+            android:drawablePadding="@dimen/design_margin_top"
+            android:gravity="center_vertical"
+            android:text="0"
+            android:textColor="@color/comm_text_color_black_s" />
+    </LinearLayout>
+</LinearLayout>

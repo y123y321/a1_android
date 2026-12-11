@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/main_item_bg"
+    android:gravity="center_vertical"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_20"
+        android:paddingLeft="@dimen/design_margin"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvType"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            android:scaleType="fitXY"
+            android:src="@drawable/icon_def_head_max" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_10"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/mTvName"
+                style="@style/comm_text"
+                android:includeFontPadding="false"
+                tools:text="撒旦教阿萨德科技" />
+
+            <TextView
+                android:id="@+id/mTvTime"
+                android:includeFontPadding="false"
+                style="@style/comm_text"
+                android:layout_marginTop="@dimen/design_margin_h"
+                android:textColor="@color/comm_text_color_black_s"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="2019-4-5 22:44:54" />
+        </LinearLayout>
+
+            <TextView
+                android:id="@+id/mTvDot"
+                style="@style/comm_text"
+                android:includeFontPadding="false"
+                tools:text="21221" />
+        <ImageView
+            android:id="@+id/mIvState"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/dp_20"
+            android:layout_marginLeft="@dimen/design_margin_top"
+            android:visibility="visible"
+            android:paddingRight="@dimen/design_margin_s"
+            android:paddingLeft="@dimen/design_margin_s"
+            android:layout_marginRight="@dimen/design_margin_s"
+            android:src="@drawable/icon_water_log_on"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/mLlDetail"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/design_margin"
+        >
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_32"
+            android:layout_marginBottom="@dimen/design_margin_s"
+            android:background="@color/main_color"/>
+        <com.hn.library.recycler.HnMeaRecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/mRecycler"/>
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/design_margin_top"
+        android:background="@color/main_color"/>
+</LinearLayout>

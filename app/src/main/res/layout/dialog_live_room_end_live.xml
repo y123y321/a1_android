@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/shape_white_radius_18"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_marginStart="@dimen/dp_50"
+    android:paddingBottom="@dimen/dp_24"
+    android:layout_marginEnd="@dimen/dp_50"
+    android:id="@+id/llRoot">
+    
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_marginVertical="@dimen/dp_18"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvEndLiveTextTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+
+            android:text="直播已结束"
+            android:textColor="@color/comm_text_color_black"
+            android:textSize="@dimen/sp_16" />
+        <ImageView
+            android:layout_width="@dimen/dp_18"
+            android:layout_height="@dimen/dp_18"
+            android:src="@drawable/icon_cancel_black"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/dp_14"
+            android:id="@+id/ivCloseDialog"
+            />
+    </RelativeLayout>
+
+    
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5分钟"
+        android:textColor="@color/main_color_theme"
+        android:textSize="@dimen/sp_14"
+        android:layout_below="@+id/tvEndLiveTextTitle"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/tvLiveDuration"
+        android:layout_marginTop="62dp"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <RelativeLayout
+            android:id="@+id/mRlImage"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_centerHorizontal="true">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerInParent="true"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:roundAsCircle="true"
+                fresco:roundWithOverlayColor="@color/main_item_bg"
+                fresco:roundingBorderWidth="0dp" />
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHeadWear"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:roundAsCircle="false" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="粉丝+2"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="10sp"
+            android:background="@drawable/shape_bg_red_radius_11"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_toEndOf="@+id/mRlImage"
+            android:layout_marginStart="-8dp"
+            android:id="@+id/tvAddFans"
+            android:visibility="invisible"
+            />
+
+    </RelativeLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="咿呀一啊哦"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="@dimen/sp_12"
+        android:id="@+id/tvHostName"
+        android:layout_marginTop="6dp"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="@dimen/dp_30"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:id="@+id/llMiddleContent">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="14sp"
+                android:id="@+id/tvTotalDot"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="总流水"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="10sp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="14sp"
+                android:id="@+id/tvEnterNum"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="累计收听"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="10sp"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/comm_text_color_black"
+                android:textSize="14sp"
+                android:id="@+id/tvAddFansGroup"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="新增粉丝团"
+                android:textColor="@color/comm_text_color_black_hs"
+                android:textSize="10sp"
+                />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:visibility="gone"
+        android:id="@+id/llShareText"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <View
+            android:layout_width="29dp"
+            android:layout_height="1dp"
+            android:background="@color/main_color" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="分享好友"
+            android:textColor="@color/comm_text_color_black_hs"
+            android:textSize="@dimen/sp_12"
+            android:layout_marginStart="6dp"
+            />
+        <View
+            android:layout_marginStart="8dp"
+            android:layout_width="29dp"
+            android:layout_height="1dp"
+            android:background="@color/main_color" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginStart="@dimen/dp_24"
+        android:layout_marginEnd="@dimen/dp_24"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:layout_width="@dimen/dp_60"
+        android:background="@drawable/bg_live_room_end_dialog_qr_code"
+        android:gravity="center"
+        android:layout_height="@dimen/dp_60"
+        android:id="@+id/llQrCode"
+        android:layout_marginTop="@dimen/dp_24">
+
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvQRCode"
+            android:layout_marginLeft="0.1dp"
+            android:layout_width="46dp"
+            android:background="@drawable/icon_def_place_one"
+            android:layout_height="46dp" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="扫码下载玩柚APP"
+        android:textColor="@color/main_color_theme"
+        android:textSize="10sp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:id="@+id/tvShareTo"
+        />
+
+
+</LinearLayout>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="147dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_t10_radius_12"
+        android:layout_marginTop="10dp">
+
+        <!--技能视角-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/llSkillPort"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="82dp"
+                android:layout_marginTop="16dp"
+                android:id="@+id/rvSkill" />
+
+            <LinearLayout
+                android:layout_width="110dp"
+                android:layout_height="32dp"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"
+                android:id="@+id/llBtnOrder"
+                android:background="@drawable/icon_room_order_skill_btn_bg">
+
+                <TextView
+                    android:id="@+id/tvIWantOrder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="我要点单"
+                    android:textColor="@color/comm_text_color_white"
+                    android:textSize="12sp"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:drawablePadding="3dp"
+                    android:drawableStart="@drawable/icon_room_order_skill_add" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+        <!--老板视角-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:id="@+id/llBossPort">
+
+            <include layout="@layout/fragment_order_mic_seat_header_host" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="老板需求"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="14sp"
+                android:shadowColor="#ab5595ff"
+                android:id="@+id/tvSkillHeaderOther"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/rvSkillList"
+                android:layout_marginTop="6dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="10dp" />
+
+        </LinearLayout>
+
+
+    </FrameLayout>
+
+    <com.hn.library.recycler.HnMeaRecyclerView
+        android:id="@+id/mRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"
+        android:paddingLeft="@dimen/dp_10"
+        android:paddingRight="@dimen/dp_10"
+        android:layout_marginTop="16dp" />
+
+
+</LinearLayout>

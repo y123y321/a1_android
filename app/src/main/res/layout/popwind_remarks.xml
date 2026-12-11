@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_white_radius_18_top">
+
+    <TextView
+        android:id="@+id/tv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="设置备注"
+        android:textColor="@color/comm_text_color_black"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/mIvClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="13dp"
+        android:layout_marginRight="13dp"
+        android:padding="7dp"
+        android:src="@drawable/icon_cancel_grey" />
+
+    <TextView
+        android:id="@+id/tv2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="4dp"
+        android:text="修改备注后，所有昵称展示为备注"
+        android:textColor="@color/comm_text_color_black_s"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/mEtContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv2"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/shape_remarks_input_bg"
+        android:gravity="top"
+        android:hint="输入文本"
+        android:inputType="text"
+        android:maxHeight="200dp"
+        android:minHeight="120dp"
+        android:padding="@dimen/design_margin"
+        android:textColor="@color/comm_text_color_black"
+        android:textColorHint="@color/comm_text_color_black_s"
+        android:textSize="@dimen/comm_text_size" />
+
+    <TextView
+        android:id="@+id/mTvNum"
+        style="@style/comm_text"
+        android:layout_alignRight="@+id/mEtContent"
+        android:layout_alignBottom="@+id/mEtContent"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:text="0/8"
+        android:textColor="@color/comm_stroke_color"
+        android:textSize="@dimen/comm_text_size" />
+
+    <TextView
+        android:id="@+id/mTvSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mEtContent"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="68dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/shape_login_onepass"
+        android:gravity="center"
+        android:text="保存"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size" />
+
+</RelativeLayout>

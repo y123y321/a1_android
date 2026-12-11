@@ -1,0 +1,845 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="round_corner" format="integer|dimension" />
+    <attr name="stroke_color" format="color|reference" />
+    <attr name="stroke_width" format="integer|dimension" />
+
+    <declare-styleable name="RoundLayoutAttr">
+        <!--圆角弧度-->
+        <attr name="round_corner" />
+        <!--边框颜色-->
+        <attr name="stroke_color" />
+        <!--边框宽度-->
+        <attr name="stroke_width" />
+    </declare-styleable>
+
+    <declare-styleable name="EasyPullLayout">
+        <attr name="trigger_offset_left" format="dimension" />
+        <attr name="trigger_offset_top" format="dimension" />
+        <attr name="trigger_offset_right" format="dimension" />
+        <attr name="trigger_offset_bottom" format="dimension" />
+        <attr name="max_offset_left" format="dimension" />
+        <attr name="max_offset_top" format="dimension" />
+        <attr name="max_offset_right" format="dimension" />
+        <attr name="max_offset_bottom" format="dimension" />
+        <attr name="fixed_content_left" format="boolean" />
+        <attr name="fixed_content_top" format="boolean" />
+        <attr name="fixed_content_right" format="boolean" />
+        <attr name="fixed_content_bottom" format="boolean" />
+        <attr name="roll_back_duration" format="integer" />
+        <attr name="auto_refresh_rolling_duration" format="integer" />
+        <attr name="sticky_factor" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="EasyPullLayout_LayoutParams">
+        <attr name="layout_type" format="enum">
+            <enum name="edge_left" value="0" />
+            <enum name="edge_top" value="1" />
+            <enum name="edge_right" value="2" />
+            <enum name="edge_bottom" value="3" />
+            <enum name="content" value="4" />
+        </attr>
+        <attr name="layout_content_fixed" format="boolean" />
+    </declare-styleable>
+
+    <attr name="popupTextAlignment" format="enum">
+        <enum name="start" value="0" />
+        <enum name="end" value="1" />
+        <enum name="center" value="2" />
+    </attr>
+    <declare-styleable name="NiceSpinner">
+        <attr name="arrowTint" format="color" />
+        <attr name="hideArrow" format="boolean" />
+        <attr name="arrowDrawable" format="reference|color" />
+        <attr name="dropDownListPaddingBottom" format="dimension" />
+        <attr name="backgroundSelector" format="integer" />
+        <attr name="textTint" format="color" />
+        <attr name="popupTextAlignment" />
+        <attr name="entries" format="reference" />
+    </declare-styleable>
+    <declare-styleable name="ArrowDrawable">
+        <!-- 背景色 -->
+        <attr format="reference|color" name="ad_bgColor" />
+        <!-- 阴影色 -->
+        <attr format="reference|color" name="ad_shadowColor" />
+        <!-- 箭头高度 -->
+        <attr format="dimension" name="ad_arrowHeight" />
+        <!-- 阴影宽度 -->
+        <attr format="dimension" name="ad_shadowSize" />
+        <!-- 浮窗圆角半径 -->
+        <attr format="dimension" name="ad_radius" />
+        <!-- 箭头在 x 轴的偏移量 -->
+        <attr format="dimension" name="ad_arrowExtraOffsetX" />
+        <!-- 箭头在 y 轴的偏移量 -->
+        <attr format="dimension" name="ad_arrowExtraOffsetY" />
+        <!-- 箭头相对于浮窗的位置 -->
+        <attr name="ad_arrowGravity">
+            <flag name="to_top_align_start" value="65" />
+            <flag name="to_top_center" value="129" />
+            <flag name="to_top_align_end" value="257" />
+
+            <flag name="align_top_to_start" value="34" />
+            <flag name="align_top_to_end" value="514" />
+
+            <flag name="center_to_start" value="36" />
+            <flag name="center_to_end" value="516" />
+
+            <flag name="align_bottom_to_start" value="40" />
+            <flag name="align_bottom_to_end" value="520" />
+
+            <flag name="to_bottom_align_start" value="80" />
+            <flag name="to_bottom_center" value="144" />
+            <flag name="to_bottom_align_end" value="272" />
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="CornerLabelView">
+        <attr name="clvPaddingTop" format="dimension"/>
+        <attr name="clvPaddingCenter" format="dimension"/>
+        <attr name="clvPaddingBottom" format="dimension"/>
+
+        <attr name="clvText1" format="string"/>
+        <attr name="clvText1Color" format="color"/>
+        <attr name="clvText1Height" format="dimension"/>
+
+        <attr name="clvText2" format="string"/>
+        <attr name="clvText2Color" format="color"/>
+        <attr name="clvText2Height" format="dimension"/>
+
+        <attr name="clvFillColor" format="color"/>
+        <attr name="clvFlags" format="integer">
+            <flag name="none" value="0"/>
+            <flag name="right" value="1"/>
+            <flag name="bottom" value="2"/>
+            <flag name="triangle" value="4"/>
+        </attr>
+    </declare-styleable>
+    <style name="CornerLabelView">
+    </style>
+
+    <style name="CornerLabelView.Default">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="clvFlags">right</item>
+        <item name="clvPaddingTop">6dp</item>
+        <item name="clvPaddingCenter">3dp</item>
+        <item name="clvPaddingBottom">3dp</item>
+    </style>
+    <declare-styleable name="ExpandableTextView">
+        <attr name="maxCollapsedLines" format="integer"/>
+        <attr name="animDuration" format="integer"/>
+        <attr name="contentTextSize" format="dimension"/>
+        <attr name="contentTextColor" format="color"/>
+        <attr name="contentLineSpacingMultiplier" format="float"/>
+        <attr name="expandDrawable" format="reference"/>
+        <attr name="expandText" format="string"/>
+        <attr name="collapseDrawable" format="reference"/>
+        <attr name="collapseText" format="string"/>
+        <attr name="expandCollapseTextColor" format="color"/>
+        <attr name="DrawableAndTextGravity">
+            <enum name="left" value="0"/>
+            <enum name="center" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="pickerview">
+        <attr name="wheelview_gravity">
+            <enum name="center" value="17"/>
+            <enum name="left" value="3"/>
+            <enum name="right" value="5"/>
+        </attr>
+        <attr name="wheelview_textSize" format="dimension"/>
+        <attr name="wheelview_textColorOut" format="color"/>
+        <attr name="wheelview_textColorCenter" format="color"/>
+        <attr name="wheelview_dividerColor" format="color"/>
+        <attr name="wheelview_dividerWidth" format="dimension"/>
+        <attr name="wheelview_lineSpacingMultiplier" format="float"/>
+    </declare-styleable>
+    <declare-styleable name="DropDownMenu">
+
+        <attr name="ddunderlineColor" format="color"/>
+        <attr name="dddividerColor" format="color"/>
+        <attr name="ddtextSelectedColor" format="color"/>
+        <attr name="ddtextUnselectedColor" format="color"/>
+        <attr name="ddmenuBackgroundColor" format="color"/>
+        <attr name="ddmaskColor" format="color"/>
+        <attr name="ddmenuTextSize" format="dimension"/>
+        <attr name="ddmenuSelectedIcon" format="reference"/>
+        <attr name="ddmenuUnselectedIcon" format="reference"/>
+        <attr name="ddmenuMenuHeightPercent" format="float"/>
+    </declare-styleable>
+    <!--弹幕-->
+    <attr name="dm_direction">
+        <enum name="right_left" value="1" />
+        <enum name="left_right" value="2" />
+        <enum name="up_down" value="3" />
+        <enum name="down_up" value="4" />
+    </attr>
+
+    <attr name="dm_span" format="dimension" />
+
+    <attr name="dm_sleep" format="integer" />
+
+    <attr name="dm_span_time" format="integer" />
+
+    <attr name="dm_v_space" format="dimension" />
+
+    <attr name="dm_h_space" format="dimension" />
+
+    <declare-styleable name="DMSurfaceView">
+        <attr name="dm_direction" />
+        <attr name="dm_span" />
+        <attr name="dm_span_time" />
+        <attr name="dm_sleep" />
+        <attr name="dm_v_space" />
+        <attr name="dm_h_space" />
+    </declare-styleable>
+
+    <declare-styleable name="DMTextureView">
+        <attr name="dm_direction" />
+        <attr name="dm_span" />
+        <attr name="dm_span_time" />
+        <attr name="dm_sleep" />
+        <attr name="dm_v_space" />
+        <attr name="dm_h_space" />
+    </declare-styleable>
+
+    <!--水波纹-->
+    <declare-styleable name="wave">
+        <attr name="color" format="color" />
+        <attr name="fill_mode">
+            <enum name="top" value="1" />
+            <enum name="bottom" value="2" />
+        </attr>
+        <attr name="speed" format="integer" />
+        <attr name="phi" format="integer" />
+        <attr name="omega" format="float" />
+    </declare-styleable>
+
+
+    <attr name="qmui_alpha_pressed" format="float" />
+    <attr name="qmui_alpha_disabled" format="float" />
+    <attr name="QMUIButtonStyle" format="reference" />
+    <attr name="qmui_isRadiusAdjustBounds" format="boolean" />
+
+
+    <declare-styleable name="expandable_selector">
+        <attr name="hide_background_if_collapsed" format="boolean" />
+        <attr name="animation_duration" format="integer" />
+        <attr name="hide_first_item_on_collapse" format="boolean" />
+        <attr name="expand_interpolator" format="reference" />
+        <attr name="collapse_interpolator" format="reference" />
+        <attr name="container_interpolator" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MaxHeightView">
+        <attr name="mhv_HeightRatio" format="reference|float" />
+        <attr name="mhv_HeightDimen" format="reference|dimension" />
+    </declare-styleable>
+    <declare-styleable name="ShadowLayout">
+        <!--阴影的圆角大小-->
+        <attr name="hl_cornerRadius" format="dimension" />
+        <!--阴影的扩散范围(也可以理解为扩散程度)-->
+        <attr name="hl_shadowLimit" format="dimension" />
+        <attr name="hl_shadowColor" format="color" />
+        <attr name="hl_shadowBackColor" format="color" />
+        <!--x轴的偏移量-->
+        <attr name="hl_dx" format="dimension" />
+        <!--y轴的偏移量-->
+        <attr name="hl_dy" format="dimension" />
+        <!--左边是否显示阴影-->
+        <attr name="hl_leftShow" format="boolean" />
+        <!--右边是否显示阴影-->
+        <attr name="hl_rightShow" format="boolean" />
+        <!--上边是否显示阴影-->
+        <attr name="hl_topShow" format="boolean" />
+        <!--下面是否显示阴影-->
+        <attr name="hl_bottomShow" format="boolean" />
+
+    </declare-styleable>
+
+    <declare-styleable name="ZLoadingView">
+        <attr name="z_type">
+            <enum name="ClockBuilder" value="0" />
+            <enum name="StarBuilder" value="1" />
+            <enum name="LeafBuilder" value="2" />
+            <enum name="DoubleCircleBuilder" value="3" />
+            <enum name="RotateCircleBuilder" value="4" />
+            <enum name="SingleCircleBuilder" value="5" />
+            <enum name="ChartRectBuilder" value="6" />
+        </attr>
+        <attr name="z_color" format="color" />
+        <attr name="z_duration_percent" format="float" />
+        <attr name="z_stop_anim" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="MZBannerView">
+        <attr name="open_mz_mode" format="boolean" />
+        <attr name="canLoopBanner" format="boolean" />
+        <attr name="indicatorPaddingLeft" format="dimension" />
+        <attr name="indicatorPaddingRight" format="dimension" />
+        <attr name="indicatorPaddingTop" format="dimension" />
+        <attr name="indicatorPaddingBottom" format="dimension" />
+        <attr name="indicatorAlign">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <attr name="middle_page_cover" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="StrokeTextView">
+        <attr name="outerColor" format="color|reference" />
+        <attr name="innnerColor" format="color|reference" />
+    </declare-styleable>
+    <!--自定义父布局高度-->
+    <declare-styleable name="RelativeLayoutHeight">
+        <attr name="layoutheight" format="float"></attr>
+    </declare-styleable>
+
+    <declare-styleable name="QMUILoadingView">
+        <attr name="qmui_loading_view_size" format="dimension" />
+        <attr name="android:color" />
+    </declare-styleable>
+    <attr name="QMUILoadingStyle" format="reference" />
+    <declare-styleable name="MagicProgressCircle">
+        <attr name="mpc_percent" format="float" />
+        <attr name="mpc_stroke_width" format="dimension" />
+        <attr name="mpc_start_color" format="color" />
+        <attr name="mpc_end_color" format="color" />
+        <!-- 背景环的颜色 -->
+        <attr name="mpc_default_color" format="color" />
+        <!-- 圆弧: 结尾是否覆盖开始 -->
+        <attr name="mpc_foot_over_head" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="MagicProgressBar">
+        <attr name="mpb_percent" format="float" />
+        <attr name="mpb_fill_color" format="color" />
+        <attr name="mpb_background_color" format="color" />
+        <attr name="mpb_flat" format="boolean" />
+        <attr name="mpb_radius" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="PorterImageView">
+        <attr name="siShape" format="integer|reference" />
+    </declare-styleable>
+    <declare-styleable name="PanningView">
+        <attr name="panningDurationInMs" format="integer" />
+    </declare-styleable>
+    <!--自定义圆型图片-->
+    <declare-styleable name="CircleImageView">
+        <attr name="civ_border_width" format="dimension" />
+        <attr name="civ_border_color" format="color" />
+        <attr name="civ_border_overlay" format="boolean" />
+        <attr name="civ_fill_color" format="color" />
+        <attr name="civ_circle_background_color" format="color" />
+    </declare-styleable>
+
+
+    <!--带有过滤表情功能的输入框-->
+    <declare-styleable name="HnEditText">
+        <!--输入框内容的长度-->
+        <attr name="content_length" format="integer" />
+    </declare-styleable>
+
+
+    <declare-styleable name="HnLoadingLayout">
+        <attr name="isFirstVisible" format="boolean" />
+        <attr name="hintTextColor" format="color|reference" />
+    </declare-styleable>
+
+    <!--Banner布局的自定义属性-->
+    <declare-styleable name="BannerLayoutStyle">
+        <!--指示器选中和未选中的颜色-->
+        <attr name="selectedIndicatorColor" format="color|reference" />
+        <attr name="unSelectedIndicatorColor" format="color|reference" />
+        <!--指示器的形状-->
+        <attr name="indicatorShape" format="enum">
+            <enum name="rect" value="0" />
+            <enum name="oval" value="1" />
+        </attr>
+        <!--指示器选中时的大小-->
+        <attr name="selectedIndicatorHeight" format="dimension|reference" />
+        <attr name="selectedIndicatorWidth" format="dimension|reference" />
+        <!--指示器未选中时的大小-->
+        <attr name="unSelectedIndicatorHeight" format="dimension|reference" />
+        <attr name="unSelectedIndicatorWidth" format="dimension|reference" />
+        <!--指示器的摆放的位置-->
+        <attr name="indicatorPosition" format="enum">
+            <enum name="centerBottom" value="0" />
+            <enum name="rightBottom" value="1" />
+            <enum name="leftBottom" value="2" />
+            <enum name="centerTop" value="3" />
+            <enum name="rightTop" value="4" />
+            <enum name="leftTop" value="5" />
+        </attr>
+        <!--指示器的间隔-->
+        <attr name="indicatorSpace" format="dimension|reference" />
+        <attr name="indicatorMargin" format="dimension|reference" />
+        <!--轮播间隔时间-->
+        <attr name="autoPlayDuration" format="integer|reference" />
+        <!--ViewPager滑动切换时间-->
+        <attr name="scrollDuration" format="integer|reference" />
+        <!--是否自动轮播-->
+        <attr name="isAutoPlay" format="boolean|reference" />
+        <!--是否是Header-->
+        <attr name="isHeader" format="boolean|reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="Alerter">
+        <attr name="alertStyle" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="Alert">
+        <attr name="alertIcon" format="reference" />
+        <attr name="alertBackgroundColor" format="color" />
+        <attr name="alertTitle" format="string" />
+        <attr name="alertText" format="string" />
+    </declare-styleable>
+
+
+    <!--策划返回-->
+    <declare-styleable name="SwipeBackLayout">
+        <attr name="edge_size" format="dimension" />
+        <attr name="edge_flag">
+            <enum name="left" value="0" />
+            <enum name="right" value="1" />
+            <enum name="bottom" value="2" />
+            <enum name="all" value="3" />
+        </attr>
+        <attr name="shadow_left" format="reference" />
+        <attr name="shadow_right" format="reference" />
+        <attr name="shadow_bottom" format="reference" />
+    </declare-styleable>
+
+    <attr name="SwipeBackLayoutStyle" format="reference" />
+    <declare-styleable name="TagFlowLayout">
+        <attr name="max_select" format="integer"></attr>
+        <attr name="tag_gravity">
+            <enum name="left" value="-1" />
+            <enum name="center" value="0" />
+            <enum name="right" value="1" />
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="ConvenientBanner">
+        <attr name="canLoop" format="boolean" />
+        <attr name="orientation_h" format="boolean" />
+        <attr name="autoTurningTime" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="RoundButton">
+        <!-- 背景色 -->
+        <attr name="btnSolidColor" format="color" />
+        <!-- 边框色 -->
+        <attr name="btnStrokeColor" format="color" />
+        <!-- 边框厚度 -->
+        <attr name="btnStrokeWidth" format="dimension" />
+        <!-- 边框虚线长度 -->
+        <attr name="btnStrokeDashWidth" format="dimension" />
+        <!-- 边框虚线间隙 -->
+        <attr name="btnStrokeDashGap" format="dimension" />
+        <!-- 圆角半径，stadium 表示半径为 min(height,width) / 2-->
+        <attr name="btnCornerRadius" format="dimension">
+            <enum name="stadium" value="-1" />
+        </attr>
+        <!-- 自动计算按下(pressed)状态颜色的系数, 值为0时不自动计算 -->
+        <attr name="btnPressedRatio" format="float" />
+    </declare-styleable>
+
+
+    <declare-styleable name="BubbleSeekBar">
+        <attr name="bsb_min" format="float|reference" /> <!--min < max, default: 0.0f-->
+        <attr name="bsb_max" format="float|reference" /> <!--min < max, default: 100.0f-->
+        <attr name="bsb_progress" format="float|reference" /> <!--real time progress value, default: min-->
+        <attr name="bsb_is_float_type" format="boolean" /> <!--support for float type-->
+        <attr name="bsb_track_size" format="dimension|reference" /> <!--height of right-track(on the right of thumb), default: 2dp-->
+        <!--height of left-track(on the left of thumb), default: 2dp higher than right-track's height-->
+        <attr name="bsb_second_track_size" format="dimension|reference" />
+        <attr name="bsb_thumb_radius" format="dimension|reference" /> <!--radius of thumb, default: 2dp higher than left-track's height-->
+        <!--radius of thumb when be dragging, default: 2 times of left-track's height-->
+        <attr name="bsb_thumb_radius_on_dragging" format="dimension|reference" />
+        <attr name="bsb_track_color" format="color|reference" /> <!--color of right-track, default: R.color.colorPrimary-->
+        <attr name="bsb_second_track_color" format="color|reference" /> <!--color of left-track, default: R.color.colorAccent-->
+        <attr name="bsb_thumb_color" format="color|reference" /> <!--color of thumb, default: same as left-track's color-->
+        <attr name="bsb_section_count" format="integer|reference" /> <!--shares of whole progress(max - min), default: 10-->
+        <attr name="bsb_show_section_mark" format="boolean" /> <!--show demarcation points or not, default: false-->
+        <attr name="bsb_auto_adjust_section_mark" format="boolean" /> <!--auto scroll to the nearest section_mark or not, default: false-->
+        <attr name="bsb_show_section_text" format="boolean" /> <!--show section-text or not, default: false-->
+        <attr name="bsb_section_text_size" format="dimension|reference" /> <!--text size of section-text, default: 14sp-->
+        <attr name="bsb_section_text_color" format="color|reference" /> <!--text color of section-text, default: same as right-track's color-->
+        <!--text position of section-text relative to track, sides, bottom_sides, below_section_mark, default: sides-->
+        <attr name="bsb_section_text_position">
+            <enum name="sides" value="0" />
+            <enum name="bottom_sides" value="1" />
+            <enum name="below_section_mark" value="2" />
+        </attr>
+        <attr name="bsb_section_text_interval" format="integer" /> <!--the interval of two section-text, default: 1-->
+        <attr name="bsb_show_thumb_text" format="boolean" /> <!--show real time progress-text under thumb or not, default: false-->
+        <attr name="bsb_thumb_text_size" format="dimension|reference" /> <!--text size of progress-text, default: 14sp-->
+        <attr name="bsb_thumb_text_color" format="color|reference" /> <!--text color of progress-text, default: same as left-track's color-->
+        <attr name="bsb_show_progress_in_float" format="boolean" /> <!--show bubble-progress in float or not, default: false-->
+        <attr name="bsb_touch_to_seek" format="boolean" /> <!--touch anywhere on track to quickly seek, default: false-->
+        <attr name="bsb_seek_step_section" format="boolean" /> <!--seek one step by one section, the progress is discrete, default: false-->
+        <attr name="bsb_seek_by_section" format="boolean" /> <!--seek by section, the progress may not be linear, default: false-->
+        <attr name="bsb_bubble_color" format="color|reference" /> <!--color of bubble, default: same as left-track's color-->
+        <attr name="bsb_bubble_text_size" format="dimension|reference" /> <!--text size of bubble-progress, default: 14sp-->
+        <attr name="bsb_bubble_text_color" format="color|reference" /> <!--text color of bubble-progress, default: #ffffffff-->
+        <attr name="bsb_anim_duration" format="integer" /> <!--duration of animation, default: 200ms-->
+        <attr name="bsb_always_show_bubble" format="boolean" /> <!--bubble shows all time, default: false-->
+        <attr name="bsb_always_show_bubble_delay" format="integer" /> <!--the delay duration before bubble shows all the time, default: 200ms-->
+        <attr name="bsb_hide_bubble" format="boolean" /> <!--hide bubble, default: false-->
+        <attr name="bsb_rtl" format="boolean" /> <!--right to left, default: false-->
+        <attr name="android:enabled" />
+    </declare-styleable>
+    <declare-styleable name="RoundProgressBar">
+        <attr name="bgColor1" format="color" />
+        <attr name="roundColor1" format="color" />
+        <attr name="roundProgressColor1" format="color" />
+        <attr name="roundWidth1" format="dimension"></attr>
+        <attr name="textColorP1" format="color" />
+        <attr name="textSize1" format="dimension" />
+        <attr name="max1" format="integer"></attr>
+        <attr name="textIsDisplayable1" format="boolean"></attr>
+        <attr name="style1">
+            <enum name="STROKE1" value="0"></enum>
+            <enum name="FILL1" value="1"></enum>
+        </attr>
+    </declare-styleable>
+    <!--左右滑动圆点指示器属性配置-->
+    <declare-styleable name="ViewPagerIndicator">
+        <!-- Style of the circle indicator. -->
+        <attr name="vpiCirclePageIndicatorStyle" format="reference" />
+    </declare-styleable>
+
+    <bool name="default_circle_indicator_centered">true</bool>
+    <color name="default_circle_indicator_fill_color">#FFFFFFFF</color>
+    <color name="default_circle_indicator_page_color">#00000000</color>
+    <integer name="default_circle_indicator_orientation">0</integer>
+    <dimen name="default_circle_indicator_radius">3dp</dimen>
+    <bool name="default_circle_indicator_snap">false</bool>
+    <color name="default_circle_indicator_stroke_color">#FFDDDDDD</color>
+    <dimen name="default_circle_indicator_stroke_width">1dp</dimen>
+    <declare-styleable name="CirclePageIndicator">
+        <!-- Whether or not the indicators should be centered. -->
+        <attr name="centered"  format="boolean"/>
+        <!-- Color of the filled circle that represents the current page. -->
+        <attr name="fillColor" format="color" />
+        <!-- Color of the filled circles that represents pages. -->
+        <attr name="pageColor" format="color" />
+        <!-- Orientation of the indicator. -->
+        <attr name="android:orientation" />
+        <!-- Radius of the circles. This is also the spacing between circles. -->
+        <attr name="radius" format="dimension" />
+        <!-- Whether or not the selected indicator snaps to the circles. -->
+        <attr name="snap" format="boolean" />
+        <!-- Color of the open circles. -->
+        <attr name="strokeColor" format="color" />
+        <!-- Width of the stroke used to draw the circles. -->
+        <attr name="strokeWidth" />
+        <!-- View background -->
+        <attr name="android:background" />
+        <!-- 是否使用圆角矩形 -->
+        <attr name="is_use_round" format="boolean" />
+    </declare-styleable>
+
+
+
+
+    <declare-styleable name="PkRangeSeekBar">
+        <!--RangeSeekBar common attrs-->
+
+        <!--The maximum-->
+        <attr name="pk_rsb_max" format="float"/>
+
+        <!--The minimum-->
+        <attr name="pk_rsb_min" format="float"/>
+
+        <!--RangeSeekBar mode, single is normal seekBar, range is RangeSeekBar-->
+        <attr name="pk_rsb_mode" format="enum">
+            <enum name="single" value="1"/>
+            <enum name="range" value="2"/>
+        </attr>
+
+        <!--RangeSeekBar gravity-->
+        <attr name="pk_rsb_gravity" format="enum">
+            <enum name="top" value="0"/>
+            <enum name="bottom" value="1"/>
+            <enum name="center" value="2"/>
+        </attr>
+
+        <!--The min interval of the thumbs -->
+        <attr name="pk_rsb_min_interval" format="float"/>
+
+        <!-- 0 for the normal mode, greater than 1 to switch to scale mode-->
+        <attr name="pk_rsb_tick_mark_number" format="integer"/>
+
+        <!--Scale mode
+        Number according to the scale of the actual proportion of the distribution of the location (markTextArray must be a number)
+        Other bisects the current layout (markTextArray can be any character)
+        -->
+        <attr name="pk_rsb_tick_mark_mode" format="enum">
+            <enum name="number" value="0"/>
+            <enum name="other" value="1"/>
+        </attr>
+
+        <!--The tick mark text gravity -->
+        <attr name="pk_rsb_tick_mark_gravity" format="enum">
+            <enum name="left" value="0"/>
+            <enum name="center" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+
+        <!--The tick mark text layout gravity -->
+        <attr name="pk_rsb_tick_mark_layout_gravity" format="enum">
+            <enum name="top" value="0"/>
+            <enum name="bottom" value="1"/>
+        </attr>
+
+        <!--The tick mark text array -->
+        <attr name="pk_rsb_tick_mark_text_array" format="reference"/>
+
+        <!--The tick mark text margin bottom to progress -->
+        <attr name="pk_rsb_tick_mark_text_margin" format="dimension" />
+
+        <attr name="pk_rsb_tick_mark_text_size" format="dimension" />
+
+        <attr name="pk_rsb_tick_mark_text_color" format="color" />
+
+        <!--it just work in range && number mode now-->
+        <attr name="pk_rsb_tick_mark_in_range_text_color" format="color" />
+
+        <attr name="pk_rsb_progress_height" format="dimension"/>
+
+        <attr name="pk_rsb_progress_radius" format="dimension"/>
+
+        <!--the color of progress bar when in progress-->
+        <attr name="pk_rsb_progress_color" format="color"/>
+        <!--the default color of the progress bar-->
+        <attr name="pk_rsb_progress_default_color" format="color"/>
+
+        <attr name="pk_rsb_progress_drawable" format="reference"/>
+
+        <attr name="pk_rsb_progress_drawable_default" format="reference"/>
+
+        <!--SeekBar attrs-->
+        <attr name="pk_rsb_indicator_show_mode" format="enum">
+            <enum name="showWhenTouch" value="0"/>
+            <enum name="alwaysHide" value="1"/>
+            <enum name="alwaysShowAfterTouch" value="2"/>
+            <enum name="alwaysShow" value="3"/>
+        </attr>
+        <attr name="pk_rsb_indicator_height" format="dimension" >
+            <enum name="wrap_content" value="-1" />
+        </attr>
+        <attr name="pk_rsb_indicator_width" format="dimension" >
+            <enum name="wrap_content" value="-1" />
+        </attr>
+        <!--indicator margin bottom to progress bar-->
+        <attr name="pk_rsb_indicator_margin" format="dimension" />
+        <attr name="pk_rsb_indicator_text_size" format="dimension" />
+        <attr name="pk_rsb_indicator_text_color" format="color" />
+        <!--indicator arrow size, it just work when you not use rsb_indicator_drawable -->
+        <attr name="pk_rsb_indicator_arrow_size" format="dimension" />
+        <!-- must use 9 path ！！！-->
+        <attr name="pk_rsb_indicator_drawable" format="reference"/>
+        <attr name="pk_rsb_indicator_background_color" format="color" />
+        <attr name="pk_rsb_indicator_padding_left" format="dimension" />
+        <attr name="pk_rsb_indicator_padding_right" format="dimension" />
+        <attr name="pk_rsb_indicator_padding_top" format="dimension" />
+        <attr name="pk_rsb_indicator_padding_bottom" format="dimension" />
+        <attr name="pk_rsb_indicator_radius" format="dimension" />
+        <attr name="pk_rsb_thumb_drawable" format="reference"/>
+        <!--the thumb inactivated is when you don't touch the thumb button-->
+        <attr name="pk_rsb_thumb_inactivated_drawable" format="reference"/>
+        <attr name="pk_rsb_thumb_width" format="dimension"/>
+        <attr name="pk_rsb_thumb_height" format="dimension"/>
+        <attr name="pk_rsb_thumb_scale_ratio" format="float"/>
+
+        <!--steps SeekBar-->
+        <attr name="pk_rsb_steps" format="integer"/>
+        <attr name="pk_rsb_step_color" format="color"/>
+        <attr name="pk_rsb_step_width" format="dimension"/>
+        <attr name="pk_rsb_step_height" format="dimension"/>
+        <attr name="pk_rsb_step_radius" format="dimension"/>
+        <attr name="pk_rsb_step_auto_bonding" format="boolean"/>
+        <attr name="pk_rsb_step_drawable" format="reference"/>
+
+    </declare-styleable>
+
+
+    <declare-styleable name="RangeSeekBar">
+        <!--RangeSeekBar common attrs-->
+
+        <!--The maximum-->
+        <attr name="rsb_max" format="float"/>
+
+        <!--The minimum-->
+        <attr name="rsb_min" format="float"/>
+
+        <!--RangeSeekBar mode, single is normal seekBar, range is RangeSeekBar-->
+        <attr name="rsb_mode" format="enum">
+            <enum name="single" value="1"/>
+            <enum name="range" value="2"/>
+        </attr>
+
+        <!--RangeSeekBar gravity-->
+        <attr name="rsb_gravity" format="enum">
+            <enum name="top" value="0"/>
+            <enum name="bottom" value="1"/>
+            <enum name="center" value="2"/>
+        </attr>
+
+        <!--The min interval of the thumbs -->
+        <attr name="rsb_min_interval" format="float"/>
+
+        <!-- 0 for the normal mode, greater than 1 to switch to scale mode-->
+        <attr name="rsb_tick_mark_number" format="integer"/>
+
+        <!--Scale mode
+        Number according to the scale of the actual proportion of the distribution of the location (markTextArray must be a number)
+        Other bisects the current layout (markTextArray can be any character)
+        -->
+        <attr name="rsb_tick_mark_mode" format="enum">
+            <enum name="number" value="0"/>
+            <enum name="other" value="1"/>
+        </attr>
+
+        <!--The tick mark text gravity -->
+        <attr name="rsb_tick_mark_gravity" format="enum">
+            <enum name="left" value="0"/>
+            <enum name="center" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+
+        <!--The tick mark text layout gravity -->
+        <attr name="rsb_tick_mark_layout_gravity" format="enum">
+            <enum name="top" value="0"/>
+            <enum name="bottom" value="1"/>
+        </attr>
+
+        <!--The tick mark text array -->
+        <attr name="rsb_tick_mark_text_array" format="reference"/>
+
+        <!--The tick mark text margin bottom to progress -->
+        <attr name="rsb_tick_mark_text_margin" format="dimension" />
+
+        <attr name="rsb_tick_mark_text_size" format="dimension" />
+
+        <attr name="rsb_tick_mark_text_color" format="color" />
+
+        <!--it just work in range && number mode now-->
+        <attr name="rsb_tick_mark_in_range_text_color" format="color" />
+
+        <attr name="rsb_progress_height" format="dimension"/>
+
+        <attr name="rsb_progress_radius" format="dimension"/>
+
+        <!--the color of progress bar when in progress-->
+        <attr name="rsb_progress_color" format="color"/>
+        <!--the default color of the progress bar-->
+        <attr name="rsb_progress_default_color" format="color"/>
+
+        <attr name="rsb_progress_drawable" format="reference"/>
+
+        <attr name="rsb_progress_drawable_default" format="reference"/>
+
+        <!--SeekBar attrs-->
+        <attr name="rsb_indicator_show_mode" format="enum">
+            <enum name="showWhenTouch" value="0"/>
+            <enum name="alwaysHide" value="1"/>
+            <enum name="alwaysShowAfterTouch" value="2"/>
+            <enum name="alwaysShow" value="3"/>
+        </attr>
+        <attr name="rsb_indicator_height" format="dimension" >
+            <enum name="wrap_content" value="-1" />
+        </attr>
+        <attr name="rsb_indicator_width" format="dimension" >
+            <enum name="wrap_content" value="-1" />
+        </attr>
+        <!--indicator margin bottom to progress bar-->
+        <attr name="rsb_indicator_margin" format="dimension" />
+        <attr name="rsb_indicator_text_size" format="dimension" />
+        <attr name="rsb_indicator_text_color" format="color" />
+        <!--indicator arrow size, it just work when you not use rsb_indicator_drawable -->
+        <attr name="rsb_indicator_arrow_size" format="dimension" />
+        <!-- must use 9 path ！！！-->
+        <attr name="rsb_indicator_drawable" format="reference"/>
+        <attr name="rsb_indicator_background_color" format="color" />
+        <attr name="rsb_indicator_padding_left" format="dimension" />
+        <attr name="rsb_indicator_padding_right" format="dimension" />
+        <attr name="rsb_indicator_padding_top" format="dimension" />
+        <attr name="rsb_indicator_padding_bottom" format="dimension" />
+        <attr name="rsb_indicator_radius" format="dimension" />
+        <attr name="rsb_thumb_drawable" format="reference"/>
+        <!--the thumb inactivated is when you don't touch the thumb button-->
+        <attr name="rsb_thumb_inactivated_drawable" format="reference"/>
+        <attr name="rsb_thumb_width" format="dimension"/>
+        <attr name="rsb_thumb_height" format="dimension"/>
+        <attr name="rsb_thumb_scale_ratio" format="float"/>
+
+        <!--steps SeekBar-->
+        <attr name="rsb_steps" format="integer"/>
+        <attr name="rsb_step_color" format="color"/>
+        <attr name="rsb_step_width" format="dimension"/>
+        <attr name="rsb_step_height" format="dimension"/>
+        <attr name="rsb_step_radius" format="dimension"/>
+        <attr name="rsb_step_auto_bonding" format="boolean"/>
+        <attr name="rsb_step_drawable" format="reference"/>
+
+    </declare-styleable>
+
+    <declare-styleable name="VerticalRangeSeekBar" >
+        <!--the vertical RangeSeekBar draw orientation-->
+        <attr name="rsb_orientation" format="enum">
+            <enum name="left" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+        <attr name="rsb_tick_mark_orientation" format="enum">
+            <enum name="vertical" value="1"/>
+            <enum name="horizontal" value="2"/>
+        </attr>
+        <attr name="rsb_indicator_text_orientation" format="enum">
+            <enum name="vertical" value="1"/>
+            <enum name="horizontal" value="2"/>
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="CircleProgressView">
+        <attr name="progressWidth" format="dimension"/>
+        <attr name="progressColor" format="reference"/>
+        <attr name="backgroundColor" format="reference"/>
+        <attr name="startAngle" format="integer"/>
+        <attr name="endAngle" format="integer"/>
+        <attr name="animation" format="boolean"/>
+        <attr name="duration" format="integer"/>
+    </declare-styleable>
+
+    <declare-styleable name="CirclePointView">
+        <attr name="cp_circleColor" format="color"/>
+        <attr name="cp_borderColor" format="color"/>
+        <attr name="cp_borderWidth" format="float"/>
+    </declare-styleable>
+
+    <declare-styleable name="SplitEditText">
+        <attr name="setStrokeWidth" format="dimension"/>
+        <attr name="setBorderColor" format="color"/>
+        <attr name="setInputBorderColor" format="color"/>
+        <attr name="setFocusBorderColor" format="color"/>
+        <attr name="setBoxBackgroundColor" format="color"/>
+        <attr name="setBorderCornerRadius" format="dimension"/>
+        <attr name="setBorderSpacing" format="dimension"/>
+        <attr name="setMaxLength" format="integer"/>
+        <attr name="setBorderStyle" format="enum">
+            <enum name="box" value="0"/>
+            <enum name="line" value="1"/>
+        </attr>
+        <attr name="setTextStyle" format="enum">
+            <enum name="plain_text" value="0"/>
+            <enum name="cipher_text" value="1"/>
+        </attr>
+        <attr name="setCipherMask" format="string"/>
+        <attr name="setFakeBoldText" format="boolean"/>
+
+    </declare-styleable>
+</resources>

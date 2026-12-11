@@ -1,0 +1,68 @@
+package com.yuyin.live.ui.mall.adapter;
+
+import androidx.annotation.Nullable;
+import androidx.core.content.ContextCompat;
+
+import com.chad.library.adapter.base.BaseQuickAdapter;
+import com.chad.library.adapter.base.module.LoadMoreModule;
+import com.chad.library.adapter.base.viewholder.BaseViewHolder;
+import com.hn.library.fresco.FrescoConfig;
+import com.hn.library.fresco.FrescoExtKt;
+import com.hn.library.view.edit.HnSkinTextView;
+import com.reslibrarytwo.model.HnMallListModel;
+import com.yuyin.live.R;
+
+import java.util.List;
+
+/**
+ */
+
+public class HnMallSpeakHaloAdapter extends BaseQuickAdapter<HnMallListModel.DBean.ListBean, BaseViewHolder> implements LoadMoreModule {
+    private int mSelectItem = -1;
+    private boolean isMine = false;
+
+    public HnMallSpeakHaloAdapter(@Nullable List<HnMallListModel.DBean.ListBean> data, boolean isMine) {
+        super(R.layout.adapter_mall_speak_halo, data);
+        this.isMine = isMine;
+    }
+
+
+    @Override
+    protected void convert(BaseViewHolder helper, HnMallListModel.DBean.ListBean item) {
+        if (mSelectItem == getData().indexOf(item)) {
+            helper.setGone(R.id.mIvSelect, false);
+        } else {
+            helper.setGone(R.id.mIvSelect, true);
+        }
+        FrescoExtKt.setControllerOriginal(helper.getView(R.id.mIvImage), item.getOrnament_static_img());
+        helper.setText(R.id.mTvDay, "-1".equals(item.getOrnament_effective_day()) ? "永久" : (item.getOrnament_effective_day() + "天"));
+
+
+        helper.setText(R.id.mTvName, item.getOrnament_name());
+        HnSkinTextView mTvPrice = helper.getView(R.id.mTvPrice);
+        if (isMine) {
+            mTvPrice.setText(item.getShow_time());
+            mTvPrice.setLeftDrawable(0);
+            if ("Y".equals(item.getExpire_flg())) {
+                mTvPrice.setTextColor(ContextCompat.getColor(getContext(), R.color.comm_text_color_black_s));
+            } else {
+                mTvPrice.setTextColor(ContextCompat.getColor(getContext(), R.color.comm_text_color_main));
+            }
+        } else if (HnMallListModel.BuyTypeScore.equals(item.getOrnament_buy_category())) {
+            mTvPrice.setText(item.getOrnament_sale_score());
+            mTvPrice.setLeftDrawable(R.drawable.icon_integral_small);
+            mTvPrice.setTextColor(ContextCompat.getColor(getContext(), R.color.comm_text_color_black_hs));
+        } else {
+            mTvPrice.setText(item.getOrnament_sale_coin());
+            mTvPrice.setLeftDrawable(R.drawable.icon_coin_48);
+            mTvPrice.setTextColor(ContextCompat.getColor(getContext(), R.color.comm_text_color_black_hs));
+        }
+        helper.setGone(R.id.mIvPlay, false);
+
+    }
+
+    public void setSelectItem(int pos) {
+        mSelectItem = pos;
+        notifyDataSetChanged();
+    }
+}

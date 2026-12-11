@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6f000000"
+    android:id="@+id/mRlClick"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="match_parent"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/mIvAnim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/icon_head_title_anim" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/dp_30"
+            android:layout_marginRight="@dimen/dp_30"
+            android:layout_marginTop="@dimen/dp_32"
+            android:layout_marginBottom="@dimen/dp_44"
+            android:background="@drawable/icon_head_title_bg"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHeadTitle"
+                android:layout_width="106dp"
+                android:layout_height="28dp"
+                android:layout_centerInParent="true"
+                app:actualImageScaleType="fitCenter"
+                app:placeholderImage="@drawable/icon_def_place_one"
+                app:placeholderImageScaleType="fitCenter"
+                app:roundAsCircle="true" />
+
+            <TextView
+                android:layout_width="116dp"
+                android:layout_height="@dimen/dp_36"
+                android:background="@drawable/shape_main_max"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginBottom="@dimen/dp_20"
+                android:id="@+id/mTvToSetting"
+                android:text="@string/to_setting"
+                style="@style/comm_text"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_white"/>
+
+        </RelativeLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_head_title_close"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:id="@+id/mTvClose"
+            android:padding="@dimen/design_margin_top"/>
+    </com.hn.library.view.group.HnSquareLayout>
+</RelativeLayout>

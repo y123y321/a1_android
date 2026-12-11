@@ -1,0 +1,51 @@
+apply plugin: 'com.android.library'
+def config = rootProject.ext
+android {
+    compileSdkVersion config.compileSdkVersion
+    buildToolsVersion config.buildToolsVersion
+    defaultConfig {
+        minSdkVersion config.minSdkVersion
+        targetSdkVersion config.targetSdkVersion
+        versionCode config.versionCode
+        versionName config.versionName
+        multiDexEnabled true
+
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            resValue "string", "file_authorities", config.applicationId + ".fileprovider"
+            resValue "string", "app_name", config.appName
+        }
+        debug {
+            resValue "string", "file_authorities", config.applicationId + ".fileprovider"
+            resValue "string", "app_name", config.appName
+        }
+    }
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
+
+dependencies {
+    api fileTree(include: ['*.jar'], dir: 'libs')
+    /*华为推送引用*/
+//    api 'com.huawei.hms:push:5.0.4.302'
+    api 'com.huawei.hms:push:6.7.0.300'
+//    api 'com.tencent.tpns:huawei:1.2.1.2-release'
+//    api 'com.tencent.tpns:xiaomi:1.2.1.2-release'
+//    api 'com.tencent.tpns:oppo:1.2.1.2-release'
+//    api 'com.tencent.tpns:vivo:1.2.1.2-release'
+//    api 'com.tencent.tpns:meizu:1.2.1.2-release'
+    /*魅族*/
+    api 'com.meizu.flyme.internet:push-internal:4.0.2'
+
+    //oppo推送
+    api(name: 'com.heytap.msp_3.4.0', ext: 'aar')
+    //vivo
+    api(name: 'vivo_pushSDK_v3.0.0.4_484', ext: 'aar')
+    api project(':hnLibrary')
+}

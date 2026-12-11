@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mRlClick"
+    android:layout_width="match_parent"
+    android:layout_height="86dp"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginTop="@dimen/dp_10"
+    android:background="@drawable/shape_white_6">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_toLeftOf="@id/mIvOpen"
+        android:layout_toRightOf="@id/mIvImg"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/mTvSkillName"
+            style="@style/comm_text"
+            android:text="王者荣耀"
+            android:textSize="@dimen/comm_text_size_h" />
+
+        <TextView
+            android:id="@+id/mTvSkillPrice"
+            style="@style/comm_text"
+            android:layout_below="@id/mTvSkillName"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:text="0金币/小时"
+            android:includeFontPadding="false"
+            android:textColor="@color/comm_text_color_order_price"
+            android:textSize="@dimen/comm_text_size_s" />
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mTvHost"
+            android:layout_width="22dp"
+            android:layout_height="@dimen/dp_14"
+            android:layout_marginLeft="@dimen/design_margin_s"
+            android:layout_marginTop="4dp"
+            android:layout_toRightOf="@id/mTvSkillName"
+            android:gravity="center"
+            android:text="主"
+            android:visibility="gone"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_sh"
+            app:stv_corner="11dp"
+            app:stv_solid="#FFC000" />
+    </RelativeLayout>
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvImg"
+        android:layout_width="@dimen/def_height"
+        android:layout_height="@dimen/def_height"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_20"
+        app:actualImageScaleType="centerCrop"
+        app:failureImage="@drawable/icon_def_place_one"
+        app:failureImageScaleType="centerCrop"
+        app:placeholderImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_place_one"
+        app:roundAsCircle="true"
+        app:roundWithOverlayColor="@color/main_item_bg"
+        app:roundingBorderWidth="0dp" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvOpen"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/dp_20"
+        android:src="@drawable/select_open_or_close" />
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvSelectHost"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:padding="@dimen/design_margin_h"
+        android:visibility="gone"
+        android:layout_marginRight="@dimen/dp_14"
+        android:src="@drawable/select_skill_host" />
+
+    <com.hn.library.view.image.HnImageView
+        android:id="@+id/mIvOpenType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:src="@drawable/icon_skill_manager_receiving" />
+</RelativeLayout>

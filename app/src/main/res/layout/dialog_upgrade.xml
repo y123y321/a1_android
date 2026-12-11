@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="296dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:id="@+id/rlrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layoutheight="0.703"
+        android:background="@drawable/icon_update_new_version_bg">
+
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_update_version_text_1"
+           android:layout_marginTop="@dimen/dp_60"
+            android:layout_marginStart="27dp"
+            android:id="@+id/ivDiscover"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_update_version_text_2"
+            android:layout_below="@+id/ivDiscover"
+            android:layout_marginStart="27dp"
+            android:layout_marginTop="4dp"
+            android:id="@+id/ivNewVersion"/>
+
+        <TextView
+            android:id="@+id/mTvVersion"
+            style="@style/comm_text"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="2dp"
+            android:paddingLeft="6dp"
+            android:paddingRight="6dp"
+            android:paddingTop="2dp"
+            android:text="V1.0.0"
+            android:textColor="@color/comm_text_color_main"
+            android:textSize="@dimen/comm_text_size_s"
+            android:layout_toEndOf="@+id/ivDiscover"
+            android:layout_marginStart="4dp"
+            android:layout_above="@+id/ivNewVersion"
+            android:layout_marginBottom="2dp"
+            android:background="@drawable/shape_white_max"/>
+        <com.hn.library.view.image.HnImageView
+            android:id="@+id/mIvCancle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="@dimen/design_margin_s"
+            android:layout_marginTop="@dimen/dp_24"
+            android:padding="@dimen/design_margin_s"
+            android:src="@drawable/icon_team_close" />
+    </com.hn.library.view.group.HnRelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/mLlContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="10.5dp"
+        android:paddingEnd="10dp"
+        android:layout_below="@+id/rlrl"
+        android:orientation="vertical"
+        android:background="@drawable/shape_white_radius_6_bottom">
+        <com.hn.library.view.group.MaxHeightView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/design_margin"
+            android:layout_marginLeft="@dimen/dp_30"
+            android:layout_marginRight="@dimen/dp_30"
+            android:layout_marginTop="@dimen/dp_4"
+            app:mhv_HeightRatio="0.30">
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+                <TextView
+                    android:id="@+id/px_dialog_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/design_margin_top"
+                    android:text="撒大声地所说的是多少是多少广东省的哈哈第十四届多喝水几乎是极好的时间兑换撒娇护手霜金黄色的就是点击时间算的"
+                    android:textColor="@color/comm_text_color_black_s"
+                    android:textSize="@dimen/comm_text_size" />
+            </ScrollView>
+        </com.hn.library.view.group.MaxHeightView>
+
+        <TextView
+            android:id="@+id/px_dialog_ok"
+            android:layout_width="152dp"
+            android:layout_height="@dimen/dp_36"
+            android:layout_gravity="center"
+            android:layout_marginBottom="@dimen/dp_24"
+            android:background="@drawable/shape_gradient_main_max"
+            android:gravity="center"
+            android:text="@string/now_start_updata"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size"
+            android:visibility="visible"
+            />
+    </LinearLayout>
+
+
+
+</RelativeLayout>

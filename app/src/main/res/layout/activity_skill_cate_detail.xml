@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:background="#ED8CB3"
+        android:id="@+id/mViewBg"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dp_24"
+        android:id="@+id/mViewTop"/>
+    <include layout="@layout/comm_layout_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/def_height"
+        android:layout_below="@id/mViewTop"/>
+    <com.yuyin.live.widget.scollorlayout.ScrollableRecyclerLayout
+        android:id="@+id/scrollable_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/mToolbarTitle"
+        android:orientation="vertical"
+        app:scrollable_maxScroll="168dp">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="168dp">
+            <com.hn.library.fresco.FrescoImageView
+                android:layout_width="86dp"
+                android:layout_height="86dp"
+                android:id="@+id/mIvImage"
+                app:roundAsCircle="false"
+                app:roundedCornerRadius="@dimen/design_margin_h"
+                app:actualImageScaleType="centerCrop"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/design_margin"
+                android:layout_below="@id/mTvSkillTitle"/>
+            <TextView
+                style="@style/comm_text"
+                android:id="@+id/mTvSkillTitle"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:textSize="22sp"
+                android:layout_marginBottom="@dimen/dp_10"
+                android:layout_marginTop="@dimen/dp_14"
+                android:textStyle="bold"
+                tools:text="速配交友"
+                android:textColor="@drawable/select_white_black_color_home"/>
+            <TextView
+                style="@style/comm_text"
+                android:layout_width="match_parent"
+                android:id="@+id/mTvContent"
+                android:layout_below="@+id/mTvSkillTitle"
+                android:layout_marginLeft="@dimen/design_margin"
+                android:textSize="@dimen/comm_text_size_s"
+                android:lineSpacingExtra="@dimen/dp_2"
+                android:layout_toLeftOf="@id/mIvImage"
+                android:gravity="top"
+                android:maxLines="6"
+                android:scrollbars="none"
+                android:layout_marginRight="@dimen/dp_28"
+                android:singleLine="false"
+                tools:text="生活介绍文案介绍文案介绍文案介绍文案介绍文案介绍文案介绍文案介绍文案介绍文案介绍文案介绍文案介绍"
+                android:textColor="@drawable/select_white_black_color_home"/>
+
+        </RelativeLayout>
+    <LinearLayout
+        android:id="@+id/mLlFun"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_40"
+        android:background="@drawable/shape_white_radius_20_top"
+        android:layout_below="@id/mViewBg"
+        android:gravity="bottom"
+        android:orientation="horizontal">
+        <TextView
+            style="@style/comm_text"
+            android:text="热门"
+            android:layout_width="0dp"
+            android:layout_weight="0.8"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical|left"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingTop="@dimen/design_margin_s"
+            android:textSize="@dimen/comm_text_size_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:textColor="@drawable/select_black_blacks_color"
+            android:id="@+id/mTvAccompanyRecommend"/>
+
+        <com.hn.library.view.edit.HnDrawableRightCenterTextView
+            style="@style/comm_text"
+            android:text="@string/level"
+            android:drawableRight="@drawable/select_black_blacks_filter_icon"
+            android:layout_height="wrap_content"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingTop="@dimen/design_margin_s"
+            android:textSize="@dimen/comm_text_size_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:drawablePadding="@dimen/dp_2"
+            android:gravity="center_vertical"
+            android:textColor="@drawable/select_black_blacks_color"
+            android:id="@+id/mTvAccompanyLv"/>
+
+        <com.hn.library.view.edit.HnDrawableRightCenterTextView
+            style="@style/comm_text"
+            android:text="@string/user_sex"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:drawableRight="@drawable/select_black_blacks_filter_icon"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/design_margin_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:gravity="center_vertical"
+            android:textSize="@dimen/comm_text_size_s"
+            android:drawablePadding="@dimen/dp_2"
+            android:textColor="@drawable/select_black_blacks_color"
+            android:id="@+id/mTvAccompanySex"/>
+
+        <TextView
+            style="@style/comm_text"
+            android:text="@string/other"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:paddingRight="@dimen/design_margin"
+            android:gravity="center_vertical|right"
+            android:drawableRight="@drawable/select_black_blacks_filter_icon"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/comm_text_size_s"
+            android:paddingTop="@dimen/design_margin_s"
+            android:paddingBottom="@dimen/design_margin_s"
+            android:drawablePadding="@dimen/dp_2"
+            android:textColor="@drawable/select_black_blacks_color"
+            android:id="@+id/mTvAccompanyOther"/>
+
+    </LinearLayout>
+        <com.hn.library.loadstate.HnLoadingLayout
+
+            android:id="@+id/loading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/main_item_bg"
+            app:isFirstVisible="true">
+
+            <com.hn.library.refresh.PtrClassicFrameLayout
+                android:id="@+id/ptr_refresh"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:ptr_mode="refresh">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerview"
+                    android:layout_width="match_parent"
+                    android:paddingBottom="80dp"
+                    android:layout_height="match_parent"
+                    android:overScrollMode="never" />
+
+            </com.hn.library.refresh.PtrClassicFrameLayout>
+
+
+        </com.hn.library.loadstate.HnLoadingLayout>
+
+    </com.yuyin.live.widget.scollorlayout.ScrollableRecyclerLayout>
+</RelativeLayout>

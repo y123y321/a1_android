@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/dp_10">
+
+
+    <TextView
+        android:id="@+id/mTvNameItem"
+        style="@style/comm_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:drawableLeft="@drawable/icon_music_list_left"
+        android:drawablePadding="@dimen/design_margin_s"
+        android:ellipsize="marquee"
+        android:gravity="center_vertical"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:paddingRight="34dp"
+        android:singleLine="true"
+        tools:text="sadasdsadssd" />
+
+    <ImageView
+        android:id="@+id/mIvPlayItem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="-30dp"
+        android:layout_toRightOf="@+id/mTvNameItem"
+        android:padding="@dimen/design_margin_h"
+        android:src="@drawable/icon_music_list_play" />
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<resources>
+
+
+
+
+
+    <string name="tips_not_wifi">您当前正在使用移动网络，继续播放将消耗流量</string>
+    <string name="tips_not_network">网络连接失败，请检查网络后继续</string>
+    <string name="tips_not_wifi_confirm">继续播放</string>
+    <string name="tips_not_wifi_cancel">停止播放</string>
+    <string name="no_url">播放地址无效</string>
+    <string name="replay">重播</string>
+    <string name="click_to_restart">点击重试</string>
+    <string name="video_loading_failed">视频加载失败</string>
+    <string name="im_login_error_again">聊天服务登录失败，请重试</string>
+
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/transparent"
+    >
+
+
+    <RelativeLayout
+        android:id="@+id/mRlContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        >
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/srl_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_chat_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"/>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mRbHintNewMsg"
+            style="@style/comm_text"
+            android:layout_height="@dimen/dp_30"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:drawablePadding="@dimen/dp_4"
+            android:drawableRight="@drawable/icon_room_new_msg_next"
+            android:gravity="center"
+            android:minWidth="@dimen/def_height"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingRight="@dimen/design_margin"
+            android:text="1条新消息 "
+            android:textColor="#FFFF2424"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone"
+            app:btnCornerRadius="stadium"
+            android:layout_marginBottom="@dimen/design_margin"
+            app:btnPressedRatio="0.8"
+            app:btnSolidColor="#e5ffffff" />
+    </RelativeLayout>
+
+
+    <include
+        layout="@layout/include_reply_layout_public"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

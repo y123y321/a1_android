@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="@dimen/design_margin_s"
+    android:orientation="vertical">
+    <com.hn.library.view.group.HnSquareLayout
+        android:layout_width="106dp"
+        android:layout_height="wrap_content">
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            fresco:actualImageScaleType="centerCrop"
+            fresco:fadeDuration="300"
+            fresco:roundWithOverlayColor="@color/main_item_bg"
+            fresco:roundingBorderWidth="0dp"
+            fresco:failureImage="@drawable/icon_def_place_one"
+            fresco:failureImageScaleType="centerCrop"
+            fresco:placeholderImageScaleType="centerCrop"
+            fresco:roundAsCircle="false"
+            fresco:roundBottomLeft="false"
+            fresco:roundBottomRight="false"
+            fresco:roundTopLeft="true"
+            fresco:roundTopRight="true"
+            fresco:roundedCornerRadius="6dp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_28"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/shape_gradient_black" />
+    </com.hn.library.view.group.HnSquareLayout>
+
+    <TextView
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_36"
+        android:background="@drawable/icon_home_white_shadow"
+        android:singleLine="true"
+        android:gravity="top"
+        android:paddingTop="6dp"
+        android:paddingLeft="@dimen/design_margin_top"
+        android:paddingRight="@dimen/design_margin_top"
+        android:textSize="@dimen/comm_text_size_s"
+        tools:text="" />
+</LinearLayout>

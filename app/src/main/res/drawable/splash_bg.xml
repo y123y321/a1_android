@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:drawable="@drawable/shape_white_0"/>
+
+    <item android:gravity="top|center_horizontal"
+        android:left="@dimen/dp_30"
+        android:right="@dimen/dp_30"
+        android:top="160dp">
+
+        <bitmap
+            android:antialias="true"
+            android:dither="true"
+            android:filter="true"
+            android:gravity="bottom"
+            android:mipMap="true"
+             />
+
+    </item>
+
+
+
+
+</layer-list>

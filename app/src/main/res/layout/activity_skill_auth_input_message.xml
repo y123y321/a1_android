@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hn.library.loadstate.HnLoadingLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    fresco:isFirstVisible="true"
+    android:id="@+id/mLoadLayout"
+    android:background="#0E0E0E"
+    xmlns:tools="http://schemas.android.com/tools">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <com.hn.library.view.image.HnImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ion_skill_topbg"
+                android:scaleType="centerCrop"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <View
+                    android:id="@+id/mViewTop"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/dp_24" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/def_height">
+
+                    <androidx.appcompat.widget.AppCompatImageButton
+                        android:id="@+id/mIvFinish"
+                        style="@style/Widget.AppCompat.Toolbar.Button.Navigation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_centerVertical="true"
+                        android:paddingTop="@dimen/design_margin_top"
+                        android:paddingBottom="@dimen/design_margin_top"
+                        android:src="@drawable/icon_white_back" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:ellipsize="end"
+                        android:gravity="center"
+                        android:text="完善资料"
+                        android:textColor="@color/comm_text_color_white"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    app:bl_corners_radius="8dp"
+                    app:bl_solid_color="#1B1B1D"
+                    android:layout_width="match_parent"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        style="@style/comm_text"
+                        android:id="@+id/tv1"
+                        android:text="上传头像"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:layout_marginTop="@dimen/design_margin"
+                        android:layout_marginBottom="@dimen/design_margin"
+                        android:textColor="@color/white"
+                        />
+                    <TextView
+                        style="@style/comm_text"
+                        android:text="（同步个人资料头像）"
+                        android:textColor="#696F80"
+                        android:textSize="@dimen/comm_text_size_s"
+                        android:layout_toRightOf="@id/tv1"
+                        android:layout_alignBaseline="@id/tv1"
+                        android:layout_marginTop="@dimen/design_margin"
+                        />
+                    <ImageView
+                        android:layout_width="@dimen/dp_100"
+                        android:layout_below="@id/tv1"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:layout_marginBottom="@dimen/design_margin"
+                        android:id="@+id/mIvAdd"
+                        android:layout_height="@dimen/dp_100"
+                        android:src="@drawable/icon_user_home_album_add"/>
+
+                    <com.hn.library.fresco.FrescoImageView
+                        android:id="@+id/mIvImg"
+                        android:layout_width="@dimen/dp_100"
+                        android:layout_height="@dimen/dp_100"
+                        fresco:actualImageScaleType="centerCrop"
+                        fresco:failureImage="@drawable/icon_def_place_one"
+                        fresco:failureImageScaleType="centerCrop"
+                        fresco:placeholderImageScaleType="centerCrop"
+                        fresco:placeholderImage="@drawable/icon_def_place_one"
+                        fresco:roundAsCircle="false"
+                        android:layout_toRightOf="@id/mIvAdd"
+                        android:layout_below="@id/tv1"
+                        android:layout_marginLeft="@dimen/design_margin_s"
+                        fresco:roundWithOverlayColor="@color/main_item_bg"
+                        fresco:roundedCornerRadius="6dp"
+                        fresco:roundingBorderWidth="0dp"
+                        />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    app:bl_corners_radius="8dp"
+                    app:bl_solid_color="#1B1B1D"
+                    android:layout_width="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:layout_marginTop="14dp"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        style="@style/comm_text"
+                        android:id="@+id/tv2"
+                        android:text="上传照片"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:layout_marginTop="@dimen/design_margin"
+                        android:layout_marginBottom="@dimen/design_margin"
+                        android:textColor="@color/white"
+                        />
+
+                    <TextView
+                        style="@style/comm_text"
+                        android:layout_alignBaseline="@id/tv2"
+                        android:layout_marginTop="@dimen/design_margin"
+                        android:layout_toRightOf="@id/tv2"
+                        android:text="（至少上传1张照片哦～）"
+                        android:textColor="#696F80"
+                        android:textSize="@dimen/comm_text_size_s" />
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_100"
+                        android:id="@+id/mRecycler"
+                        android:layout_below="@id/tv2"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:layout_marginBottom="@dimen/design_margin"/>
+                </RelativeLayout>
+
+                <LinearLayout
+                    app:bl_corners_radius="8dp"
+                    app:bl_solid_color="#1B1B1D"
+                    android:layout_width="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:layout_marginTop="14dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:paddingLeft="@dimen/design_margin"
+                        android:paddingRight="@dimen/design_margin"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        >
+                        <TextView
+                            android:text="@string/user_name"
+                            android:textColor="@color/white"
+                            style="@style/comm_text"/>
+                        <TextView
+                            android:text="*"
+                            android:layout_gravity="top"
+                            android:layout_marginTop="@dimen/dp_12"
+                            style="@style/comm_text"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/comm_text_size_s" />
+                        <EditText
+                            android:id="@+id/mEtName"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:maxLength="10"
+                            android:layout_marginLeft="@dimen/design_margin"
+                            android:drawableEnd="@drawable/icon_mine_next"
+                            android:drawablePadding="4dp"
+                            android:gravity="end|center_vertical"
+                            android:singleLine="true"
+                            android:textColor="@color/white"
+                            android:textColorHint="#696F80"
+                            android:textSize="@dimen/comm_text_size_s"
+                            tools:text="大手大脚撒垃圾" />
+                    </LinearLayout>
+                    <!--                <View-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="@dimen/dp_one_half"-->
+                    <!--                    android:layout_marginLeft="@dimen/design_margin"-->
+                    <!--                    android:layout_marginRight="@dimen/design_margin"-->
+                    <!--                    android:background="@color/main_line_bg"/>-->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:paddingLeft="@dimen/design_margin"
+                        android:paddingRight="@dimen/design_margin">
+
+                        <TextView
+                            android:text="签名"
+                            style="@style/comm_text"
+                            android:textColor="@color/white"/>
+                        <TextView
+                            android:text="*"
+                            android:layout_gravity="top"
+                            android:layout_marginTop="@dimen/dp_12"
+                            style="@style/comm_text"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/comm_text_size_s" />
+                        <TextView
+                            android:id="@+id/mTvSign"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:layout_marginLeft="@dimen/design_margin"
+                            android:drawablePadding="4dp"
+                            android:gravity="end|center_vertical"
+                            android:drawableRight="@drawable/icon_mine_next"
+                            android:ellipsize="end"
+                            android:hint="@string/you_not_have_intro"
+                            android:singleLine="true"
+                            android:textColor="@color/white"
+                            android:textColorHint="#696F80"
+                            android:textSize="@dimen/comm_text_size_s" />
+
+
+                    </LinearLayout>
+                    <!--                <View-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="@dimen/dp_one_half"-->
+                    <!--                    android:layout_marginLeft="@dimen/design_margin"-->
+                    <!--                    android:layout_marginRight="@dimen/design_margin"-->
+                    <!--                    android:background="@color/main_line_bg"/>-->
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:paddingLeft="@dimen/design_margin"
+                        android:paddingRight="@dimen/design_margin">
+
+                        <TextView
+                            android:text="音色"
+                            style="@style/comm_text"
+                            android:textColor="@color/white"/>
+                        <TextView
+                            android:text="*"
+                            android:layout_gravity="top"
+                            android:layout_marginTop="@dimen/dp_12"
+                            style="@style/comm_text"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/comm_text_size_s" />
+                        <TextView
+                            android:id="@+id/mTvSoundType"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:layout_marginLeft="@dimen/design_margin"
+                            android:drawablePadding="4dp"
+                            android:gravity="end|center_vertical"
+                            android:drawableRight="@drawable/icon_mine_next"
+                            android:ellipsize="end"
+                            android:hint="@string/you_not_have_intro"
+                            android:singleLine="true"
+                            android:textColor="@color/white"
+                            android:textColorHint="#696F80"
+                            android:textSize="@dimen/comm_text_size_s" />
+
+
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_one_half"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:visibility="gone"
+                        android:layout_marginRight="@dimen/design_margin"
+                        android:background="@color/main_line_bg"/>
+
+                    <LinearLayout
+                        android:id="@+id/mLlVoice"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:paddingLeft="@dimen/design_margin"
+                        android:visibility="gone"
+                        android:paddingRight="@dimen/design_margin">
+
+                        <TextView
+                            android:text="声音签名"
+                            style="@style/comm_text" />
+                        <TextView
+                            android:text="*"
+                            android:layout_gravity="top"
+                            android:layout_marginTop="@dimen/dp_12"
+                            style="@style/comm_text"
+                            android:textColor="@color/comm_text_color_red"
+                            android:textSize="@dimen/comm_text_size_s" />
+                        <Space
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"/>
+                        <TextView
+                            android:id="@+id/mTvNoVoiceSign"
+                            style="@style/comm_text"
+
+                            android:ellipsize="end"
+                            android:hint="点击录制"
+                            android:singleLine="true"
+                            android:textColor="@color/comm_text_color_black"
+                            android:textColorHint="@color/comm_text_color_black_s"
+                            android:textSize="@dimen/comm_text_size_s" />
+
+                        <LinearLayout
+                            android:id="@+id/rlVoice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="18dp"
+                            android:visibility="gone"
+                            android:layout_gravity="center_vertical"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/shape_main_max">
+                            <ImageView
+                                android:id="@+id/ivPlay"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="@dimen/design_margin_top"
+                                android:src="@drawable/icon_skill_voice_play"/>
+
+                            <com.hn.library.fresco.FrescoImageView
+                                android:id="@+id/mIvAnim"
+                                android:layout_width="18dp"
+                                android:layout_height="@dimen/dp_10"
+                                fresco:actualImageScaleType="centerInside"
+                                android:layout_marginLeft="@dimen/design_margin_top"
+                                android:scaleType="centerInside"
+                                android:layout_marginRight="@dimen/design_margin_h"
+                                android:src="@drawable/icon_white_wave_gif_big_1"
+                                />
+                            <TextView
+                                android:id="@+id/mTvLong"
+                                style="@style/comm_text"
+                                android:layout_weight="1"
+                                android:gravity="right"
+                                android:layout_marginRight="@dimen/design_margin_h"
+                                android:textColor="@color/comm_text_color_white"
+                                android:textSize="@dimen/comm_text_size_sh"
+                                tools:text="30''"/>
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_marginLeft="@dimen/design_margin_top"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/icon_mine_next"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:background="@drawable/icon_skill_item_bg"
+                    android:layout_width="match_parent"
+                    android:layout_marginLeft="@dimen/design_margin_s"
+                    android:layout_marginRight="@dimen/design_margin_s"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:paddingLeft="@dimen/design_margin"
+                        android:paddingRight="@dimen/design_margin"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        >
+                        <TextView
+                            android:text="微信号"
+                            style="@style/comm_text"/>
+                        <TextView
+                            android:text="*"
+                            android:layout_gravity="top"
+                            android:layout_marginTop="@dimen/dp_12"
+                            style="@style/comm_text"
+                            android:textColor="@color/comm_text_color_red"
+                            android:textSize="@dimen/comm_text_size_s" />
+                        <EditText
+                            android:id="@+id/mEtWx"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:layout_marginLeft="@dimen/design_margin"
+                            android:drawableEnd="@drawable/icon_mine_next"
+                            android:drawablePadding="4dp"
+                            android:gravity="end|center_vertical"
+                            android:singleLine="true"
+                            android:inputType="textVisiblePassword"
+                            android:textColor="@color/comm_text_color_black_s"
+                            android:textSize="@dimen/comm_text_size_s"
+                            tools:text="大手大脚撒垃圾" />
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/dp_one_half"
+                        android:layout_marginLeft="@dimen/design_margin"
+                        android:layout_marginRight="@dimen/design_margin"
+                        android:background="@color/main_line_bg"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:foreground="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:paddingLeft="@dimen/design_margin"
+                        android:paddingRight="@dimen/design_margin">
+
+                        <TextView
+                            android:text="申请原因"
+                            style="@style/comm_text" />
+                        <TextView
+                            android:text="*"
+                            android:layout_gravity="top"
+                            android:layout_marginTop="@dimen/dp_12"
+                            style="@style/comm_text"
+                            android:textColor="@color/comm_text_color_red"
+                            android:textSize="@dimen/comm_text_size_s" />
+                        <TextView
+                            android:id="@+id/mTvReason"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:drawablePadding="4dp"
+                            android:gravity="end|center_vertical"
+                            android:drawableRight="@drawable/icon_mine_next"
+                            android:ellipsize="end"
+                            android:singleLine="true"
+                            android:layout_marginLeft="@dimen/design_margin"
+                            android:textColor="@color/comm_text_color_black"
+                            android:textColorHint="@color/comm_text_color_black_s"
+                            android:textSize="@dimen/comm_text_size_s" />
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView
+                    android:layout_width="match_parent"
+                    style="@style/comm_text"
+                    android:layout_marginLeft="@dimen/dp_70"
+                    android:layout_marginRight="@dimen/dp_70"
+                    android:layout_marginTop="@dimen/dp_40"
+                    android:layout_marginBottom="@dimen/dp_40"
+                    android:background="@drawable/shape_main_max"
+                    android:textColor="@color/comm_text_color_white"
+                    android:text="@string/next"
+                    android:id="@+id/mTvSave"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:layout_height="@dimen/dp_40"/>
+
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</com.hn.library.loadstate.HnLoadingLayout>

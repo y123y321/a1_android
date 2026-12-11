@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_76"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/main_item_bg"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin">
+
+    <TextView
+        android:id="@+id/mTvMyRankNum"
+        style="@style/comm_text"
+        android:textStyle="bold"
+        android:layout_width="26dp"
+        android:textSize="@dimen/comm_text_size_h"
+        tools:text="99"
+        android:layout_centerVertical="true" />
+
+    <TextView
+        android:id="@+id/mTvMyName"
+        style="@style/comm_text"
+        tools:text="未上榜"
+        android:layout_marginTop="@dimen/dp_18"
+        android:layout_toRightOf="@id/mIvMyHead" />
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvMyHead"
+        app:actualImageScaleType="centerCrop"
+        app:placeholderImage="@drawable/icon_def_head_max"
+        app:placeholderImageScaleType="centerCrop"
+        app:roundAsCircle="true"
+        app:roundWithOverlayColor="@color/main_item_bg"
+        app:roundingBorderWidth="0dp"
+        android:layout_width="@dimen/dp_44"
+        android:layout_height="@dimen/dp_44"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="@dimen/design_margin_s"
+        android:layout_toRightOf="@id/mTvMyRankNum"
+        android:background="@drawable/icon_def_head_max"
+        android:visibility="visible" />
+
+    <include
+        layout="@layout/layout_user_level_and_medal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mTvMyName"
+        android:layout_marginTop="@dimen/design_margin_h"
+        android:layout_toRightOf="@id/mIvMyHead" />
+
+    <TextView
+      style="@style/comm_text"
+        android:textSize="@dimen/comm_text_size_s"
+        android:textColor="@color/comm_text_color_black_hs"
+        android:drawablePadding="@dimen/design_margin_top"
+        tools:text="565555"
+        android:id="@+id/mTvCoin"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:drawableLeft="@drawable/icon_user_home_guard_price"/>
+</RelativeLayout>

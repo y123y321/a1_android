@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dp_20"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+    <TextView
+        style="@style/comm_text"
+        android:layout_marginEnd="@dimen/design_margin_top"
+        android:focusable="false"
+        android:id="@+id/mTvStart"
+        android:singleLine="true"
+        android:visibility="gone"
+        android:text="寻宝成功 获得"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/room_public_chat_size" />
+
+
+
+    <com.hn.library.fresco.FrescoImageView
+        android:id="@+id/mIvGiftItem"
+        android:layout_width="20dp"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        fresco:actualImageScaleType="centerCrop"
+        fresco:placeholderImage="@drawable/icon_def_head_max"
+        fresco:placeholderImageScaleType="centerCrop"
+        fresco:roundAsCircle="false" />
+
+    <ImageView
+        android:id="@+id/iconCombo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/icon_xcombo2"
+        android:scaleType="centerInside"
+        android:layout_marginRight="5dp"
+        android:layout_marginLeft="5dp"
+        android:visibility="gone"
+        />
+
+    <ImageView
+        android:id="@+id/iconCombo2"
+        android:layout_width="12dp"
+        android:layout_height="8dp"
+        android:src="@drawable/icon_xcombo"
+        android:scaleType="centerInside"
+        android:visibility="gone"
+        />
+
+    <TextView
+        android:id="@+id/mTvNumItem"
+        style="@style/comm_text"
+        android:focusable="false"
+        android:layout_marginStart="@dimen/dp_2"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:text="X1"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/room_public_chat_size" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/main_item_bg"
+    android:orientation="vertical">
+
+    <com.hn.library.view.edit.HnSkinTextView
+        android:id="@+id/mTvDiscounts"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:paddingRight="@dimen/design_margin"
+        android:paddingLeft="@dimen/design_margin"
+        android:drawableRight="@drawable/icon_room_tip_nomal_check"
+        android:gravity="center_vertical"
+        tools:text="@string/no_coupons_will_be_used" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_one_half"
+        android:background="@color/main_line_bg"/>
+</LinearLayout>

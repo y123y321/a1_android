@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/icon_patted_gx_bg"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/dp_48">
+
+        <TextView
+            android:id="@+id/mTvTitle"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/design_margin_top"
+            android:text="设置关系"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvHint"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/dp_24"
+            android:gravity="center"
+            android:singleLine="false"
+            android:text="主持人正在为你们\n选择关系~"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size_h"
+            android:textStyle="bold" />
+
+        <View
+            android:id="@+id/mViewLine1"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_marginHorizontal="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:background="#292676" />
+
+        <RelativeLayout
+            android:id="@+id/mRlHead"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_20">
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead1"
+                android:layout_width="@dimen/dp_48"
+                android:layout_height="@dimen/dp_48"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:roundAsCircle="true" />
+
+            <TextView
+                android:id="@+id/mTvUserName1"
+                style="@style/comm_text"
+                android:layout_width="@dimen/dp_48"
+                android:layout_below="@id/mIvHead1"
+                android:layout_marginTop="@dimen/design_margin_h"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="sansa" />
+
+            <com.hn.library.fresco.FrescoImageView
+                android:id="@+id/mIvHead2"
+                android:layout_width="@dimen/dp_48"
+                android:layout_height="@dimen/dp_48"
+                android:layout_marginStart="@dimen/dp_56"
+                android:layout_toEndOf="@id/mIvHead1"
+                android:scaleType="centerCrop"
+                fresco:actualImageScaleType="centerCrop"
+                fresco:failureImage="@drawable/icon_def_place_one"
+                fresco:failureImageScaleType="centerCrop"
+                fresco:placeholderImage="@drawable/icon_def_place_one"
+                fresco:placeholderImageScaleType="centerCrop"
+                fresco:roundAsCircle="true" />
+
+            <TextView
+                android:id="@+id/mTvUserName2"
+                style="@style/comm_text"
+                android:layout_width="@dimen/dp_48"
+                android:layout_below="@id/mIvHead1"
+                android:layout_marginStart="@dimen/dp_56"
+                android:layout_marginTop="@dimen/design_margin_h"
+                android:layout_toEndOf="@id/mIvHead1"
+                android:gravity="center"
+                android:textColor="@color/comm_text_color_white"
+                android:textSize="@dimen/comm_text_size_s"
+                tools:text="sansa" />
+
+        </RelativeLayout>
+
+        <View
+            android:id="@+id/mViewLine2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_one_half"
+            android:layout_marginHorizontal="@dimen/design_margin"
+            android:layout_marginTop="@dimen/design_margin"
+            android:background="#292676" />
+
+
+        <TextView
+            android:id="@+id/mTvHint2"
+            style="@style/comm_text"
+            android:layout_marginTop="@dimen/dp_48"
+            android:gravity="center"
+            android:singleLine="false"
+            android:text="无关系设置"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/dp_10"
+            android:layout_marginTop="@dimen/design_margin_s" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mTvSure"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:layout_marginHorizontal="@dimen/dp_30"
+        android:layout_marginTop="@dimen/design_margin"
+        android:background="@drawable/shape_main_max"
+        android:gravity="center"
+        android:text="@string/i_know"
+        android:textColor="@color/comm_text_color_white"
+        android:textSize="@dimen/comm_text_size_h"
+        android:textStyle="bold" />
+</LinearLayout>

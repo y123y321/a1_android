@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/llLoadingRoot"
+    android:visibility="gone">
+
+  <!--  <ProgressBar
+        style="@style/Widget.AppCompat.ProgressBar"
+        android:indeterminateDuration="1000"
+        android:indeterminateOnly="true"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:indeterminateDrawable="@drawable/content_loading"
+        />-->
+
+  <com.hn.library.view.loading.ZLoadingView
+      android:id="@+id/mZLoadingView"
+      android:layout_width="50dp"
+      android:layout_height="50dp"
+      android:layout_gravity="center"
+      android:indeterminate="true"
+      app:z_type="DoubleCircleBuilder"
+      app:z_color="@color/main_color_theme" />
+
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/shape_black_t84_6"
+    android:orientation="vertical"
+    style="@style/comm_room_public_padd">
+
+    <TextView
+        android:id="@+id/mTvOverallGift"
+        style="@style/comm_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:lineSpacingExtra="@dimen/room_line_spacing_extra"
+        android:singleLine="false"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textColor="@color/white"
+        android:textSize="@dimen/room_public_chat_size"
+        tools:text="官方公告：用户A 对 用户B情有独钟，壕刷 梦境之约(334400钻石)x1" />
+
+</LinearLayout>

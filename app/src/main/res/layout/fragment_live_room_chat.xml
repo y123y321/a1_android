@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:fresco="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:id="@+id/rlRoot">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/mRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginRight="@dimen/dp_70"
+            android:layout_marginTop="@dimen/design_margin_s"
+            android:overScrollMode="never"></androidx.recyclerview.widget.RecyclerView>
+
+        <com.hn.library.view.roundbutton.RoundButton
+            android:id="@+id/mRbHintNewMsg"
+            style="@style/comm_text"
+            android:layout_height="@dimen/dp_30"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:drawablePadding="@dimen/dp_4"
+            android:drawableRight="@drawable/icon_room_new_msg_next"
+            android:gravity="center"
+            android:minWidth="@dimen/def_height"
+            android:paddingLeft="@dimen/design_margin"
+            android:paddingRight="@dimen/design_margin"
+            android:text="1条新消息 "
+            android:textColor="#FFFF2424"
+            android:textSize="@dimen/comm_text_size_s"
+            android:visibility="gone"
+            fresco:btnCornerRadius="stadium"
+            fresco:btnPressedRatio="0.8"
+            fresco:btnSolidColor="#e5ffffff" />
+
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_36"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/design_margin"
+        android:layout_marginRight="@dimen/design_margin"
+        android:layout_marginTop="@dimen/design_margin_top"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/mTvChat"
+            style="@style/comm_text"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/shape_transparent_stork_white_max"
+            android:gravity="center"
+            android:text="@string/please_input_chat_room"
+            android:textColor="@color/comm_text_color_white"
+            android:textSize="@dimen/comm_text_size" />
+
+        <com.hn.library.fresco.FrescoImageView
+            android:id="@+id/mIvGift"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_width="@dimen/dp_36"
+            android:layout_height="@dimen/dp_36"
+            fresco:actualImageScaleType="fitXY"/>
+    </LinearLayout>
+</LinearLayout>

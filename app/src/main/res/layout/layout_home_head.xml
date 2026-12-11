@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLlHead"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/design_margin_s"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:paddingBottom="@dimen/design_margin"
+    android:orientation="vertical">
+
+    <com.hn.library.view.group.HnRelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/home_publish_bg"
+        app:layoutheight="0.244">
+
+        <TextView
+            android:id="@+id/mTvPublishTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginTop="20dp"
+            android:text="每个人都是一座孤岛"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/comm_text_size"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mTvPublishContent"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginLeft="@dimen/design_margin"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:text="将失恋、抑郁、焦虑、困惑说出来吧"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <com.coorchice.library.SuperTextView
+            android:id="@+id/mSpTvPublish"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/design_margin"
+            android:paddingLeft="@dimen/dp_12"
+            android:paddingTop="@dimen/dp_10"
+            android:paddingRight="@dimen/dp_12"
+            android:paddingBottom="@dimen/dp_10"
+            android:text="立即发布"
+            android:textColor="#0D0C20"
+            android:textSize="@dimen/comm_text_size_s"
+            app:stv_corner="19dp"
+            app:stv_shaderEnable="true"
+            app:stv_shaderEndColor="#FFDC4D"
+            app:stv_shaderMode="leftToRight"
+            app:stv_shaderStartColor="#FFF2BF" />
+
+    </com.hn.library.view.group.HnRelativeLayout>
+</LinearLayout>

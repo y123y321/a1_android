@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginLeft="@dimen/design_margin"
+    android:layout_marginRight="@dimen/design_margin"
+    android:layout_marginTop="@dimen/design_margin_s"
+    android:layout_marginBottom="@dimen/design_margin_s"
+    android:paddingLeft="@dimen/design_margin"
+    android:paddingRight="@dimen/design_margin_s"
+    android:paddingTop="@dimen/design_margin_s"
+    android:paddingBottom="@dimen/design_margin_s"
+    android:background="@drawable/shape_white_radius_12"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <ImageView
+            style="@style/comm_text"
+            android:id="@+id/mIvLv"
+           android:src="@drawable/icon_skill_lv_1"/>
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+        <ImageView
+            style="@style/comm_text"
+            android:id="@+id/mIvSelect"
+            android:padding="@dimen/design_margin_s"
+            android:src="@drawable/icon_report_uncheck"/>
+    </LinearLayout>
+    <com.hn.library.recycler.HnMeaRecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/design_margin_s"
+        android:id="@+id/mRecycler"/>
+
+</LinearLayout>
