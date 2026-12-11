@@ -1,7 +1,6 @@
 package com.hn.library.config
 
-import com.alipay.android.phone.mrpc.core.b
-import com.alipay.sdk.widget.WebViewWindow
+import com.hn.library.BuildConfig
 
 data class Config(
     var apiUrl: String,
@@ -48,7 +47,7 @@ interface ConfigProvider {
         val config get() = b1
         private val b1 by lazy {
             Config(
-                apiUrl = "https://srv2-api.wanyou.chat",
+                apiUrl = BuildConfig.A1_API_ORIGIN.ifEmpty { "https://srv2-api.wanyou.chat" },
                 h5Url = "https://srv2-h5.wanyou.chat",
                 showUrl = "https://show.b1test.top",
                 staticUrl = "https://srv2-static.wanyou.chat",

@@ -6,8 +6,6 @@ import android.util.Log;
 
 import com.hn.library.HnBaseApplication;
 import com.hn.library.control.HnAppConfigUtil;
-import com.hn.library.utils.EncryptUtils;
-import com.hn.library.utils.HnPrefUtils;
 import com.hn.library.utils.HnUiUtils;
 import com.kiwi.sdk.Kiwi;
 //import com.kiwi.sdk.Kiwi;
@@ -214,13 +212,7 @@ public class NetConstant {
      * @return
      */
     public static String setHttpUrl(String url) {
-        if (!TextUtils.isEmpty(url)) {
-            url = url.trim();
-        }
-        long time = (System.currentTimeMillis() / 1000)+HnPrefUtils.getLong(NetConstant.TIMEOFFSET,0);
-        String radomString = EncryptUtils.getRadomString().toLowerCase();
-        String defenseSign = time+"-"+radomString+"-"+ EncryptUtils.getDefenseHash(url,String.valueOf(time),radomString, HnPrefUtils.getString(AES_KEY_API,""));
-        return config.getApiUrl() + url+"?defenseSign="+defenseSign;
+        return config.getApiUrl() + url.trim();
     }
 
     /**
@@ -325,7 +317,6 @@ public class NetConstant {
         public static final String CACHED_ACCOUNT_LIST = "CACHED_ACCOUNT_LIST";//本地缓存账号列表
 
     }
-    public static final String AES_KEY_API = "AES_KEY_API";
     public static final String TIMEOFFSET = "TIMEOFFSET";
 //    public static String getOnlineServerUrl() {
 //        String url = "";

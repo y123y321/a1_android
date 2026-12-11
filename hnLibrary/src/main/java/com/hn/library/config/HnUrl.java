@@ -16,7 +16,6 @@ public class HnUrl extends NetConstant {
      * b版本
      */
     public static final String APP_SERVICE_V1 = "/v1";
-    public static final String APP_SERVICE_V2 = "/v2";
     //#########################################################  协议  #############################################
     /**
      * 认证主播
@@ -1997,7 +1996,7 @@ public class HnUrl extends NetConstant {
     /**
      * 账号密码登录
      */
-    public static final String ACCOUNT_LOGIN = "/account/Login/accountLogin";
+    public static final String ACCOUNT_LOGIN = "/account/login/accountLogin";
     /**
      * 修改密码并登录，不存在则自动注册
      */

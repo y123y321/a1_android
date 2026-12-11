@@ -38,6 +38,7 @@ import com.lzy.okgo.callback.AbsCallback;
 import com.lzy.okgo.request.base.Request;
 
 import org.greenrobot.eventbus.EventBus;
+import org.json.JSONObject;
 
 import java.io.IOException;
 import java.lang.reflect.ParameterizedType;
@@ -88,9 +89,6 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
         // 还可以在这里对所有的参数进行加密，均在这里实现
 
         long time = (System.currentTimeMillis() / 1000);
-        if (!NetConstant.SERVER_IS_TEST) {
-            request.headers("ENCODE", "gz");    //header不支持中文，不允许有特殊字符
-        }
         request
 //                .headers("Authorization", HnPrefUtils.getString(NetConstant.User.TOKEN, ""))
 //                .headers("Accept-Encoding", "identity")
@@ -114,7 +112,6 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
             request.params("public_app_channel", HnUiUtils.getAppMetaData());
         }
         request.params("public_oaid", HnPrefUtils.getString(HnConstants.Setting.OAID, ""));
-        HnWriteLogSDCard.writeLog("数据请求数据","url：" + request.getUrl() +"，"+ request.getParams().toString(),null);
     }
 
     /**
@@ -150,6 +147,22 @@ public abstract class JsonCallback<T> extends AbsCallback<T> {
     @Override
     public void onError(com.lzy.okgo.model.Response<T> response) {
         super.onError(response);
+        Response raw = response.getRawResponse();
+        if (raw != null && raw.body() != null && JsonConvert.isAppApi(raw)) {
+            int code = raw.code();
+            String message = null;
+            try {
+                JSONObject envelope = new JSONObject(raw.body().string());
+                code = envelope.optInt("code", code);
+                message = envelope.optString("msg");
+            } catch (Exception ignored) {
+                // Fall through to the existing connection message.
+            }
+            if (!TextUtils.isEmpty(message)) {
+                onRequestFailure(code, message);
+                return;
+            }
+        }
         if (!checkConnectionOk(HnBaseApplication.getContext())) {
 //            onRequestFailure(response.code(), "网络已断开连接，请检查网络设置code:"+response.code()+"；"+response.getException().toString());
             onRequestFailure(response.code(), "网络已断开连接，请检查网络设置");
