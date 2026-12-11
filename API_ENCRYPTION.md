@@ -22,16 +22,29 @@
 | 环境 | 结果 |
 | --- | --- |
 | 构建 | JDK 17、Gradle 7.5、AGP 7.4.2，`:app:assembleBPOUR001Debug` 与 `:app:assembleBPOUR001Release` 均通过。构建运行参数移除了旧的 `MaxPermSize` 并保留 ButterKnife 所需的 `jdk.compiler` exports。 |
-| Android 13 模拟器 | Debug APK 通过临时代理连接 `http://a1api.localhost`，实际 App 完成配置取钥、启动广告、登录挑战及密码登录请求。使用测试号码验证了失败路径，4 个请求均收到 JWE 响应。 |
-| Java 与本地 a1api | 使用 Android Java 加密类验证 JWE 取钥、加密挑战、拒绝重复报文和拒绝不匹配的响应接收方。 |
-| 隔离 HTTPS | 游客注册、账号登录、设备证明、切换账号、会话轮换、改密和退出通过。验证了登录后的客服票据、Secure／HttpOnly Cookie 及票据重放拒绝。 |
-| 保留业务接口 | 隔离测试通过资料和社交、房间和麦位、消息、余额和背包送礼、充值套餐可见性、提现试算及申请。测试使用合成数据及服务替身。 |
-| 协议 | 本机 HTTP 验证了 `cat` 的 13 个协议 URI，以及应用目录和全部 13 个详情 HTML。 |
-| TaiyiForge | `taiyi verify php85-phalcon524` 通过。 |
+| Android 13 模拟器 | Debug APK 在隔离 HTTPS 上完成取钥、挑战、固定验证码登录和密码登录。主界面的账号资料和普通红包列表使用签名请求，均返回 HTTP 200 和 `application/jose`。 |
+| 登录与会话 | 隔离 HTTPS 验证游客注册、设备证明、切换账号、会话轮换、改密和退出。TaiyiForge 覆盖短信注册、登录、绑定和换绑的服务端流程。扫描 Android 源码已无本机号码一键登录和第三方登录 API 调用，已登录手机号绑定入口仍可独立使用。 |
+| JWE | 使用 Android Java 加密类验证取钥、加密挑战、拒绝重复报文和拒绝不匹配的响应接收方。Android 界面实测包含加密的登录和带会话签名的业务请求。 |
+| 客服 | 模拟器从「我的 → 专属客服」打开 WebView。签名的 `POST /support/entry`、H5 页面、票据兑换、发消息和消息列表均返回 HTTP 200。测试消息已写入独立库，重新打开客服后在 WebView 中可见。隔离接口回归覆盖 Secure／HttpOnly Cookie 和一次性票据。登录失败弹窗仅在已有签名会话时提供新客服入口，无会话时正常显示登录失败原因。 |
+| 协议 | 模拟器从登录页打开 `cat` 用户协议与隐私政策，两个 HTTPS 页面均渲染正文。另通过本地 HTTP 核对了 13 个协议 URI、应用目录和 13 个详情页。 |
+| 保留业务 | 隔离测试通过资料和社交、房间和麦位、消息、送礼、充值套餐可见性、提现试算及申请。主界面已移除已下线的随机奖励、召回奖励和音乐游戏启动请求。签名请求验证了公会红包权限写入，隔离库确认成员权限值已更新。 |
+| TaiyiForge | `taiyi verify php85-phalcon524` 已通过。2026-12-11 重跑 `python3 .taiyi/php/core-business.py` 退出码为 0。PAY-01 入账失败回滚并重试恢复，PAY-02 并发回调仅入账一次，均通过。测试使用合成数据及服务替身。 |
 
-本机开发域名没有 443 监听。目标 HTTPS 域名和证书、客服与协议 WebView、真机 Android Keystore、短信和换机验证、实际 TIM 与音视频链路仍需设备联调。发布构建请传入已部署 a1api 的目标域名。真实支付下单、上游查单和实名认证沙箱按验收约定忽略。本地服务端支付回调隔离回归记录了两处失败，分别是入账失败后的回滚恢复，以及并发重试中一条回调返回 `FAILED`。Android 代码无法修复这两处服务端行为。
+### 待补验收
 
-静态盘点发现，部分旧调用在当前服务端源码里缺少等价实现。除迁移清单已排除的功能，还有爱榜分级分页 `/live/rank/loveRankingList2`、同公会推荐房间 `/user/Organization/userRoomList`、`/user/profile/accredits` 等。保留现有页面和业务口径需要服务端提供等价接口，或明确确认调整后的功能口径。
+- 目标 HTTPS 域名和证书。本机 `a1api.localhost` 无 443 监听，模拟器联调使用临时证书和独立 MySQL、Redis。发布构建须传入已部署 a1api 的目标域名，并复验客服和协议 WebView。
+- 实体 Android Keystore、换机、短信渠道实发、实际 TIM 投递与双端音视频。隔离 APK 暂停了 TIM 客户端服务，避免测试凭据触发重新登录。公会红包权限还需在目标测试公会确认 Android 界面回显。
+- 协议正文。服务端通过数据库的 `agreement` 表提供内容。本地应用库有 10 份 `cat` 协议正文包含「YA星球」。在隔离副本按 Android 显示名「玩柚」替换后，10 个页面均返回 HTTPS 200，用户协议和隐私政策也在模拟器 WebView 显示新名称。目标库协议正文待更新。
+- 保留业务接口。下表四条路径按客户端参数以签名 JWE POST 复验，均收到 HTTP 500 和业务码 500。前三条缺少等价入口，推荐进房已有服务端 Action。
+
+| 路径 | Android 入口 | 业务参数 | 响应读取和失败表现 |
+| --- | --- | --- | --- |
+| `/live/rank/loveRankingList2` | 全站或房间榜单的爱榜页，由 `HnRoomRankLoveFragment` 调用 `HnRankBiz.getRankLoveData`。 | `room_id`（全站为 `0`），`day`（今天 `0`、昨天 `1`），`level`（`lv1` 至 `lv3`），`page` 从 1 开始，`pagesize=20`。复验用了全站今日 `lv2` 首页。 | `HnRoomRankLoveModel` 读取 `data.rows` 中的礼物、送礼者、收礼者和时间，按 `data.pagetotal` 或本页条数决定能否继续加载。500 进入分页失败回调。现有 `/live/rank/loveRankingList` 上限 50 条，缺少分级和分页。 |
+| `/user/Organization/userRoomList` | `HnRoomFragment` 和 `LiveRoomFragment` 在指定推荐房的麦位音量回调中取目标用户，在房间可见、`top_recommend_room_flg=Y` 且满足 30 秒间隔时调用。 | `to_user_id` 为麦位用户，本地复验用合成用户 `601`。 | `HnRecommendRoomModel` 读取 `data.list` 中的 `room_id`、`room_number`、`room_name` 和 `room_cover`。有数据才显示同公会房间，失败时不弹出。 |
+| `/user/profile/accredits` | 「我的 → 编辑资料」检查动态头像权益，房间全站广播弹窗恢复时检查广播券。 | 无业务参数，服务端按签名会话识别用户。 | `HnAccreditsModel` 读取 `data.accredits`，按 `category` 选择 `dynamic_avatar` 或 `broadcast`，读取 `items[].number` 和 `expire_time`，广播券详情还读取 `name` 和 `unit`。500 时隐藏对应权益。 |
+| `/live/room/recommendEnterRoom` | 登录后主界面的每日推荐检查，由 `HnRoomBiz.getDailyRoomRecommend` 发起。 | 无业务参数。模拟器启动及独立签名请求均复现 500。 | `HnRoomRecommendDailyBean` 读取 `data.list` 中的房间 ID、名称、封面及用户昵称、性别。首条房间 ID 有效时打开推荐页，失败时不展示。 |
+
+真实支付下单、上游查单和实名认证沙箱按验收约定忽略。
 
 # 历史接口协议
 
