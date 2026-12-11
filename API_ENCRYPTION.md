@@ -28,6 +28,7 @@
 | 客服 | 模拟器从「我的 → 专属客服」打开 WebView。签名的 `POST /support/entry`、H5 页面、票据兑换、发消息和消息列表均返回 HTTP 200。测试消息已写入独立库，重新打开客服后在 WebView 中可见。隔离接口回归覆盖 Secure／HttpOnly Cookie 和一次性票据。登录失败弹窗仅在已有签名会话时提供新客服入口，无会话时正常显示登录失败原因。 |
 | 协议 | 模拟器从登录页打开 `cat` 用户协议与隐私政策，两个 HTTPS 页面均渲染正文。另通过本地 HTTP 核对了 13 个协议 URI、应用目录和 13 个详情页。 |
 | 保留业务 | 隔离测试通过资料和社交、房间和麦位、消息、送礼、充值套餐可见性、提现试算及申请。主界面已移除已下线的随机奖励、召回奖励和音乐游戏启动请求。模拟器使用合成白名单公会的会长账号开启、撤销成员发红包权限，两次签名请求均成功。成员徽标即时更新，重新打开成员页仍反映保存状态，隔离库最终值为 0。 |
+| 每日推荐进房 | 修复后重建隔离 HTTPS。按 `cat` Android 3.1.1 的原签名 JWE 请求复验，无业务参数，HTTP 与业务码均为 200，`data.list` 返回 `room_id=0`，追踪号 `938531dda9481fc26e78c8d22ed25b5c`。Android 13 模拟器主界面自动调用成功，空候选时未弹推荐页，追踪号 `9e682766334f6d103f0b5ece581d4c9a`。另在隔离库设置合成候选房 203，模拟器显示推荐卡并成功进房，推荐请求追踪号 `d017eb1207a3568b1404aa9d917a8bc0`，进房请求追踪号 `85d2912a3806917fb390d8aa087bf871`。 |
 | TaiyiForge | `taiyi verify php85-phalcon524` 已通过。2026-12-11 重跑 `python3 .taiyi/php/core-business.py` 退出码为 0。PAY-01 入账失败回滚并重试恢复，PAY-02 并发回调仅入账一次，均通过。测试使用合成数据及服务替身。 |
 
 ### 待补验收
@@ -35,14 +36,14 @@
 - 目标 HTTPS 域名和证书。本机 `a1api.localhost` 无 443 监听，模拟器联调使用临时证书和独立 MySQL、Redis。发布构建须传入已部署 a1api 的目标域名，并复验客服和协议 WebView。
 - 实体 Android Keystore、换机、短信渠道实发、实际 TIM 投递与双端音视频。隔离 APK 暂停了 TIM 客户端服务，避免测试凭据触发重新登录。
 - 协议正文由运营在目标环境维护。目标库以发布包实际连接的 `a1api` 部署为准，按 `app_list.app_flg=cat` 定位 `agreement` 记录。本地开发库有 10 份正文包含「YA星球」，上一轮在隔离库使用临时文案验证了页面随正文更新。旧后台「操作 → 协议管理」的编辑入口为 `operation/agreement/edit`，模型使用 `voice_api` 连接。新 Laravel/Vue 后台暂未找到协议编辑入口，运营需在实际发布流程中确认写入目标库的编辑入口，再通过目标 HTTPS 的协议目录和正文核对。目标域名和生产正文待运营验收。
-- 保留业务接口。下表四条路径在当前隔离 HTTPS 中按客户端参数重跑签名 JWE POST，均收到 HTTP 500 和业务码 500。工作区的旧 `api` 和当前 `a1api` 都缺少前三条等价入口，推荐进房已有迁移后的 Action。四项保留当前业务口径，待服务端按原接口契约交付后复验。
+- 保留业务接口。下表前三条路径在新隔离 HTTPS 实例按客户端参数重跑签名 JWE POST，均收到 HTTP 404，响应为 HTML，未返回业务码和追踪头。工作区的旧 `api` 和当前 `a1api` 都缺少等价入口，这三条待服务端按原业务契约交付后复验。每日推荐进房已通过隔离复验。
 
 | 路径 | Android 入口 | 业务参数 | 响应读取和失败表现 |
 | --- | --- | --- | --- |
-| `/live/rank/loveRankingList2` | 全站或房间榜单的爱榜页，由 `HnRoomRankLoveFragment` 调用 `HnRankBiz.getRankLoveData`。 | `room_id`（全站为 `0`），`day`（今天 `0`、昨天 `1`），`level`（`lv1` 至 `lv3`），`page` 从 1 开始，`pagesize=20`。复验用了全站今日 `lv2` 首页。 | `HnRoomRankLoveModel` 读取 `data.rows` 中的礼物、送礼者、收礼者和时间，按 `data.pagetotal` 或本页条数决定能否继续加载。500 进入分页失败回调。现有 `/live/rank/loveRankingList` 上限 50 条，缺少分级和分页。 |
+| `/live/rank/loveRankingList2` | 全站或房间榜单的爱榜页，由 `HnRoomRankLoveFragment` 调用 `HnRankBiz.getRankLoveData`。 | `room_id`（全站为 `0`），`day`（今天 `0`、昨天 `1`），`level`（`lv1` 至 `lv3`），`page` 从 1 开始，`pagesize=20`。复验用了全站今日 `lv2` 首页。 | `HnRoomRankLoveModel` 读取 `data.rows` 中的礼物、送礼者、收礼者和时间，按 `data.pagetotal` 或本页条数决定能否继续加载。请求失败进入分页失败回调。现有 `/live/rank/loveRankingList` 上限 50 条，缺少分级和分页。 |
 | `/user/Organization/userRoomList` | `HnRoomFragment` 和 `LiveRoomFragment` 在指定推荐房的麦位音量回调中取目标用户，在房间可见、`top_recommend_room_flg=Y` 且满足 30 秒间隔时调用。 | `to_user_id` 为麦位用户，本地复验用合成用户 `601`。 | `HnRecommendRoomModel` 读取 `data.list` 中的 `room_id`、`room_number`、`room_name` 和 `room_cover`。有数据才显示同公会房间，失败时不弹出。 |
-| `/user/profile/accredits` | 「我的 → 编辑资料」检查动态头像权益，房间全站广播弹窗恢复时检查广播券。 | 无业务参数，服务端按签名会话识别用户。 | `HnAccreditsModel` 读取 `data.accredits`，按 `category` 选择 `dynamic_avatar` 或 `broadcast`，读取 `items[].number` 和 `expire_time`，广播券详情还读取 `name` 和 `unit`。500 时隐藏对应权益。 |
-| `/live/room/recommendEnterRoom` | 登录后主界面的每日推荐检查，由 `HnRoomBiz.getDailyRoomRecommend` 发起。 | 无业务参数。模拟器启动及独立签名请求均复现 500。 | `HnRoomRecommendDailyBean` 读取 `data.list` 中的房间 ID、名称、封面及用户昵称、性别。首条房间 ID 有效时打开推荐页，失败时不展示。 |
+| `/user/profile/accredits` | 「我的 → 编辑资料」检查动态头像权益，房间全站广播弹窗恢复时检查广播券。 | 无业务参数，服务端按签名会话识别用户。 | `HnAccreditsModel` 读取 `data.accredits`，按 `category` 选择 `dynamic_avatar` 或 `broadcast`，读取 `items[].number` 和 `expire_time`，广播券详情还读取 `name` 和 `unit`。请求失败时隐藏对应权益。 |
+| `/live/room/recommendEnterRoom` | 登录后主界面的每日推荐检查，由 `HnRoomBiz.getDailyRoomRecommend` 发起。 | 无业务参数。 | `HnRoomRecommendDailyBean` 读取 `data.list` 中的房间 ID、名称、封面及用户昵称、性别。已实测空候选时留在主界面，有效候选时打开推荐页并可进房。 |
 
 真实支付下单、上游查单和实名认证沙箱按验收约定忽略。
 
