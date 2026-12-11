@@ -3,11 +3,9 @@ package com.yuyin.live.ui.login.activity
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
-import android.text.TextUtils
 
 import com.hn.library.base.BaseActivity
 import com.hn.library.base.BaseActivity.OnTipDismissListener
-import com.hn.library.base.BaseRequestStateListener
 import com.hn.library.config.HnUrl
 import com.hn.library.config.NetConstant
 import com.hn.library.control.HnUserControl
@@ -23,7 +21,6 @@ import com.reslibrarytwo.model.BaseResponseModel
 import com.yuyin.live.HnMainActivity
 import com.yuyin.live.R
 import com.yuyin.live.ui.bindphone.activity.HnBindPhoneActivity
-import com.yuyin.live.biz.HnLoginBiz
 import com.hn.library.ext.*
 import com.yuyin.live.ui.bindphone.activity.HnHavePhoneActivity
 import com.yuyin.live.ui.bindphone.activity.HnVerifyBindPhoneActivity
@@ -33,31 +30,14 @@ import kotlinx.android.synthetic.main.activity_hn_verify_code.*
 /**
  * 输入验证码
  */
-class HnVerifyCodeActivity : BaseActivity(), BaseRequestStateListener {
+class HnVerifyCodeActivity : BaseActivity() {
 
 
     private val phoneNum by lazy { intent?.getStringExtra(PARAM_PHONE_NUM) ?: let { "" } }
     private val mChangeFlg by lazy { intent?.getStringExtra(PARAM_PHONE_ChangeFlg) ?: let { "" } }
 
-    private val isThirdPartyRegi by lazy {
-        intent?.getBooleanExtra("isThirdPartyRegi", false) ?: let { false }
-    }
-    private val open_id by lazy { intent?.getStringExtra("open_id") ?: let { "" } }
-
-    private val auth_access_token by lazy {
-        intent?.getStringExtra("auth_access_token") ?: let { "" }
-    }
-    private val category by lazy { intent?.getStringExtra("category") ?: let { "" } }
-
     private var time: Long = 0
     private var disposable: Disposable? = null
-
-    private val mHsLoginBiz by lazy(LazyThreadSafetyMode.NONE) {
-        val hsLoginBiz = HnLoginBiz(this)
-        hsLoginBiz.setLoginListener(this)
-        hsLoginBiz
-    }
-
 
     private fun initParam() {
         //手机号变更，清空记录，直接发送验证码
@@ -74,54 +54,16 @@ class HnVerifyCodeActivity : BaseActivity(), BaseRequestStateListener {
         splitEditText?.setOnTextInputListener(object : SplitEditText.OnSimpleTextInputListener() {
             override fun onTextInputCompleted(text: String) {
                 showDoing("", null)
-                if (isThirdPartyRegi) {
-                    mHsLoginBiz.thirdPartyLogin(
-                        open_id,
-                        auth_access_token,
-                        category,
-                        phoneNum,
-                        text
-                    )
-                } else {
-
-                    bindPhone(phoneNum, text)
-                }
+                bindPhone(phoneNum, text)
             }
         })
         tvTimeCount?.onClick {
             if (time <= 0) {
                 showDoing("", null)
-                if (isThirdPartyRegi) {
-                    thirdPartyRegisterSendSMS(phoneNum)
-                } else {
-                    sendSMS(phoneNum)
-                }
+                sendSMS(phoneNum)
             }
         }
     }
-
-    private fun thirdPartyRegisterSendSMS(phone: String) {
-        val param = HnHashMap()
-        param["phone"] = phone
-        OkGo.post<BaseResponseModel>(NetConstant.setHttpUrl(HnUrl.THIRD_PARTY_VERIFY_CODE_REGISTER))
-            .params(param)
-            .isMultipart(true)
-            .execute(object : JsonCallback<BaseResponseModel?>() {
-                override fun onRequestSuccess(model: BaseResponseModel?, response: String) {
-                    if (isFinishing) return
-                    done()
-                    HnToastUtils.showCenterToast(HnUiUtils.getString(R.string.send_sms_success_notice_receive))
-                    initParam()
-                }
-
-                override fun onRequestFailure(code: Int, msg: String) {
-                    if (isFinishing) return
-                    done()
-                    HnToastUtils.showCenterToast(msg)
-                }
-            })
-    }
-
 
     /**
      * @param phone 手机号
@@ -262,77 +204,9 @@ class HnVerifyCodeActivity : BaseActivity(), BaseRequestStateListener {
             )
         }
 
-        fun actionStart(
-            activity: Activity,
-            phone_num: String,
-            isThirdPartyRegi: Boolean,
-            open_id: String,
-            auth_access_token: String,
-            category: String
-        ) {
-            activity.startActivity(
-                Intent(activity, HnVerifyCodeActivity::class.java)
-                    .putExtras(PARAM_PHONE_NUM to phone_num)
-                    .putExtras("isThirdPartyRegi" to isThirdPartyRegi)
-                    .putExtras("open_id" to open_id)
-                    .putExtras("auth_access_token" to auth_access_token)
-                    .putExtras("category" to category)
-            )
-        }
-
-
         //手机号码掩码
         fun strMobileMask(mobile: String) = with(StringBuilder()) {
             append(mobile.substring(0, 3)).append("****").append(mobile.substring(7)).toString()
-        }
-    }
-
-    override fun requesting() {
-
-    }
-
-    override fun requestSuccess(type: String?, response: String?, obj: Any?) {
-        if (isFinishing) return
-        done()
-        if (mHsLoginBiz.LoginThirdParty == type) {
-            if (HnUserControl.getInstance().userInfo != null && HnUserControl.getInstance().userInfo.tim
-                != null && !TextUtils.isEmpty(HnUserControl.getInstance().userInfo.tim.sign)
-            ) {
-                loginTcIm()
-            } else {
-                CommDialog.newInstance(this).setClickListen(object : CommDialog.OneSelDialog {
-                    override fun sureClick() {}
-                }).setContent(HnUiUtils.getString(R.string.im_login_error_again)).show()
-            }
-        }
-    }
-
-    override fun requestFail(type: String?, code: Int, msg: String?) {
-        if (isFinishing) return
-        done()
-        if (mHsLoginBiz.LoginThirdParty == type) {
-            HnToastUtils.showCenterToast(msg)
-        }
-    }
-
-    /**
-     * 登录腾讯云通信
-     */
-    private fun loginTcIm() {
-        if (isFinishing) return
-        HnPrefUtils.setString(
-            NetConstant.User.USER_IMSIG,
-            HnUserControl.getInstance().userInfo.tim.sign
-        )
-//        mEtPhone.setText("")
-        if (0 == HnUserControl.getInstance().userSex) {
-            HnFirstEditMessageActivity.luncher(this, true)
-        } else {
-            HnLocalPhoneUtil.getInstance().removeLocalPhoneListener()
-            openActivity(HnMainActivity::class.java)
-            finishLoginActivity()
-            HnAppManager.getInstance().finishActivity(HnBindPhoneActivity::class.java)
-            finish()
         }
     }
 

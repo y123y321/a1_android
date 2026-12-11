@@ -36,8 +36,8 @@ public final class A1ApiInterceptor implements Interceptor {
             CONFIG, LOGIN_CHALLENGE, "/account/verifycode/register", "/account/register/checkexist",
             "/app/basic/activedevice", "/app/basic/startad", "/app/basic/customerserviceconfig"));
     private static final Set<String> LOGIN_PROOF_PATHS = new HashSet<>(Arrays.asList(
-            "/account/login/index", "/account/login/phone", "/account/login/accountlogin",
-            "/account/login/phonepwd", "/account/login/phonecodepwd", "/account/login/thirdpartylogin",
+            "/account/login/index", "/account/login/accountlogin",
+            "/account/login/phonepwd", "/account/login/phonecodepwd",
             "/account/login/switchaccount", "/account/register/index"));
     private final Context context;
     private final Object requestKeyLock = new Object();

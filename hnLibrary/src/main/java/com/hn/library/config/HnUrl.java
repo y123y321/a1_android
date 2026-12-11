@@ -145,34 +145,6 @@ public class HnUrl extends NetConstant {
      * 用户登录
      */
     public final static String LOGIN = "/account/login/index";
-    public final static String LOGIN_LOCAL = "/account/login/phone";
-
-    /**
-     *
-     * QQ登录
-     */
-    public final static String LOGIN_QQ = "/account/qqoauth/index";
-    /**
-     * 微信登录
-     */
-    public final static String LOGIN_WX = "/account/wxoauth/index";
-
-    /**
-     * 微博登录
-     */
-    public final static String LOGIN_SINA = "/account/wboauth/index";
-
-    /**
-     * 第三方登录新接口
-     */
-    public final static String LOGIN_THIRD_PARTY = "/account/login/thirdPartyLogin";
-
-    /**
-     * 第三方账号注册下发注册验证码
-     */
-    public final static String THIRD_PARTY_VERIFY_CODE_REGISTER = "/account/verifycode/register";
-
-
     /**
      * 游客
      */

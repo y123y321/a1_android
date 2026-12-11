@@ -14,16 +14,13 @@ import android.widget.TextView;
 import com.alibaba.android.arouter.facade.annotation.Route;
 
 import com.hn.library.base.BaseActivity;
-import com.hn.library.base.BaseRequestStateListener;
 import com.hn.library.config.HnUrl;
 import com.hn.library.config.NetConstant;
 import com.hn.library.control.HnUserControl;
-import com.hn.library.dialog.CommDialog;
 import com.hn.library.dialog.HnTipDialog;
 import com.hn.library.manager.HnAppManager;
 import com.hn.library.okgocallback.HnHashMap;
 import com.hn.library.okgocallback.JsonCallback;
-import com.hn.library.utils.HnPrefUtils;
 import com.hn.library.utils.HnRegexUtils;
 import com.hn.library.utils.HnSystemUtils;
 import com.hn.library.utils.HnToastUtils;
@@ -35,10 +32,8 @@ import com.reslibrarytwo.model.BaseResponseModel;
 import com.yuyin.live.HnMainActivity;
 import com.yuyin.live.R;
 import com.yuyin.live.ui.login.activity.HnFirstEditMessageActivity;
-import com.yuyin.live.ui.login.activity.HnLocalPhoneUtil;
 import com.yuyin.live.ui.login.activity.HnLoginActivity;
 import com.yuyin.live.ui.login.activity.HnVerifyCodeActivity;
-import com.yuyin.live.biz.HnLoginBiz;
 import com.yuyin.live.widget.HnButtonTextWatcher;
 
 import butterknife.BindView;
@@ -48,7 +43,7 @@ import butterknife.OnClick;
 /**
  */
 @Route(path = "/main/HnBindPhoneActivity", group = "app")
-public class HnBindPhoneActivity extends BaseActivity implements BaseRequestStateListener {
+public class HnBindPhoneActivity extends BaseActivity {
     @BindView(R.id.mEtPhone)
     HnEditText mEtPhone;
     @BindView(R.id.mBtnSendCode)
@@ -67,12 +62,6 @@ public class HnBindPhoneActivity extends BaseActivity implements BaseRequestStat
     private String registerFlg;
 
 
-    private boolean isThirdPartyRegi;
-    private String open_id;
-    private String auth_access_token;
-    private String category;
-    private HnLoginBiz mHnLoginBiz;
-
     public static void luncher(Activity activity, boolean isFirst, String changeFlg, String registerFlg) {
         activity.startActivity(new Intent(activity, HnBindPhoneActivity.class)
                 .putExtra("isFirst", isFirst)
@@ -90,25 +79,6 @@ public class HnBindPhoneActivity extends BaseActivity implements BaseRequestStat
                 .putExtra("changeFlg", changeFlg).putExtra("isLogin", isLogin));
     }
 
-    /**
-     * 第三方注册
-     *
-     * @param activity
-     * @param isThirdPartyRegi
-     * @param open_id
-     * @param auth_access_token
-     * @param category
-     */
-    public static void luncher(Activity activity, boolean isThirdPartyRegi, String open_id, String auth_access_token, String category) {
-        activity.startActivity(new Intent(activity, HnBindPhoneActivity.class)
-                .putExtra("isThirdPartyRegi", isThirdPartyRegi)
-                .putExtra("open_id", open_id)
-                .putExtra("auth_access_token", auth_access_token)
-                .putExtra("category", category)
-        );
-    }
-
-
     @Override
     public int getContentViewId() {
         return R.layout.activity_bind_phone;
@@ -124,15 +94,7 @@ public class HnBindPhoneActivity extends BaseActivity implements BaseRequestStat
         mChangeFlg = getIntent().getStringExtra("changeFlg");
         registerFlg = getIntent().getStringExtra("registerFlg");
 
-        isThirdPartyRegi = getIntent().getBooleanExtra("isThirdPartyRegi", false);
-        open_id = getIntent().getStringExtra("open_id");
-        auth_access_token = getIntent().getStringExtra("auth_access_token");
-        category = getIntent().getStringExtra("category");
-
-
         mTvSkip.setVisibility(isLogin ? View.VISIBLE : View.GONE);
-        mHnLoginBiz = new HnLoginBiz(this);
-        mHnLoginBiz.setLoginListener(this);
         setListener();
         ChatUiUtils.saveKeyboardHeight(this);
         mLlClick.setOnTouchListener((view, motionEvent) -> {
@@ -177,39 +139,9 @@ public class HnBindPhoneActivity extends BaseActivity implements BaseRequestStat
                     return;
                 }
                 showDoing("", null);
-                if (isThirdPartyRegi) {
-                    thirdPartyRegisterSendSMS(mEtPhone.getText().toString().trim());
-                } else {
-                    sendSMS(mEtPhone.getText().toString().trim());
-                }
+                sendSMS(mEtPhone.getText().toString().trim());
                 break;
         }
-    }
-
-    private void thirdPartyRegisterSendSMS(String phone) {
-        HnHashMap param = new HnHashMap();
-        param.put("phone", phone);
-        OkGo.<BaseResponseModel>post(NetConstant.setHttpUrl(HnUrl.THIRD_PARTY_VERIFY_CODE_REGISTER))
-                .params(param)
-                .isMultipart(true)
-                .execute(new JsonCallback<BaseResponseModel>() {
-
-                    @Override
-                    public void onRequestSuccess(BaseResponseModel model, String response) {
-                        if (isFinishing()) return;
-                        done();
-                        HnVerifyCodeActivity.Companion.actionStart(HnBindPhoneActivity.this, mEtPhone.getText().toString(),
-                                true, open_id, auth_access_token, category);
-                       HnToastUtils.showCenterToast(  HnUiUtils.getString(R.string.send_sms_success_notice_receive));
-                    }
-
-                    @Override
-                    public void onRequestFailure(int code, String msg) {
-                        if (isFinishing()) return;
-                        done();
-                       HnToastUtils.showCenterToast(  msg);
-                    }
-                });
     }
 
     /**
@@ -357,68 +289,5 @@ public class HnBindPhoneActivity extends BaseActivity implements BaseRequestStat
         openActivity(HnMainActivity.class);
         HnSystemUtils.hideInput(this);
         finish();
-    }
-
-    @Override
-    public void requesting() {
-
-    }
-
-    @Override
-    public void requestSuccess(String type, String response, Object obj) {
-        if (isFinishing()) return;
-        done();
-        if (mHnLoginBiz.ThirdPartyRegister.equals(type)) {
-           HnToastUtils.showCenterToast(  HnUiUtils.getString(R.string.send_sms_success_notice_receive));
-        } else if (mHnLoginBiz.LoginThirdParty.equals(type)) {
-            if (HnUserControl.getInstance().getUserInfo() != null
-                    && HnUserControl.getInstance().getUserInfo().getTim() != null
-                    && !TextUtils.isEmpty(HnUserControl.getInstance().getUserInfo().getTim().getSign())) {
-                loginTcIm();
-            } else {
-                CommDialog.newInstance(this).setClickListen(new CommDialog.OneSelDialog() {
-                    @Override
-                    public void sureClick() {
-                    }
-                }).setContent(HnUiUtils.getString(R.string.im_login_error_again)).show();
-            }
-        }
-    }
-
-    @Override
-    public void requestFail(String type, int code, String msg) {
-        if (isFinishing()) return;
-        done();
-        if (mHnLoginBiz.ThirdPartyRegister.equals(type)) {
-           HnToastUtils.showCenterToast(  msg);
-        } else if (mHnLoginBiz.LoginThirdParty.equals(type)) {
-            if (450 == code) {
-                HnToastUtils.showCenterToast("请求超时，请重新登录");
-                //HnLocalPhoneUtil.getInstance().prefetchNumber(this, false);
-            } else {
-                CommDialog.newInstance(this).setClickListen(new CommDialog.OneSelDialog() {
-                    @Override
-                    public void sureClick() {
-                    }
-                }).setContent(msg).show();
-            }
-        }
-    }
-
-    /**
-     * 登录腾讯云通信
-     */
-    private void loginTcIm() {
-        if (isFinishing()) return;
-        HnPrefUtils.setString(NetConstant.User.USER_IMSIG, HnUserControl.getInstance().getUserInfo().getTim().getSign());
-        mEtPhone.setText("");
-        if (0 == HnUserControl.getInstance().getUserSex()) {
-            HnFirstEditMessageActivity.luncher(this, true);
-        } else {
-            HnLocalPhoneUtil.getInstance().removeLocalPhoneListener();
-            openActivity(HnMainActivity.class);
-            finish();
-            finishLoginActivity();
-        }
     }
 }
