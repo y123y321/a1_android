@@ -1,6 +1,8 @@
 package com.hn.library.config;
 
 import com.hn.library.HnBaseApplication;
+
+import okhttp3.HttpUrl;
 import com.hn.library.control.HnUserControl;
 
 /**
@@ -16,6 +18,22 @@ public class HnUrl extends NetConstant {
      * b版本
      */
     public static final String APP_SERVICE_V1 = "/v1";
+    static String agreementUrl(String flag) {
+        return NetConstant.getBaseHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME
+                + "/" + flag + ".html";
+    }
+
+    public static boolean isAgreementPage(String address) {
+        HttpUrl url = HttpUrl.parse(address);
+        HttpUrl api = HttpUrl.parse(NetConstant.getBaseHttpUrl());
+        if (url == null || api == null || !url.host().equals(api.host()) || url.port() != api.port()) {
+            return false;
+        }
+        String path = url.encodedPath();
+        return path.startsWith("/agreement/") || "/index/agreementList".equals(path)
+                || "/index/agreementDetail".equals(path);
+    }
+
     //#########################################################  协议  #############################################
     /**
      * 认证主播
@@ -24,19 +42,19 @@ public class HnUrl extends NetConstant {
     /**
      * 注册协议
      */
-    public static String REGISTER_AGREEMENT = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/register_rule.html";
+    public static String REGISTER_AGREEMENT = agreementUrl("register_rule");
     /**
      * 大额协议
      */
-    public static String BIG_RECHARGE_AGREEMENT = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/large_top-up_rule.html";
+    public static String BIG_RECHARGE_AGREEMENT = agreementUrl("large_top-up_rule");
     /**
      * 第三方SDK收集使用信息说明
      */
-    public static String THIRD_PARTY_SDK_COLLECT_AGREEMENT = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/sdk_collect_info.html";
+    public static String THIRD_PARTY_SDK_COLLECT_AGREEMENT = agreementUrl("sdk_collect_info");
     /**
      * App收集个人信息清单
      */
-    public static String USER_INFO_LIST_COLLECT_AGREEMENT = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/app_collect_info.html";
+    public static String USER_INFO_LIST_COLLECT_AGREEMENT = agreementUrl("app_collect_info");
     /**
      * 天翼账号协议
      */
@@ -44,20 +62,20 @@ public class HnUrl extends NetConstant {
     /**
      * 隐私协议
      */
-    public static String PRIVACY_AGREEMENT = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/privacy_rule.html";
+    public static String PRIVACY_AGREEMENT = agreementUrl("privacy_rule");
     /**
      * 开播协议
      */
-    public static String LIVE_AGREEMENT = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/live_rule.html";
+    public static String LIVE_AGREEMENT = agreementUrl("live_rule");
 
     /**
      * 动态规则
      */
-    public static String USER_APP_POSTS = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/posts_rule.html";
+    public static String USER_APP_POSTS = agreementUrl("posts_rule");
     /**
      * 未成年人保护计划
      */
-    public static String TEENAGERS_RULE = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/teenagers_rule.html";
+    public static String TEENAGERS_RULE = agreementUrl("teenagers_rule");
     /**
      * 帮助
      */
@@ -66,28 +84,23 @@ public class HnUrl extends NetConstant {
     /**
      * 充值
      */
-    public static String RULE_RECHARGE = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/recharge_rule.html";
+    public static String RULE_RECHARGE = agreementUrl("recharge_rule");
     /**
      * 兑换
      */
-    public static String RULE_EXCHANGE = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/coin_rule.html";
+    public static String RULE_EXCHANGE = agreementUrl("coin_rule");
     /**
      * 红包
      */
-    public static String RULE_REDPACKET = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/red_envelope.html";
+    public static String RULE_REDPACKET = agreementUrl("red_envelope");
     /**
      * 提现
      */
-    public static String RULE_WITHDRAW = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/withdraw_rule.html";
+    public static String RULE_WITHDRAW = agreementUrl("withdraw_rule");
     /**
      * 实名认证
      */
-    public static String RULE_REALNAME = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/user_certification_rule.html";
-    /**
-     * 上传领唱
-     * https://h5.tiantongkeji.cn/agreement/:app_flg/music_leader_rule.html
-     */
-    public static String RULE_MUSIC_LEADER = NetConstant.getWebHttpUrl() + "/agreement/" + HnBaseApplication.APP_NAME + "/music_leader_rule.html";
+    public static String RULE_REALNAME = agreementUrl("user_certification_rule");
     /**
      *
      */

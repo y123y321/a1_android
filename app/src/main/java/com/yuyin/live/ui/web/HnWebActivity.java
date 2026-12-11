@@ -35,6 +35,8 @@ import com.control.TxPictureSelectControl;
 import com.google.gson.Gson;
 import com.hn.library.HnBaseApplication;
 import com.hn.library.base.BaseActivity;
+import com.hn.library.config.HnUrl;
+import com.hn.library.utils.HnToastUtils;
 import com.hn.library.config.HnConstants;
 import com.hn.library.control.HnUploadListImageControl;
 import com.hn.library.loadstate.HnLoadingLayout;
@@ -263,7 +265,7 @@ public class HnWebActivity extends BaseActivity implements HnLoadingLayout.OnRel
         settings.setUseWideViewPort(true);
         settings.setLoadWithOverviewMode(true); // 缩放至屏幕的大小
 //        settings.setLoadWithOverviewMode(true);
-        settings.setJavaScriptEnabled(true);
+        settings.setJavaScriptEnabled(!HnUrl.isAgreementPage(mUrl));
         settings.setDomStorageEnabled(true);// 打开本地缓存提供JS调用,至关重要
         settings.setAppCacheMaxSize(1024 * 1024 * 8);// 实现8倍缓存
         settings.setAllowFileAccess(true);
@@ -308,6 +310,9 @@ public class HnWebActivity extends BaseActivity implements HnLoadingLayout.OnRel
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                if (HnUrl.isAgreementPage(mUrl)) {
+                    return !"https".equals(Uri.parse(url).getScheme()) || !HnUrl.isAgreementPage(url);
+                }
                 if (mTitleBar != null) {
                     if (!TextUtils.isEmpty(url) && url.contains("haveTitle=noTitle")) {
                         mTitleBar.setVisibility(View.GONE);
@@ -343,6 +348,10 @@ public class HnWebActivity extends BaseActivity implements HnLoadingLayout.OnRel
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
+                if (HnUrl.isAgreementPage(mUrl)) {
+                    handler.cancel();
+                    return;
+                }
                 if (handler != null) {
                     handler.proceed();
                 }
@@ -699,6 +708,14 @@ public class HnWebActivity extends BaseActivity implements HnLoadingLayout.OnRel
 
     private void loadWebUrl() {
         if (TextUtils.isEmpty(mUrl) || webView == null) return;
+        if (HnUrl.isAgreementPage(mUrl)) {
+            if ("https".equals(Uri.parse(mUrl).getScheme())) {
+                webView.loadUrl(mUrl);
+            } else {
+                HnToastUtils.showBottomToast("协议页面须使用 HTTPS");
+            }
+            return;
+        }
         Map<String, String> headers = new HashMap<>();
         String userToken = HnUserAuthProvider.getUserToken(this);
         headers.put("access-token", userToken);

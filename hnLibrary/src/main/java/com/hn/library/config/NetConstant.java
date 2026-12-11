@@ -172,21 +172,20 @@ public class NetConstant {
             FILE_UPLOAD_API_TEN = staticUrl + "/qcloud.php?action=createSignature";
 
             HnUrl.LIVE_HOST_AUTH = h5Url + "/user/applyForAnchor/";
-            HnUrl.REGISTER_AGREEMENT = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/register_rule.html";
-            HnUrl.BIG_RECHARGE_AGREEMENT = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/large_top-up_rule.html";
-            HnUrl.THIRD_PARTY_SDK_COLLECT_AGREEMENT = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/sdk_collect_info.html";
-            HnUrl.USER_INFO_LIST_COLLECT_AGREEMENT = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/app_collect_info.html";
-            HnUrl.PRIVACY_AGREEMENT = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/privacy_rule.html";
-            HnUrl.LIVE_AGREEMENT = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/live_rule.html";
-            HnUrl.USER_APP_POSTS = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/posts_rule.html";
-            HnUrl.TEENAGERS_RULE = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/teenagers_rule.html";
+            HnUrl.REGISTER_AGREEMENT = HnUrl.agreementUrl("register_rule");
+            HnUrl.BIG_RECHARGE_AGREEMENT = HnUrl.agreementUrl("large_top-up_rule");
+            HnUrl.THIRD_PARTY_SDK_COLLECT_AGREEMENT = HnUrl.agreementUrl("sdk_collect_info");
+            HnUrl.USER_INFO_LIST_COLLECT_AGREEMENT = HnUrl.agreementUrl("app_collect_info");
+            HnUrl.PRIVACY_AGREEMENT = HnUrl.agreementUrl("privacy_rule");
+            HnUrl.LIVE_AGREEMENT = HnUrl.agreementUrl("live_rule");
+            HnUrl.USER_APP_POSTS = HnUrl.agreementUrl("posts_rule");
+            HnUrl.TEENAGERS_RULE = HnUrl.agreementUrl("teenagers_rule");
             HnUrl.RULE_HELP = h5Url + "/question/" + HnBaseApplication.APP_NAME + ".html?uid=";
-            HnUrl.RULE_RECHARGE = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/recharge_rule.html";
-            HnUrl.RULE_EXCHANGE = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/coin_rule.html";
-            HnUrl.RULE_REDPACKET = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/red_envelope.html";
-            HnUrl.RULE_WITHDRAW = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/withdraw_rule.html";
-            HnUrl.RULE_REALNAME = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/user_certification_rule.html";
-            HnUrl.RULE_MUSIC_LEADER = h5Url + "/agreement/" + HnBaseApplication.APP_NAME + "/music_leader_rule.html";
+            HnUrl.RULE_RECHARGE = HnUrl.agreementUrl("recharge_rule");
+            HnUrl.RULE_EXCHANGE = HnUrl.agreementUrl("coin_rule");
+            HnUrl.RULE_REDPACKET = HnUrl.agreementUrl("red_envelope");
+            HnUrl.RULE_WITHDRAW = HnUrl.agreementUrl("withdraw_rule");
+            HnUrl.RULE_REALNAME = HnUrl.agreementUrl("user_certification_rule");
             HnUrl.TECHNICIAN_CHECK_REMARK = h5Url + "/kv/technician_check_remark";
             HnUrl.JOIN_ORG_HINT_URL = h5Url + "/index/joinorghint/";
         } catch (Exception e) {

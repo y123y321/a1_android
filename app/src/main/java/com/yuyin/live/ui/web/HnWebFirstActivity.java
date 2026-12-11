@@ -26,6 +26,8 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.core.text.HtmlCompat;
 
 import com.hn.library.base.BaseActivity;
+import com.hn.library.config.HnUrl;
+import com.hn.library.utils.HnToastUtils;
 import com.hn.library.config.NetConstant;
 import com.hn.library.loadstate.HnLoadingLayout;
 import com.hn.library.manager.HnAppManager;
@@ -192,7 +194,7 @@ public class HnWebFirstActivity extends BaseActivity implements HnLoadingLayout.
         settings.setUseWideViewPort(true);
         settings.setLoadWithOverviewMode(true); // 缩放至屏幕的大小
 //        settings.setLoadWithOverviewMode(true);
-        settings.setJavaScriptEnabled(true);
+        settings.setJavaScriptEnabled(!HnUrl.isAgreementPage(mUrl));
         settings.setDomStorageEnabled(true);// 打开本地缓存提供JS调用,至关重要
         settings.setAppCacheMaxSize(1024 * 1024 * 8);// 实现8倍缓存
         settings.setAllowFileAccess(true);
@@ -229,6 +231,9 @@ public class HnWebFirstActivity extends BaseActivity implements HnLoadingLayout.
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                if (HnUrl.isAgreementPage(mUrl)) {
+                    return !"https".equals(Uri.parse(url).getScheme()) || !HnUrl.isAgreementPage(url);
+                }
                 if (mTitleBar != null) {
                     if (!TextUtils.isEmpty(url) && url.contains("haveTitle=noTitle")) {
                         mTitleBar.setVisibility(View.GONE);
@@ -264,6 +269,10 @@ public class HnWebFirstActivity extends BaseActivity implements HnLoadingLayout.
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
+                if (HnUrl.isAgreementPage(mUrl)) {
+                    handler.cancel();
+                    return;
+                }
                 if (handler != null) {
                     handler.proceed();
                 }
@@ -336,6 +345,14 @@ public class HnWebFirstActivity extends BaseActivity implements HnLoadingLayout.
 
     private void loadWebUrl() {
         if (TextUtils.isEmpty(mUrl) || webView == null) return;
+        if (HnUrl.isAgreementPage(mUrl)) {
+            if ("https".equals(Uri.parse(mUrl).getScheme())) {
+                webView.loadUrl(mUrl);
+            } else {
+                HnToastUtils.showBottomToast("协议页面须使用 HTTPS");
+            }
+            return;
+        }
         Map<String, String> headers = new HashMap<>();
         headers.put("access-token", HnPrefUtils.getString(NetConstant.User.TOKEN, ""));
         headers.put("Authorization", HnPrefUtils.getString(NetConstant.User.TOKEN, ""));
